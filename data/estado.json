@@ -1,99 +1,6 @@
 {
   "pool": [
     {
-      "id": "96766c0a259211f5",
-      "fuente": "PC Gamer",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Microsoft announces it's deprecating the Telnet client in Windows, giving me a sudden flashback to when I used to use Telnet",
-      "link": "https://www.pcgamer.com/software/windows/microsoft-announces-its-deprecating-the-telnet-client-in-windows-giving-me-a-sudden-flashback-to-when-i-used-to-use-telnet/",
-      "fecha": "2026-11-27T01:39:07.000Z",
-      "resumen": "Just think what you'll be able to do with those extra 156 KB they're freeing up.",
-      "contenido": "In its latest update on deprecated features in Windows , Microsoft casually mentioned that \"Telnet Client is deprecated and will be removed from Windows in a future release.\"\nThis may not mean much to you if you didn't do a lot of computer networking in the 1990s or earlier, but the text-based protocol for remotely opening command-line interfaces was a workhorse we used for a bunch of things. It's how antique university lab computers that didn't even have Netscape Navigator installed connected to the internet, how I played text-based online games like the Discworld MUD back in the day, and how we used to connect to our routers.\nBy default, Telnet didn't encrypt all the data it was swapping back and forth between computers, which is why it's since been replaced by tools like SSH and PowerShell. So it's not a surprise that it's being deprecated, and honestly I'm impressed that it outlived both WordPad and Cortana .\nA Windows feature being deprecated means that it won't be in active development and is a candidate for removal in a future update, so Telnet isn't being 86ed immediately. If you're still using it to test network connections because that's what you're used to then carry on as you were, but get ready to grumble and switch over to PowerShell when Microsoft finally does pull the plug.",
-      "categorias": [
-        "Windows",
-        "Software",
-        "Operating Systems"
-      ]
-    },
-    {
-      "id": "8b1321cbfb158903",
-      "fuente": "PC Gamer",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Vermintide 2 mod tools get a public release, and the game's 90% off on Steam too",
-      "link": "https://www.pcgamer.com/games/fps/vermintide-2-mod-tools-get-a-public-release-and-the-games-90-percent-off-on-steam-too/",
-      "fecha": "2026-11-27T01:28:24.000Z",
-      "resumen": "Holy Sigmar, bless this ravaged body.",
-      "contenido": "Though Vermintide 2's had a Steam Workshop since 2018, it's mostly used for quality-of-life stuff like UI tweaks. That's set to change now that Fatshark has announced a public release of its internal developer tools, which they say \"will allow modders to work their magic on both editing and creating anything from custom levels, models, textures, particles, animations, and more!\"\nRight now, only a select number of sanctioned mods can be used in Vermintide 2's \"official realm\" which is the one with loot and leveling that carries over, while unsanctioned mods can only be accessed in a \"modded realm\" where there are no progression systems. Obviously that's off-putting to a lot of players, so Fatshark has announced a change.\n\"We have an update releasing in early December which will see the Modded Realm have its own, local, offline progression. That means that playing in the Modded Realm will still result in you gaining loot and experience, but said progression will not reflect on the Official Realm. This should make playing on the Modded Realm feel much better and not be discouraging for those that want to try out all of the unsanctioned mods, both the ones that already exist and the ones to come thanks to the Mod Tools!\"\nI'm not sure how many players will be happy to start over from level one just to get access to a wider variety of mods, but I hope it encourages some folks to check them out. Another thing that'll encourage new players is that XP has been doubled from now through till Monday, and Vermintide 2 is on sale for 90% off on Steam . The DLC has been discounted too.\nIn less good news, the servers for Versus Mode are being turned off. \"We have monitored the use of the dedicated Versus servers lately,\" Fatshark said, \"and come to the conclusion that they are barely used. We have therefore decided to shut these down.\" Versus Mode will still be playable, but via the menu option for a custom game or the lobby browser. You'll have to find a crew to play with on Discord first, which is how everyone seems to play Versus at the moment anyway.\nThat shutdown is planned for early December, at the same time as the update that adds local progression to the modded realm. That update will also include balance changes to buff some unpopular talents, new weapon icons, and a Tome of Triumphs in the hub area that will point you at any event if there's a live one, or to the weekly event mode if there isn't. The next event planned is the annual return of Gifts of the Wolf Father in December.\nFinally, Fatshark mentioned that focusing on the mod tools to get them ready for public release had to take priority from other updates. \"The weapon pack and the level that we mentioned in the past has been put on hold,\" they wrote. \"We still want to get back to that, especially the weapon pack, but for now there is no active development on that. It’s important for us that we have transparency here, and while we are not working on these things, we do stick with our games! We have plans both near and far for Vermintide 2.\"\nBest Warhammer games : Fantasy epics\nBest Warhammer 40K games : The complete ranking\nBest Warhammer TTRPGs : Across all three settings\nBest Warhammer 40K books : Grimdark novels",
-      "categorias": [
-        "FPS",
-        "Games"
-      ]
-    },
-    {
-      "id": "94fcdc8bcbe97a0b",
-      "fuente": "Nintendo Life",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Splatoon 3 Version 12.0.1 Update Out Now, Here Are The Patch Notes",
-      "link": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes",
-      "fecha": "2026-11-27T01:05:00.000Z",
-      "resumen": "Includes a fix for Anarchy Battle.\nLast week, Nintendo released a major update for its team-based squid-shooter Splatoon 3 , bumping the game up to Version 12.0.0 .\nIt included changes to multiplayer, weapons adjustments, changes to Anarchy Battle, and even a change to the GameChat feature on Switch 2. Now, following this, Nintendo has released Version 12.0.1 . The English patch notes aren't live just yet, but it is only a small update compared to the previous one.\nRead the full article on nintendolife.com",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "de660d7c3a244e0a",
-      "fuente": "Push Square",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "GTA 6's Car Physics Were Tuned by a Gran Turismo Pro",
-      "link": "https://www.pushsquare.com/news/2026/11/gta-6s-car-physics-were-tuned-by-a-gran-turismo-pro",
-      "fecha": "2026-11-27T01:00:00.000Z",
-      "resumen": "From GT to GTA.\nRockstar hired a former Gran Turismo pro to help master the car handling in GTA 6 .\nLewis Bentley, a 2018 GT World Series Finalist , says he spent the last three-and-a-half years with the studio’s physics team, working on how the cars feel to drive.\nRead the full article on pushsquare.com",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "b16a64c21c5a8477",
-      "fuente": "IGN",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "PS1 and Xbox Hallmark Christmas Ornaments Are on Sale for Black Friday",
-      "link": "https://www.ign.com/articles/ps1-and-xbox-hallmark-christmas-ornaments-are-on-sale-for-black-friday",
-      "fecha": "2026-11-27T01:32:00.000Z",
-      "resumen": "",
-      "contenido": "If you’re a gamer of a certain age, you may have fond memories of playing the original PlayStation or Xbox consoles. Now you can get gorgeously rendered tiny versions of both classic systems in the form of Christmas ornaments from Hallmark’s Keepsake line. They even light up and make authentic sounds when you press their power buttons. Both ornaments are on sale for under $20 each at Amazon for Black Friday .\nPlayStation Hallmark Keepsake Ornament\nThe original PlayStation came out in the US in 1994 and has been getting a decent amount of attention lately. LEGO recently turned it into a near 1:1 scale buildable set that I reviewed . This Hallmark ornament PS1 is even closer to the real thing (though much smaller). It’s highly detailed and just beautifully made. When you press the power button the little green light flashes and it plays the iconic PS1 startup sound . The Amazon listing has a video of it. Check it out.\nXbox Console - Hallmark Keepsake Ornament\nThe Xbox is just as authentically detailed as the PlayStation. It depicts Microsoft’s black-and-green machine, complete with a Duke controller. Press the power button, and the circle on the front lights up, and it plays the startup sound , followed by the opening music from Halo: Combat Evolved. You can see a video of the process on the Amazon listing .\nThe PS1 normally sells for $29.99, but it’s on sale for $18.80 for Black Friday. That’s only a few cents higher than the all-time low price, not enough to worry about. The Xbox has an MSRP of $27.99, but it’s on sale for $19.60. That’s a new all-time low price.\nEither way you go, you probably won’t regret the purchase, assuming you have fond memories of playing these consoles in their heyday. I have the SNES ornament, and I love to put it on the tree each year (and press the power button to hear the music from Super Mario World). That one’s currently out of print. I expect these to go out of print as well at some point in the coming years. Grab one now while it’s on sale if you want it.\nHow to Follow IGN Deals Recommendations\nThe IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage:\nSign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media\nIGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok",
-      "categorias": []
-    },
-    {
-      "id": "41ae4ffe41a42663",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "8 Funniest ‘Far Side’ Comics About Fruits and Vegetables",
-      "link": "https://www.polygon.com/8-funniest-far-side-fruits-and-veggies/",
-      "fecha": "2026-11-27T03:00:27.000Z",
-      "resumen": "Gary Larson’s comic strip The Far Side featured jokes about all kinds of things, including fruits and vegetables. Here are the 8 funniest.",
-      "contenido": "Decades after Gary Larson concluded his comic strip The Far Side back in 1995, fans of the series continue to read it regularly, and new fans are discovering it all the time. Some of Larson’s most beloved comic strips feature animals drawn in his signature style, including dogs, chickens, and especially cows . He often gave these animals human-like intelligence and other anthropomorphic traits and depicted them in very human-like scenarios.",
-      "categorias": [
-        "Analysis"
-      ]
-    },
-    {
-      "id": "a7a2c0eab48413fb",
-      "fuente": "Nintendo Life",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Square Enix Says Its Efforts Supporting Switch 2 Have Contributed To Its Strong Financial Results",
-      "link": "https://www.nintendolife.com/news/2026/11/square-enix-says-its-efforts-supporting-switch-2-have-contributed-to-its-strong-financial-results",
-      "fecha": "2026-11-27T02:55:00.000Z",
-      "resumen": "It's one of the platform's biggest third-party supporters.\nSquare Enix has been one of the biggest third-party supporters of the Nintendo Switch 2, and it seems it's already paying off.\nIn the Japanese company's latest financial report , Square Enix president Takashi Kiryu has credited year-over-year net sales (¥11.6 billion to ¥35.6 billion ) and operating income (¥8.0 billion to ¥13.0 billion ) profits partly to its sales on Switch 2. Here's what he had to say:\nRead the full article on nintendolife.com",
-      "contenido": "",
-      "categorias": []
-    },
-    {
       "id": "9e7f9f4dc6d7a19a",
       "fuente": "3DJuegos",
       "idioma": "es",
@@ -5285,6 +5192,226 @@
         "Peanuts",
         "comic strip"
       ]
+    },
+    {
+      "id": "12eddadf0ed13939",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Sail the Seas of Savings With These 6 Top LEGO One Piece Deals at Amazon Today",
+      "link": "https://www.ign.com/articles/sail-the-seas-of-savings-with-these-lego-one-piece-deals",
+      "fecha": "2026-11-29T01:47:09.000Z",
+      "resumen": "Score Black Friday LEGO discounts on One Piece: The Going Merry, Garp's Marine Battleship, Tony Tony Chopper, and more at Amazon. Here are the ones worth getting.",
+      "contenido": "One Piece is bigger than ever, with the manga recently reaching over 1,200 chapters, the anime moving to a cour seasonal model for maximum quality, and the live-action set to release its third season next year. While Black Friday deals for the One Piece anime are somewhat hard to find, you can save big on LEGO One Piece sets right now at Amazon. If you're a fan of the massively popular manga, these sets are a great way to add some fun pieces to your collection.\nSave Big on LEGO One Piece for Black Friday By far, my favorite set available on sale today is The Going Merry, which perfectly recreates the first Straw Hat ship. You can pick this one up for $111.99, and it includes The Going Merry, plus minifigures of Luffy, Zoro, Nami, Usopp, and Sanji. Beyond this, the Tony Tony Chopper set is a fun pick, as it recreates Chopper as a large model that can add charm to any shelf. Another larger set available is Garp's Marine Battleship. This set includes eight minifgures (with Miss All Sunday included!), and the ships's figurehead makes it one of the most unique One Piece sets you can buy.\nThese sets are based on the live action Netflix One Piece series, so we've yet to get into some of the later material found in the anime and manga. Hopefully, we'll see some iconic moments be recreated in LEGO someday, like Enies Lobby or Marineford, or even a new anime LEGO series for a series like Bleach . Either way, I am glad there is such a variety available already, and these are some of the best prices we've seen since release.",
+      "categorias": []
+    },
+    {
+      "id": "63a65ff1f015ad65",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Amazon Has an Asus ROG Flow Z13 Ultra-Portable Gaming Laptop for (Way) Below $2,000 for Black Friday",
+      "link": "https://www.ign.com/articles/asus-rog-flow-z13-ultra-portable-gaming-laptop-deal-black-friday-sale-2026",
+      "fecha": "2026-11-29T00:50:00.000Z",
+      "resumen": "2.56 pound convertible with impressive gaming chops.",
+      "contenido": "For Black Friday, Amazon is offering the lowest price I've seen on ASUS' powerful ultraportable gaming convertible. You can pick up a brand new Asus ROG Flow Z13 gaming laptop with 32GB of RAM for just $1,699.99 with free shipping after a $400 off discount. The Asus Flow Z13 (in tablet mode) isn't much bigger or heavier than a handheld gaming PC, but it boasts way better gaming performance that rivals full-sized laptops.\nThe Asus ROG Flow Z13 Gaming Laptop Drops Below $2,000 The Asus ROG Flow Z13 is a 13.4\" 2-in-1 convertible laptop that weighs in at only 2.65 pounds without the detachable keyboard. That's about one pound heavier than the Xbox Ally X handheld, which weighs in at 1.6 pounds. With the keyboard, the Z13 weighs about 3.5 pounds. A premium laptop deserves premium build quality, and the Flow Z13 doesn't disappoint with a blacked out CNC aluminum alloy chassis and Corning Gorilla Glass Victus screen protection.\nThis particular configuration is equipped with a 13.4\" 2560x1600 180Hz IPS display, AMD Ryzen AI Max 390 CPU with AMD Radeon 8050S iGPU, 32GB of LPDDR5X-8000Mhz RAM, and a 1TB SSD. This is less powerful than the highest end ROG Flow Z13, which comes equipped with a Ryzen AI Max 395 CPU with 8060S iGPU, but it's also far less expensive (currently the least expensive model is $2,100 ). The Radeon 8050S is more powerful than the Ryzen Z2 Extreme APU found in the highest-end handheld gaming PCs like the ROG Xbox Ally X.\nAsus ROG Flow Z13 Review by Chris Coke\nThe Asus ROG Flow Z13 is a fantastic 2-in-1 laptop-tablet for a particular kind of user, those who want that versatility with the best performance possible for productivity and gaming in this form factor – talk about multifaceted. It’s an exciting glimpse at what laptops may offer in the future, too.\nUpgrade to the Ryzen AI Max 395+ model for $1,980 If you're looking to maximize your laptop's gaming capabilities within the ultra-portable form factor, then this Z13 Flow upgrade would actually be worth the $280 premium. The AMD Ryzen AI Max 395+ boasts 16 CPU cores compared to the 12 cores on the 390 as well as a 100MHz speed bump. Neither of these will noticeably improve gaming performance. Instead, the reason to upgrade would be for the iGPU; the Max 395+ replaces the Radeon 8050S found in the 390 to the more powerful Radeon 8060S, which equates to about 10%-15% more frames in games.\nHow to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage:\nSign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+      "categorias": []
+    },
+    {
+      "id": "ba0050cfe8cfa3ac",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Save Over 50% Off the SteelSeries Arctis Nova Pro PS5 Wireless Gaming Headset for Black Friday",
+      "link": "https://www.ign.com/articles/steelseries-arctis-nova-pro-gaming-headset-deal-black-friday-sale-2026",
+      "fecha": "2026-11-29T00:50:00.000Z",
+      "resumen": "Wireless freedom with ZERO downtime.",
+      "contenido": "One of the best wireless gaming headsets just dropped to its lowest price ever for Black Friday . Woot, which is owned by Amazon, is offering a new Steelseries Arctis Nova Pro wireless gaming headset for PS5, PS4, and PC for just $183.99 after you apply 20% off coupon code \" PCGAMING \". Amazon Prime members get free shipping, otherwise add $5 for delivery. This is a brand new, unused headset that comes with a 90-day Woot warranty.\nSteelSeries Nova Pro Wireless Gaming Headset for $184 The SteelSeries Arctis Nova Pro has long been one of IGN's highest rated wireless gaming headsets . IGN's Kevin Lee gave the Nova Pro a 10/10 \"Masterpiece\" review and I believe it still holds today. I've clocked well over a thousand hours on mine to the point that my earcups were worn through (I replaced them with the awesome WC Freeze gel earpads ). SteelSeries released a successor - the Nova Pro Omni - earlier this year, but it currently sells for $380 and the improvements are certainly not worth the nearly $200 price premium. The Omni's pièce de résistance is its seamless cross-platform switching. If you predominantly use these headphones for one platform, then stick with the Nova Pros.\nThe one feature that undoubtedly makes the Nova Pro stand out amongst the crowd is the ingenious hot-swappable battery system . The Nova Pro includes two removable, rechargeable batteries: one to use in your headset and the other to remain charged and ready to go in a base station that doubles as a charger. This way, you get wireless freedom with zero downtime . Each battery lasts for up to 22 hours of continued use so you don't need to swap out too often.\nThe base station deserves additional mention. Not only does it charge your battery, it also features a clear and legible OLED display and a handy volume control knob. On the rear are USB inputs for connecting to your PC as well as an optional 3.5mm passthrough should you want to connect your speakers directly to the base station.\nOf course a high end gaming headset is no good if it can't produce great sound and deliver vocal clarity. The Nova Pro is first and foremost a gaming headset, and it delivers big sound with its big 40mm neodymium dynamic drivers and 360° spatial sound effects (via SteelSeries Sonar for PC, Tempest 3D Audio for PS5, and Microsoft Spatial Sound for Xbox). The retractable boom mic is clear without any static and does a great job of canceling out ambient noise. My friends regularly point out that I sound like I'm in a quiet room because they hear nothing but my voice.\nThe Nova Pro is comfortable to use even during gaming marathons thanks to the suspension-style headband and comfortable leatherette ear cushions. You don't have to worry about babying it either, since the headband has a steel inner core. I've tossed mine around more times than I should have and it's still functionally perfect.\nAnother Black Friday headset deal to consider The HyperX Cloud III S wireless headset is down to $89.73 after combined 50% savings for Black Friday (make sure you use the coupon code). That's half the price of the Nova Pro wireless. The HyperX Cloud III S doesn't have hot swappable batteries, but it does boast a whopping 120 hours of battery life, which is 5 to 6 times longer than each SteelSeries Nova Pro battery. The HyperX Cloud III S also features angled 53mm drivers - one of the larger drivers I've seen in a gaming headset - for deeper, more immersive bass.\nHow to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage:\nSign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+      "categorias": []
+    },
+    {
+      "id": "337632bbfec1dc36",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Save Up to $1,100 Off the 2026 65\" Hisense UR8 RGB Mini-LED Ultimate Gaming TVs for Black Friday",
+      "link": "https://www.ign.com/articles/hisense-ur8-rgb-mini-led-tv-deal-black-friday-sale-2026",
+      "fecha": "2026-11-29T00:50:00.000Z",
+      "resumen": "RGB Mini-LED tech boasts richer colors, a brighter picture, and wider viewing angles than ever before.",
+      "contenido": "Last year, Hisense pioneered the first RGB Mini-LED TV with its 116UX model. Granted it was only available as a massive 116\" screen that retailed for $20,000. In 2026, Hisense released its second generation RGB Mini-LED tech at a much more affordable price point with its UR-series lineup. For Black Friday, you can get it for even less. Best Buy has just discounted the 65\" Hisense UR8 RGB Mini-LED TV from $2,000 all the way down to $899.99 and the 75\" model from $2,500 down to $1399.99, both with free delivery. These are the lowest prices since launch and beats previous lows by $200.\nThe Hisense UR8 RGB Mini-LED TV Gives OLED a Run for Its Money\nRGB Mini-LED is essentially the next generation evolution of Mini-LED technology. Traditional mini-LED TVs consist of an array of blue LED that are passed through RGB filters to produced the desired color. RGB Mini-LED TVs use red, green, and blue LEDs instead of just blue, which means the pixels no longer need filters to produce the desired color. The result is more accurate color reproduction, less blooming and, most importantly, a wider color gamut. In fact, the color gamut of RGB Mini-LED surpasses that of OLEDs, since current-generation OLEDs also use color filters combined with blue OLEDs. How does that translate in the real world? It means that you see richer, more accurate colors, smoother gradients and less banding than even OLEDs, especially in 4K HDR content.\nRGB Mini-LED TVs have several other features that out-class standard Mini-LEDs. They're brighter (far brighter than OLED TVs), making them perfect for daytime watching in bright rooms with little light control. They offer much better viewing angles, which means everyone you're hosting will enjoy the game wherever they're positioned around the TV. Gamers will benefit from this TV as well. The Hisense UR8 boasts a 180Hz native refresh rate, the highest I've ever seen for a TV, with HDMI 2.1 inputs that will pair seamlessly with a PlayStation 5 console for seamlessly running games in 4K.\nHow to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage:\nSign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+      "categorias": []
+    },
+    {
+      "id": "e94ab5551a8db5d3",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "The Massive Sonos Black Friday Sale Takes Up to 34% Off Soundbars, Speakers, Subs, and Headphones",
+      "link": "https://www.ign.com/articles/sonos-black-friday-sale-2026",
+      "fecha": "2026-11-29T00:50:00.000Z",
+      "resumen": "Lowest prices ever on the Arc Ultra soundbar and Sonos Ace headphones.",
+      "contenido": "If you've been looking for an easy solution to add great sound to your home, then you've probably already heard of Sonos. Sonos speakers are easy to set up, don't take a large amount of space, and most importantly, offer superb room-filling audio. They're definitely pricier than budget options, which is why you don't want to miss the Sonos Black Friday Sale going on right now. Score discounts of up to 34% off nearly Sonos' entire lineup of headphones, soundbars, speakers, and subs. If you're planning to gift this to a lucky someone, then jump start your holiday shopping and save some money.\nSonos Black Friday Sale: Save Up to 34% Off\n$250 Off Sonos Arc Ultra Soundbar Sonos' flagship Arc Ultra soundbar drops to $849 after a $250 off discount. Given the number of upgrades, the Sonos Arc Ultra should be considered more as a new class of flagship soundbar than a mere update of the original Arc. Whereas the original Arc featured a 5.0.2ch setup with eleven speakers and no sub, the Arc Ultra boasts an expanded 9.4.1ch setup with fourteen speakers including a four-motor, dual-membrane Sound Motion woofer for better bass response and low end. This is a pretty significant upgrade alone especially if you don't plan on adding a discrete subwoofer.\n$800 Off the Sonos Ultimate Immersive Set with Arc Ultra You can get an even bigger discount by getting a pre-matched bundle that includes Sonos' best home theater components. This set includes:\nSonos Arc Ultra soundbar ($849, normally $1,099) Sub Gen 4 subwoofer ($719, normally $899) 2 x Era 300 speakers ($798 for both, normally $998) The total Black Friday price would be $2,366 (normally $2,956), which is a pretty nice discount. However, there is an extra stackable $167 off in savings that drops the price even further to $2,199 with free delivery.\n$180 Off Sonos Sub (Gen 4) Subwoofer The Sonos Sub 4 drops to $749 after a $150 off discount. The audio savvy knows that a single speaker isn't enough to reproduce an entire soundstage. If you could pick only one other speaker, then a subwoofer would make the most meaningful impact. The Sub 4 features dual inward-facing 5\"x8\" woofers and a ported design. Improvements over the Sub 3 include a faster processor, more RAM, and Wi-Fi 6 networking.\n$40 Off the Sonos Era 100 Speaker\nThe Sonos Era 100 drops to $179 and the Era 100 SL to $149, both after a $40 off instant discount. The Era 100 is Sonos' most popular and most versatile speaker. The \"SL\" variant doesn't have a microphone, so you can't use it with a voice activated smart assistant. A common practice is to buy one Era 100 speaker and the rest Era 100 SL to save on cost.\nDespite its compact size, the Era 100 houses two tweeters, a mid-woofer, and three class-D digital amplifiers to produce precise, distortion-free audio even at high volumes. It has a built-in microphone for smart functionality. Because of its flexibility, it's often paired with a sound bar or a second Era speaker.\n$100 Off the Sonos Era 300 Smart Speaker\nThe Era 300 is down to $399 after a $100 off instant discount. It's nearly double the size and weight of an Era 100 and sounds better because of it. The Era 300 is also shaped differently, but there's a reason for that. The hourglass figure is designed to optimally arrange the six speakers so that they fire sound in all directions, enhancing Dolby Atmos and spatial audio effects. The Era 300 consist of four tweeters and two woofers paired with Class-D digital amplifiers and custom waveguides to help project sound to all corners of your room.\n$160 Off the Sonos Beam Gen 2 Soundbar The Sonos Beam is a great option for someone who requires a more compact sound bar or simply doesn't want to spend $700 on the Beam Ultra. Although the Beam Ultra is a clear improvement over its predecessor, it's also more than double the current price. The Beam (Gen 2) is a 26-inch long, 5.0-channel soundbar with one tweeter and four mid-woofers for natural, balanced sound and four passive radiators to help with the low end. Although the Beam doesn't have physical height channels, it has two virtual height channels for Dolby Atmos support. It has a microphone for voice control.\n$110 Off the Sonos Ace Noise Canceling Headphone The Sonos Ace drops to the lowest price I've seen for a new, retail boxed set. It's currently $229 after a $120 off instant discount and almost exactly half the price of the Ace Ultra. This premium wireless headphone features Dolby Atmos spatial audio with dynamic head tracking, lossless audio streaming over Bluetooth, effective active noise cancellation thanks to eight optimally positioned microphones (plus Aware mode), custom designed 40mm dynamic drivers for accurate, distortion-free audio, a mix of plush memory foam and vegan leather for all-day comfort, and a stainless steel headband skeleton for durability. The battery lasts for up to 30 hours with ANC enabled and can be recharged over USB Type-C.\n$100 Off the Sonos Move 2 Portable Speaker\nThe Move 2 is Sonos' biggest and best portable speaker. Its size allows it to house two tweeters, a mid-woofer, and three class-D digital amplifiers. This is a standalone speaker with a self-contained battery and can be carried around from room to room. The battery provides up to 24 hours of continuous playtime and a simple but effective docking station essentially turns it into a powered speaker. It is IP56 rated for weather resistance and has a built-in microphone so that it can accept voice commands and is compatible with smart assistants.\n$50 Off the Sonos Ray Soundbar The Ray is Sonos' most compact soundbar at just 22\" in length. This is a 2.0-channel stereo soundbar containing two tweeters and two woofers. It can be wirelessly controlled from the Sonos app, however it is not directly compatible with a smart assistant like Amazon Alexa or Google Assistant since it doesn't have a built-in microphone.\nHow to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experienc",
+      "categorias": []
+    },
+    {
+      "id": "6d663c7dabd7331a",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Everything Coming to Disney+ and Hulu for the Holiday Season",
+      "link": "https://www.ign.com/articles/whats-new-on-disney-plus-hulu-december-2026",
+      "fecha": "2026-11-28T22:37:38.000Z",
+      "resumen": "If you just subscribed to the Disney+ and Hulu Black Friday deal or generally want to check in on whether you're getting your money’s worth, here’s everything being added to Disney+ and Hulu in December.",
+      "contenido": "The days are getting shorter, the weather’s getting colder, and Disney+ and Hulu are officially merging into a single app. They’re still technically separate services but, pricing-wise, the bundle costs as much as either service on its own. The combination of Disney's streaming hubs also happen to be going all in on festive cheer for their December streaming lineups.\nIf you just subscribed to the Disney+ and Hulu Black Friday deal or generally want to check in on whether you're getting your money’s worth, here’s everything Disney+ and Hulu are adding to their streaming libraries for the holiday season.\nJump to: Highlights Full List Black Friday Streaming Deals ICYMI: The Disney+ and Hulu Black Friday deal is now live . The full slate of streaming discounts end at midnight on November 30.\nHighlights Coming to Disney+ and Hulu for the Holidays The Game Awards Disney+ and Hulu will be the exclusive streaming home for quite a slate of live events in December, including holiday showcases like the Disney Holiday Spectacular and ESPN’s annual Dunk the Halls event. Of course, there’s one particular live event we here at IGN think everyone should tune in for: The Game Awards.\nThis is the first time Disney+ will be streaming the annual awards program, taking place at the Peacock Theater in Los Angeles on December 10. Of course the one and only Geoff Keighley is returning as host, and the man himself has already revealed this year's full list of nominees .\nSo Many Holiday Specials On top of the live holiday events, Disney+ will also be getting a number of new holiday specials tied to both its general brand and specific properties. Some of these new specials will be streaming exclusives, while others will come to the service after airing live on the Disney Channel.\nHighlights include new holiday specials for Phineas & Ferb, The Simpsons, and Dancing with the Stars, and an entirely new Diary of a Wimpy Kid movie. You can also expect to see new holiday playlists and 'ambient' fireplace videos.\nPercy Jackson Continues The new season of Percy Jackson and the Olympians will continue dropping new episodes on Disney+ every Friday, leading up to its finale on December 11. As IGN’s Jacob Kienlen explains in his review of the first few episodes , \"This is the first time Rick Riordan's third book has been adapted for the screen, and the premiere has me hopeful that this series could actually go all the way.\"\nCountdown to Avengers: Doomsday There’s not a whole lot of MCU coming to Disney+ this month, but the biggest Marvel release of the year will be hitting theaters, and Disney isn’t leaving its streamer entirely behind in the lead-up.\nIman Vellani (Ms. Marvel) and Frank Alvarez (The Basement Yard) continue to host the Countdown to Avengers Doomsday podcast, helping you do your Doomsday homework by revisiting 'key moments' in MCU history.\nFor the Anti-Holiday Crowd: The Martian and The Witch There’s a lot of holiday energy on this list, but Disney+ and Hulu are still thinking of the less festive among us. If you’re on the hunt for a not-so-cheerful watch, you can look forward to Hulu getting Ridley Scott’s The Martian and (a personal favorite) Robert Eggers' The Witch . You can even dedicate your holiday to the horror auteur by getting a ticket to see Werwulf on Christmas day.\nEverything Coming to Disney+ and Hulu in December Tuesday, December 1 Disney+ and Hulu\nThe Wonderful World of Disney: Holiday Spectacular (ABC) – Holiday Special Best Friends – New Podcast Episode Clues – New Podcast Episode Hey Jonas! – New Podcast Episode Perfect Person – New Podcast Episode StraightioLab – New Podcast Episode Thanks Dad with Ego Nwodim – New Podcast Episode We’re Here to Help – New Podcast Episode Disney+\nMarvel’s Iron Man and his Awesome Friends (Season 1) – New Episodes The Melon Patch (Season 1) – New Episodes Stick to Football (Season 1) – New Podcast Episode Stick to United with Wayne Rooney (Season 1) – New Podcast Episode Hulu\nCast Away (2000) Diary of a Wimpy Kid (2010) Diary of a Wimpy Kid: Dog Days (2012) Diary of a Wimpy Kid: Rodrick Rules (2011) Diary of a Wimpy Kid: The Long Haul (2017) Home Alone 2: Lost in New York (1992) Home Alone 3 (1997) Home Alone 4 (2002) Home Alone: The Holiday Heist (2012) Home Sweet Home Alone (2021) Kingsman: The Golden Circle (2017) Kingsman: The Secret Service (2014) The Martian (2015) Miracle on 34th Street (1947) Phony (Season 1) (Hulu Original) – Finale Episode Romy and Michele’s High School Reunion (1997) The Santa Clause 2 (2002) The Santa Clause 3: The Escape Clause (2006) While You Were Sleeping (1995)\nWednesday, December 2 Disney+ and Hulu\nCMA Country Christmas (ABC) – Holiday Special Dancing with The Holidays (ABC) – Holiday Special Las Culturistas with Matt Rogers and Bowen Yang – New Podcast Episode Merry Berry Love (Season 1) (Hulu Original) – New Episode Style Wars (Season 1) (Hulu Original) – New Episodes\nDisney+\nDisney Storytime (Season 1) – Premiere Phineas and Ferb – Holiday Special Episode\nHulu\nAll’s Fair (Season 2) (Hulu Original) – Finale Episode All’s Fair: Official Podcast (Season 2) – Finale Episode Rivals (Season 2, Part 2) (Hulu Original) – Finale Episode Rivals Official Podcast (Season 2) – Finale Episode The Witch (2015)\nThursday, December 3 Disney+ and Hulu\nHey Jonas! – New Podcast Episode Disney+\nCountdown to Avengers: Doomsday Official Podcast – New Episode Marvel’s Spidey and his Amazing Friends (Season 5) – Holiday Special Episode\nHulu\nAbbott Elementary (Season 6) (ABC) – New Episode Dance Moms: A New Era (Season 3) – Premiere Desperately Devoted – New Podcast Episode Fake Doctors, Real Friends with Zach and Donald – New Podcast Episode The Kardashians (Season 8) – New Episode Scrubs (Season 2) (ABC) – New Episode\nFriday, December 4 Disney+ and Hulu\nPercy Jackson and the Olympians (Season 3) – New Episodes Percy Jackson and the Olympians Official Podcast (Season 3) – New Episode The Perfect Lie (Season 1) (Hulu Original) – New Episode\nDisney+\n",
+      "categorias": []
+    },
+    {
+      "id": "d20a0d89649ac64e",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Channing Tatum Thinks He's 'Too Old' to Play Gambit in the MCU's New X-Men Movie",
+      "link": "https://www.ign.com/articles/channing-tatum-thinks-hes-too-old-to-play-gambit-in-the-mcus-new-x-men-movie",
+      "fecha": "2026-11-28T22:36:41.000Z",
+      "resumen": "Channing Tatum thinks he's \"too old\" to keep playing Gambit in the MCU's new X-Men movie.",
+      "contenido": "Channing Tatum thinks he's \"too old\" to keep playing Gambit in the MCU's new X-Men movie.\nThe actor who fought tooth and nail to bring a new live-action Remy LeBeau to life finally got a chance to play him in live-action when Deadpool & Wolverine premiered in 2024. Now that he's set to return in next month's Avengers: Doomsday, fans have wondered if there's any chance to see Gambit back in future MCU projects.\nTatum suggested his time playing the character may soon come to an end during an interview with Entertainment Weekly . It's not that the 46-year-old actor would turn down an opportunity to come back as the card-dealing mutant hero in something like Marvel's 2028 X-Men movie – he thinks he's just aging out of the part.\n\"I think I’m too old to play that in X-Men, so I think they’re going way younger,\" Tatum said of the film.\nIt's true that, so far, all signs have pointed to a younger cast for the new X-Men. Young stars like Kit Connor, Sadie Sink, and Asa German have already been cast as Cyclops , Jean Grey , and Angel , respectively. Ben Wang, meanwhile, is reportedly in talks to play Iceman . Obsession star Inde Navarrette has also been cast as Rogue , a character who has been known to be romantically involved with Gambit in more than a few past X-Men iterations.\nTatum planning to soon end his time as Remy LeBeau makes sense, but it doesn't make the news any less painful. The actor famously fought to star as the character before his film was finally, officially canceled around 2019. Thankfully, he got another shot at life when Deadpool & Wolverine bent the multiverse in half, which then opened the door for his return in next month's team-up film. Despite emerging as one of the more popular MCU characters in recent history, the problem is that, as the new X-Men join the fray, it's hard to see where there might be room for more of his Gambit.\nStill, it's not impossible to see how Marvel might bend the rules to lend Tatum a hand yet again in the future. Although there's always the chance he could show up in Avengers: Secret Wars next year, there's currently no word on another movie for his version of the character. He's still holding out hope, though.\n\"But I’m still hoping that we keep our thing going,\" Tatum added.\nMeanwhile, the star told Entertainment Weekly that his canned movie would have found a way to fit in with Ryan Reynolds' Deadpool. He said, \"So we were like, 'Let's create something that's a little bit more salacious, a little bit more naughty.' And Gambit's a very sexual character anyway, so we definitely were playing around with that.\"\nWe'll see Gambit make a name for himself again when Doomsday premieres December 18, 2026. In the meantime, you can check out two of the latest Doomsday teasers . You can also read about what Bucky Barnes actor Sebastian Stan had to say about the fate of his character heading into next month and the ways some fans think Tatum may have tweaked his Cajun accent .",
+      "categorias": []
+    },
+    {
+      "id": "e4d66ddef2963e0c",
+      "fuente": "PC Gamer",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
+      "link": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+      "fecha": "2026-11-29T01:22:19.000Z",
+      "resumen": "Making the alien despawn by glitching it through a wall doesn't count.",
+      "contenido": "There are obviously a lot of games influenced by the movie Aliens. It's a core part of shooter DNA, and it'd be hard to imagine Doom or Half-Life or Halo without it. Alien Isolation took its identity from the first movie instead, and was more powerful for it. There are plenty of games that let you kill aliens, but here was one where even the flamethrower was just a deterrent.\nWhile Alien Isolation 2 is making some changes, one thing remaining the same is that it's the kind of \"stalker\" horror game where not even a molotov cocktail delivered right to the noggin will kill the xenomorph. \"He's very smart and adaptive,\" art director Ana Sopikova said in a recent interview with IGN. \"There is no escape, you can't kill it.\"\nWhich is exactly how it should be. Pyramid Head, Mr. X, Alma from FEAR—so many of the most memorable scares in horror games come when you can't fight back, and knowing there won't be a cathartic boss fight in act three after you unlock the pulse rifle makes Alien Isolation even scarier.\nAnother thing Alien Isolation really nailed was claustrophobic horror. On the micro scale it was about crawling through vents, hiding in lockers, and jamming yourself under desks, but on the macro scale the knowledge you couldn't leave Sevastopol, that you were trapped in this labyrinth while being hunted by its Minotaur, was just as effective in setting the tone.\nBut Alien Isolation 2 is going outside, adding exteriors that replace the sense of claustrophobia with agoraphobia. The demo we've seen included planetside exploration across a dark, storm-lashed windswept wasteland. \"Constantly changing your tactics from indoors to outdoors will probably be the biggest change for players,\" principal UI artist Laura Mauterer said.\nThe noise and darkness won't just hinder us, though. \"The reality is the alien is not cheating,\" Mauterer said. \"The alien also has senses. It needs to see you to get line of sight and it needs to hear you, and then the rain is really loud, the alien will also be affected. Now obviously the alien is the perfect hunter so it will do a really good job at adapting to it.\n\"We've seen some cases, I've been watching people play it and they use the wind. Most of the time what I see is the players throw an item like a flare and it flies right back at them, we have seen some examples where the flare is thrown and the wind takes it around the corner or something. Something you couldn't do on a space station without that weather condition. So I am excited to see how players will use these weather conditions and these new tools to survive and change the tide of the battle just enough to get out of a sticky situation.\"\nWe'll see if Alien Isolation 2 manages to be as terrifying as its predecessor, which our readers voted the scariest game on PC . It doesn't have a release date, but is coming soon according to the Steam page .\nBest MMOs : Most massive\nBest strategy games : Number crunching\nBest open world games : Unlimited exploration\nBest survival games : Live craft love\nBest horror games : Fight or flight",
+      "categorias": [
+        "Horror",
+        "Games"
+      ]
+    },
+    {
+      "id": "01bca0aec44d5c5f",
+      "fuente": "3DJuegos",
+      "idioma": "es",
+      "oficial": false,
+      "titulo": "GOG celebra el Black Friday regalando un RPG de supervivencia y zombis que puedes conseguir gratis y para siempre",
+      "link": "https://www.3djuegos.com/juegos/dead-age/noticias/gog-celebra-black-friday-regalando-rpg-supervivencia-zombis-que-puedes-conseguir-gratis-para-siempre",
+      "fecha": "2026-11-29T01:32:00.000Z",
+      "resumen": "Los jugadores de PC son muy afortunados, especialmente porque juegan en la plataforma en la que más juegos gratis pueden conseguir. Ahora que estamos en época de Black Friday , diversas tiendas de PC tienen aún algunas rebajas a las que merece la pena echarle un ojo, incluida GOG , pero no estás aquí precisamente por eso. Lo que te interesa ahora mismo es ampliar tu biblioteca sin gastar un solo euro, y a continuación te hablaremos de un RPG de supervivencia ambientado en un mundo postapocalíptico .\nTal y como ha anunciado GOG en su foro oficial , los jugadores de PC pueden conseguir Dead Age 2 completamente gratis y quedárselo para siempre si lo reclaman antes del 30 de noviembre hasta las 15:00 de España. Se trata de un RPG de supervivencia de zombis, desarrollado por Silent Dreams y publicado por Headup, que se estrenó en marzo de 2021 tras varios meses en acceso anticipado. Si lo quieres descargar, tan solo tienes que iniciar sesión en tu cuenta de GOG y añadirlo a tu biblioteca . Para crear Dead Age 2 , sus creadores se inspiraron en los primeros juegos de Fallout y This War of Mine , además de The Walking Dead.\nDead Age 2\nPVP en GOG — 0,00 €\nEl precio podría variar. Obtenemos",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "94fcdc8bcbe97a0b",
+      "fuente": "Nintendo Life",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Splatoon 3 Version 12.0.1 Update Out Now, Here Are The Patch Notes",
+      "link": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes",
+      "fecha": "2026-11-28T00:30:00.000Z",
+      "resumen": "Includes a fix for Anarchy Battle.\nLast week, Nintendo released a major update for its team-based squid-shooter Splatoon 3 , bumping the game up to Version 12.0.0 .\nIt included changes to multiplayer, weapons adjustments, changes to Anarchy Battle, and even a change to the GameChat feature on Switch 2. Now, following this, Nintendo has released Version 12.0.1 . The English patch notes aren't live just yet, but it is only a small update compared to the previous one.\nRead the full article on nintendolife.com",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "47eeec65b369f143",
+      "fuente": "Push Square",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
+      "link": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
+      "fecha": "2026-11-29T01:15:00.000Z",
+      "resumen": "Suited and booted?\nEagle-eyed fans have noticed a new website for Marvel’s Iron Man dev Motive, suggesting updates about the game may be imminent.\nYou may recall an internal trailer leaked earlier this year , which was confirmed by the studio. “See you when we’re ready,” it said at the time.\nRead the full article on pushsquare.com",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "0a10f01780b2b4a2",
+      "fuente": "Push Square",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
+      "link": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
+      "fecha": "2026-11-29T01:00:00.000Z",
+      "resumen": "Drone on.\nGTA 6’s Platinum Trophy will require real dedication, as you’ll need to do and see virtually everything in the game to unlock it.\nWhile Rockstar doesn’t demand 100% to achieve, well, 100% completion , you’re going to need to commit 100s of hours to unlock almost all the content in the game.\nRead the full article on pushsquare.com",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "67b0f27f30f7ad91",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
+      "link": "https://www.polygon.com/alan-ritchson-helldivers-movie-sony/",
+      "fecha": "2026-11-29T02:45:17.000Z",
+      "resumen": "Reacher star Alan Ritchson is in talks to become the Helldivers movie's leading man, officially replacing Jason Momoa in the sci-fi action adaptation.",
+      "contenido": "Reacher star Alan Ritchson has carved out a niche as Hollywood's most lovable big guy, starring in one of Prime Video's biggest streaming hits and unapologetic action fare like The Ministry of Ungentlemanly Warfare , Motor City , and Runner .",
+      "categorias": [
+        "Movies"
+      ]
+    },
+    {
+      "id": "462e5cd716a213ac",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "David Fincher's Misunderstood Cult Classic Thriller Is Officially Free on Streaming",
+      "link": "https://www.polygon.com/fight-club-free-to-stream/",
+      "fecha": "2026-11-29T02:00:17.000Z",
+      "resumen": "Fight Club has only become more relevant in the 27 years since its release",
+      "contenido": "If you look at the box office numbers for 1999, Star Wars: Episode I - The Phantom Menace was the biggest movie of the year, followed by The Sixth Sense , Austin Powers: The Spy Who Shagged Me , and Toy Story 2 . After that, the fifth-highest grossing movie of that year was The Matrix , which was known to be a revolutionary film pretty much the moment it was released.",
+      "categorias": [
+        "What to Watch",
+        "Fight Club"
+      ]
+    },
+    {
+      "id": "b1d703a512343017",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Netflix's Next Big Video Game Adaptation Officially Brings a 30-Year-Old Supernatural Series to Life",
+      "link": "https://www.polygon.com/netflix-persona-tv-show-live-action/",
+      "fecha": "2026-11-29T01:33:17.000Z",
+      "resumen": "Atlus' Persona RPG franchise is getting a live-action adaptation from Netflix and Stranger Things, Star Trek Picard, and VisionQuest producers.",
+      "contenido": "Netflix is developing a live-action TV series based on Atlus' Persona role-playing game franchise. The series is being developed by production company Story Kitchen , which produces the Sonic the Hedgehog film franchise for Sega, and 21 Laps, the production company founded by Shawn Levy ( Deadpool & Wolverine , Free Guy ), who produced Stranger Things .",
+      "categorias": [
+        "News"
+      ]
+    },
+    {
+      "id": "8f2d2d6c4545de65",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Balatro Meets Burnout in Steam's Latest 'Overwhelmingly Positive' Sleeper Hit",
+      "link": "https://www.polygon.com/driving-rogue-steam-racing-game/",
+      "fecha": "2026-11-29T01:00:17.000Z",
+      "resumen": "Driving Rogue is a stunning new Steam roguelike driving game that's become one of the best-rated new Steam games.",
+      "contenido": "A lot of us have been busy playing Grand Theft Auto 6 for a week and counting now, which has been quite the ride. But honestly, sometimes it all gets to be a bit much. However exciting that other game’s robberies, carjackings, scuba diving, and shopping excursions might be, sometimes a person just wants a few minutes of pure adrenaline.",
+      "categorias": [
+        "FYI",
+        "Steam"
+      ]
+    },
+    {
+      "id": "b9e43cf8169e8bd3",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Game of Thrones Sets Official Return to HBO for 2027",
+      "link": "https://www.polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo/",
+      "fecha": "2026-11-29T00:21:17.000Z",
+      "resumen": "Game of Thrones prequel A Knight of the Seven will get a season 2 in the first half of 2027, HBO has confirmed.",
+      "contenido": "With the first season of A Knight of the Seven Kingdoms and the third season of House of the Dragon airing this year, Game of Thrones fans could potentially be left out in the cold in 2027. Sure, The Mad King stage play will have a production in London next year, but what about television audiences? Luckily, HBO has confirmed the state of Game of Thrones prequel A Knight of the Seven Kingdoms ' future.",
+      "categorias": [
+        "News",
+        "A Knight Of The Seven Kingdoms"
+      ]
     }
   ],
   "usados": [
@@ -5292,7 +5419,6 @@
     "cefdb9caa1b5cd7d",
     "b3d0582bd7976a2a",
     "94fcdc8bcbe97a0b",
-    "b16a64c21c5a8477",
     "2cc859a1b887a0a3",
     "64bafefeab6f3fda",
     "dc73ab9a212ad34e",
@@ -5400,7 +5526,27 @@
     "dae2d8db154ec9e5",
     "9fa244f6ea23c4b4",
     "540b51b5ef97bf4f",
-    "23c5beeae3ce6940"
+    "23c5beeae3ce6940",
+    "de386b9de581d9bf",
+    "8bcf8bd7450493ce",
+    "8025f561a0b641f8",
+    "a9ef590bcd7df49b",
+    "44af0fd5e376b241",
+    "517b5023161f2431",
+    "941ac5676a6d7393",
+    "47eeec65b369f143",
+    "4efffa2eb80042ff",
+    "6097528f8403b3f5",
+    "86bc95a762f610fc",
+    "895b828e4e1f390b",
+    "04da2641e5ed84e7",
+    "74205f5337c42eb5",
+    "12d7cc0f59d7c84a",
+    "3257aad8ed2f7ff8",
+    "ba0050cfe8cfa3ac",
+    "6897f6140be0f46e",
+    "55d00b261068df22",
+    "920084b151148396"
   ],
   "publicadasPorDia": {
     "2026-11-22": 8,
@@ -5409,7 +5555,8 @@
     "2026-11-25": 8,
     "2026-11-26": 8,
     "2026-11-27": 8,
-    "2026-11-28": 8
+    "2026-11-28": 8,
+    "2026-11-29": 2
   },
   "temasRecientes": [
     {
@@ -6562,7 +6709,25 @@
         "we",
         "ve",
         "found",
-        "excellent"
+        "excellent",
+        "steelseries",
+        "arctis",
+        "nova",
+        "pro",
+        "headset",
+        "nano",
+        "retro",
+        "inspired",
+        "gamepad",
+        "style",
+        "2025",
+        "lg",
+        "evo",
+        "c5",
+        "4k",
+        "oled",
+        "tv",
+        "slashed"
       ]
     },
     {
@@ -6817,6 +6982,82 @@
         "rats",
         "counterfeit",
         "watches"
+      ]
+    },
+    {
+      "fecha": "2026-11-29T03:22:37.780Z",
+      "slug": "que-esta-jugando-la-comunidad-entre-el-fenomeno-de-gta-6-y-los-indies-del",
+      "tokens": [
+        "esta",
+        "jugando",
+        "comunidad",
+        "entre",
+        "fenomeno",
+        "gta",
+        "indies",
+        "momento",
+        "talking",
+        "point",
+        "playing",
+        "weekend",
+        "november",
+        "28",
+        "29",
+        "we",
+        "all",
+        "28th",
+        "ve",
+        "2014",
+        "woman",
+        "bus",
+        "calls",
+        "me",
+        "disgusting",
+        "charlatan",
+        "issue",
+        "660",
+        "10",
+        "movies",
+        "watch",
+        "netflix",
+        "prime",
+        "hulu",
+        "27",
+        "tv",
+        "shows"
+      ]
+    },
+    {
+      "fecha": "2026-11-29T03:23:15.754Z",
+      "slug": "revelacion-en-camino-el-juego-de-iron-man-de-ea-motive-apunta-a-the-game-awards",
+      "tokens": [
+        "revelacion",
+        "camino",
+        "iron",
+        "man",
+        "ea",
+        "motive",
+        "apunta",
+        "awards",
+        "2026",
+        "ps5",
+        "dev",
+        "website",
+        "updated",
+        "marvel",
+        "might",
+        "planning",
+        "rear",
+        "head",
+        "if",
+        "any",
+        "indication",
+        "hay",
+        "pistas",
+        "podr",
+        "aparecer",
+        "primera",
+        "vez"
       ]
     }
   ]
