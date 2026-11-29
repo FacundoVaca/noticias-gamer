@@ -1,0 +1,419 @@
+{
+  "clave": "dispatch",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-1eb6-7316-914d-e5d9505ed817",
+  "appid": "2592160",
+  "lanzamiento": "2025-10-22",
+  "desarrolladores": [
+    "AdHoc Studio"
+  ],
+  "editores": [
+    "AdHoc Studio"
+  ],
+  "etiquetas": [
+    "Choices Matter",
+    "Story Rich",
+    "Sexual Content",
+    "Nudity",
+    "Superhero"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 97,
+      "cantidad": 177670,
+      "url": "https://store.steampowered.com/app/2592160/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 87,
+      "cantidad": 61,
+      "url": "https://metacritic.com/game/dispatch/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 88,
+      "cantidad": 3041,
+      "url": "https://metacritic.com/game/dispatch/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 87,
+      "cantidad": 129,
+      "url": "https://opencritic.com/game/19505/dispatch"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "930435",
+      "nombre": "Dispatch",
+      "apps": [
+        {
+          "appid": "2592160",
+          "nombre": "Dispatch"
+        }
+      ],
+      "usd": 11.99,
+      "antes": 14.99,
+      "descuento": 20
+    },
+    {
+      "packageid": "1442819",
+      "nombre": "Dispatch - Digital Deluxe Edition",
+      "apps": [
+        {
+          "appid": "2592160",
+          "nombre": "Dispatch"
+        }
+      ],
+      "usd": 15.19,
+      "antes": 18.99,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "2592160": {
+      "usd": 11.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "3920290",
+      "nombre": "Dispatch Soundtrack",
+      "gratis": false,
+      "usd": 4.63,
+      "descuento": 20
+    },
+    {
+      "appid": "3920280",
+      "nombre": "Dispatch - Digital Deluxe Edition Upgrade",
+      "gratis": false,
+      "usd": 5.03,
+      "descuento": 20
+    }
+  ],
+  "descripcion": "Dispatch es una comedia de oficina sobre superhéroes donde las decisiones importan. Gestiona un equipo de héroes inadaptados y decide quién enviar a las emergencias por la ciudad todo mientras equilibras la política de oficina, las relaciones personales y tu propia misión de convertirte en un héroe.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Casual",
+    "Indie",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "22 OCT 2025",
+  "metacritic": {
+    "puntaje": 87,
+    "url": "https://www.metacritic.com/game/pc/dispatch?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Dispatch",
+  "acerca": [
+    [
+      "h",
+      "De los guionistas y directores de Tales from the Borderlands y The Wolf Among Us , Dispatch es una comedia de oficina sobre superhéroes ambientada en la Los Ángeles moderna."
+    ],
+    [
+      "p",
+      "Juegas como Robert Robertson, también conocido como Mecha Man, cuyo traje mecánico es destruido en una batalla contra su némesis, lo que lo obliga a aceptar un trabajo en un centro de despacho de superhéroes: no como héroe, sino como despachador. A cargo de rehabilitar a un grupo de ex-supervillanos, deberás gestionar tu equipo mientras navegas por las relaciones en la oficina y reconstruyes tu traje para tener una oportunidad de venganza."
+    ],
+    [
+      "p",
+      "En Dispatch , cada decisión que tomes influye en la narrativa que se desarrolla. Desde las bromas en la sala de descanso hasta las situaciones de vida o muerte en el campo, tus elecciones afectan tus relaciones con los héroes, sus lealtades y el camino que toma tu propia historia."
+    ],
+    [
+      "p",
+      "Utiliza el mapa estratégico para revisar las emergencias en curso y enviar a los héroes adecuados (o no tan adecuados) para encargarse de ellas. Equilibra los riesgos y las recompensas mientras tomas decisiones tácticas, sabiendo que cada elección puede tener consecuencias duraderas para tu equipo y la ciudad."
+    ],
+    [
+      "p",
+      "Gestionar a los héroes a veces va más allá de sus poderes. Cada héroe tiene peculiaridades, defectos y problemas que deberás gestionar para mantener al equipo unido. Mejora sus habilidades y desbloquea poderes para aumentar su efectividad en el campo."
+    ],
+    [
+      "h",
+      "Combinando narrativa, estrategia y humor, Dispatch explora lo que significa ser un héroe, ya sea que lleves una capa o estés detrás de un escritorio."
+    ],
+    [
+      "h",
+      "Con un elenco estelar de todos los rincones del entretenimiento."
+    ],
+    [
+      "p",
+      "Aaron Paul ( Breaking Bad, Westworld, Black Mirror )"
+    ],
+    [
+      "p",
+      "Laura Bailey ( The Legend of Vox Machina, The Last of Us II, Marvel's Spider-Man )"
+    ],
+    [
+      "p",
+      "Erin Yvette ( Hades II, The Wolf Among Us, Armored Core VI: Fires of Rubicon )"
+    ],
+    [
+      "p",
+      "MoistCr1TiKaL (Charles White)"
+    ],
+    [
+      "p",
+      "Jacksepticeye ( Sonic Prime, River City Girls 1 & 2, Bendy and the Ink Machine)"
+    ],
+    [
+      "p",
+      "Travis Willingham ( The Legend of Vox Machina, Critical Role, Lego Avengers )"
+    ],
+    [
+      "p",
+      "Alanah Pearce ( V/H/S Beyond, Cyberpunk 2077, Gears 5 )"
+    ],
+    [
+      "p",
+      "Lance Cantstopolis ( Karate, Dancing, Actor )"
+    ],
+    [
+      "p",
+      "Joel Haver ( Filmmaker, Actor, YouTuber )"
+    ],
+    [
+      "p",
+      "THOT SQUAD ( músico : Pound Cake, Hoes Depressed)"
+    ],
+    [
+      "p",
+      "Yung Gravy (músico : Betty (Get Money), oops!)"
+    ],
+    [
+      "p",
+      "Matthew Mercer ( Critical Role, Overwatch, Resident Evil 6 )"
+    ],
+    [
+      "p",
+      "y Jeffrey Wright (American Fiction, The Batman, Casino Royale)"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Tamaño del texto ajustable",
+    "Alternativas de color",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Opción solo ratón",
+    "Jugable sin restricciones de tiempo",
+    "Opciones de subtítulos",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10 (64 bits) o versiones posteriores"
+      ],
+      [
+        "Procesador",
+        "2.0 Ghz"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GTX 970 o similar"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "15 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Compatible con DirectX"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10 (64-bit) or later"
+      ],
+      [
+        "Procesador",
+        "Processor: Intel(R) Core(TM) i5-7400 CPU / AMD Ryzen 5 2600 or higher"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GTX 1050 / AMD Radeon RX 580"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "15 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_395c301af733dd84b526d5d6e0e9c4c3446b4a18.600x338.jpg?t=1792683942",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_395c301af733dd84b526d5d6e0e9c4c3446b4a18.1920x1080.jpg?t=1792683942"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_e821251aca2d2f5a6ac255b788cbf6c02904f379.600x338.jpg?t=1792683942",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_e821251aca2d2f5a6ac255b788cbf6c02904f379.1920x1080.jpg?t=1792683942"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_a2fad5dd7e22186afb390cacbb4071d43a52678b.600x338.jpg?t=1792683942",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_a2fad5dd7e22186afb390cacbb4071d43a52678b.1920x1080.jpg?t=1792683942"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_6aa03b03ee710fe218e3be4bc54975e4c34d7d8a.600x338.jpg?t=1792683942",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_6aa03b03ee710fe218e3be4bc54975e4c34d7d8a.1920x1080.jpg?t=1792683942"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_3a9be55a630dc9c9553eda8a1ec5a91b7d46ae01.600x338.jpg?t=1792683942",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_3a9be55a630dc9c9553eda8a1ec5a91b7d46ae01.1920x1080.jpg?t=1792683942"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_f0ee4c607d1594f9482525dd266aac0205206c54.600x338.jpg?t=1792683942",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_f0ee4c607d1594f9482525dd266aac0205206c54.1920x1080.jpg?t=1792683942"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_8a835666501b6569a2f58d8c2583d0e03dcdd828.600x338.jpg?t=1792683942",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_8a835666501b6569a2f58d8c2583d0e03dcdd828.1920x1080.jpg?t=1792683942"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_926f6369ee5c76038026d83af2d59e49236aac7b.600x338.jpg?t=1792683942",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/ss_926f6369ee5c76038026d83af2d59e49236aac7b.1920x1080.jpg?t=1792683942"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Mature Language, Cartoon Violence, Some Nudity, and Tobacco and Drug Usage. Rated R type stuff.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 325609,
+  "youtube": [
+    {
+      "id": "4R_b9ptnT2w",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "K5y8fK2VFWA",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "kI2pw_5_X6o",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "rrWos4NShT8",
+      "nombre": "Release Date Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-11-29T18:22:06.056Z"
+}
