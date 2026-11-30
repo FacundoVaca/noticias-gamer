@@ -1,9 +1,9 @@
 {
   "clave": "arizona sunshine vr 2",
-  "v": 3,
   "fuentes": [
     "IsThereAnyDeal",
-    "Steam"
+    "Steam",
+    "IGDB"
   ],
   "itad": "019e92ef-372c-73b6-9ae5-3dc693746626",
   "appid": "1540210",
@@ -30,6 +30,41 @@
       "url": "https://store.steampowered.com/app/1540210/"
     }
   ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "963846",
+      "nombre": "Arizona Sunshine® VR 2",
+      "apps": [
+        {
+          "appid": "1540210",
+          "nombre": "Arizona Sunshine® VR 2"
+        }
+      ],
+      "usd": 5.45,
+      "antes": 20.99,
+      "descuento": 74
+    },
+    {
+      "packageid": "963845",
+      "nombre": "Arizona Sunshine® VR 2 Deluxe Edition",
+      "apps": [
+        {
+          "appid": "1540210",
+          "nombre": "Arizona Sunshine® VR 2"
+        }
+      ],
+      "usd": 27.99,
+      "antes": 27.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1540210": {
+      "usd": 5.45,
+      "gratis": false
+    }
+  },
   "descripcion": "It's time to say hello to your old pal, Fred. Arizona Sunshine® 2, the next-gen sequel to the fan-favorite VR apocalypse, packs even more gore-geous zombie action! And what's better than braving the end of the f*cking world alone? Surviving it with your new best friend--Buddy.",
   "generos": [
     "Acción",
@@ -40,6 +75,7 @@
     "puntaje": 80,
     "url": "https://www.metacritic.com/game/pc/arizona-sunshine-2?ftag=MCD-06-10aaa1f"
   },
+  "steamDeck": "No compatible",
   "nombreSteam": "Arizona Sunshine® VR 2",
   "acerca": [
     [
@@ -100,43 +136,53 @@
   "idiomas": [
     {
       "nombre": "Inglés",
-      "voces": true
+      "voces": true,
+      "subtitulos": true
     },
     {
       "nombre": "Francés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Italiano",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Alemán",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Japonés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Coreano",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Chino simplificado",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Español de Hispanoamérica",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Polaco",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Portugués de Brasil",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     }
   ],
   "requisitos": {
@@ -220,5 +266,26 @@
     }
   ],
   "web": "https://www.arizona-sunshine.com/",
-  "consultado": "2026-11-22T22:18:02.877Z"
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Contains graphic violence against Zombies including, blood/gore, mutilation and dismemberment. Alcohol, tobacco and drug references are made.",
+  "igdbIntentado": true,
+  "igdb": 250628,
+  "youtube": [
+    {
+      "id": "ab1wbeTKGNM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "YQJP_8VOla0",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "-QM1jf_BOzo",
+      "nombre": "Announcement Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-11-30T21:48:49.553Z"
 }
