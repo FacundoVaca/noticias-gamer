@@ -1,0 +1,123 @@
+{
+  "slug": "jagex-confirma-una-brecha-de-seguridad-en-runescape-y-solicita-cambiar-las",
+  "estado": "publicada",
+  "fecha": "2026-11-30T12:25:01.193Z",
+  "actualizada": "2026-11-30T12:25:01.193Z",
+  "titulo": "Jagex confirma una brecha de seguridad en RuneScape y solicita cambiar las contraseñas",
+  "bajada": "El estudio británico controló un acceso no autorizado en sus servidores que expuso correos y datos de autenticación. Recomiendan a los jugadores actualizar sus datos de inmediato.",
+  "categoria": "pc",
+  "etiquetas": [
+    "RuneScape",
+    "Jagex",
+    "Old School RuneScape",
+    "PC",
+    "Seguridad"
+  ],
+  "clave": [
+    "Jagex desactivó temporalmente los servidores de inicio de sesión tras detectar un acceso no autorizado el 28 de noviembre.",
+    "Se vieron potencialmente expuestos correos electrónicos, tokens de autenticación y contraseñas encriptadas mediante hash.",
+    "La información financiera, de pagos y del juego no sufrió ningún tipo de filtración según las investigaciones iniciales.",
+    "Los desarrolladores preparan una compensación por el tiempo de juego perdido mientras evalúan los daños."
+  ],
+  "cuerpo": [
+    {
+      "tipo": "p",
+      "texto": "¿Qué tan protegida está la información de tu cuenta si jugás al MMORPG de Jagex? La desarrolladora británica confirmó que sufrió un incidente de seguridad que afectó de forma directa a sus sistemas y la obligó a pausar temporalmente los servidores de autenticación. Aunque la firma aseguró que la contingencia ya fue controlada, instó a toda la comunidad a revisar sus credenciales sin demora."
+    },
+    {
+      "tipo": "p",
+      "texto": "La intrusión no autorizada tuvo lugar el pasado 28 de noviembre, momento en el cual el equipo técnico desconectó los servidores de acceso para evitar males mayores tanto en RuneScape como en Old School RuneScape. Tras implementar controles adicionales y validar la estabilidad del servicio, las conexiones del juego se restablecieron con normalidad."
+    },
+    {
+      "tipo": "h2",
+      "texto": "Los datos expuestos y el alcance del incidente"
+    },
+    {
+      "tipo": "p",
+      "texto": "De acuerdo con las investigaciones preliminares de la compañía, el tercero no autorizado pudo haber accedido a direcciones de correo electrónico, tokens de autenticación y contraseñas encriptadas mediante hash. Sin embargo, la empresa enfatizó que el análisis inicial no muestra evidencia de que los datos de pago, la información del juego ni otros elementos sensibles hayan sido comprometidos."
+    },
+    {
+      "tipo": "cita",
+      "texto": "Poco después de detectar el acceso no autorizado a nuestros sistemas, dejamos fuera de línea los servidores de inicio de sesión inmediatamente como precaución. También restablecimos todos los tokens de autenticación. Tras contener el problema, iniciamos una investigación exhaustiva y reforzamos nuestros controles.",
+      "autor": "Comunicado oficial de Jagex"
+    },
+    {
+      "tipo": "p",
+      "texto": "Para tranquilizar a los usuarios respecto al encriptado hash de las claves, los técnicos explicaron que se trata de un código muy complejo de descifrar hacia una versión legible. De todas formas, como la filtración de correos es un hecho confirmado, la empresa decidió cancelar las sesiones activas y enviar nuevos códigos de verificación al mail registrado de cada jugador."
+    },
+    {
+      "tipo": "h2",
+      "texto": "Pasos clave para resguardar la cuenta de los jugadores"
+    },
+    {
+      "tipo": "p",
+      "texto": "Con el fin de evitar accesos indebidos en el futuro, el estudio recomendó a todos los miembros de la comunidad seguir tres pasos fundamentales de seguridad. Adicionalmente, el equipo confirmó que está analizando la entrega de una compensación o recompensa dentro del juego para resarcir el tiempo perdido durante la caída de los servidores."
+    },
+    {
+      "tipo": "li",
+      "texto": "Actualizar la contraseña del juego y de cualquier otro servicio externo que utilice el mismo correo electrónico y clave."
+    },
+    {
+      "tipo": "li",
+      "texto": "Reconfigurar la autenticación de doble factor, ya que las aplicaciones externas quedaron inhabilitadas de forma temporal y requieren verificar el ingreso mediante un código enviado por mail."
+    },
+    {
+      "tipo": "li",
+      "texto": "Mantener una vigilancia extrema ante intentos de phishing o correos sospechosos, gestionando cualquier trámite únicamente desde el sitio web oficial."
+    },
+    {
+      "tipo": "p",
+      "texto": "Para aquellos usuarios que presenten inconvenientes durante el restablecimiento de su clave o la configuración del autenticador, se habilitó un canal de contacto dedicado en la plataforma de soporte de la empresa."
+    },
+    {
+      "tipo": "h2",
+      "texto": "Migración obligatoria de cuentas y el panorama de la franquicia"
+    },
+    {
+      "tipo": "p",
+      "texto": "El incidente de seguridad ocurre a menos de dos semanas de que Jagex implementara de manera obligatoria su nuevo sistema unificado de cuentas, presentado el 17 de noviembre. Esta medida reemplazó a las cuentas heredadas que ingresaban directamente mediante el cliente con un nombre de usuario o mail antiguo, con el objetivo prometido de brindar un entorno más moderno y seguro."
+    },
+    {
+      "tipo": "contexto",
+      "texto": "El tropiezo de seguridad se suma a un trimestre agitado para Jagex. En octubre, el estudio canceló el proyecto RuneScape: Reignited a solo dos semanas de su anuncio debido al rechazo de la comunidad. No obstante, en la convención RuneFest la empresa presentó RuneScape 4, un nuevo MMORPG desarrollado en Unreal Engine, junto a una guía de aventuras y pruebas gratuitas para diciembre."
+    },
+    {
+      "tipo": "p",
+      "texto": "A pesar de la zozobra generada por la filtración y el tiempo de juego inactivo, el equipo confía en que las nuevas barreras de protección contengan cualquier amenaza externa. Los detalles sobre la compensación prometida para los afectados se darán a conocer en el transcurso de los próximos días."
+    }
+  ],
+  "apertura": "pregunta",
+  "tipo": "noticia",
+  "formato": "estandar",
+  "preguntas": [
+    {
+      "p": "¿Fueron filtrados los datos de tarjeta o información de pago?",
+      "r": "No, Jagex aclaró que sus investigaciones iniciales confirman que los datos de pago, la información bancaria y el progreso del juego no fueron expuestos."
+    },
+    {
+      "p": "¿Qué pasa con las aplicaciones de autenticación de dos factores?",
+      "r": "Los tokens de autenticación fueron restablecidos, por lo que el próximo inicio de sesión requerirá un código enviado al correo electrónico antes de poder volver a asociar la aplicación."
+    }
+  ],
+  "imagen": {
+    "archivo": "jagex-confirma-una-brecha-de-seguridad-en-runescape-y-solicita-cambiar-las.webp",
+    "origen": "pixabay",
+    "credito": {
+      "texto": "Imagen de Schäferle en Pixabay",
+      "url": "https://pixabay.com/photos/server-space-the-server-room-dark-2160321/"
+    }
+  },
+  "modelo": "gemini-3.6-flash",
+  "fuentes": [
+    {
+      "medio": "Rock Paper Shotgun",
+      "titulo": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing",
+      "url": "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing"
+    },
+    {
+      "medio": "Eurogamer",
+      "titulo": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
+      "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap"
+    }
+  ]
+}
