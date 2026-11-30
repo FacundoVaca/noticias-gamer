@@ -1,0 +1,317 @@
+{
+  "clave": "mxgp 26 the official game",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "019f7e97-fa6a-716b-86e6-32fff4bc9ec7",
+  "appid": "3634190",
+  "lanzamiento": "2026-10-01",
+  "desarrolladores": [
+    "Artefacts Studio",
+    "Artefacts Studios"
+  ],
+  "editores": [
+    "Nacon",
+    "Plug In Digital",
+    "Artefacts Studio"
+  ],
+  "etiquetas": [
+    "Racing",
+    "Simulation",
+    "Sports",
+    "Motorbike",
+    "Realistic"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 61,
+      "cantidad": 275,
+      "url": "https://store.steampowered.com/app/3634190/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 73,
+      "cantidad": 4,
+      "url": "https://metacritic.com/game/mxgp-26-the-official-game/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 87,
+      "cantidad": 6,
+      "url": "https://metacritic.com/game/mxgp-26-the-official-game/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 72,
+      "cantidad": 12,
+      "url": "https://opencritic.com/game/21459/mxgp-26-the-official-game"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1780838",
+      "nombre": "MXGP 26 - Fox Holeshot Edition",
+      "apps": [
+        {
+          "appid": "4847450",
+          "nombre": "MXGP 26 - Fox Holeshot Pack"
+        },
+        {
+          "appid": "3634190",
+          "nombre": "MXGP 26 - The Official Game"
+        }
+      ],
+      "usd": 27.99,
+      "antes": 39.99,
+      "descuento": 30
+    },
+    {
+      "packageid": "1280986",
+      "nombre": "MXGP 26 - The official game",
+      "apps": [
+        {
+          "appid": "3634190",
+          "nombre": "MXGP 26 - The Official Game"
+        }
+      ],
+      "usd": 29.99,
+      "antes": 29.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "3634190": {
+      "usd": 27.99,
+      "gratis": false
+    },
+    "4847450": {
+      "usd": 27.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "4847440",
+      "nombre": "MXGP 26 - Scrubdesignz Liveries",
+      "gratis": false,
+      "usd": 1.39,
+      "descuento": 0
+    },
+    {
+      "appid": "4847450",
+      "nombre": "MXGP 26 - Fox Holeshot Pack",
+      "gratis": false,
+      "usd": 27.99,
+      "descuento": 30
+    }
+  ],
+  "descripcion": "Domina la pista, siente cada impacto, cada bache, cada victoria. La experiencia de motocross más intensa y realista por fin está disponible. Vive el campeonato de 2026 al completo, con sus circuitos y pilotos oficiales.",
+  "generos": [
+    "Carreras",
+    "Simuladores",
+    "Deportes"
+  ],
+  "lanzamientoTexto": "1 OCT 2026",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "MXGP 26 - The Official Game",
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Logros de Steam",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Se recomienda usar un mando",
+    "Opción solo teclado",
+    "Jugable sin restricciones de tiempo",
+    "Sonido estéreo",
+    "Sonido envolvente",
+    "Compat. parcial con mando",
+    "Steam Cloud"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10/11"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 3600, 3.6 GHz"
+      ],
+      [
+        "Memoria",
+        "12 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GTX 1080, 8 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "26 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD is recommended"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10/11"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 7 5800X 8 cores"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce RTX 3070, 8 GB / AMD Radeon RX 6700, 10 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "26 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD is recommended"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/60e8a1a8ecfd852a6881ba3626e9310bcedc606f/ss_60e8a1a8ecfd852a6881ba3626e9310bcedc606f.600x338.jpg?t=1791538684",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/60e8a1a8ecfd852a6881ba3626e9310bcedc606f/ss_60e8a1a8ecfd852a6881ba3626e9310bcedc606f.1920x1080.jpg?t=1791538684"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/53e59d31359df2b854222896915c7e36e100528c/ss_53e59d31359df2b854222896915c7e36e100528c.600x338.jpg?t=1791538684",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/53e59d31359df2b854222896915c7e36e100528c/ss_53e59d31359df2b854222896915c7e36e100528c.1920x1080.jpg?t=1791538684"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/7159484edc106b80e6f8d5cc2889d9ada6e03214/ss_7159484edc106b80e6f8d5cc2889d9ada6e03214.600x338.jpg?t=1791538684",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/7159484edc106b80e6f8d5cc2889d9ada6e03214/ss_7159484edc106b80e6f8d5cc2889d9ada6e03214.1920x1080.jpg?t=1791538684"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/2cbcece6bab1b053f7035eafbd669263e412361f/ss_2cbcece6bab1b053f7035eafbd669263e412361f.600x338.jpg?t=1791538684",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/2cbcece6bab1b053f7035eafbd669263e412361f/ss_2cbcece6bab1b053f7035eafbd669263e412361f.1920x1080.jpg?t=1791538684"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/a33547b04c7b9fb3df3f3c9278a39e8327095b3e/ss_a33547b04c7b9fb3df3f3c9278a39e8327095b3e.600x338.jpg?t=1791538684",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/a33547b04c7b9fb3df3f3c9278a39e8327095b3e/ss_a33547b04c7b9fb3df3f3c9278a39e8327095b3e.1920x1080.jpg?t=1791538684"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/35b08a22243e5d9226994ca0362c1377568ed27e/ss_35b08a22243e5d9226994ca0362c1377568ed27e.600x338.jpg?t=1791538684",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/35b08a22243e5d9226994ca0362c1377568ed27e/ss_35b08a22243e5d9226994ca0362c1377568ed27e.1920x1080.jpg?t=1791538684"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/27744585ed221082366b20417065aacbc3db44c0/ss_27744585ed221082366b20417065aacbc3db44c0.600x338.jpg?t=1791538684",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/27744585ed221082366b20417065aacbc3db44c0/ss_27744585ed221082366b20417065aacbc3db44c0.1920x1080.jpg?t=1791538684"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 410677,
+  "youtube": [
+    {
+      "id": "PJLNbiRJsZg",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "s8P8YHL1vU0",
+      "nombre": "Release Date Trailer"
+    },
+    {
+      "id": "2G4UFlDKIBQ",
+      "nombre": "Launch Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-11-30T09:50:17.431Z"
+}

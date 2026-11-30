@@ -1,0 +1,475 @@
+{
+  "clave": "taxi life a city driving simulator",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6f91-7233-82ec-c9a6664fa853",
+  "appid": "1351240",
+  "lanzamiento": "2024-03-07",
+  "desarrolladores": [
+    "Simteract"
+  ],
+  "editores": [
+    "Nacon",
+    "Plug In Digital",
+    "Simteract"
+  ],
+  "etiquetas": [
+    "Driving",
+    "Simulation",
+    "Open World",
+    "Automobile Sim",
+    "Singleplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 62,
+      "cantidad": 4596,
+      "url": "https://store.steampowered.com/app/1351240/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 51,
+      "cantidad": 7,
+      "url": "https://metacritic.com/game/taxi-life-a-city-driving-simulator/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 48,
+      "cantidad": 27,
+      "url": "https://metacritic.com/game/taxi-life-a-city-driving-simulator/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 52,
+      "cantidad": 23,
+      "url": "https://opencritic.com/game/16445/taxi-life-a-city-driving-simulator"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1010285",
+      "nombre": "Taxi Life: A City Driving Simulator - Supporter Edition",
+      "apps": [
+        {
+          "appid": "1351240",
+          "nombre": "Taxi Life: A City Driving Simulator"
+        },
+        {
+          "appid": "2633670",
+          "nombre": "Taxi Life: A City Driving Simulator - Supporter Pack"
+        }
+      ],
+      "usd": 7.49,
+      "antes": 24.99,
+      "descuento": 70
+    },
+    {
+      "packageid": "472705",
+      "nombre": "Taxi Life: A City Driving Simulator",
+      "apps": [
+        {
+          "appid": "1351240",
+          "nombre": "Taxi Life: A City Driving Simulator"
+        }
+      ],
+      "usd": 19.99,
+      "antes": 19.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1351240": {
+      "usd": 7.49,
+      "gratis": false
+    },
+    "2633670": {
+      "usd": 4.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 8,
+  "dlcLista": [
+    {
+      "appid": "3854360",
+      "nombre": "Taxi Life: A City Driving Simulator - Black Cab",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "3576810",
+      "nombre": "Taxi Life - VIP City Guide",
+      "gratis": false,
+      "usd": 5.79,
+      "descuento": 0
+    },
+    {
+      "appid": "3384710",
+      "nombre": "Taxi Life: A City Driving Simulator - Delivery Driver",
+      "gratis": false,
+      "usd": 5.79,
+      "descuento": 0
+    },
+    {
+      "appid": "3335520",
+      "nombre": "Taxi Life: A City Driving Simulator - Christmas Cosmetic Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3260720",
+      "nombre": "Taxi Life: A City Driving Simulator - Halloween Cosmetic Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3197460",
+      "nombre": "Taxi Life: A City Driving Simulator - Summer Cosmetic Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2633680",
+      "nombre": "Taxi Life: A City Driving Simulator - VIP Vintage Convertible Car",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2633670",
+      "nombre": "Taxi Life: A City Driving Simulator - Supporter Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Ponte al volante de tu coche y tu negocio, transporta pasajeros por toda Barcelona y desarrolla tu empresa! ¿Podrás aliviar las dificultades de transporte de una ciudad que nunca duerme?",
+  "generos": [
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "7 MAR 2024",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Taxi Life: A City Driving Simulator",
+  "acerca": [
+    [
+      "p",
+      "Taxi Life es compatible con los volantes y mandos más populares."
+    ],
+    [
+      "p",
+      "¡Ponte al volante de tu coche y tu negocio, lleva pasajeros por toda Barcelona y desarrolla tu empresa de transporte!"
+    ],
+    [
+      "p",
+      "Tras llegar a Barcelona con solo un coche y un sueño, conduce por las bulliciosas calles de la famosa ciudad y transporta pasajeros ofreciéndoles un servicio impecable. Tendrás que seguir las normas de tráfico, lidiar con turistas impacientes, la meteorología cambiante y hora punta. Adapta tus rutas para evitar atascos y accidentes y, sobre todo, asegúrate de que tus clientes estén contentos con tu servicio para obtener las mejores valoraciones y las propinas más suculentas."
+    ],
+    [
+      "li",
+      "Transporta a tus pasajeros por 460 km de calles en una escala 1:1 del juego de una gran área de Barcelona."
+    ],
+    [
+      "li",
+      "Muévete entre dos tarifas y explora la ciudad descubriendo características ocultas y nuevos puntos de interés."
+    ],
+    [
+      "li",
+      "Consigue puntos de experiencia conduciendo, explorando e interactuando con los clientes para desbloquear nuevas habilidades, como la posibilidad de aceptar carreras más largas."
+    ],
+    [
+      "li",
+      "Recoge a clientes y llévalos a su destino"
+    ],
+    [
+      "li",
+      "Sigue las normas de tráfico y evita chocarte con vehículos y peatones"
+    ],
+    [
+      "li",
+      "Adapta tu ruta en función de eventos aleatorios (accidentes, obras, desfiles, etc.)"
+    ],
+    [
+      "li",
+      "Aumenta la distancia de frenado cuando la calzada esté mojada para evitar colisiones"
+    ],
+    [
+      "li",
+      "Controla las luces de advertencia del salpicadero y reabastece o recarga tu vehículo, o llévalo a mantenimiento siempre que lo necesite"
+    ],
+    [
+      "li",
+      "Compra coches nuevos con los beneficios de las carreras"
+    ],
+    [
+      "li",
+      "Contrata a empleados en función de su perfil y asígnales coches, barrios y horarios"
+    ],
+    [
+      "li",
+      "¡Toma las decisiones correctas para sacar el máximo provecho a tus beneficios!"
+    ],
+    [
+      "p",
+      "Si te gustan los retos, acepta misiones especiales de dos categorías:"
+    ],
+    [
+      "li",
+      "Conduce lo más rápido posible (sin multas por exceso de velocidad)"
+    ],
+    [
+      "li",
+      "No infrinjas ninguna norma de tráfico"
+    ],
+    [
+      "li",
+      "Cubre las peticiones de tus pasajeros: charla, cambia la emisora de radio, baja la ventanilla, etc."
+    ],
+    [
+      "li",
+      "Ofrece un servicio impecable para conseguir propinas y reseñas excelentes"
+    ],
+    [
+      "li",
+      "Selecciona tu estilo de conducción y modelos de coche, como eléctricos o de combustión, y de transmisión automática, semiautomática o manual"
+    ],
+    [
+      "li",
+      "Personaliza tus coches: color, cabina del conductor, llantas, accesorios, etc."
+    ],
+    [
+      "li",
+      "¡Mejora tus vehículos usando tus beneficios y experiencia!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Jugable sin restricciones de tiempo",
+    "Guardar en cualquier momento",
+    "Sonido estéreo",
+    "Sonido envolvente",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Catalán",
+      "voces": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-7600 or AMD Ryzen 5 2600"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 760, 4 GB or AMD Radeon RX 560, 4 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "6 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Low 720p @ 30 FPS"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-11700K or AMD Ryzen 7 5800X"
+      ],
+      [
+        "Memoria",
+        "12 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1660S, 6 GB or AMD Radeon RX 5600 XT, 6 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "6 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "High 1080p @ 60 FPS"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_c91a864d098ba6120cb19db6cd102672d4a5c266.600x338.jpg?t=1775568873",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_c91a864d098ba6120cb19db6cd102672d4a5c266.1920x1080.jpg?t=1775568873"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_02cb2109c783b0f24b4c829025547be2cb9cd17c.600x338.jpg?t=1775568873",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_02cb2109c783b0f24b4c829025547be2cb9cd17c.1920x1080.jpg?t=1775568873"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_8bb8da12efeace9d2930d3097a688309d7eea423.600x338.jpg?t=1775568873",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_8bb8da12efeace9d2930d3097a688309d7eea423.1920x1080.jpg?t=1775568873"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_fd0c1bb74f522cc63392d739d505bb90570c5fe1.600x338.jpg?t=1775568873",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_fd0c1bb74f522cc63392d739d505bb90570c5fe1.1920x1080.jpg?t=1775568873"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_c3c7341450260747bf9ba74da1ecd9d46fcd9ce9.600x338.jpg?t=1775568873",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_c3c7341450260747bf9ba74da1ecd9d46fcd9ce9.1920x1080.jpg?t=1775568873"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_ba2ef1584b17e1868b7e3c7e9978596a9dd8862f.600x338.jpg?t=1775568873",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_ba2ef1584b17e1868b7e3c7e9978596a9dd8862f.1920x1080.jpg?t=1775568873"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_09b2a620740a6267b13df91b36ce028e53298bac.600x338.jpg?t=1775568873",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_09b2a620740a6267b13df91b36ce028e53298bac.1920x1080.jpg?t=1775568873"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_eff74d11ca8954d5f7e32f7db461d7493cf3fa4a.600x338.jpg?t=1775568873",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351240/ss_eff74d11ca8954d5f7e32f7db461d7493cf3fa4a.1920x1080.jpg?t=1775568873"
+    }
+  ],
+  "web": "https://simteract.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 215898,
+  "youtube": [
+    {
+      "id": "qVx2hYcJzmU",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "htnkHhX8CAI",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "b_rQr01KqeE",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "NqjenN2qohI",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-11-30T09:50:50.369Z"
+}

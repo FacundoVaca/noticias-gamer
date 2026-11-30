@@ -1,0 +1,332 @@
+{
+  "clave": "call of duty modern warfare",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-157a-70f3-b1c8-4501029cce8f",
+  "appid": "2000950",
+  "lanzamiento": "2023-03-08",
+  "desarrolladores": [
+    "Raven Software",
+    "Infinity Ward",
+    "Beenox",
+    "High Moon Studios",
+    "Raven",
+    "High Moon"
+  ],
+  "editores": [
+    "Activision Publishing Inc.",
+    "Activision"
+  ],
+  "etiquetas": [
+    "Singleplayer",
+    "Action",
+    "FPS",
+    "Multiplayer",
+    "Shooter"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 79,
+      "cantidad": 43229,
+      "url": "https://store.steampowered.com/app/2000950/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 81,
+      "cantidad": 27,
+      "url": "https://metacritic.com/game/call-of-duty-modern-warfare/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 39,
+      "cantidad": 10818,
+      "url": "https://metacritic.com/game/call-of-duty-modern-warfare/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 81,
+      "cantidad": 161,
+      "url": "https://opencritic.com/game/7398/call-of-duty-modern-warfare"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "722457",
+      "nombre": "Call of Duty®: Modern Warfare® - Edición Estándar",
+      "apps": [
+        {
+          "appid": "2000950",
+          "nombre": "Call of Duty®: Modern Warfare®"
+        }
+      ],
+      "usd": 59.99,
+      "antes": 59.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "2000950": {
+      "usd": 59.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "2282570",
+      "nombre": "Call of Duty Endowment (C.O.D.E.) - Paquete Defensor",
+      "gratis": false,
+      "usd": 9.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2296310",
+      "nombre": "Call of Duty®: Modern Warfare® Points",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Vive una emocionante Campaña o reúne a tu equipo en el juego online definitivo con desafíos de Operaciones Especiales y una combinación de modos y mapas Multijugador.",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "8 MAR 2023",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "Call of Duty®: Modern Warfare®",
+  "acerca": [
+    [
+      "p",
+      "Incluye:"
+    ],
+    [
+      "p",
+      "- Call of Duty®: Modern Warfare®"
+    ],
+    [
+      "p",
+      "- Paquete de armas XRK para el juego"
+    ],
+    [
+      "p",
+      "- Cuchillo Táctico para el juego"
+    ],
+    [
+      "p",
+      "Vive una emocionante Campaña o reúne a tu equipo en el juego online definitivo con desafíos de Operaciones Especiales y una combinación de modos y mapas Multijugador."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compras dentro de la aplicación"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 64-bit (v.1709 o superior)"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i3-4340 o AMD FX-6300"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 670 / NVIDIA® GeForce® GTX 1650 o AMD Radeon™ HD 7950 - sistema compatible con DirectX 12.0"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "175 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 64-bit con su última actualización"
+      ],
+      [
+        "Procesador",
+        "Procesador Intel® Core™ i5-2500K o AMD Ryzen™ R5 1600X"
+      ],
+      [
+        "Memoria",
+        "12 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 970 / NVIDIA® GeForce® GTX 1660 or AMD Radeon™ R9 390 / AMD Radeon™ RX 580 - sistema compatible con DirectX 12.0"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "175 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_9cd9585e9eed5acb963d3462c594cfce341e6b64.600x338.jpg?t=1778886798",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_9cd9585e9eed5acb963d3462c594cfce341e6b64.1920x1080.jpg?t=1778886798"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_aa043742143d678b18c27c6035c23ea8a1c26544.600x338.jpg?t=1778886798",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_aa043742143d678b18c27c6035c23ea8a1c26544.1920x1080.jpg?t=1778886798"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_8cfeab83b903aeb2939481f4ed932aa01d879434.600x338.jpg?t=1778886798",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_8cfeab83b903aeb2939481f4ed932aa01d879434.1920x1080.jpg?t=1778886798"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_c15d3bbc88fb942c72663e89cb6e0e23aad6cec3.600x338.jpg?t=1778886798",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_c15d3bbc88fb942c72663e89cb6e0e23aad6cec3.1920x1080.jpg?t=1778886798"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_ffb62483729a5c8f3aff1d1cb29da6562f947750.600x338.jpg?t=1778886798",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_ffb62483729a5c8f3aff1d1cb29da6562f947750.1920x1080.jpg?t=1778886798"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_ed37af44db653a624c9b5a4006458d3e8d8f571c.600x338.jpg?t=1778886798",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_ed37af44db653a624c9b5a4006458d3e8d8f571c.1920x1080.jpg?t=1778886798"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_f1c0a80e5b46c6f17ba3050ca352859b52531a7d.600x338.jpg?t=1778886798",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_f1c0a80e5b46c6f17ba3050ca352859b52531a7d.1920x1080.jpg?t=1778886798"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_5e04b4e328be7b06feae4529e22a8d2b6a4e2cb1.600x338.jpg?t=1778886798",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/ss_5e04b4e328be7b06feae4529e22a8d2b6a4e2cb1.1920x1080.jpg?t=1778886798"
+    }
+  ],
+  "web": "https://www.callofduty.com/modernwarfare",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 18,
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 119177,
+  "youtube": [
+    {
+      "id": "V5MoJ0GEuGs",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "X8Do_zXNc_E",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "bH1lHCirCGI",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-11-30T09:48:29.131Z"
+}

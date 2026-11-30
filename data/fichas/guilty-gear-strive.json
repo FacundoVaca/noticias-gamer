@@ -1,0 +1,613 @@
+{
+  "clave": "guilty gear strive",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-4c71-73cc-bb02-d19a70711629",
+  "appid": "1384160",
+  "lanzamiento": "2021-06-11",
+  "desarrolladores": [
+    "Arc System Works"
+  ],
+  "editores": [
+    "Arc System Works"
+  ],
+  "etiquetas": [
+    "Fighting",
+    "2D Fighter",
+    "Great Soundtrack",
+    "Anime",
+    "PvP"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 88,
+      "cantidad": 47845,
+      "url": "https://store.steampowered.com/app/1384160/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 85,
+      "cantidad": 12,
+      "url": "https://metacritic.com/game/guilty-gear-strive-/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 78,
+      "cantidad": 279,
+      "url": "https://metacritic.com/game/guilty-gear-strive-/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 86,
+      "cantidad": 117,
+      "url": "https://opencritic.com/game/11447/guilty-gear-strive-"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "591105",
+      "nombre": "GUILTY GEAR -STRIVE- Standard Edition",
+      "apps": [
+        {
+          "appid": "1384160",
+          "nombre": "GUILTY GEAR -STRIVE-"
+        }
+      ],
+      "usd": 19.99,
+      "antes": 19.99,
+      "descuento": 0
+    },
+    {
+      "packageid": "1567580",
+      "nombre": "Guilty Gear -Strive- 2.0 Starter Edition",
+      "apps": [
+        {
+          "appid": "1384160",
+          "nombre": "GUILTY GEAR -STRIVE-"
+        }
+      ],
+      "usd": 44.99,
+      "antes": 44.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1384160": {
+      "usd": 12.37,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 41,
+  "dlcLista": [
+    {
+      "appid": "4413140",
+      "nombre": "GGST Additional Character 19 - Robo-Ky",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3001250",
+      "nombre": "GGST Additional Character 18 - Jam Kuradoberi",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4413190",
+      "nombre": "Guilty Gear -Strive- Season Pass 5",
+      "gratis": false,
+      "usd": 12.49,
+      "descuento": 0
+    },
+    {
+      "appid": "3001240",
+      "nombre": "GGST Additional Character 17 - Lucy",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3001230",
+      "nombre": "GGST Additional Character 16 - Unika",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3001260",
+      "nombre": "GGST Additional Battle Stage 7 - In the Name of Peace",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "3001270",
+      "nombre": "GGST Additional Battle Stage 8 - New Dawn, A Future Unfolding",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2524080",
+      "nombre": "GGST Additional Character 15 - Venom",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2524070",
+      "nombre": "GGST Additional Character 14 - Queen Dizzy",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2524120",
+      "nombre": "GGST Season 4 Characters Additional Colors",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "3060720",
+      "nombre": "Guilty Gear -Strive- Season Pass 4",
+      "gratis": false,
+      "usd": 12.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2524060",
+      "nombre": "GGST Additional Character 13 - Slayer",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2524100",
+      "nombre": "GGST Additional Battle Stage 6 - Amber Fest with Kind Neighbors",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2524050",
+      "nombre": "GGST Additional Character 12 - A.B.A",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2524090",
+      "nombre": "GGST Additional Battle Stage 5 - Fallen Prayer, Engulfed Lives",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1652892",
+      "nombre": "Guilty Gear -Strive- Season Pass 3",
+      "gratis": false,
+      "usd": 12.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2524040",
+      "nombre": "GGST Additional Character 11 - Elphelt Valentine",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2524030",
+      "nombre": "GGST Additional Character 10 - Johnny",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2524110",
+      "nombre": "GGST Season 3 Characters Additional Colors",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2410760",
+      "nombre": "GGST Guilty Gear 25th Anniversary Appreciation Color",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2410761",
+      "nombre": "Guilty Gear 25th Anniversary Colors",
+      "gratis": false,
+      "usd": 7.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1649880",
+      "nombre": "Guilty Gear -Strive- Season Pass 1",
+      "gratis": false,
+      "usd": 7.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1652890",
+      "nombre": "Guilty Gear -Strive- Season Pass 2",
+      "gratis": false,
+      "usd": 12.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2081054",
+      "nombre": "Guilty Gear -Strive- Additional Colors #2 DLC",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1544406",
+      "nombre": "Guilty Gear -Strive- Additional Colors #1 DLC",
+      "gratis": false,
+      "usd": 7.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1544401",
+      "nombre": "GGST Additional Character 1 - Goldlewis Dickinson",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1544402",
+      "nombre": "GGST Additional Character 2 - Jack-O",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1544403",
+      "nombre": "GGST Additional Character 3 - Happy Chaos",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1544404",
+      "nombre": "GGST Additional Character 4 - Baiken",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1544405",
+      "nombre": "GGST Additional Character 5 - Testament",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2081050",
+      "nombre": "GGST Additional Character 6 - Bridget",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2081051",
+      "nombre": "GGST Additional Character 7 - Sin Kiske",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2081052",
+      "nombre": "GGST Additional Character 8 - Bedman?",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2081053",
+      "nombre": "GGST Additional Character 9 - Asuka",
+      "gratis": false,
+      "usd": 6.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1544407",
+      "nombre": "GGST Additional Battle Stage 1 - Lap of the Kami",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1544408",
+      "nombre": "GGST Additional Battle Stage 2 - White House Reborn",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2081055",
+      "nombre": "GGST Additional Battle Stage 3 - Fairy's Forest Factory",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2081056",
+      "nombre": "GGST Additional Battle Stage 4 - Tír na nÓg",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1652891",
+      "nombre": "Guilty Gear -Strive- Ultimate Edition Content Kit DLC",
+      "gratis": false,
+      "usd": 9.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1998650",
+      "nombre": "Guilty Gear -Strive- Original Soundtrack Necessary Discrepancy Disc 1",
+      "gratis": false,
+      "usd": 5.49,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Vive la emoción de la batalla con las minuciosas mecánicas y las magníficas animaciones de Guilty Gear -Strive-, el título más reciente de la vanguardista serie Guilty Gear!",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "11 JUN 2021",
+  "metacritic": {
+    "puntaje": 85,
+    "url": "https://www.metacritic.com/game/pc/guilty-gear--strive-?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "GUILTY GEAR -STRIVE-",
+  "acerca": [
+    [
+      "p",
+      "«GUILTY GEAR -STRIVE-» es el último título de la aclamada franquicia de juegos de lucha de Guilty Gear. Creado por Daisuke Ishiwatari y desarrollado por Arc System Works, «GUILTY GEAR -STRIVE-» mantiene la reputación de la serie gracias a sus revolucionarios gráficos híbridos 2D/3D con sombreado de celdas y su intensa y atractiva jugabilidad."
+    ],
+    [
+      "p",
+      "Hay un modo historia que te sumerge en el universo de Guilty Gear, nuevos personajes que se unen a los favoritos de los fans y un avanzado uso de rollback netcode."
+    ],
+    [
+      "p",
+      "◆El destino del universo está por definir…"
+    ],
+    [
+      "p",
+      "La historia de Guilty Gear, que abarca más de 20 años, finalmente llegará a su conclusión con «GUILTY GEAR -STRIVE-». Los héroes y villanos de la serie resolverán por fin las dificultades y tribulaciones a las que se enfrentan. Descubre la asombrosa verdad que te espera al final de todo."
+    ],
+    [
+      "p",
+      "◆Gráficos y animaciones increíbles"
+    ],
+    [
+      "p",
+      "Los gráficos híbridos 2D/3D de última generación, pioneros en la serie «Guilty Gear», han subido de nivel en «GUILTY GEAR -STRIVE-». ¡La nueva dirección artística y la mejora de las animaciones de los personajes van más allá de todo lo que habías visto en un juego de lucha!"
+    ],
+    [
+      "p",
+      "◆¡Una revolución en los juegos de lucha!"
+    ],
+    [
+      "p",
+      "Guilty Gear -Strive- aporta una serie de nuevas e innovadoras mecánicas de juego diseñadas para permitir que los jugadores recién llegados a la serie aprendan rápidamente lo esencial mientras se mantiene la intensa y creativa jugabilidad por la que se alaba a Guilty Gear. Las nuevas incorporaciones a la serie, como la mecánica de destrucción de muros, permiten nuevas y excitantes tácticas en los combates."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Remote Play Together"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows 8/10 (64-bit OS required)"
+      ],
+      [
+        "Procesador",
+        "AMD FX-4350, 4.2 GHz / Intel Core i5-3450, 3.10 GHz"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Radeon HD 6870, 1 GB / GeForce GTX 650 Ti, 1 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "26 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible soundcard or onboard chipset"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO *",
+        "Windows 8/10 (64-bit OS required)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-3770, 3.40 GHz"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 660"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "30 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible soundcard or onboard chipset"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_0f29aebacb81b972782382dbf4c0079f0d37b330.600x338.jpg?t=1788400087",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_0f29aebacb81b972782382dbf4c0079f0d37b330.1920x1080.jpg?t=1788400087"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_2561a4ae822856797b5fb231502b820a962336e0.600x338.jpg?t=1788400087",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_2561a4ae822856797b5fb231502b820a962336e0.1920x1080.jpg?t=1788400087"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_104e16788c2ea35e1dac31d96be8d4f1df00f330.600x338.jpg?t=1788400087",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_104e16788c2ea35e1dac31d96be8d4f1df00f330.1920x1080.jpg?t=1788400087"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_c290682ecdf413e368d9a66cd4a7a9430860ca1d.600x338.jpg?t=1788400087",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_c290682ecdf413e368d9a66cd4a7a9430860ca1d.1920x1080.jpg?t=1788400087"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_3bcbd1e70fb68db2347e02299f6606cb551e9ff1.600x338.jpg?t=1788400087",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_3bcbd1e70fb68db2347e02299f6606cb551e9ff1.1920x1080.jpg?t=1788400087"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_f59f96b42ea25f9f8cb244fcc15a4ec9ff8bd5b6.600x338.jpg?t=1788400087",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_f59f96b42ea25f9f8cb244fcc15a4ec9ff8bd5b6.1920x1080.jpg?t=1788400087"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_ccd197a3d5beb8c605b53545db95f00027d80104.600x338.jpg?t=1788400087",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_ccd197a3d5beb8c605b53545db95f00027d80104.1920x1080.jpg?t=1788400087"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_62f0d3414e2a2c76051747f4615499c3cbc737d7.600x338.jpg?t=1788400087",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_62f0d3414e2a2c76051747f4615499c3cbc737d7.1920x1080.jpg?t=1788400087"
+    }
+  ],
+  "web": "https://www.guiltygear.com/ggst/jp/",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 13,
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 125764,
+  "youtube": [
+    {
+      "id": "DQSC4w_zMWQ",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "f3WPYei07jM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "vAJUvy4ibeA",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "0-NeCgZrl-g",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-11-30T09:49:11.233Z"
+}

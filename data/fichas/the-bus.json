@@ -1,0 +1,441 @@
+{
+  "clave": "the bus",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-4654-73b1-bdc8-f260a09b8f2c",
+  "appid": "491540",
+  "lanzamiento": "2026-03-26",
+  "desarrolladores": [
+    "TML-Studios"
+  ],
+  "editores": [
+    "Aerosoft GmbH"
+  ],
+  "etiquetas": [
+    "Simulation",
+    "Driving",
+    "Automobile Sim",
+    "Multiplayer",
+    "Realistic"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 73,
+      "cantidad": 7951,
+      "url": "https://store.steampowered.com/app/491540/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 80,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/the-bus/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "111363",
+      "nombre": "The Bus",
+      "apps": [
+        {
+          "appid": "491540",
+          "nombre": "The Bus"
+        }
+      ],
+      "usd": 18.99,
+      "antes": 18.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "491540": {
+      "usd": 18.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 5,
+  "dlcLista": [
+    {
+      "appid": "3544250",
+      "nombre": "The Bus - Hamburg City (by Halycon)",
+      "gratis": false,
+      "usd": 14.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4047750",
+      "nombre": "The Bus - New York City",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4656580",
+      "nombre": "The Bus - Ebus 2.2",
+      "gratis": false,
+      "usd": 8.55,
+      "descuento": 0
+    },
+    {
+      "appid": "5168640",
+      "nombre": "The Bus - London South",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "5275290",
+      "nombre": "The Bus - New York US LFS Bus",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Transporta pasajeros en el simulador de autobús urbano The Bus por rutas a escala 1:1 en Berlín, pasando por la Columna de la Victoria, la Puerta de Brandeburgo y Alexanderplatz. En el Scania Citywide LF y otros autobuses con licencia, vende billetes, afronta el tráfico y llega seguro al destino.",
+  "generos": [
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "26 MAR 2026",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "The Bus",
+  "acerca": [
+    [
+      "p",
+      "Transporta pasajeros en la simulación de autobuses urbanos The Bus por Berlín en múltiples líneas y con diferentes autobuses. La capital alemana ha sido recreada de forma realista a escala 1:1 y ofrece muchos lugares emblemáticos para descubrir, como la Columna de la Victoria, la Puerta de Brandeburgo y Alexanderplatz. En el Scania Citywide LF y otros autobuses con licencia oficial, vendes billetes a los pasajeros que embarcan, afrontas el tráfico intenso y llevas a todos con seguridad a su destino mientras la ciudad a tu alrededor sigue en movimiento. Con un clima cambiante y distintas estaciones, cada viaje es emocionante y desafiante. Ya sea que prefieras un recorrido relajado siguiendo el horario o el ajetreo de la gran ciudad, The Bus te acerca lo máximo posible a la sensación de conducir un autobús en Berlín."
+    ],
+    [
+      "p",
+      "Juega solo o en multijugador y amplía tu experiencia con contenido del Workshop que puedes descargar directamente a través de Steam, como mapas o repaints creados por la comunidad, además de otros contenidos que amplían el juego. También cuentas con funciones de modding que te permiten crear tu propio contenido para el Workshop, ya sea solo para ti o para compartirlo con otras personas."
+    ],
+    [
+      "p",
+      "Tu ruta está lista. ¡Vamos!"
+    ],
+    [
+      "p",
+      "Rutas auténticas de Berlín a escala real 1:1"
+    ],
+    [
+      "p",
+      "Mapa grande y detallado de Berlín con más de 200 paradas"
+    ],
+    [
+      "p",
+      "Líneas de autobús de Berlín TXL, 100, N100, 123, 142, 147, 200, 245 y 300, con rutas diferentes"
+    ],
+    [
+      "p",
+      "Muchos puntos de interés variados e interesantes para descubrir en Berlín"
+    ],
+    [
+      "p",
+      "Autobuses con licencia oficial de Scania, MAN y VDL"
+    ],
+    [
+      "p",
+      "Diferentes tipos de autobús con un total de 20 variantes: MAN Lion’s City DD, Scania Citywide LF rígido y articulado, VDL Citea LLE, MB eCitybus rígido y articulado, Galaxis Urban rígido y articulado"
+    ],
+    [
+      "p",
+      "Ordenador de a bordo con licencia oficial de ATRON"
+    ],
+    [
+      "p",
+      "Emisoras de radio integradas: Flashbass.FM y DoubleBass.FM"
+    ],
+    [
+      "p",
+      "Modo Freeplay para un jugador: Transporta pasajeros con el vehículo que elijas en cualquier línea y ruta"
+    ],
+    [
+      "p",
+      "Modo económico para un jugador: Crea tu propia empresa de autobuses, invierte en nuevos vehículos, contrata personal, ocúpate del mantenimiento y las reparaciones, y aumenta tus ingresos con contratos y ventas de billetes"
+    ],
+    [
+      "p",
+      "Multijugador: Únete a otros jugadores, conduce por Berlín juntos y vive la ciudad como un grupo, ya sea en línea o en un tour de exploración"
+    ],
+    [
+      "p",
+      "Libertad de movimiento: Muévete libremente dentro de los vehículos y por todo el mundo del juego"
+    ],
+    [
+      "p",
+      "Eventos en el juego: Eventos aleatorios hacen que el mundo del juego se sienta más vivo y variado"
+    ],
+    [
+      "p",
+      "Pasajeros que suben y bajan, incluida la venta de billetes"
+    ],
+    [
+      "p",
+      "Tráfico con IA con diferentes tipos de vehículos, peatones y lógica compleja de semáforos"
+    ],
+    [
+      "p",
+      "Ciclo día y noche con clima y estaciones"
+    ],
+    [
+      "p",
+      "Sincronización de clima y hora: Ajusta dinámicamente el clima y la hora del día a los valores actuales en Berlín"
+    ],
+    [
+      "p",
+      "Editores de líneas, rutas, horarios y tours"
+    ],
+    [
+      "p",
+      "Contenido del Workshop: Amplía tu experiencia con contenido del Workshop que puedes descargar directamente a través de Steam, como mapas o repaints creados por la comunidad, además de otros contenidos que amplían el juego"
+    ],
+    [
+      "p",
+      "Funciones de modding: Crea tu propio contenido para el Workshop, ya sea solo para ti o para compartirlo con otras personas"
+    ],
+    [
+      "p",
+      "Modo foto para crear tus propias capturas de pantalla de alta calidad"
+    ],
+    [
+      "p",
+      "Múltiples modos de control: Realista, Arcade y Personalizado"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Workshop",
+    "Comodidad de la cámara",
+    "Alternativas de color",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Opción solo teclado",
+    "Opción solo ratón",
+    "Jugable sin restricciones de tiempo"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Finés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Húngaro",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10/11 (64-bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-4460"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 1650 or Radeon RX 5500"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "-"
+      ],
+      [
+        "Notas adicionales",
+        "An installation on an SSD is technically required."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10/11 (64-bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-9700K"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce RTX 3060 or Radeon RX 6650 XT"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "-"
+      ],
+      [
+        "Notas adicionales",
+        "An installation on an SSD is technically required."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/13f9ddef5728a598848a7973fe2e75ee84207c41/ss_13f9ddef5728a598848a7973fe2e75ee84207c41.600x338.jpg?t=1790839368",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/13f9ddef5728a598848a7973fe2e75ee84207c41/ss_13f9ddef5728a598848a7973fe2e75ee84207c41.1920x1080.jpg?t=1790839368"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/6c44f347b0ea51f91b17a7ddef259c76a5d868c5/ss_6c44f347b0ea51f91b17a7ddef259c76a5d868c5.600x338.jpg?t=1790839368",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/6c44f347b0ea51f91b17a7ddef259c76a5d868c5/ss_6c44f347b0ea51f91b17a7ddef259c76a5d868c5.1920x1080.jpg?t=1790839368"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/b43315d33fc520ba55f66f34a57477460df0b5bd/ss_b43315d33fc520ba55f66f34a57477460df0b5bd.600x338.jpg?t=1790839368",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/b43315d33fc520ba55f66f34a57477460df0b5bd/ss_b43315d33fc520ba55f66f34a57477460df0b5bd.1920x1080.jpg?t=1790839368"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/e1b083e839877a23dc9eb35d5fd587da0255632a/ss_e1b083e839877a23dc9eb35d5fd587da0255632a.600x338.jpg?t=1790839368",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/e1b083e839877a23dc9eb35d5fd587da0255632a/ss_e1b083e839877a23dc9eb35d5fd587da0255632a.1920x1080.jpg?t=1790839368"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/86e49201fd44b323864b61a3a02ce0f01bf00e4c/ss_86e49201fd44b323864b61a3a02ce0f01bf00e4c.600x338.jpg?t=1790839368",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/86e49201fd44b323864b61a3a02ce0f01bf00e4c/ss_86e49201fd44b323864b61a3a02ce0f01bf00e4c.1920x1080.jpg?t=1790839368"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/e545f1e388426b4103816d53f8349c17e80715af/ss_e545f1e388426b4103816d53f8349c17e80715af.600x338.jpg?t=1790839368",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/e545f1e388426b4103816d53f8349c17e80715af/ss_e545f1e388426b4103816d53f8349c17e80715af.1920x1080.jpg?t=1790839368"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/5f41a5df3ed815808b2056e67ed2d7b30194c2c5/ss_5f41a5df3ed815808b2056e67ed2d7b30194c2c5.600x338.jpg?t=1790839368",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/5f41a5df3ed815808b2056e67ed2d7b30194c2c5/ss_5f41a5df3ed815808b2056e67ed2d7b30194c2c5.1920x1080.jpg?t=1790839368"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/5a81b355c53e66b814382cf8835abd7341281154/ss_5a81b355c53e66b814382cf8835abd7341281154.600x338.jpg?t=1790839368",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/491540/5a81b355c53e66b814382cf8835abd7341281154/ss_5a81b355c53e66b814382cf8835abd7341281154.1920x1080.jpg?t=1790839368"
+    }
+  ],
+  "web": "https://www.tml-studios.de/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 143887,
+  "youtube": [
+    {
+      "id": "y-lEjgu15DI",
+      "nombre": "Launch Trailer"
+    },
+    {
+      "id": "YRt7cCXnf98",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "KRctgjKxttU",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-11-30T09:48:18.524Z"
+}
