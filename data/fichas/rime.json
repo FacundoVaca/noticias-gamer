@@ -1,0 +1,296 @@
+{
+  "clave": "rime",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937e-f857-7222-9e78-0c6d8d1a18f3",
+  "appid": "493200",
+  "lanzamiento": "2017-05-26",
+  "desarrolladores": [
+    "Tequila Works / QLOC",
+    "Tequila Works",
+    "QLOC"
+  ],
+  "editores": [
+    "Plug In Digital",
+    "Grey Box",
+    "Six Foot",
+    "Plug-in Digital",
+    "Grey Box, Six Foot",
+    "Tequila Works"
+  ],
+  "etiquetas": [
+    "Adventure",
+    "Puzzle",
+    "Exploration",
+    "Atmospheric",
+    "Great Soundtrack"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 90,
+      "cantidad": 3234,
+      "url": "https://store.steampowered.com/app/493200/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 78,
+      "cantidad": 19,
+      "url": "https://metacritic.com/game/rime/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 78,
+      "cantidad": 403,
+      "url": "https://metacritic.com/game/rime/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 79,
+      "cantidad": 121,
+      "url": "https://opencritic.com/game/4151/rime"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "112081",
+      "nombre": "RiME",
+      "apps": [
+        {
+          "appid": "493200",
+          "nombre": "RiME"
+        }
+      ],
+      "usd": 29.99,
+      "antes": 29.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "493200": {
+      "usd": 29.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "1336390",
+      "nombre": "RiME Deluxe Soundtrack",
+      "gratis": false,
+      "usd": 9.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Una isla inexplorada se abre ante ti. Explora el hermoso y duro, mundo de RiME. Tu ingenio, tu voluntad de superación y un zorro guía serán tus únicas ayudas a la hora de explorar la isla, alcanzar la cima de la torre y desentrañar sus secretos mejor guardados.",
+  "generos": [
+    "Aventura"
+  ],
+  "lanzamientoTexto": "26 MAY 2017",
+  "metacritic": {
+    "puntaje": 78,
+    "url": "https://www.metacritic.com/game/pc/rime?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "RiME",
+  "acerca": [
+    [
+      "p",
+      "Una isla por descubrir se extiende frente a ti. Explora el hermoso y duro, mundo de RiME, un juego de aventura de puzles para un jugador. En RiME, juegas en el papel de un niño que despierta en una isla misteriosa tras una gran tormenta. Te esperan animales salvajes, ruinas olvidadas y una colosal torre que te invita a acercarte. Tu ingenio, tu voluntad de superación y un amistoso zorro guía serán tus únicas ayudas a la hora de explorar la enigmática isla, alcanzar la cima de la torre y desentrañar sus secretos mejor guardados."
+    ],
+    [
+      "p",
+      "Características"
+    ],
+    [
+      "p",
+      "Explora: Descubre la misteriosa isla a tu ritmo. Interactúa con la fauna silvestre, busca objetos perdidos o disfruta tranquilamente del paisaje y sus sonidos."
+    ],
+    [
+      "p",
+      "Resuelve puzles: Crea tu propio camino a través de las ruinas antiguas y sus maravillas, resolviendo puzles basados en el sonido, las luces y sombras, la perspectiva, las plataformas y hasta la manipulación del tiempo."
+    ],
+    [
+      "p",
+      "Desentraña los secretos: Adéntrate en la historia del niño descubriendo un sinfín de secretos y coleccionables."
+    ],
+    [
+      "p",
+      "Un lugar de encanto: Visita un mundo precioso que se inspira en las maravillas del Mediterráneo mediante la fusión de música y colores cautivadores."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 2310 2.9 GHz / AMD FX-6300"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GTX 550 Ti 1GB/ Radeon 6950 1GB or better"
+      ],
+      [
+        "Almacenamiento",
+        "7700 MB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel i5 3570k / AMD FX-8350"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GTX 770 2GB / Radeon R9 280X 3GB or better"
+      ],
+      [
+        "Almacenamiento",
+        "7700 MB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_47a4cdf4645d9a4dbae225b10547c69a41078061.600x338.jpg?t=1793656193",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_47a4cdf4645d9a4dbae225b10547c69a41078061.1920x1080.jpg?t=1793656193"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_d3ec35ee54fe642e507f6e996a4e77e13f2e2b0d.600x338.jpg?t=1793656193",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_d3ec35ee54fe642e507f6e996a4e77e13f2e2b0d.1920x1080.jpg?t=1793656193"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_dd88436f595c93aa326f7bc9bf1dbda9b0d296f3.600x338.jpg?t=1793656193",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_dd88436f595c93aa326f7bc9bf1dbda9b0d296f3.1920x1080.jpg?t=1793656193"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_145da303bc94e9e4bebe7316edd9755da53c02b6.600x338.jpg?t=1793656193",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_145da303bc94e9e4bebe7316edd9755da53c02b6.1920x1080.jpg?t=1793656193"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_ab352b30b97a05417635970344d7f967a0504bd8.600x338.jpg?t=1793656193",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_ab352b30b97a05417635970344d7f967a0504bd8.1920x1080.jpg?t=1793656193"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_5903067b0747ac07d452200a7b9a5955070f65ae.600x338.jpg?t=1793656193",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_5903067b0747ac07d452200a7b9a5955070f65ae.1920x1080.jpg?t=1793656193"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_904e1f626b3615f406e7a5e95aec38f503bfaed9.600x338.jpg?t=1793656193",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_904e1f626b3615f406e7a5e95aec38f503bfaed9.1920x1080.jpg?t=1793656193"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_f59f0f3ece5f8242f1f91d7ee92a6034170c150a.600x338.jpg?t=1793656193",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493200/ss_f59f0f3ece5f8242f1f91d7ee92a6034170c150a.1920x1080.jpg?t=1793656193"
+    }
+  ],
+  "web": "http://RiMEgame.com",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 7621,
+  "youtube": [
+    {
+      "id": "m2fOr4vTfAA",
+      "nombre": "Launch Trailer"
+    },
+    {
+      "id": "05ZTbZ2P5Fs",
+      "nombre": "Developer Diaries: Part III"
+    },
+    {
+      "id": "BHKE_jJKiag",
+      "nombre": "Developer Diaries: Part II"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-11-30T03:00:52.149Z"
+}
