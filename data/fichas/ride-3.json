@@ -1,0 +1,510 @@
+{
+  "clave": "ride 3",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-100f-729a-b7ce-af99e9dc006d",
+  "appid": "759740",
+  "lanzamiento": "2018-11-30",
+  "desarrolladores": [
+    "Milestone S.r.l."
+  ],
+  "editores": [
+    "Milestone S.r.l.",
+    "Milestone"
+  ],
+  "etiquetas": [
+    "Racing",
+    "Simulation",
+    "Sports",
+    "Motorbike",
+    "Multiplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 84,
+      "cantidad": 4538,
+      "url": "https://store.steampowered.com/app/759740/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 70,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/ride-3/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 63,
+      "cantidad": 71,
+      "url": "https://metacritic.com/game/ride-3/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 71,
+      "cantidad": 36,
+      "url": "https://opencritic.com/game/6844/ride-3"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "224356",
+      "nombre": "RIDE 3",
+      "apps": [
+        {
+          "appid": "759740",
+          "nombre": "RIDE 3"
+        }
+      ],
+      "usd": 29.99,
+      "antes": 29.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "759740": {
+      "usd": 29.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 26,
+  "dlcLista": [
+    {
+      "appid": "903242",
+      "nombre": "RIDE 3 - Street Racing Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "900580",
+      "nombre": "RIDE 3 - Back to Basic Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "900570",
+      "nombre": "RIDE 3 - Racing Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "900560",
+      "nombre": "RIDE 3 - Naked Bikes Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "900540",
+      "nombre": "RIDE 3 - Limited Models Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "900550",
+      "nombre": "RIDE 3 - Japan Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "900530",
+      "nombre": "RIDE 3 - Top Performance Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "903241",
+      "nombre": "RIDE 3 - 2-Strokes Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "900480",
+      "nombre": "RIDE 3 - Supercustom Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "900510",
+      "nombre": "RIDE 3 - Best of 2018 Pack 2",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "903240",
+      "nombre": "RIDE 3 - Best of 2018 Pack 1",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "900470",
+      "nombre": "RIDE 3 - Italy Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "903243",
+      "nombre": "RIDE 3 - Sport Bikes Pack",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "900610",
+      "nombre": "RIDE 3 - BMW R 1200 GS Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "903244",
+      "nombre": "RIDE 3 - Free Pack 1",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "903245",
+      "nombre": "RIDE 3 - Free Pack 2",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "903246",
+      "nombre": "RIDE 3 - Free Pack 3",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "903247",
+      "nombre": "RIDE 3 - Free Pack 4",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "903248",
+      "nombre": "RIDE 3 - Free Pack 5",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "903249",
+      "nombre": "RIDE 3 - Free Pack 6",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "903250",
+      "nombre": "RIDE 3 - Free Pack 7",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "903251",
+      "nombre": "RIDE 3 - Free Pack 8",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "900700",
+      "nombre": "RIDE 3 - Free Pack 9",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "900710",
+      "nombre": "RIDE 3 - Free Pack 10",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "903252",
+      "nombre": "RIDE 3 - Free Pack 11",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "903253",
+      "nombre": "RIDE 3 - Free Pack 12",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Vive la experiencia de carreras más completa con RIDE 3! Compite en diferentes circuitos de todo el mundo, pon a prueba la velocidad de tus vehículos favoritos y diviértete personalizándolos con el nuevo editor de decoración.",
+  "generos": [
+    "Carreras",
+    "Simuladores",
+    "Deportes"
+  ],
+  "lanzamientoTexto": "30 NOV 2018",
+  "metacritic": {
+    "puntaje": 70,
+    "url": "https://www.metacritic.com/game/pc/ride-3?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "RIDE 3",
+  "acerca": [
+    [
+      "p",
+      "¡Siente la adrenalina y vive la experiencia de carreras más completa con RIDE 3!"
+    ],
+    [
+      "p",
+      "Adéntrate en un entorno 3D contemporáneo en el que puedes competir codo con codo con tu motocicleta y modificarla mecánica y estéticamente gracias al nuevo editor de decoración que hará volar tu imaginación. Antes de empezar, no olvides personalizar tu piloto con el traje apropiado."
+    ],
+    [
+      "h",
+      "LAS MOTOCICLETAS"
+    ],
+    [
+      "p",
+      "Más de 230 modelos de motocicleta disponibles desde el principio, con más de 70 nuevos modelos nunca vistos en RIDE. 30 marcas distintas, tanto históricas como contemporáneas, de entre las cuales hay 9 totalmente nuevas. 7 categorías diferentes para satisfacer cada gusto y estilo de conducción."
+    ],
+    [
+      "h",
+      "LOS CIRCUITOS"
+    ],
+    [
+      "p",
+      "RIDE 3 supondrá un viaje por todo el mundo gracias a sus 30 pistas diferentes creadas desde cero y reproducidas al detalle mediante fotogrametría y escaneo por drones."
+    ],
+    [
+      "p",
+      "Lánzate a completar carreteras imponentes de todo el mundo, como circuitos de GP, de supermoto y de carretera, disfruta de las vistas de las pistas campestres y urbanas, y compite en carreras de carretera y de aceleración."
+    ],
+    [
+      "h",
+      "EDITOR DE DECORACIÓN"
+    ],
+    [
+      "p",
+      "Elige tu motocicleta favorita y hazla única, al igual que tu estilo. Crea tu decoración desde cero, elige un color de fondo y una cantidad infinita de formas en 2D, diseños y efectos. Trabaja en varios niveles para crear composiciones infinitas y encontrar la que va contigo a nivel estético."
+    ],
+    [
+      "p",
+      "Conducir una moto es genial, conducir una moto que tú has creado es fantástico, ¡pero ver cómo pilotos y jugadores de todo el mundo llevan tu decoración es insuperable!"
+    ],
+    [
+      "h",
+      "CARRERA"
+    ],
+    [
+      "p",
+      "El nuevo modo Carrera consistirá en una aventura de un jugador totalmente nueva. Olvida la clásica progresión lineal: el nuevo sistema basado en volúmenes te permitirá recolectar, leer y participar en carreras y competiciones de más de 50 revistas. Cada una te catapultará a una experiencia de juego totalmente única, creada a partir de competiciones y anécdotas sobre el mundo del motociclismo, y que servirá para enriquecer tu experiencia en RIDE 3."
+    ],
+    [
+      "p",
+      "¿A qué esperas? Empieza tu aventura con RIDE 3."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7 64-Bit or later"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-2500, AMD FX-8100 or equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1050 with 2 GB VRAM or more / AMD Radeon HD 7950 with 2 GB VRAM or more"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "23 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible"
+      ],
+      [
+        "Notas adicionales",
+        "*Laptop versions of graphics cards may work but are not officially supported."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7 64-Bit or later"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-2600, AMD FX-8350 or equivalent"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1060 with 3 GB VRAM or more | AMD Radeon R9 380 with 4 GB VRAM or more"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "23 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible"
+      ],
+      [
+        "Notas adicionales",
+        "*Laptop versions of graphics cards may work but are not officially supported."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_2465cfef0abec28553ac7952bfc07daeada0a054.600x338.jpg?t=1728469412",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_2465cfef0abec28553ac7952bfc07daeada0a054.1920x1080.jpg?t=1728469412"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_31c85dbe22264a5f8ad2f2058a344d820f10b22e.600x338.jpg?t=1728469412",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_31c85dbe22264a5f8ad2f2058a344d820f10b22e.1920x1080.jpg?t=1728469412"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_53919f507fc85f17de4ebae09111af8e2626ce25.600x338.jpg?t=1728469412",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_53919f507fc85f17de4ebae09111af8e2626ce25.1920x1080.jpg?t=1728469412"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_cf5bcfa7950fcb969ab940a110d97669a83a7a1b.600x338.jpg?t=1728469412",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_cf5bcfa7950fcb969ab940a110d97669a83a7a1b.1920x1080.jpg?t=1728469412"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_36078cf6d169bb5644c9208e86088f62b7a1066c.600x338.jpg?t=1728469412",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_36078cf6d169bb5644c9208e86088f62b7a1066c.1920x1080.jpg?t=1728469412"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_5b227eb4fa9275c875aaedfde11a361fc6f75169.600x338.jpg?t=1728469412",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_5b227eb4fa9275c875aaedfde11a361fc6f75169.1920x1080.jpg?t=1728469412"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_95fa6c4edffdffd9f5bfa12ba2137bb1fae9c4f4.600x338.jpg?t=1728469412",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_95fa6c4edffdffd9f5bfa12ba2137bb1fae9c4f4.1920x1080.jpg?t=1728469412"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_945bff5f61411defcbd3988acf64fdd5ede08a58.600x338.jpg?t=1728469412",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/759740/ss_945bff5f61411defcbd3988acf64fdd5ede08a58.1920x1080.jpg?t=1728469412"
+    }
+  ],
+  "web": "https://ridevideogame.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 103497,
+  "youtube": [
+    {
+      "id": "fSLPnHjCm10",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-01T13:53:12.646Z"
+}

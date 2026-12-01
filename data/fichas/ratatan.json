@@ -1,0 +1,347 @@
+{
+  "clave": "ratatan",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "019351c2-8dd7-7050-aecd-b1ae9c489456",
+  "appid": "2949320",
+  "lanzamiento": "2025-09-18",
+  "desarrolladores": [
+    "TVT Co. Ltd.",
+    "Ratata Arts"
+  ],
+  "editores": [
+    "Game Source Entertainment"
+  ],
+  "etiquetas": [
+    "Indie",
+    "Music",
+    "Anime",
+    "Roguelike",
+    "Cute"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 80,
+      "cantidad": 2769,
+      "url": "https://store.steampowered.com/app/2949320/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 68,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/ratatan/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 73,
+      "cantidad": 14,
+      "url": "https://metacritic.com/game/ratatan/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 72,
+      "cantidad": 41,
+      "url": "https://opencritic.com/game/21523/ratatan"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1905175",
+      "nombre": "Ratatan",
+      "apps": [
+        {
+          "appid": "2949320",
+          "nombre": "Ratatan"
+        }
+      ],
+      "usd": 13.49,
+      "antes": 17.99,
+      "descuento": 25
+    }
+  ],
+  "sueltos": {
+    "2949320": {
+      "usd": 13.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 5,
+  "dlcLista": [
+    {
+      "appid": "3369960",
+      "nombre": "Ratatan Original Soundtrack Demo",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4838850",
+      "nombre": "Ratatan - Bono de compra anticipada",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4838860",
+      "nombre": "Ratatan - Set de armas y accesorios",
+      "gratis": false,
+      "usd": 3.51,
+      "descuento": 25
+    },
+    {
+      "appid": "4838880",
+      "nombre": "Ratatan - Set de Cobun",
+      "gratis": false,
+      "usd": 2.01,
+      "descuento": 25
+    },
+    {
+      "appid": "4838890",
+      "nombre": "Ratatan - Set de materiales de mejora",
+      "gratis": false,
+      "usd": 2.01,
+      "descuento": 25
+    }
+  ],
+  "descripcion": "Ratatan es un juego de acción roguelike rítmico que combina juegos de ritmo y acción de desplazamiento lateral con un modo de juego cooperativo en línea que admite hasta 4 jugadores. Se desarrolla una intensa batalla con más de 100 personajes que luchan en un combate cuerpo a cuerpo descomunal.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Casual",
+    "Indie",
+    "Rol"
+  ],
+  "lanzamientoTexto": "14 OCT 2026",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Ratatan",
+  "acerca": [
+    [
+      "p",
+      "Ratatan es un juego de acción roguelike rítmico que combina juegos de ritmo y acción de desplazamiento lateral con un modo de juego cooperativo en línea que admite hasta 4 jugadores. Se desarrolla una intensa batalla con más de 100 personajes que luchan en un combate cuerpo a cuerpo descomunal. ¡Derrota a los enemigos al ritmo de la pegadiza y divertida banda sonora de Ratatan en esta encantadora y emotiva aventura!"
+    ],
+    [
+      "p",
+      "¡Bienvenidos a Rataport!"
+    ],
+    [
+      "p",
+      "En el vasto y tranquilo mar hay una isla tan animada como una caja de juguetes. Se llama «Rataport». En la isla, una extraña criatura con aspecto de animal llamada Ratatan vive feliz con sus amigos. A pesar de sus diferentes apariencias y personalidades, comparten un sueño común. Que es ir a «El Más Allá». Y conocer a «La Diosa», de quien se dice que vive allí. Como héroes que llevan la esperanza de todos, los Ratatans se embarcan en un viaje hacia «El Más Allá». No importa cuántas veces fracasen, nunca se darán por vencidos y sueñan con conocerla algún día."
+    ],
+    [
+      "p",
+      "Acción rítmica"
+    ],
+    [
+      "p",
+      "Siente el ritmo y utiliza secuencias rítmicas a tiempo para ordenar a tus Cobuns en la dirección que quieras que vayan. Como los Ratatans se pueden mover libremente, tu criterio para decidir dónde dar las órdenes, dónde colocar el Ratatan y cuándo retirarte es fundamental."
+    ],
+    [
+      "p",
+      "Animación 2D"
+    ],
+    [
+      "p",
+      "Queremos hacer hincapié en el rendimiento único de la animación 2D y dotar de viva personalidad a la acción."
+    ],
+    [
+      "p",
+      "Acerca del acceso anticipado"
+    ],
+    [
+      "p",
+      "Ratatan se ha desarrollado con todos los fans desde Kickstarter. Y esto no va a cambiar. Iremos actualizando más en función de vuestras opiniones y peticiones, ¡y os ofreceremos el juego más feliz de todos los tiempos!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 64-Bit"
+      ],
+      [
+        "Procesador",
+        "Dual Core 2,4 GHz"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 950, Radeon R7 360 o Intel HD Graphics 630"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Se requiere una conexión a Internet con un tipo de NAT no simétrico (p. ej., abierto o moderado) para jugar en cooperativo en línea."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 11 64-bit"
+      ],
+      [
+        "Procesador",
+        "Quad Core 2,4 GHz"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce RTX 2060, Radeon RX 5600 XT o Intel Arc A580"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Se requiere una conexión a Internet con un tipo de NAT no simétrico (p. ej., abierto o moderado) para jugar en cooperativo en línea."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_710a03005206732eb0970580e4a8b4eb35cc868c.600x338.jpg?t=1792489489",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_710a03005206732eb0970580e4a8b4eb35cc868c.1920x1080.jpg?t=1792489489"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_3bf500e9dc9333cb9c7ae24d1cf0dcea9ab27197.600x338.jpg?t=1792489489",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_3bf500e9dc9333cb9c7ae24d1cf0dcea9ab27197.1920x1080.jpg?t=1792489489"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_a655afc172f71ecb12b130e1a3769a368b8c3c10.600x338.jpg?t=1792489489",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_a655afc172f71ecb12b130e1a3769a368b8c3c10.1920x1080.jpg?t=1792489489"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_e7016ccd66125c3e87cc0b62593414e2ed6f5842.600x338.jpg?t=1792489489",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_e7016ccd66125c3e87cc0b62593414e2ed6f5842.1920x1080.jpg?t=1792489489"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_dce90412b99bcf0988459db85f0666334639637b.600x338.jpg?t=1792489489",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_dce90412b99bcf0988459db85f0666334639637b.1920x1080.jpg?t=1792489489"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_54bc69b0abeb95d76893c174330df093c03f54a5.600x338.jpg?t=1792489489",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/ss_54bc69b0abeb95d76893c174330df093c03f54a5.1920x1080.jpg?t=1792489489"
+    }
+  ],
+  "web": "https://www.kickstarter.com/projects/ratata-arts/ratatan?lang=ja",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 259339,
+  "youtube": [
+    {
+      "id": "okG0R8r_G8Q",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "HR9r-LXLGnI",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "63RmA6SOS-M",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "tjKqAH9P4SQ",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-01T13:48:00.567Z"
+}
