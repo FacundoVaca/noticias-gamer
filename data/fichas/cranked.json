@@ -1,0 +1,291 @@
+{
+  "clave": "cranked",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "0192f3d4-1020-705f-8c47-7878b16e871a",
+  "appid": "3989790",
+  "lanzamiento": "2026-12-01",
+  "desarrolladores": [
+    "Steel Wolf Studios",
+    "Session Syndicate"
+  ],
+  "editores": [
+    "CompuGenius Programs",
+    "Steel Wolf Studios",
+    "Session Syndicate"
+  ],
+  "etiquetas": [
+    "Bikes",
+    "Cycling",
+    "Sports",
+    "BMX",
+    "Racing"
+  ],
+  "resenas": [],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1400396",
+      "nombre": "Cranked",
+      "apps": [
+        {
+          "appid": "3989790",
+          "nombre": "Cranked"
+        }
+      ],
+      "usd": 14.01,
+      "antes": 16.49,
+      "descuento": 15
+    }
+  ],
+  "sueltos": {
+    "3989790": {
+      "usd": 14.01,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "5268450",
+      "nombre": "Cranked Demo",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Explora, compite y haz freeride en Cranked y vive la emoción pura del downhill en MTB. Rápido, reactivo y realista: buscamos lo que se siente de verdad al rodar. Fácil de empezar, imposible de soltar y con una profundidad técnica casi infinita.",
+  "generos": [
+    "Acción",
+    "Indie",
+    "Carreras",
+    "Simuladores",
+    "Deportes",
+    "Acceso anticipado"
+  ],
+  "lanzamientoTexto": "1 DIC 2026",
+  "metacritic": null,
+  "nombreSteam": "Cranked",
+  "acerca": [
+    [
+      "p",
+      "Cranked es el proyecto soñado de un pequeño equipo de riders y desarrolladores, entre ellos miembros del equipo original de Mad Skills Motocross y Mad Skills BMX. Es un juego de downhill en bici de montaña hecho para capturar lo que se siente de verdad al rodar (la velocidad, el flow y la satisfacción de tenerlo todo bajo control) junto con la búsqueda obsesiva de la bajada perfecta."
+    ],
+    [
+      "h",
+      "Lo que hace diferente a Cranked"
+    ],
+    [
+      "h",
+      "La diversión, lo primero"
+    ],
+    [
+      "p",
+      "Cada decisión parte de una sola pregunta: ¿hace el juego más divertido? Volvemos al diseño de la vieja escuela, donde lo que manda es la experiencia de juego. Sin microtransacciones. Sin artimañas para engancharte. Solo MTB en estado puro."
+    ],
+    [
+      "h",
+      "Control reactivo"
+    ],
+    [
+      "p",
+      "El sistema «free-whip» te da el control total del manejo y del estilo, sin animaciones predefinidas que se metan por medio. Cranked apuesta fuerte por la conducción técnica, la elección de trazada y la esencia de las sendas reales."
+    ],
+    [
+      "h",
+      "Competición mundial"
+    ],
+    [
+      "p",
+      "Ponte a prueba contra riders de todo el mundo en clasificaciones que se actualizan sin parar, con reinicios instantáneos que te empujan a dominar cada senda y a perseguir esa bajada perfecta."
+    ],
+    [
+      "h",
+      "Toda la montaña es tuya"
+    ],
+    [
+      "p",
+      "Explora a tu ritmo un territorio enorme lleno de sendas, caminos ocultos, atajos y secretos."
+    ],
+    [
+      "h",
+      "El modding como pilar"
+    ],
+    [
+      "p",
+      "El modding no es un extra: es un pilar innegociable del diseño de Cranked."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Logros de Steam",
+    "Comodidad de la cámara",
+    "Controles de volumen personalizados",
+    "Se recomienda usar un mando",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Sonido estéreo",
+    "Compat. parcial con mando"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-10400 / AMD Ryzen 5 3600 (6 cores)"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 1660 Super / RTX 2060 / Radeon RX 5600 XT / Intel Arc A580"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-13400 / AMD Ryzen 5 7600 (8+ cores)"
+      ],
+      [
+        "Memoria",
+        "32 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce RTX 3060 12 GB / RTX 4060 / Radeon RX 6650 XT / Intel Arc B580"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/8b52ad089ab6550157e29e59e7e6557f39809a04/ss_8b52ad089ab6550157e29e59e7e6557f39809a04.600x338.jpg?t=1796137202",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/8b52ad089ab6550157e29e59e7e6557f39809a04/ss_8b52ad089ab6550157e29e59e7e6557f39809a04.1920x1080.jpg?t=1796137202"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/1d568ee39d64419b3d8b671bbb59921a403bcde8/ss_1d568ee39d64419b3d8b671bbb59921a403bcde8.600x338.jpg?t=1796137202",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/1d568ee39d64419b3d8b671bbb59921a403bcde8/ss_1d568ee39d64419b3d8b671bbb59921a403bcde8.1920x1080.jpg?t=1796137202"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/b60302a20d97ca43013685765cba68765eabe2e4/ss_b60302a20d97ca43013685765cba68765eabe2e4.600x338.jpg?t=1796137202",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/b60302a20d97ca43013685765cba68765eabe2e4/ss_b60302a20d97ca43013685765cba68765eabe2e4.1920x1080.jpg?t=1796137202"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/f04febc5e4160b7e9c92690c2f7f33a0be751e30/ss_f04febc5e4160b7e9c92690c2f7f33a0be751e30.600x338.jpg?t=1796137202",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/f04febc5e4160b7e9c92690c2f7f33a0be751e30/ss_f04febc5e4160b7e9c92690c2f7f33a0be751e30.1920x1080.jpg?t=1796137202"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/b78d6b13dc1c1113ac1ca2f8e75186b1403c32c9/ss_b78d6b13dc1c1113ac1ca2f8e75186b1403c32c9.600x338.jpg?t=1796137202",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/b78d6b13dc1c1113ac1ca2f8e75186b1403c32c9/ss_b78d6b13dc1c1113ac1ca2f8e75186b1403c32c9.1920x1080.jpg?t=1796137202"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/1f9661272ba667acd5c6dfdca6442fb11362d147/ss_1f9661272ba667acd5c6dfdca6442fb11362d147.600x338.jpg?t=1796137202",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/1f9661272ba667acd5c6dfdca6442fb11362d147/ss_1f9661272ba667acd5c6dfdca6442fb11362d147.1920x1080.jpg?t=1796137202"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/0f499b2756a68a6862043f30d0fd17a7d7831f2e/ss_0f499b2756a68a6862043f30d0fd17a7d7831f2e.600x338.jpg?t=1796137202",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/0f499b2756a68a6862043f30d0fd17a7d7831f2e/ss_0f499b2756a68a6862043f30d0fd17a7d7831f2e.1920x1080.jpg?t=1796137202"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/b00458ba364787e492d794623ec46a42d695fa89/ss_b00458ba364787e492d794623ec46a42d695fa89.600x338.jpg?t=1796137202",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/b00458ba364787e492d794623ec46a42d695fa89/ss_b00458ba364787e492d794623ec46a42d695fa89.1920x1080.jpg?t=1796137202"
+    }
+  ],
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "igdbIntentado": true,
+  "igdb": 354951,
+  "youtube": [
+    {
+      "id": "9hAJTiXaUn0",
+      "nombre": "Gameplay Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-01T17:45:18.865Z"
+}

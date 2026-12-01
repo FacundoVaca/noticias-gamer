@@ -1,0 +1,255 @@
+{
+  "clave": "squirrel with a gun",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6ef4-71d9-84a6-4a1cee8cfafc",
+  "appid": "2067050",
+  "lanzamiento": "2024-08-13",
+  "desarrolladores": [
+    "Dee Dee Creations LLC"
+  ],
+  "editores": [
+    "Maximum Entertainment",
+    "Maximum Entertainment Ireland limited",
+    "Maximum Games",
+    "Dee Dee Creations LLC",
+    "Maximum Entertainment France SAS",
+    "Plug In Digital"
+  ],
+  "etiquetas": [
+    "Action",
+    "Simulation",
+    "Third-Person Shooter",
+    "Sandbox",
+    "Shooter"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 86,
+      "cantidad": 3171,
+      "url": "https://store.steampowered.com/app/2067050/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 63,
+      "cantidad": 17,
+      "url": "https://metacritic.com/game/squirrel-with-a-gun/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 60,
+      "cantidad": 59,
+      "url": "https://metacritic.com/game/squirrel-with-a-gun/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 65,
+      "cantidad": 42,
+      "url": "https://opencritic.com/game/17227/squirrel-with-a-gun"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "738526",
+      "nombre": "Squirrel with a Gun",
+      "apps": [
+        {
+          "appid": "2067050",
+          "nombre": "Squirrel with a Gun"
+        }
+      ],
+      "usd": 19.99,
+      "antes": 19.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "2067050": {
+      "usd": 19.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "3715570",
+      "nombre": "Squirrel with a Gun - Pride Month Update",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Ardilla, te presento a tu pistola. Eres el roedor más odioso del barrio y le has cogido el truco (y el gusto) a la delincuencia en tu búsqueda de bellotas doradas en este juego libre de plataformas. Lucha con garra, dientes y pistola para escapar de un edificio secreto y derrotar a los agentes.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "29 AGO 2024",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Squirrel with a Gun",
+  "acerca": [
+    [
+      "p",
+      "Ardilla, te presento a tu pistola. Eres el roedor más odioso del barrio y le has cogido el truco (y el gusto) a la delincuencia en tu búsqueda de bellotas doradas en este juego libre de plataformas. Lucha con garra, dientes y pistola para escapar de un edificio secreto y derrotar a los agentes."
+    ],
+    [
+      "h",
+      "Lucha con garra, dientes y pistola"
+    ],
+    [
+      "p",
+      "Descubre de lo que es capaz una ardilla que no inspira ninguna confianza con una pistola en sus patas, y lo lejos que llegará este diablo peludo para conseguir sus bellotas. Escapa de un edificio secreto y derrota a los agentes. Mejora tus armas y localiza los demás búnkeres secretos para eliminar a los jefes de la élite, y llega incluso a volar un depósito. Cambia de arma y prueba la puntería de tus patitas en los 12 tipos de derribos a tus enemigos."
+    ],
+    [
+      "h",
+      "Resuelve salas complejas para conseguir bellotas doradas"
+    ],
+    [
+      "p",
+      "Resuelve desafíos únicos para conseguir todas las bellotas doradas usando tu arsenal de armas con creatividad, y aprovecha el culatazo del arma para mejorar tu posición. Consigue suficientes bellotas doradas para desbloquear secciones ocultas del juego."
+    ],
+    [
+      "h",
+      "Pásalo en grande con este juego estilo sandbox"
+    ],
+    [
+      "p",
+      "Explora el mundo desde la perspectiva de una ardilla o date una vuelta en tu coche de juguete. Molesta al barrio o pide caricias amables a los curiosos viandantes. Ayúdalos a cambio de objetos valiosos (o atrácalos, como prefieras), y desbloquea elementos estéticos para lucir entre el resto de ardillas."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows 7 (64 bit)"
+      ],
+      [
+        "Procesador",
+        "2.6 GHz"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GTX 1080, Lowest target so far is Steam Deck"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10 (64 bit)"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_37692f108610749f9ea1758a25a675229f930c3f.600x338.jpg?t=1788534440",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_37692f108610749f9ea1758a25a675229f930c3f.1920x1080.jpg?t=1788534440"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_4aa47494a2a0161c69753c9b6aac2422086b101f.600x338.jpg?t=1788534440",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_4aa47494a2a0161c69753c9b6aac2422086b101f.1920x1080.jpg?t=1788534440"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_0494d79e7b07ded42a5360b3a61208b2eb0c48d9.600x338.jpg?t=1788534440",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_0494d79e7b07ded42a5360b3a61208b2eb0c48d9.1920x1080.jpg?t=1788534440"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_3c994b6e7d1108ad1d5867800ed445c234e56e63.600x338.jpg?t=1788534440",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_3c994b6e7d1108ad1d5867800ed445c234e56e63.1920x1080.jpg?t=1788534440"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_a2252d6c2b93aab716a12dddf04b490c5efa976a.600x338.jpg?t=1788534440",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_a2252d6c2b93aab716a12dddf04b490c5efa976a.1920x1080.jpg?t=1788534440"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_fc88c928ef2a82eb6d7a0610b88ab8d85fb72c3e.600x338.jpg?t=1788534440",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_fc88c928ef2a82eb6d7a0610b88ab8d85fb72c3e.1920x1080.jpg?t=1788534440"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_791634f0b216ab3fb8081adf0cad708193fa8f4a.600x338.jpg?t=1788534440",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_791634f0b216ab3fb8081adf0cad708193fa8f4a.1920x1080.jpg?t=1788534440"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_3f36000a3b890973c438c0b6cf1fff8995565572.600x338.jpg?t=1788534440",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_3f36000a3b890973c438c0b6cf1fff8995565572.1920x1080.jpg?t=1788534440"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 213473,
+  "youtube": [
+    {
+      "id": "qtK-nILlFgY",
+      "nombre": "Launch Trailer"
+    },
+    {
+      "id": "hRiRyopVm6Q",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "9AJdMT4ytXQ",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "SIwlckDwSLA",
+      "nombre": "Release Date Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-01T17:47:49.237Z"
+}

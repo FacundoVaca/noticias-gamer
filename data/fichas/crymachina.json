@@ -1,0 +1,388 @@
+{
+  "clave": "crymachina",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6ef0-711f-89fb-8d7482f2509a",
+  "appid": "2258500",
+  "lanzamiento": "2023-10-24",
+  "desarrolladores": [
+    "FURYU Corporation"
+  ],
+  "editores": [
+    "NIS America",
+    "NIS America, Inc.",
+    "NIS America Inc."
+  ],
+  "etiquetas": [
+    "Action",
+    "Adventure",
+    "RPG",
+    "Action RPG",
+    "Anime"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 85,
+      "cantidad": 739,
+      "url": "https://store.steampowered.com/app/2258500/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 70,
+      "cantidad": 23,
+      "url": "https://metacritic.com/game/crymachina/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 69,
+      "cantidad": 35,
+      "url": "https://opencritic.com/game/15628/crymachina"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "810263",
+      "nombre": "CRYMACHINA",
+      "apps": [
+        {
+          "appid": "2258500",
+          "nombre": "CRYMACHINA"
+        }
+      ],
+      "usd": 11.99,
+      "antes": 29.99,
+      "descuento": 60
+    }
+  ],
+  "sueltos": {
+    "2258500": {
+      "usd": 11.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 7,
+  "dlcLista": [
+    {
+      "appid": "2940390",
+      "nombre": "CRYMACHINA - Standard Uniform Set",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "2534690",
+      "nombre": "CRYMACHINA - Military Costume Set",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "2534710",
+      "nombre": "CRYMACHINA - Samoyed!? Costume Set",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "2534700",
+      "nombre": "CRYMACHINA - Swimsuits Set",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "2534720",
+      "nombre": "CRYMACHINA - Wedding Dress Set",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "2940400",
+      "nombre": "CRYMACHINA - Trinity Set (Three additional playable characters)",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "2534730",
+      "nombre": "CRYMACHINA - \"Eden Database\" Art Book",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    }
+  ],
+  "descripcion": "CRYMACHINA is an action RPG where mechanical girls strive to survive in a post-apocalyptic world to become “Real Humans''. But what does it mean to be a “Real Human”?",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "24 OCT 2023",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "CRYMACHINA",
+  "acerca": [
+    [
+      "p",
+      "CRYMACHINA is an action RPG where mechanical girls strive to survive in a post-apocalyptic world to become “Real Humans.” But what does it mean to be a “Real Human”?"
+    ],
+    [
+      "p",
+      "Join the three playable main characters as they fight in fast-paced action RPG combat featuring a myriad of tactics to customize your weapons and challenge your foes."
+    ],
+    [
+      "p",
+      "This heartwarming story of love, told by synthetic beings, will pull at the strings of your biological heart."
+    ],
+    [
+      "p",
+      "See for yourself whether happy catharsis awaits these mechanical girls as they cry, struggle, and overcome their fate."
+    ],
+    [
+      "h",
+      "IntroducePrologue();"
+    ],
+    [
+      "p",
+      "In modern times, a strange disease runs rampant. A young girl named Lebel Distel who teeters on the brink of death hears a mysterious voice–”You have been chosen.” Though taken by darkness, Leben awakens to find herself in a dark, post-apocalyptic world and is greeted by an android named Enoa."
+    ],
+    [
+      "p",
+      "Leben finds herself in Eden, a structure where machines continue to operate with the goal of creating “Real Humans” to restore humanity. Guided by Enoa, Leben becomes entangled in the battle to become a “Real Human.”"
+    ],
+    [
+      "h",
+      "IntroduceMainCharacter();"
+    ],
+    [
+      "p",
+      "\"Humans get a gold star.\" Enoa (voiced by Hikaru Tono)"
+    ],
+    [
+      "p",
+      "\"Humans are stupid.\" Leben Distel (voiced by Risa Tsumugi)"
+    ],
+    [
+      "p",
+      "“Humans should live in a cool way.” Mikoto Sengiku (voiced by Ruriko Aoki)"
+    ],
+    [
+      "p",
+      "\"Family makes us human.\" Ami Shido (voiced by Minami Takahashi)"
+    ],
+    [
+      "h",
+      "IntroduceGameplay();"
+    ],
+    [
+      "p",
+      "Venture between the battlegrounds of Eden and the safe haven of the Imitation Garden. Within Eden, face exhilarating and cathartic battles against mechanical enemies and discover the unknowns of the dark world."
+    ],
+    [
+      "p",
+      "Then return to your base, the Imitation Garden, to relax, customize your weapons, and enjoy lighthearted and heartwarming conversations between the girls."
+    ],
+    [
+      "h",
+      "IAskYou ();"
+    ],
+    [
+      "p",
+      "Be sure to wishlist today and await updates with a warm heart!"
+    ],
+    [
+      "h",
+      "Steam Version Features"
+    ],
+    [
+      "p",
+      "4K Resolution and High Frame Rate"
+    ],
+    [
+      "p",
+      "Explore Eden in stunning UHD and arbitrarily high frame rates, depending on your hardware."
+    ],
+    [
+      "p",
+      "Keyboard and Mouse Control Support"
+    ],
+    [
+      "p",
+      "The keyboard and mouse can be used to play CRYMACHINA as effectively as with a controller to complement any preferred gameplay set up, from playing at your desk to the flexibility offered by a PC paired with your TV, remote play, or handheld PCs! This release includes precise mouse camera control and the ability to interact with menus using the mouse and keyboard."
+    ],
+    [
+      "p",
+      "Additional Graphics Options"
+    ],
+    [
+      "p",
+      "Advanced graphics settings can be used to optimize your experience for your particular hardware setup!"
+    ],
+    [
+      "p",
+      "Arbitrary Aspect Ratio: Steam Deck & Ultrawide Support"
+    ],
+    [
+      "p",
+      "The game scales to various aspect ratios. This has been tested from 21:9 to 4:3, but should also work well on any display in between, including the venerable Steam Deck’s 16:10 display!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Compatible con Steam Input",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10/11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-2300 / AMD Ryzen 3 1200"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GTX 1050 / AMD Radeon HD 7870"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10/11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-4770K / AMD Ryzen 5 1400"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GTX 1660 Ti / AMD Radeon Vega 56"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_8fd9648a959c1fde65fd161f56cf80756b0ead6a.600x338.jpg?t=1791499030",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_8fd9648a959c1fde65fd161f56cf80756b0ead6a.1920x1080.jpg?t=1791499030"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_16c68ff927f2d9449f4dadef2f3c27b80c64c19c.600x338.jpg?t=1791499030",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_16c68ff927f2d9449f4dadef2f3c27b80c64c19c.1920x1080.jpg?t=1791499030"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_04a4a7b694929b44cfbe85c48f352334d406973e.600x338.jpg?t=1791499030",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_04a4a7b694929b44cfbe85c48f352334d406973e.1920x1080.jpg?t=1791499030"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_93962e17c6180720c068c101c2bc043bf3874331.600x338.jpg?t=1791499030",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_93962e17c6180720c068c101c2bc043bf3874331.1920x1080.jpg?t=1791499030"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_24935684dc9ae29fed35ba2c6c9a693debc348e3.600x338.jpg?t=1791499030",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_24935684dc9ae29fed35ba2c6c9a693debc348e3.1920x1080.jpg?t=1791499030"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_946711c2bec35d324cf95282695cf5ad1ea3dd1a.600x338.jpg?t=1791499030",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_946711c2bec35d324cf95282695cf5ad1ea3dd1a.1920x1080.jpg?t=1791499030"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_aca808b54230ade8ca9aa7381acaa8db950efb7d.600x338.jpg?t=1791499030",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258500/ss_aca808b54230ade8ca9aa7381acaa8db950efb7d.1920x1080.jpg?t=1791499030"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 240141,
+  "youtube": [
+    {
+      "id": "WeUqt9RE0CM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "etpKNC9u8PM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "EqK6GyjEJts",
+      "nombre": "Game Intro"
+    },
+    {
+      "id": "Z_kJl1eVaVE",
+      "nombre": "Game Intro"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-01T17:45:57.165Z"
+}

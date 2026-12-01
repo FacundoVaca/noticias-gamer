@@ -1,0 +1,310 @@
+{
+  "clave": "the lego movie videogame",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-15d2-723c-bc23-2a1a1de4c6f6",
+  "appid": "267530",
+  "lanzamiento": "2014-02-07",
+  "desarrolladores": [
+    "Warner Bros",
+    "Traveller's Tales",
+    "TT Fusion"
+  ],
+  "editores": [
+    "Warner Bros. Interactive Entertainment",
+    "Warner Bros. Games Inc.",
+    "Warner",
+    "Warner Bros Interactive Entertainment",
+    "Warner Games Inc.",
+    "Warner Bros. Games",
+    "WB Games"
+  ],
+  "etiquetas": [
+    "Adventure",
+    "Action",
+    "Local Co-Op",
+    "Family Friendly",
+    "Comedy"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 86,
+      "cantidad": 3683,
+      "url": "https://store.steampowered.com/app/267530/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 68,
+      "cantidad": 7,
+      "url": "https://metacritic.com/game/the-lego-movie-videogame/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 69,
+      "cantidad": 246,
+      "url": "https://metacritic.com/game/the-lego-movie-videogame/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 70,
+      "cantidad": 42,
+      "url": "https://opencritic.com/game/289/the-lego-movie-videogame"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "35178",
+      "nombre": "The LEGO Movie Videogame",
+      "apps": [
+        {
+          "appid": "267530",
+          "nombre": "The LEGO® Movie - Videogame"
+        }
+      ],
+      "usd": 3.99,
+      "antes": 19.99,
+      "descuento": 80
+    },
+    {
+      "packageid": "466140",
+      "nombre": "Pack LEGO® GAMES",
+      "apps": [
+        {
+          "appid": "313690",
+          "nombre": "LEGO® Batman™ 3: Beyond Gotham"
+        },
+        {
+          "appid": "829110",
+          "nombre": "LEGO® DC Super-Villains"
+        },
+        {
+          "appid": "881320",
+          "nombre": "The LEGO Movie 2 Videogame"
+        },
+        {
+          "appid": "267530",
+          "nombre": "The LEGO® Movie - Videogame"
+        }
+      ],
+      "usd": 12.99,
+      "antes": 99.99,
+      "descuento": 87
+    }
+  ],
+  "sueltos": {
+    "267530": {
+      "usd": 3.99,
+      "gratis": false
+    },
+    "313690": {
+      "usd": 3.99,
+      "gratis": false
+    },
+    "829110": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "881320": {
+      "usd": 3.89,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "272710",
+      "nombre": "The LEGO® Movie - Videogame DLC - Wild West Pack",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 70
+    }
+  ],
+  "descripcion": "Únete a Emmet y a un grupo insólito de combatientes de resistencia en su heroica misión para impedir los malévolos planes de Lord Business – una misión para la cual Emmet no está totalmente preparado. Es un viaje descabellado con una sorprendente combinación de más de 90 personajes incluidos Batman, Superman, Wonder Woman, Green Ninja,...",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "7 FEB 2014",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "The LEGO® Movie - Videogame",
+  "acerca": [
+    [
+      "p",
+      "Únete a Emmet y a un grupo insólito de combatientes de resistencia en su heroica misión para impedir los malévolos planes de Lord Business – una misión para la cual Emmet no está totalmente preparado. Es un viaje descabellado con una sorprendente combinación de más de 90 personajes incluidos Batman, Superman, Wonder Woman, Green Ninja, Gandalf, Shakespeare, Cleopatra y muchos más."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Cloud",
+    "Remote Play en móvil",
+    "Remote Play en tableta",
+    "Remote Play en TV",
+    "Remote Play Together",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Danés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows®XP SP3, Windows Vista/7/8 with latest service packs and updates installed"
+      ],
+      [
+        "Procesador",
+        "AMD Athlon 64 X2 EE 3800+ (2*2000 Mhz) or similar Intel CPU, such as Intel Pentium Dual Core E2180 (2*2000 Mhz)"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce 7600 GS or ATI Radeon X1950 Pro or better"
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO *",
+        "Windows XP/Vista/7/8"
+      ],
+      [
+        "Procesador",
+        "AMD or Intel Quad Core running at 4*2600 Mhz"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 480 or ATI Radeon HD 5850 or better"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/ss_a8db01f73a8d908c483d046cc30df6d8b99f1836.600x338.jpg?t=1780600195",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/ss_a8db01f73a8d908c483d046cc30df6d8b99f1836.1920x1080.jpg?t=1780600195"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/ss_e578f88ec3786135c087d874ec46dc0df4a267b5.600x338.jpg?t=1780600195",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/ss_e578f88ec3786135c087d874ec46dc0df4a267b5.1920x1080.jpg?t=1780600195"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/ss_2aa151fcb5aeae73700e0932e25b1e95e3d2aebf.600x338.jpg?t=1780600195",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/ss_2aa151fcb5aeae73700e0932e25b1e95e3d2aebf.1920x1080.jpg?t=1780600195"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/ss_f3d77ab0ec97c3099aa8cb4ade7dce5484abab40.600x338.jpg?t=1780600195",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/ss_f3d77ab0ec97c3099aa8cb4ade7dce5484abab40.1920x1080.jpg?t=1780600195"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/ss_5d221f6285bdb75f7900512dd4ade1ca37980c72.600x338.jpg?t=1780600195",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/ss_5d221f6285bdb75f7900512dd4ade1ca37980c72.1920x1080.jpg?t=1780600195"
+    }
+  ],
+  "web": "http://www.lego.com/thelegomovie",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 4845,
+  "youtube": [
+    {
+      "id": "rHUZSMDPToo",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "hEO0YJ2mzFs",
+      "nombre": "Launch Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-01T17:48:09.869Z"
+}

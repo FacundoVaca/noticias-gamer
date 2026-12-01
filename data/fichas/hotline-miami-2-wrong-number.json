@@ -1,9 +1,9 @@
 {
   "clave": "hotline miami 2 wrong number",
-  "v": 3,
   "fuentes": [
     "IsThereAnyDeal",
-    "Steam"
+    "Steam",
+    "IGDB"
   ],
   "itad": "018d937f-00d4-72bc-8556-90bb66448134",
   "appid": "274170",
@@ -25,7 +25,7 @@
     {
       "fuente": "Steam",
       "puntaje": 94,
-      "cantidad": 70524,
+      "cantidad": 70597,
       "url": "https://store.steampowered.com/app/274170/"
     },
     {
@@ -47,6 +47,51 @@
       "url": "https://opencritic.com/game/87/hotline-miami-2-wrong-number"
     }
   ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "37088",
+      "nombre": "Hotline Miami 2",
+      "apps": [
+        {
+          "appid": "274170",
+          "nombre": "Hotline Miami 2: Wrong Number"
+        }
+      ],
+      "usd": 7.99,
+      "antes": 7.99,
+      "descuento": 0
+    },
+    {
+      "packageid": "50446",
+      "nombre": "Hotline Miami 2: Wrong Number - Digital Special Edition",
+      "apps": [
+        {
+          "appid": "274170",
+          "nombre": "Hotline Miami 2: Wrong Number"
+        }
+      ],
+      "usd": 10.49,
+      "antes": 10.49,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "274170": {
+      "usd": 7.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "355890",
+      "nombre": "Hotline Miami 2: Wrong Number - Soundtrack",
+      "gratis": false,
+      "usd": 7.99,
+      "descuento": 0
+    }
+  ],
   "descripcion": "Hotline Miami 2: Wrong Number es la brutal conclusión de la saga Hotline Miami que se desarrolla en plena escalada de violencia y venganza por la sangre derramada en el juego original.",
   "generos": [
     "Acción",
@@ -54,6 +99,7 @@
   ],
   "lanzamientoTexto": "10 MAR 2015",
   "metacritic": null,
+  "steamDeck": "Verificado",
   "nombreSteam": "Hotline Miami 2: Wrong Number",
   "acerca": [
     [
@@ -111,31 +157,38 @@
   "idiomas": [
     {
       "nombre": "Inglés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Francés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Alemán",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Español de España",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Polaco",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Portugués de Brasil",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Ruso",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     }
   ],
   "requisitos": {
@@ -231,5 +284,25 @@
     }
   ],
   "web": "http://www.hotlinemiami.com",
-  "consultado": "2026-11-22T22:17:14.410Z"
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "edad": 17,
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 2126,
+  "youtube": [
+    {
+      "id": "exg_OxsaHyY",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "YcIgabcx-9Q",
+      "nombre": "Teaser"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-01T17:49:18.299Z"
 }

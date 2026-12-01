@@ -1,9 +1,9 @@
 {
   "clave": "hotline miami",
-  "v": 3,
   "fuentes": [
     "IsThereAnyDeal",
-    "Steam"
+    "Steam",
+    "IGDB"
   ],
   "itad": "018d937f-1991-707d-9471-9514de905e38",
   "appid": "219150",
@@ -25,7 +25,7 @@
     {
       "fuente": "Steam",
       "puntaje": 96,
-      "cantidad": 111224,
+      "cantidad": 111352,
       "url": "https://store.steampowered.com/app/219150/"
     },
     {
@@ -41,6 +41,38 @@
       "url": "https://metacritic.com/game/hotline-miami/user-reviews/?platform=pc"
     }
   ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "17111",
+      "nombre": "Hotline Miami",
+      "apps": [
+        {
+          "appid": "219150",
+          "nombre": "Hotline Miami"
+        }
+      ],
+      "usd": 5.79,
+      "antes": 5.79,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "219150": {
+      "usd": 5.79,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "219152",
+      "nombre": "Hotline Miami Soundtrack",
+      "gratis": false,
+      "usd": 5.79,
+      "descuento": 0
+    }
+  ],
   "descripcion": "Hotline Miami es un juego de acción de alto octanaje que rebosa brutalidad es estado puro, violentos tiroteos y demoledores combates cuerpo a cuerpo.",
   "generos": [
     "Acción",
@@ -51,6 +83,7 @@
     "puntaje": 85,
     "url": "https://www.metacritic.com/game/pc/hotline-miami?ftag=MCD-06-10aaa1f"
   },
+  "steamDeck": "Verificado",
   "nombreSteam": "Hotline Miami",
   "acerca": [
     [
@@ -74,31 +107,38 @@
   "idiomas": [
     {
       "nombre": "Inglés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Francés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Alemán",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Español de España",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Portugués de Brasil",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Ruso",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Polaco",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     }
   ],
   "requisitos": {
@@ -186,5 +226,25 @@
     }
   ],
   "web": "https://www.hotlinemiami.com/",
-  "consultado": "2026-11-22T22:17:38.470Z"
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "edad": 17,
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 1384,
+  "youtube": [
+    {
+      "id": "2o9SUPgyZRY",
+      "nombre": "Launch Trailer"
+    },
+    {
+      "id": "SBaSQbUeSY0",
+      "nombre": "Gameplay Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-01T17:49:05.433Z"
 }

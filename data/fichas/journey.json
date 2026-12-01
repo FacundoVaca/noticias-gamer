@@ -1,9 +1,9 @@
 {
   "clave": "journey",
-  "v": 3,
   "fuentes": [
     "IsThereAnyDeal",
-    "Steam"
+    "Steam",
+    "IGDB"
   ],
   "itad": "018d937f-2dcc-7017-8591-df882109f3e9",
   "appid": "638230",
@@ -42,6 +42,28 @@
       "url": "https://opencritic.com/game/1436/journey"
     }
   ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "476533",
+      "nombre": "Journey",
+      "apps": [
+        {
+          "appid": "638230",
+          "nombre": "Journey"
+        }
+      ],
+      "usd": 2.07,
+      "antes": 8.29,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "638230": {
+      "usd": 2.07,
+      "gratis": false
+    }
+  },
   "descripcion": "Explora el antiguo y misterioso mundo de Journey a medida que vuelas por ruinas y planeas por desiertos de arena para descubrir sus secretos.",
   "generos": [
     "Aventura",
@@ -49,6 +71,7 @@
   ],
   "lanzamientoTexto": "11 JUN 2020",
   "metacritic": null,
+  "steamDeck": "Verificado",
   "nombreSteam": "Journey",
   "acerca": [
     [
@@ -75,75 +98,93 @@
   "idiomas": [
     {
       "nombre": "Inglés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Francés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Italiano",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Alemán",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Español de España",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Árabe",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Holandés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Japonés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Coreano",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Polaco",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Portugués de Brasil",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Ruso",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Chino simplificado",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Español de Hispanoamérica",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Sueco",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Tailandés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Chino tradicional",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Turco",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     }
   ],
   "requisitos": {
@@ -210,5 +251,22 @@
       "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_678009919bc0a5876ec7f4e60e8ec3070c090b58.1920x1080.jpg?t=1729099361"
     }
   ],
-  "consultado": "2026-11-22T22:17:27.520Z"
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 1352,
+  "youtube": [
+    {
+      "id": "61DZC-60x20",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "mU3nNT4rcFg",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-01T17:49:11.099Z"
 }
