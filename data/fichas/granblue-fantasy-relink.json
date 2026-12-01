@@ -1,0 +1,663 @@
+{
+  "clave": "granblue fantasy relink",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-7465-7378-9fcd-074776ce0fc2",
+  "appid": "881020",
+  "lanzamiento": "2024-01-31",
+  "desarrolladores": [
+    "Cygames",
+    "Cygames, Inc.",
+    "Cygames Inc."
+  ],
+  "editores": [
+    "SEGA",
+    "Cygames, Inc.",
+    "Cygames Inc",
+    "Cygames, Inc",
+    "Cygames",
+    "Plaion",
+    "Cygames Inc."
+  ],
+  "etiquetas": [
+    "Action RPG",
+    "JRPG",
+    "Anime",
+    "Online Co-Op",
+    "Hack and Slash"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 89,
+      "cantidad": 41646,
+      "url": "https://store.steampowered.com/app/881020/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 81,
+      "cantidad": 15,
+      "url": "https://metacritic.com/game/granblue-fantasy-relink/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 81,
+      "cantidad": 478,
+      "url": "https://metacritic.com/game/granblue-fantasy-relink/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 81,
+      "cantidad": 110,
+      "url": "https://opencritic.com/game/16192/granblue-fantasy-relink"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1587333",
+      "nombre": "Granblue Fantasy: Relink - Endless Ragnarok (Standard Edition)",
+      "apps": [
+        {
+          "appid": "881020",
+          "nombre": "Granblue Fantasy: Relink"
+        },
+        {
+          "appid": "3839790",
+          "nombre": "Granblue Fantasy: Relink - Endless Ragnarok Upgrade Kit (Standard Edition)"
+        }
+      ],
+      "usd": 25.99,
+      "antes": 39.99,
+      "descuento": 35
+    },
+    {
+      "packageid": "279792",
+      "nombre": "GRANBLUE FANTASY: Relink",
+      "apps": [
+        {
+          "appid": "881020",
+          "nombre": "Granblue Fantasy: Relink"
+        }
+      ],
+      "usd": 29.99,
+      "antes": 29.99,
+      "descuento": 0
+    },
+    {
+      "packageid": "1587339",
+      "nombre": "Granblue Fantasy: Relink - Endless Ragnarok (Special Edition)",
+      "apps": [
+        {
+          "appid": "881020",
+          "nombre": "Granblue Fantasy: Relink"
+        },
+        {
+          "appid": "4528540",
+          "nombre": "Granblue Fantasy: Relink - Endless Ragnarok - Paquete especial"
+        },
+        {
+          "appid": "3839790",
+          "nombre": "Granblue Fantasy: Relink - Endless Ragnarok Upgrade Kit (Standard Edition)"
+        },
+        {
+          "appid": "2694670",
+          "nombre": "Granblue Fantasy: Relink - Espada del falso apocalipsis"
+        },
+        {
+          "appid": "2183570",
+          "nombre": "Granblue Fantasy: Relink - Paquete de colores 1"
+        },
+        {
+          "appid": "2694640",
+          "nombre": "Granblue Fantasy: Relink - Paquete de colores 2"
+        },
+        {
+          "appid": "2694650",
+          "nombre": "Granblue Fantasy: Relink - Paquete de colores 3"
+        },
+        {
+          "appid": "2853970",
+          "nombre": "Granblue Fantasy: Relink - Paquete de colores 4"
+        },
+        {
+          "appid": "2944850",
+          "nombre": "Granblue Fantasy: Relink - Paquete de colores 5"
+        },
+        {
+          "appid": "2853980",
+          "nombre": "Granblue Fantasy: Relink - Paquete de gestos: A tope"
+        },
+        {
+          "appid": "2944860",
+          "nombre": "Granblue Fantasy: Relink - Paquete de gestos: Popurrí"
+        },
+        {
+          "appid": "2782160",
+          "nombre": "Granblue Fantasy: Relink - Paquete de gestos: ¿Hablamos?"
+        },
+        {
+          "appid": "2694660",
+          "nombre": "Granblue Fantasy: Relink - Paquete inicial de objetos"
+        }
+      ],
+      "usd": 35.74,
+      "antes": 54.99,
+      "descuento": 35
+    }
+  ],
+  "sueltos": {
+    "881020": {
+      "usd": 25.99,
+      "gratis": false
+    },
+    "2183570": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "2694640": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "2694650": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "2694660": {
+      "usd": 35.74,
+      "gratis": false
+    },
+    "2694670": {
+      "usd": 35.74,
+      "gratis": false
+    },
+    "2782160": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "2853970": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "2853980": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "2944850": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "2944860": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "3839790": {
+      "usd": 19.99,
+      "gratis": false
+    },
+    "4528540": {
+      "usd": 8.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 31,
+  "dlcLista": [
+    {
+      "appid": "3839790",
+      "nombre": "Granblue Fantasy: Relink - Endless Ragnarok Upgrade Kit (Standard Edition)",
+      "gratis": false,
+      "usd": 19.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4306890",
+      "nombre": "Granblue Fantasy: Relink - Endless Ragnarok Upgrade Kit (Standard Edition)",
+      "gratis": false,
+      "usd": 34.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4579020",
+      "nombre": "Granblue Fantasy: Relink - Endless Ragnarok Set de expansión de personaje: Fediel",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4579010",
+      "nombre": "Granblue Fantasy: Relink - Endless Ragnarok Set de expansión de personaje: Fraux",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4528540",
+      "nombre": "Granblue Fantasy: Relink - Endless Ragnarok - Paquete especial",
+      "gratis": false,
+      "usd": 8.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4528200",
+      "nombre": "Granblue Fantasy: Relink - Endless Ragnarok - Paquete de objetos adicionales",
+      "gratis": false,
+      "usd": 1.09,
+      "descuento": 0
+    },
+    {
+      "appid": "2799850",
+      "nombre": "Granblue Fantasy: Relink  - Paquete de mejoras",
+      "gratis": false,
+      "usd": 8.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2944840",
+      "nombre": "Granblue Fantasy: Relink - Set de expansión de personaje: Sandalfón",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2944850",
+      "nombre": "Granblue Fantasy: Relink - Paquete de colores 5",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2944860",
+      "nombre": "Granblue Fantasy: Relink - Paquete de gestos: Popurrí",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2944870",
+      "nombre": "Granblue Fantasy: Relink - Paquete de superación personal 3",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2944880",
+      "nombre": "Granblue Fantasy: Relink - Paquete deslimitador de armas 3",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2944890",
+      "nombre": "Granblue Fantasy: Relink - Paquete de mejora de armas 3",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2944900",
+      "nombre": "Granblue Fantasy: Relink - Paquete de mejora de insignias 3",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2853970",
+      "nombre": "Granblue Fantasy: Relink - Paquete de colores 4",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2853950",
+      "nombre": "Granblue Fantasy: Relink - Set de expansión de personaje: Siete",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2853960",
+      "nombre": "Granblue Fantasy: Relink - Set de expansión de personaje: Song",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2853980",
+      "nombre": "Granblue Fantasy: Relink - Paquete de gestos: A tope",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2853990",
+      "nombre": "Granblue Fantasy: Relink - Paquete de superación personal 2",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2854000",
+      "nombre": "Granblue Fantasy: Relink - Paquete deslimitador de armas 2",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2854010",
+      "nombre": "Granblue Fantasy: Relink - Paquete de mejora de armas 2",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2854020",
+      "nombre": "Granblue Fantasy: Relink - Paquete de mejora de insignias 2",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2782190",
+      "nombre": "Granblue Fantasy: Relink - Paquete deslimitador de armas 1",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2782200",
+      "nombre": "Granblue Fantasy: Relink - Paquete de mejora de armas 1",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2782180",
+      "nombre": "Granblue Fantasy: Relink - Paquete de mejora de insignias 1",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2782160",
+      "nombre": "Granblue Fantasy: Relink - Paquete de gestos: ¿Hablamos?",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2782170",
+      "nombre": "Granblue Fantasy: Relink - Paquete de superación personal 1",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2799840",
+      "nombre": "Granblue Fantasy: Relink - Paletas de colores 1-3",
+      "gratis": false,
+      "usd": 13.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2183570",
+      "nombre": "Granblue Fantasy: Relink - Paquete de colores 1",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2694640",
+      "nombre": "Granblue Fantasy: Relink - Paquete de colores 2",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2694650",
+      "nombre": "Granblue Fantasy: Relink - Paquete de colores 3",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Afronta combates estratégicos en tiempo real con un grupo de 4 navegantes con estilos únicos en este RPG de acción. Aplasta a los enemigos con ataques de conexión y ráfagas en cadena, personaliza la mejora de personajes y prueba la función de ayuda. ¡Una gran aventura te aguarda en los cielos!",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Rol"
+  ],
+  "lanzamientoTexto": "31 ENE 2024",
+  "metacritic": {
+    "puntaje": 82,
+    "url": "https://www.metacritic.com/game/pc/granblue-fantasy-relink---endless-ragnarok?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "Granblue Fantasy: Relink",
+  "acerca": [
+    [
+      "p",
+      "Historia"
+    ],
+    [
+      "p",
+      "Granblue Fantasy está ambientado en los cielos, un mundo compuesto por multitud de islas que flotan en un inmenso cielo azul. Toma las riendas de una compañía de navegantes junto con Vyrn, un dragoncito peleón, y Lyria, una chica con misteriosos poderes. Cabalga sobre el viento con un variopinto plantel de personajes y pon rumbo a Istarsia, una isla legendaria más allá del confín de los cielos."
+    ],
+    [
+      "p",
+      "En el dominio de Zegagrande, las islas están custodiadas por poderosas criaturas conocidas como seres primordiales, y se oyen historias sobre una enigmática organización, la Iglesia de Avia. Desentraña una red de intrigas allende las fronteras de Zegagrande y lucha por el destino de los cielos."
+    ],
+    [
+      "p",
+      "Mecánicas de juego"
+    ],
+    [
+      "p",
+      "Afronta combates en tiempo real con un grupo de cuatro en este juego de rol y acción. Puedes elegir entre un variopinto plantel de navegantes, cada uno con armas, características y estilos únicos. El trabajo en equipo es imprescindible: aplasta a los enemigos de manera espectacular con mecánicas como los ataques de conexión y las ráfagas en cadena. Afronta misiones en solitario o con la ayuda de hasta cuatro jugadores y acaba con enemigos temibles para conseguir un suculento botín y mejorar tu equipo. Cada enemigo o grupo de personajes tiene tanto fortalezas como debilidades: la clave de la victoria radica en la estrategia."
+    ],
+    [
+      "p",
+      "¿Los combates frenéticos no son lo tuyo? El modo de asistencia hace que el juego sea accesible para todos los jugadores, hasta los que no están acostumbrados a los juegos de acción. Activa la asistencia integral para que todas las acciones se lleven a cabo automáticamente durante la batalla."
+    ],
+    [
+      "p",
+      "Los cielos son un lugar repleto de historia y tradición. En el diario de Lyria, encontrarás una colección de apuntes sobre las distintas gentes, lugares y mucho más. Aparte del caudal de misiones secundarias disponibles, ¡los episodios del destino te permitirán conocer el trasfondo de cada miembro de la compañía!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Se recomienda usar un mando",
+    "Compatible con Steam Input",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 11 (se requiere 64 bits)"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i3-9100 / AMD Ryzen™ 3 3200G"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce GTX™ 1060 6GB / AMD Radeon™ RX 580 8GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "90 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "se recomienda SSD (1080p/30 FPS con la calidad gráfica estándar)."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 11 (se requiere 64 bits)"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i7-8700 / AMD Ryzen™ 5 3600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce RTX™ 2080 8GB / AMD Radeon™ RX 6700 XT 8GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "90 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "se recomienda SSD (1080p/60 FPS con la calidad gráfica muy alta)."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_cdda0cdcd1f5aec78bb9edea1fa7d80feaf46d77.600x338.jpg?t=1792403376",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_cdda0cdcd1f5aec78bb9edea1fa7d80feaf46d77.1920x1080.jpg?t=1792403376"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_26d3bbdddbf5f1b2c21c59bd0a1fe1fdd109cce4.600x338.jpg?t=1792403376",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_26d3bbdddbf5f1b2c21c59bd0a1fe1fdd109cce4.1920x1080.jpg?t=1792403376"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_0f2acb9ebaaee9380739587ccf5457047d9adfa6.600x338.jpg?t=1792403376",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_0f2acb9ebaaee9380739587ccf5457047d9adfa6.1920x1080.jpg?t=1792403376"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_6317bd5cd7153005ee1f089cb2c1dbeec80a06ca.600x338.jpg?t=1792403376",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_6317bd5cd7153005ee1f089cb2c1dbeec80a06ca.1920x1080.jpg?t=1792403376"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_7a9a55c2ed9fbe79afc824f57c345a7324bfd4dd.600x338.jpg?t=1792403376",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_7a9a55c2ed9fbe79afc824f57c345a7324bfd4dd.1920x1080.jpg?t=1792403376"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_5232722b91d02a541091656b9664c6e007381fe9.600x338.jpg?t=1792403376",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_5232722b91d02a541091656b9664c6e007381fe9.1920x1080.jpg?t=1792403376"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_85a946a1e70a5700d1fd8f9db3383dbda1a89a7f.600x338.jpg?t=1792403376",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_85a946a1e70a5700d1fd8f9db3383dbda1a89a7f.1920x1080.jpg?t=1792403376"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_35f3e00c56c6cb604f792a137a5ce00f32d769c1.600x338.jpg?t=1792403376",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_35f3e00c56c6cb604f792a137a5ce00f32d769c1.1920x1080.jpg?t=1792403376"
+    }
+  ],
+  "web": "https://relink.granbluefantasy.jp/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 22788,
+  "youtube": [
+    {
+      "id": "r-K5n1sbdrQ",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "odAeEqQTIrU",
+      "nombre": "Gameplay video"
+    },
+    {
+      "id": "PYFZM9bksMI",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "LXm7fMmVsQM",
+      "nombre": "Release Date Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-01T21:53:21.840Z"
+}
