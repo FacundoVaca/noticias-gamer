@@ -1,7 +1,327 @@
 {
   "clave": "marvels guardians of the galaxy",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-51cf-71a2-8359-bde44588c59a",
+  "appid": "1088850",
+  "lanzamiento": "2021-10-26",
+  "desarrolladores": [
+    "Eidos-Montréal",
+    "Eidos Montreal",
+    "EidosMontréal"
+  ],
+  "editores": [
+    "Eidos Interactive Corp.",
+    "Aspyr Media Inc",
+    "Eidos Interactive Corporation",
+    "Aspyr Media, Inc.",
+    "Aspyr",
+    "Eidos Interactive Corp",
+    "Square Enix",
+    "Crystal Dynamics, Inc."
+  ],
+  "etiquetas": [
+    "Singleplayer",
+    "Story Rich",
+    "Superhero",
+    "Action-Adventure",
+    "Action"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 93,
+      "cantidad": 35740,
+      "url": "https://store.steampowered.com/app/1088850/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 78,
+      "cantidad": 13,
+      "url": "https://metacritic.com/game/marvels-guardians-of-the-galaxy/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 84,
+      "cantidad": 2760,
+      "url": "https://metacritic.com/game/marvels-guardians-of-the-galaxy/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "584813",
+      "nombre": "Marvel's Guardians of the Galaxy",
+      "apps": [
+        {
+          "appid": "1088850",
+          "nombre": "Marvel's Guardians of the Galaxy"
+        }
+      ],
+      "usd": 4.49,
+      "antes": 29.99,
+      "descuento": 85
+    }
+  ],
+  "sueltos": {
+    "1088850": {
+      "usd": 4.49,
+      "gratis": false
+    }
+  },
+  "descripcion": "Dale caña y surca el cosmos con una nueva versión de Marvel's Guardians of the Galaxy. En esta aventura de acción encarnas a Star-Lord y llevas a los impredecibles Guardianes de una explosión de caos a la siguiente. ¡Tú puedes! Supongo...",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "26 OCT 2021",
+  "metacritic": {
+    "puntaje": 78,
+    "url": "https://www.metacritic.com/game/pc/marvels-guardians-of-the-galaxy?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "Marvel's Guardians of the Galaxy",
+  "acerca": [
+    [
+      "p",
+      "Dale caña y surca el cosmos con una nueva versión de Marvel's Guardians of the Galaxy. En esta aventura de acción encarnas a Star-Lord y llevas a los impredecibles Guardianes de una explosión de caos a la siguiente. ¡Tú puedes! Supongo..."
+    ],
+    [
+      "h",
+      "PONTE AL MANDO DE LOS GUARDIANES DE LA GALAXIA"
+    ],
+    [
+      "p",
+      "Juegas como Star-Lord, así que puedes luchar como mejor te venga en gana. Desenfunda los blásters elementales, da patadas aéreas con las botas propulsoras o propina palizas en equipo. Aquí quien dirige el cotarro eres tú, y con los Guardianes luchando a tu lado, podrás ejecutar increíbles ataques propios para que tus enemigos vean las estrellas. Además, a medida que la historia se vaya desarrollando, podrás comprobar que las consecuencias de tus decisiones pasarán de lo más cachondo a lo más inesperado."
+    ],
+    [
+      "h",
+      "UNA NUEVA HISTORIA"
+    ],
+    [
+      "p",
+      "Tu recién formado grupo de legendarios proscritos deberá salvar el universo en esta nueva pero fiel versión de los Guardianes de la Galaxia. Sin querer, desencadenas una serie de catastróficos eventos y te verás en la obligación de surcar alucinantes mundos habitados por personajes emblemáticos y nuevos de Marvel. Pon a todo trapo la cinta de éxitos ochenteros y prepárate para darlo todo."
+    ],
+    [
+      "h",
+      "DE INADAPTADOS A SUPERHÉROES"
+    ],
+    [
+      "p",
+      "Si alguien mantiene unidos a los impredecibles Guardianes, ese eres tú, así que más te vale ponerte las pilas y aprender a ser un buen líder. Explora el cosmos en compañía de esta particular versión de una familia y prepárate para reír y llorar juntos. Haya lo que haya a la vuelta de la esquina, seguro que será la bomba."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Tamaño del texto ajustable",
+    "Comodidad de la cámara",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Jugable sin restricciones de tiempo",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Sonido estéreo",
+    "Opciones de subtítulos",
+    "Sonido envolvente"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 64 bit Build 1903"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen™ 5 1400 / Intel® Core™ i5-4460"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 1060 6GB / AMD Radeon™ RX 570"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "80 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 64 bit Build 1903"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen™ 5 1600 / Intel® Core™ i7-4790"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 1660 Super / AMD Radeon™ RX 590"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "80 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_762e9aa91609ac1ef1f20c7dd1a2de2b32060234.600x338.jpg?t=1780588517",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_762e9aa91609ac1ef1f20c7dd1a2de2b32060234.1920x1080.jpg?t=1780588517"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_815ef8c726e21a388d8ca331c2609c2d46ceeb32.600x338.jpg?t=1780588517",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_815ef8c726e21a388d8ca331c2609c2d46ceeb32.1920x1080.jpg?t=1780588517"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_d8190bc069fb9c182068811af9914fc333184657.600x338.jpg?t=1780588517",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_d8190bc069fb9c182068811af9914fc333184657.1920x1080.jpg?t=1780588517"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_31f2ca046af6f0c5ee896b421394b415f21ce3d6.600x338.jpg?t=1780588517",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_31f2ca046af6f0c5ee896b421394b415f21ce3d6.1920x1080.jpg?t=1780588517"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_c0437b319ecbbe94568bb260c13bffc3e49a9525.600x338.jpg?t=1780588517",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_c0437b319ecbbe94568bb260c13bffc3e49a9525.1920x1080.jpg?t=1780588517"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_11881efdb2a0cdc5bebeae1d4b255b1c5fda1d7e.600x338.jpg?t=1780588517",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_11881efdb2a0cdc5bebeae1d4b255b1c5fda1d7e.1920x1080.jpg?t=1780588517"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_5ab1c272dcd8b7315b280c4a0888729dc464ac3a.600x338.jpg?t=1780588517",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_5ab1c272dcd8b7315b280c4a0888729dc464ac3a.1920x1080.jpg?t=1780588517"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_548c9aea87bc5bfad511036c5553e3580e3f5f58.600x338.jpg?t=1780588517",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_548c9aea87bc5bfad511036c5553e3580e3f5f58.1920x1080.jpg?t=1780588517"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
+  "igdb": 152249,
+  "youtube": [
+    {
+      "id": "u7e5nAUvxIs",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "f-jFYYMkJh4",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "szsW6vCWCI8",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "h9AlLQ9FGmU",
+      "nombre": "Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-11-29T17:45:56.791Z"
+  "consultado": "2026-12-02T21:51:15.848Z"
 }

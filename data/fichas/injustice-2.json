@@ -1,7 +1,670 @@
 {
   "clave": "injustice 2",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-0401-7162-a421-a8361b4e45e6",
+  "appid": "627270",
+  "lanzamiento": "2017-11-14",
+  "desarrolladores": [
+    "NetherRealm Studios",
+    "QLOC"
+  ],
+  "editores": [
+    "Warner Bros. Interactive Entertainment",
+    "Warner Bros. Games",
+    "Warner Bros. Games Inc.",
+    "Warner",
+    "Warner Bros Interactive Entertainment",
+    "WB Games",
+    "NetherRealm Studios"
+  ],
+  "etiquetas": [
+    "Fighting",
+    "Superhero",
+    "Action",
+    "Multiplayer",
+    "Local Multiplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 86,
+      "cantidad": 17603,
+      "url": "https://store.steampowered.com/app/627270/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 86,
+      "cantidad": 15,
+      "url": "https://metacritic.com/game/injustice-2/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 79,
+      "cantidad": 1123,
+      "url": "https://metacritic.com/game/injustice-2/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 87,
+      "cantidad": 158,
+      "url": "https://opencritic.com/game/3716/injustice-2"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "249064",
+      "nombre": "Injustice 2 Legendary Edition",
+      "apps": [
+        {
+          "appid": "627270",
+          "nombre": "Injustice™ 2"
+        },
+        {
+          "appid": "747800",
+          "nombre": "Injustice™ 2 - Black Lightning"
+        },
+        {
+          "appid": "727980",
+          "nombre": "Injustice™ 2 - Black Manta"
+        },
+        {
+          "appid": "721270",
+          "nombre": "Injustice™ 2 - Darkseid"
+        },
+        {
+          "appid": "779400",
+          "nombre": "Injustice™ 2 - Enchantress"
+        },
+        {
+          "appid": "759581",
+          "nombre": "Injustice™ 2 - Hellboy"
+        },
+        {
+          "appid": "731170",
+          "nombre": "Injustice™ 2 - John Stewart"
+        },
+        {
+          "appid": "731171",
+          "nombre": "Injustice™ 2 - Power Girl"
+        },
+        {
+          "appid": "727990",
+          "nombre": "Injustice™ 2 - Raiden"
+        },
+        {
+          "appid": "721280",
+          "nombre": "Injustice™ 2 - Red Hood"
+        },
+        {
+          "appid": "731172",
+          "nombre": "Injustice™ 2 - Reverse Flash"
+        },
+        {
+          "appid": "704810",
+          "nombre": "Injustice™ 2 - Starfire"
+        },
+        {
+          "appid": "721260",
+          "nombre": "Injustice™ 2 - Sub-Zero"
+        },
+        {
+          "appid": "759580",
+          "nombre": "Injustice™ 2 - The Atom"
+        },
+        {
+          "appid": "779401",
+          "nombre": "Injustice™ 2 - TMNT"
+        }
+      ],
+      "usd": 2.5,
+      "antes": 25,
+      "descuento": 90
+    },
+    {
+      "packageid": "169899",
+      "nombre": "Injustice™ 2",
+      "apps": [
+        {
+          "appid": "627270",
+          "nombre": "Injustice™ 2"
+        }
+      ],
+      "usd": 4.99,
+      "antes": 49.99,
+      "descuento": 90
+    },
+    {
+      "packageid": "557569",
+      "nombre": "Mortal Kombat 11 Ultimate + Injustice 2 Legendary Edition Bundle",
+      "apps": [
+        {
+          "appid": "627270",
+          "nombre": "Injustice™ 2"
+        },
+        {
+          "appid": "734281",
+          "nombre": "Injustice™ 2 - Fighter Pack 1"
+        },
+        {
+          "appid": "734282",
+          "nombre": "Injustice™ 2 - Fighter Pack 2"
+        },
+        {
+          "appid": "734283",
+          "nombre": "Injustice™ 2 - Fighter Pack 3"
+        },
+        {
+          "appid": "1054480",
+          "nombre": "Mortal Kombat 11 Kombat Pack 1"
+        },
+        {
+          "appid": "1449880",
+          "nombre": "Mortal Kombat 11 Kombat Pack 2"
+        },
+        {
+          "appid": "976310",
+          "nombre": "Mortal Kombat 11"
+        },
+        {
+          "appid": "1273971",
+          "nombre": "Mortal Kombat 11: Aftermath Expansion"
+        }
+      ],
+      "usd": 9.99,
+      "antes": 99.99,
+      "descuento": 90
+    },
+    {
+      "packageid": "313547",
+      "nombre": "Injustice™ 2 - Commercial License",
+      "apps": [
+        {
+          "appid": "627270",
+          "nombre": "Injustice™ 2"
+        }
+      ],
+      "usd": 49.99,
+      "antes": 49.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "627270": {
+      "usd": 4.99,
+      "gratis": false
+    },
+    "704810": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "721260": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "721270": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "721280": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "727980": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "727990": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "731170": {
+      "usd": null,
+      "gratis": false
+    },
+    "731171": {
+      "usd": null,
+      "gratis": false
+    },
+    "731172": {
+      "usd": null,
+      "gratis": false
+    },
+    "734281": {
+      "usd": 4.99,
+      "gratis": false
+    },
+    "734282": {
+      "usd": 4.99,
+      "gratis": false
+    },
+    "734283": {
+      "usd": 4.99,
+      "gratis": false
+    },
+    "747800": {
+      "usd": null,
+      "gratis": false
+    },
+    "759580": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "759581": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "779400": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "779401": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "976310": {
+      "usd": 3.5,
+      "gratis": false
+    },
+    "1054480": {
+      "usd": 4.99,
+      "gratis": false
+    },
+    "1273971": {
+      "usd": 3.99,
+      "gratis": false
+    },
+    "1449880": {
+      "usd": 3.74,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 22,
+  "dlcLista": [
+    {
+      "appid": "704810",
+      "nombre": "Injustice™ 2 - Starfire",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 70
+    },
+    {
+      "appid": "721260",
+      "nombre": "Injustice™ 2 - Sub-Zero",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 70
+    },
+    {
+      "appid": "721270",
+      "nombre": "Injustice™ 2 - Darkseid",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 70
+    },
+    {
+      "appid": "721280",
+      "nombre": "Injustice™ 2 - Red Hood",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 70
+    },
+    {
+      "appid": "721290",
+      "nombre": "Injustice™ 2 - Brainiac",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 70
+    },
+    {
+      "appid": "727980",
+      "nombre": "Injustice™ 2 - Black Manta",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 70
+    },
+    {
+      "appid": "727990",
+      "nombre": "Injustice™ 2 - Raiden",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 70
+    },
+    {
+      "appid": "731150",
+      "nombre": "Injustice™ 2 - Demons Shader Pack",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "731160",
+      "nombre": "Injustice™ 2 - Gods Shader Pack",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "731170",
+      "nombre": "Injustice™ 2 - John Stewart",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "731171",
+      "nombre": "Injustice™ 2 - Power Girl",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "731172",
+      "nombre": "Injustice™ 2 - Reverse Flash",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "734280",
+      "nombre": "Injustice™ 2 - Ultimate Pack",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 85
+    },
+    {
+      "appid": "734281",
+      "nombre": "Injustice™ 2 - Fighter Pack 1",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 75
+    },
+    {
+      "appid": "734282",
+      "nombre": "Injustice™ 2 - Fighter Pack 2",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 75
+    },
+    {
+      "appid": "734283",
+      "nombre": "Injustice™ 2 - Fighter Pack 3",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 75
+    },
+    {
+      "appid": "747800",
+      "nombre": "Injustice™ 2 - Black Lightning",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "759580",
+      "nombre": "Injustice™ 2 - The Atom",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 70
+    },
+    {
+      "appid": "759581",
+      "nombre": "Injustice™ 2 - Hellboy",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 70
+    },
+    {
+      "appid": "779400",
+      "nombre": "Injustice™ 2 - Enchantress",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 70
+    },
+    {
+      "appid": "779401",
+      "nombre": "Injustice™ 2 - TMNT",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 70
+    },
+    {
+      "appid": "814251",
+      "nombre": "Injustice™ 2 - Infinite Transforms",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    }
+  ],
+  "descripcion": "Construye y mejora la versión definitiva de tus leyendas favoritas de DC en INJUSTICE 2. Es tu superhéroe. Tu viaje. Tu Injustice.",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "30 NOV 2017",
+  "metacritic": {
+    "puntaje": 86,
+    "url": "https://www.metacritic.com/game/pc/injustice-2?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Injustice™ 2",
+  "acerca": [
+    [
+      "p",
+      "Construye y mejora la versión definitiva de tus leyendas favoritas de DC en INJUSTICE 2."
+    ],
+    [
+      "p",
+      "•CADA COMBATE TE DEFINE: conseguirás equipo con cada combate y podrás personalizar y subir de nivel a tus personajes favoritos."
+    ],
+    [
+      "p",
+      "•UNA NUEVA AMENAZA: continuando donde lo dejó Injustice, Batman lucha contra el régimen de Superman, mientras que una nueva amenaza pondrá en riesgo la existencia de la Tierra."
+    ],
+    [
+      "p",
+      "•LO MEJOR DE DC: escoge personajes del mayor elenco del Universo DC y lucha en batallas épicas y lugares simbólicos."
+    ],
+    [
+      "p",
+      "•CREADO POR NETHERREALM: los desarrolladores de la aclamada saga MORTAL KOMBAT, un éxito de ventas."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ a pantalla (com)partida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Compras dentro de la aplicación",
+    "Steam Cloud",
+    "Remote Play en móvil",
+    "Remote Play en tableta",
+    "Remote Play en TV",
+    "Remote Play Together"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "64-bit Windows 7 / Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-750, 2.66 GHz / AMD Phenom II X4 965, 3.4 GHz or AMD Ryzen™ 3 1200, 3.1 GHz"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce™ GTX 670 or NVIDIA® GeForce™ GTX 1050 / AMD® Radeon™ HD 7950 or AMD® Radeon™ R9 270"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "52 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "64-bit Windows 7 / Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-2100, 3.10 GHz / AMD FX-6300, 3.5 GHz or AMD Ryzen™ 5 1400, 3.2 GHz"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce™ GTX 780 or NVIDIA® GeForce™ GTX 1060-6GB / AMD® Radeon™ R9 290 or RX 570"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_5d23a78b6a43cc6cea92166b101bd28351030f59.600x338.jpg?t=1793829728",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_5d23a78b6a43cc6cea92166b101bd28351030f59.1920x1080.jpg?t=1793829728"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_6c134ed979e8abf86364bf4a3d32e35dde16b696.600x338.jpg?t=1793829728",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_6c134ed979e8abf86364bf4a3d32e35dde16b696.1920x1080.jpg?t=1793829728"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_297cb766d40b263bd630ac48abb3fafc6a221987.600x338.jpg?t=1793829728",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_297cb766d40b263bd630ac48abb3fafc6a221987.1920x1080.jpg?t=1793829728"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_2220435653ad0bc7fe6d512dca5e542521be2dfb.600x338.jpg?t=1793829728",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_2220435653ad0bc7fe6d512dca5e542521be2dfb.1920x1080.jpg?t=1793829728"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_2741de8db31cc5be3e822a6bfa7f6cf4cd7f4db4.600x338.jpg?t=1793829728",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_2741de8db31cc5be3e822a6bfa7f6cf4cd7f4db4.1920x1080.jpg?t=1793829728"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_abb8dfc644189fc4effe7f8f6b4669c1f5465968.600x338.jpg?t=1793829728",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_abb8dfc644189fc4effe7f8f6b4669c1f5465968.1920x1080.jpg?t=1793829728"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_a04ec08ae27e12f9e3c5c4f92cf7e6234a85431e.600x338.jpg?t=1793829728",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_a04ec08ae27e12f9e3c5c4f92cf7e6234a85431e.1920x1080.jpg?t=1793829728"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_e497c85cc8db9896fe28849c1423f00764f87831.600x338.jpg?t=1793829728",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_e497c85cc8db9896fe28849c1423f00764f87831.1920x1080.jpg?t=1793829728"
+    }
+  ],
+  "web": "https://www.injustice.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
+  "igdb": 19470,
+  "youtube": [
+    {
+      "id": "8Bsn1TA-MmQ",
+      "nombre": "Black Canary Gameplay Trailer"
+    },
+    {
+      "id": "2ZppAwa6oz4",
+      "nombre": "Here Come the Girls Trailer"
+    },
+    {
+      "id": "JUnaqLfCcco",
+      "nombre": "101 Trailer"
+    },
+    {
+      "id": "2usYvm58uCA",
+      "nombre": "Launch Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-11-29T17:45:37.972Z"
+  "consultado": "2026-12-02T21:51:24.392Z"
 }

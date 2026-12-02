@@ -1,0 +1,565 @@
+{
+  "clave": "saints row the third",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-09a3-71c9-a2ee-f00c0abe998c",
+  "appid": "55230",
+  "lanzamiento": "2011-11-14",
+  "desarrolladores": [
+    "Volition"
+  ],
+  "editores": [
+    "Deep Silver (PP)",
+    "Deep Silver"
+  ],
+  "etiquetas": [
+    "Open World",
+    "Action",
+    "Comedy",
+    "Co-op",
+    "Third-Person Shooter"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 95,
+      "cantidad": 48971,
+      "url": "https://store.steampowered.com/app/55230/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 84,
+      "cantidad": 22,
+      "url": "https://metacritic.com/game/saints-row-the-third/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 76,
+      "cantidad": 925,
+      "url": "https://metacritic.com/game/saints-row-the-third/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "12255",
+      "nombre": "Saints Row: The Third",
+      "apps": [
+        {
+          "appid": "55230",
+          "nombre": "Saints Row: The Third"
+        }
+      ],
+      "usd": 1.99,
+      "antes": 7.99,
+      "descuento": 75
+    },
+    {
+      "packageid": "17933",
+      "nombre": "Saints Row: The Third - The Full Package",
+      "apps": [
+        {
+          "appid": "55380",
+          "nombre": "Saints Row The Third - Genkibowl VII"
+        },
+        {
+          "appid": "55230",
+          "nombre": "Saints Row: The Third"
+        },
+        {
+          "appid": "55385",
+          "nombre": "Saints Row: The Third - FUNTIME! Pack"
+        },
+        {
+          "appid": "55381",
+          "nombre": "Saints Row: The Third - Gangstas in Space"
+        },
+        {
+          "appid": "55400",
+          "nombre": "Saints Row: The Third - Genki Girl Pack"
+        },
+        {
+          "appid": "55399",
+          "nombre": "Saints Row: The Third - Horror Pack"
+        },
+        {
+          "appid": "55389",
+          "nombre": "Saints Row: The Third - Money Shot Pack"
+        },
+        {
+          "appid": "55396",
+          "nombre": "Saints Row: The Third - Nyte Blayde Pack"
+        },
+        {
+          "appid": "55391",
+          "nombre": "Saints Row: The Third - Penthouse Pack"
+        },
+        {
+          "appid": "55398",
+          "nombre": "Saints Row: The Third - Special Ops Vehicle Pack"
+        },
+        {
+          "appid": "55382",
+          "nombre": "Saints Row: The Third - The Trouble with Clones DLC"
+        },
+        {
+          "appid": "55387",
+          "nombre": "Saints Row: The Third Explosive Combat Pack"
+        },
+        {
+          "appid": "55390",
+          "nombre": "Saints Row: The Third Invincible Pack"
+        },
+        {
+          "appid": "901805",
+          "nombre": "Saints Row: The Third Season Pass DLC Pack"
+        },
+        {
+          "appid": "55388",
+          "nombre": "Saints Row: The Third Shark Attack Pack"
+        },
+        {
+          "appid": "55395",
+          "nombre": "Saints Row: The Third Warrior Pack"
+        },
+        {
+          "appid": "55392",
+          "nombre": "Saints Row: The Third Witches & Wieners Pack"
+        },
+        {
+          "appid": "55386",
+          "nombre": "Saints Row: The Third Z Style Pack"
+        }
+      ],
+      "usd": 2.87,
+      "antes": 11.49,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "55230": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "55380": {
+      "usd": 2.87,
+      "gratis": false
+    },
+    "55381": {
+      "usd": 2.87,
+      "gratis": false
+    },
+    "55382": {
+      "usd": 2.87,
+      "gratis": false
+    },
+    "55385": {
+      "usd": 2.49,
+      "gratis": false
+    },
+    "55386": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "55387": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "55388": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "55389": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "55390": {
+      "usd": 2.49,
+      "gratis": false
+    },
+    "55391": {
+      "usd": 2.49,
+      "gratis": false
+    },
+    "55392": {
+      "usd": 2.49,
+      "gratis": false
+    },
+    "55395": {
+      "usd": 2.49,
+      "gratis": false
+    },
+    "55396": {
+      "usd": 2.49,
+      "gratis": false
+    },
+    "55398": {
+      "usd": 2.49,
+      "gratis": false
+    },
+    "55399": {
+      "usd": 2.49,
+      "gratis": false
+    },
+    "55400": {
+      "usd": 2.49,
+      "gratis": false
+    },
+    "901805": {
+      "usd": 2.87,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 20,
+  "dlcLista": [
+    {
+      "appid": "901805",
+      "nombre": "Saints Row: The Third Season Pass DLC Pack",
+      "gratis": false,
+      "usd": 2.87,
+      "descuento": 75
+    },
+    {
+      "appid": "55394",
+      "nombre": "Saints Row: The Third - Unlockable Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "55399",
+      "nombre": "Saints Row: The Third - Horror Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "55400",
+      "nombre": "Saints Row: The Third - Genki Girl Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "55392",
+      "nombre": "Saints Row: The Third Witches & Wieners Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "55391",
+      "nombre": "Saints Row: The Third - Penthouse Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "55397",
+      "nombre": "Saints Row: The Third - Steelport Gangs Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "55398",
+      "nombre": "Saints Row: The Third - Special Ops Vehicle Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "55396",
+      "nombre": "Saints Row: The Third - Nyte Blayde Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "55382",
+      "nombre": "Saints Row: The Third - The Trouble with Clones DLC",
+      "gratis": false,
+      "usd": 2.87,
+      "descuento": 75
+    },
+    {
+      "appid": "55381",
+      "nombre": "Saints Row: The Third - Gangstas in Space",
+      "gratis": false,
+      "usd": 2.87,
+      "descuento": 75
+    },
+    {
+      "appid": "55380",
+      "nombre": "Saints Row The Third - Genkibowl VII",
+      "gratis": false,
+      "usd": 2.87,
+      "descuento": 75
+    },
+    {
+      "appid": "55389",
+      "nombre": "Saints Row: The Third - Money Shot Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "55388",
+      "nombre": "Saints Row: The Third Shark Attack Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "55390",
+      "nombre": "Saints Row: The Third Invincible Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "55386",
+      "nombre": "Saints Row: The Third Z Style Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "55387",
+      "nombre": "Saints Row: The Third Explosive Combat Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "55395",
+      "nombre": "Saints Row: The Third Warrior Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "55385",
+      "nombre": "Saints Row: The Third - FUNTIME! Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "55393",
+      "nombre": "Saints Row: The Third - Bloodsucker Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Prepárate para los escenarios de juego más extravagantes mientras los Third Street Saints se hacen con el Sindicato!",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "17 NOV 2011",
+  "metacritic": {
+    "puntaje": 84,
+    "url": "https://www.metacritic.com/game/pc/saints-row-the-third?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "Saints Row: The Third",
+  "acerca": [
+    [
+      "p",
+      "Años después de hacerse con Stilwater, los Third Street Saints han pasado de ser una banda callejera a una reconocida marca: zapatillas Saints, bebidas energéticas Saints y muñecos cabezones Johnny Gat, todo disponible en tu tienda más cercana."
+    ],
+    [
+      "p",
+      "Los Saints son los reyes de Stilwater, pero su popularidad no ha pasado desapercibida. El Sindicato, una legendaria hermandad criminal con peones en juego alrededor del mundo, ha puesto su ojo en los Saints y exige tributos. Negándote a arrodillarte ante el Sindicato, tomas el vuelo a la que una vez fuera una orgullosa urbe, Steelport, ahora convertida en una peligrosa ciudad del pecado bajo el control del Sindicato."
+    ],
+    [
+      "p",
+      "Haz paracaidismo en tanque, solicita un ataque guiado por satélite sobre una banda de luchadores mejicanos y defiéndete de una fuerza militar altamente entrenada usando solamente un juguete sexual en los escenarios más extravagantes que jamás hayas visto para empezar una guerra que hará arder Steelport en llamas. Prepárate."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Remote Play en móvil",
+    "Remote Play en tableta",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows® XP"
+      ],
+      [
+        "Procesador",
+        "Dual Core a 2 GHz (Intel® Core 2 Duo o AMD Athlon™ X2) o superior"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Gráfica con 320 MB de VRAM y soporte para Shader Model 3.0 (familia nVidia® GeForce® 8800 o superior / familia ATI Radeon™ HD3800 o superior)"
+      ],
+      [
+        "Versión de DirectX®",
+        "9.0c"
+      ],
+      [
+        "Disco Duro",
+        "10 GB de espacio libre"
+      ],
+      [
+        "Sonido",
+        "Dispositivo 100% compatible con DirectX® 9.0c"
+      ],
+      [
+        "Juego cooperativo",
+        "Las gráficas nVidia® GeForce® 8800 necesitarán 640 MB de VRAM. Las gráficas ATI Radeon™ HD3800 necesitarán 1 GB de VRAM"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Microsoft® Windows® 7"
+      ],
+      [
+        "Procesador",
+        "Cualquier Quad Core (Intel® Core i5 o AMD Phenom™ II X4) o Dual Core a 3.0 GHz o superior"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Gráfica con 1 GB de VRAM y soporte para Shader Model 4.0 (familia nVidia® GeForce® GTX 400 o superior / familia ATI Radeon™ HD5000 o superior)"
+      ],
+      [
+        "Versión de DirectX®",
+        "11"
+      ],
+      [
+        "Disco Duro",
+        "10 GB de espacio libre"
+      ],
+      [
+        "Sonido",
+        "Dispositivo 100% compatible con DirectX® 9.0c"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_e861c75bec732e56378e13209a8a402476891c67.600x338.jpg?t=1764671029",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_e861c75bec732e56378e13209a8a402476891c67.1920x1080.jpg?t=1764671029"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_718766019fb13440e16fc8801ef8a76a0d4c690a.600x338.jpg?t=1764671029",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_718766019fb13440e16fc8801ef8a76a0d4c690a.1920x1080.jpg?t=1764671029"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_3b69a3456e60b01debe1968cf26d1b7681b69d52.600x338.jpg?t=1764671029",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_3b69a3456e60b01debe1968cf26d1b7681b69d52.1920x1080.jpg?t=1764671029"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_32ff71cd7d725f29c224d0554456b26fc532c4da.600x338.jpg?t=1764671029",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_32ff71cd7d725f29c224d0554456b26fc532c4da.1920x1080.jpg?t=1764671029"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_744ad5d262b950ac37084d48fdbd48ca72302dcc.600x338.jpg?t=1764671029",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_744ad5d262b950ac37084d48fdbd48ca72302dcc.1920x1080.jpg?t=1764671029"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_c750d085934a63a4cbc88aeca3cf7a03dc27c3fb.600x338.jpg?t=1764671029",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_c750d085934a63a4cbc88aeca3cf7a03dc27c3fb.1920x1080.jpg?t=1764671029"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_d0c4db38537c48c2273a58e20b2c72148fbd05d8.600x338.jpg?t=1764671029",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_d0c4db38537c48c2273a58e20b2c72148fbd05d8.1920x1080.jpg?t=1764671029"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_f46436d0230eedaf9512b178f52be5d44b791143.600x338.jpg?t=1764671029",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55230/ss_f46436d0230eedaf9512b178f52be5d44b791143.1920x1080.jpg?t=1764671029"
+    }
+  ],
+  "web": "http://www.saintsrow.com/",
+  "sistemas": [
+    "Windows",
+    "Linux"
+  ],
+  "edad": 17,
+  "avisoContenido": "Strong violence, crude language, partial nudity, drug references.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 873,
+  "youtube": [
+    {
+      "id": "kxQsCNontmI",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "Aqg2PUEyBFA",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-02T21:49:20.450Z"
+}

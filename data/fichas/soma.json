@@ -1,0 +1,275 @@
+{
+  "clave": "soma",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937e-fd30-70ab-baba-665d4b6c0baf",
+  "appid": "282140",
+  "lanzamiento": "2015-09-22",
+  "desarrolladores": [
+    "Frictional Games"
+  ],
+  "editores": [
+    "Frictional Games"
+  ],
+  "etiquetas": [
+    "Horror",
+    "Psychological Horror",
+    "Atmospheric",
+    "Story Rich",
+    "Sci-fi"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 95,
+      "cantidad": 47715,
+      "url": "https://store.steampowered.com/app/282140/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 84,
+      "cantidad": 68,
+      "url": "https://metacritic.com/game/soma/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 84,
+      "cantidad": 1755,
+      "url": "https://metacritic.com/game/soma/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 83,
+      "cantidad": 95,
+      "url": "https://opencritic.com/game/1709/soma"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "38804",
+      "nombre": "SOMA",
+      "apps": [
+        {
+          "appid": "282140",
+          "nombre": "SOMA"
+        }
+      ],
+      "usd": 2.99,
+      "antes": 14.99,
+      "descuento": 80
+    }
+  ],
+  "sueltos": {
+    "282140": {
+      "usd": 2.99,
+      "gratis": false
+    }
+  },
+  "descripcion": "De los creadores de Amnesia: The Dark Descent, llega SOMA, un videojuego de terror y ciencia ficción ambientado bajo las olas del océano Atlántico. Lucha por sobrevivir en un mundo hostil que te hará cuestionar tu propia existencia.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie"
+  ],
+  "lanzamientoTexto": "21 SEP 2015",
+  "metacritic": {
+    "puntaje": 84,
+    "url": "https://www.metacritic.com/game/pc/soma?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "SOMA",
+  "acerca": [
+    [
+      "p",
+      "SOMA es un videojuego de terror y ciencia ficción de Frictional Games, los creadores de Amnesia: the Dark Descent. Se trata de una historia inquietante sobre la identidad, la conciencia y lo que significa ser humano."
+    ],
+    [
+      "p",
+      "La radio no funciona, la comida escasea y las máquinas han comenzado a creerse que son personas. La instalación sumergida PATHOS-II ha sufrido un aislamiento terrible y se tendrán que tomar decisiones difíciles. ¿Qué hacer? ¿Qué tiene sentido? ¿Qué queda por lo que luchar?"
+    ],
+    [
+      "p",
+      "Entra en el mundo de SOMA y enfréntate a los horrores sumergidos en las profundidades del océano. Hurga entre terminales cerradas y documentos secretos para descubrir la verdad que se oculta tras el caos. Busca a los últimos habitantes y participa en los sucesos que en último término darán forma al destino de la estación. Pero ten cuidado, el peligro se esconde en cada esquina: humanos corruptos, criaturas retorcidas, robots locos e incluso una I.A. inescrutable y omnipresente."
+    ],
+    [
+      "p",
+      "Necesitarás averiguar cómo lidiar con cada uno. Recuerda simplemente que no hay marcha atrás, o vences a tus enemigos o prepárate para correr."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Workshop",
+    "Steam Cloud",
+    "Remote Play en TV",
+    "Remote Play Together",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "64-bit Windows Vista"
+      ],
+      [
+        "Procesador",
+        "Core i3 / AMD A6 2.4Ghz"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 260 / AMD Radeon HD 5750. OpenGL 3.3"
+      ],
+      [
+        "Almacenamiento",
+        "25 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Tarjetas Intel Graphic integradas no admitidas."
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO *",
+        "64-bit Windows 7"
+      ],
+      [
+        "Procesador",
+        "Core i5 / AMD FX 2.4Ghz"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 480 / AMD Radeon HD 5970. OpenGL 3.3"
+      ],
+      [
+        "Almacenamiento",
+        "25 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Tarjetas Intel Graphic integradas no admitidas."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_21b43d4cb49ef3332eefbb4957ec96e075543ef1.600x338.jpg?t=1786607913",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_21b43d4cb49ef3332eefbb4957ec96e075543ef1.1920x1080.jpg?t=1786607913"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_5ee5231b847ec7397554af8b2efe25caeef5d7c5.600x338.jpg?t=1786607913",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_5ee5231b847ec7397554af8b2efe25caeef5d7c5.1920x1080.jpg?t=1786607913"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_4f83ec9749915f42276cf6a96ee9e8e5d8fcec60.600x338.jpg?t=1786607913",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_4f83ec9749915f42276cf6a96ee9e8e5d8fcec60.1920x1080.jpg?t=1786607913"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_e19b8e8b9b453aff00651ebd3e8a2639b581bc73.600x338.jpg?t=1786607913",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_e19b8e8b9b453aff00651ebd3e8a2639b581bc73.1920x1080.jpg?t=1786607913"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_d2fa7284b9610be9655700c6fa60bf44f7affce8.600x338.jpg?t=1786607913",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_d2fa7284b9610be9655700c6fa60bf44f7affce8.1920x1080.jpg?t=1786607913"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_710730af566289fac26be35af9eeb9580020f6e8.600x338.jpg?t=1786607913",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_710730af566289fac26be35af9eeb9580020f6e8.1920x1080.jpg?t=1786607913"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_cc5e86ae76cfd6503b9de42bd67dc2be8fface59.600x338.jpg?t=1786607913",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_cc5e86ae76cfd6503b9de42bd67dc2be8fface59.1920x1080.jpg?t=1786607913"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_17154e69032890890c1fa5920786d858968d8f9c.600x338.jpg?t=1786607913",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_17154e69032890890c1fa5920786d858968d8f9c.1920x1080.jpg?t=1786607913"
+    }
+  ],
+  "web": "http://www.somagame.com",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "edad": 17,
+  "avisoContenido": "This game contains strong horror themes, gore (such as corpses), depictions of violence, non-sexual nudity, references to suicide and strong language.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 9727,
+  "youtube": [
+    {
+      "id": "0H_RfxTdm-s",
+      "nombre": "Gameplay video"
+    },
+    {
+      "id": "wHbPNRevw38",
+      "nombre": "Theta Trailer"
+    },
+    {
+      "id": "tRqyK_mAxoU",
+      "nombre": "E3 2015 Trailer"
+    },
+    {
+      "id": "nCBd4fmcuWY",
+      "nombre": "E3 2015 Gameplay Teaser"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-02T21:48:44.289Z"
+}

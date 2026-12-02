@@ -1,7 +1,375 @@
 {
   "clave": "one piece odyssey",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-64c5-72d2-84f1-767cac008e22",
+  "appid": "814000",
+  "lanzamiento": "2023-01-12",
+  "desarrolladores": [
+    "ILCA Inc.",
+    "ILCA, Inc."
+  ],
+  "editores": [
+    "BANDAI NAMCO Entertainment",
+    "Bandai Namco Entertainment Inc.",
+    "Bandai Namco US",
+    "ILCA, Inc.",
+    "BANDAI NAMCO Entertainment Europe"
+  ],
+  "etiquetas": [
+    "Open World",
+    "Anime",
+    "JRPG",
+    "Turn-Based Combat",
+    "Story Rich"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 78,
+      "cantidad": 2533,
+      "url": "https://store.steampowered.com/app/814000/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 77,
+      "cantidad": 11,
+      "url": "https://metacritic.com/game/one-piece-odyssey/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 71,
+      "cantidad": 164,
+      "url": "https://metacritic.com/game/one-piece-odyssey/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 74,
+      "cantidad": 116,
+      "url": "https://opencritic.com/game/14178/one-piece-odyssey"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "248924",
+      "nombre": "ONE PIECE ODYSSEY",
+      "apps": [
+        {
+          "appid": "814000",
+          "nombre": "ONE PIECE ODYSSEY"
+        }
+      ],
+      "usd": 7.99,
+      "antes": 31.99,
+      "descuento": 75
+    },
+    {
+      "packageid": "762861",
+      "nombre": "ONE PIECE ODYSSEY Deluxe Edition",
+      "apps": [
+        {
+          "appid": "814000",
+          "nombre": "ONE PIECE ODYSSEY"
+        }
+      ],
+      "usd": 11.99,
+      "antes": 47.99,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "814000": {
+      "usd": 7.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 5,
+  "dlcLista": [
+    {
+      "appid": "2114030",
+      "nombre": "ONE PIECE ODYSSEY Adventure Expansion Pack+100,000 Berries",
+      "gratis": false,
+      "usd": 7.99,
+      "descuento": 60
+    },
+    {
+      "appid": "2004600",
+      "nombre": "ONE PIECE ODYSSEY Traveling Outfit Set",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "2282610",
+      "nombre": "ONE PIECE ODYSSEY Jewelry Pack",
+      "gratis": false,
+      "usd": 1.19,
+      "descuento": 50
+    },
+    {
+      "appid": "2004606",
+      "nombre": "ONE PIECE ODYSSEY Joya pequeña de aumento de apariciones",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 0
+    },
+    {
+      "appid": "2004607",
+      "nombre": "ONE PIECE ODYSSEY Joya pequeña de conversión de PS",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Un nuevo RPG que tiene lugar en el mundo del famoso anime ONE PIECE! ¡Juega como miembro de la tripulación del Sombrero de Paja y vive una gran aventura en el mundo de ONE PIECE!",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Casual",
+    "Rol"
+  ],
+  "lanzamientoTexto": "12 ENE 2023",
+  "metacritic": {
+    "puntaje": 77,
+    "url": "https://www.metacritic.com/game/pc/one-piece-odyssey?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "ONE PIECE ODYSSEY",
+  "acerca": [
+    [
+      "p",
+      "¡Un nuevo RPG sobre la famosa serie de manga y anime ONE PIECE para conmemorar sus 25 años!"
+    ],
+    [
+      "p",
+      "El famoso pirata Monkey D. Luffy, más conocido como Luffy Sombrero de Paja, y su tripulación del Sombrero de Paja surcan los mares del Nuevo Mundo en busca de nuevas islas y aventuras."
+    ],
+    [
+      "p",
+      "Sin embargo, durante la travesía, una tormenta los sorprende y acaban naufragando. Aparecen en la costa de una exuberante isla tropical rodeada de violentas tempestades..."
+    ],
+    [
+      "p",
+      "Separado de su tripulación, Luffy emprende una nueva aventura para encontrar a sus amigos y escapar de la isla."
+    ],
+    [
+      "p",
+      "¡Los aguardan nuevos enemigos muy peligrosos, aterradoras fuerzas de la naturaleza y mucho más!"
+    ],
+    [
+      "p",
+      "¡Juega con los distintos miembros de la tripulación del Sombrero de Paja en un clásico RPG que se desarrolla en el mundo del famoso anime ONE PIECE!"
+    ],
+    [
+      "p",
+      "*Además de este producto, también están disponibles ONE PIECE ODYSSEY Deluxe Edition y más contenido digital. Ten cuidado para no comprar lo mismo dos veces."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false
+    },
+    {
+      "nombre": "Indonesio",
+      "voces": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-6600 or AMD Ryzen 5 2400G"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 780 or Radeon R9 290X"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "35 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Estimated performance: 1080p/60fps with graphics settings at \"Low\". Framerate might drop in graphics-intensive scenes. - 64-bit processor and operating system are required."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-8400 or AMD Ryzen 3 3100"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 1060 or Radeon RX 590"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "35 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Estimated performance: 1080p/60fps with graphics settings at \"High\". Framerate might drop in graphics-intensive scenes. - 64-bit processor and operating system are required. - Windows 10 (Version 1809 or later) and a 4GB VRAM GPU (graphics board or video card) are required for DirectX 12 API."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_072ed3555d4e51b388e99048122adf988fdc0713.600x338.jpg?t=1703657096",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_072ed3555d4e51b388e99048122adf988fdc0713.1920x1080.jpg?t=1703657096"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_be8a1ff7b27e5821d955e9da698fd12c1b312e1d.600x338.jpg?t=1703657096",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_be8a1ff7b27e5821d955e9da698fd12c1b312e1d.1920x1080.jpg?t=1703657096"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_0c3f246bc7b354ca49053c1c571a8db0025e3022.600x338.jpg?t=1703657096",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_0c3f246bc7b354ca49053c1c571a8db0025e3022.1920x1080.jpg?t=1703657096"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_d14d25d3dbf9efa797a26db2cec545b0320eded7.600x338.jpg?t=1703657096",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_d14d25d3dbf9efa797a26db2cec545b0320eded7.1920x1080.jpg?t=1703657096"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_1d099b6daf3b4497fd4c05f252fd85e623b2b505.600x338.jpg?t=1703657096",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_1d099b6daf3b4497fd4c05f252fd85e623b2b505.1920x1080.jpg?t=1703657096"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_939e6178e0401ad5b3db69cf821ae7f07c58ab7d.600x338.jpg?t=1703657096",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_939e6178e0401ad5b3db69cf821ae7f07c58ab7d.1920x1080.jpg?t=1703657096"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_ecd6e4103c470b4b7878f0902ce91bf9743a458c.600x338.jpg?t=1703657096",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_ecd6e4103c470b4b7878f0902ce91bf9743a458c.1920x1080.jpg?t=1703657096"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_3ec300154a6c313d3f8deb827451662c3cc7ebd8.600x338.jpg?t=1703657096",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814000/ss_3ec300154a6c313d3f8deb827451662c3cc7ebd8.1920x1080.jpg?t=1703657096"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
+  "igdb": 194837,
+  "youtube": [
+    {
+      "id": "yogS2oJ2pZI",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "dSrYhGEiikE",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "i42zSqdOl3s",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "2KYiJzKUw5U",
+      "nombre": "Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-11-29T13:45:22.029Z"
+  "consultado": "2026-12-02T21:51:30.926Z"
 }
