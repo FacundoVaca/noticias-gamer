@@ -1,7 +1,247 @@
 {
   "clave": "expansion desde las cenizas de avatar frontiers of pandora",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam"
+  ],
+  "itad": "019a2bac-f92d-7118-82cd-19f72ba39ad5",
+  "appid": "3823590",
+  "lanzamiento": "2025-12-19",
+  "desarrolladores": [
+    "Ubisoft Montpellier",
+    "Ubisoft Reflections",
+    "Ubisoft Toronto",
+    "Ubisoft Düsseldorf",
+    "Ubisoft Shanghai",
+    "Massive Entertainment - A Ubisoft Studio"
+  ],
+  "editores": [
+    "Ubisoft"
+  ],
+  "etiquetas": [
+    "Action",
+    "Adventure",
+    "Singleplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 79,
+      "cantidad": 241,
+      "url": "https://store.steampowered.com/app/3823590/"
+    }
+  ],
+  "tipo": "dlc",
+  "juegoBase": {
+    "appid": "2840770",
+    "nombre": "Avatar: Frontiers of Pandora™"
+  },
+  "ediciones": [
+    {
+      "packageid": "1344781",
+      "nombre": "Expansión Desde las Cenizas de Avatar: Frontiers of Pandora™",
+      "apps": [
+        {
+          "appid": "3823590",
+          "nombre": "Expansión Desde las Cenizas de Avatar: Frontiers of Pandora™"
+        }
+      ],
+      "usd": 11.99,
+      "antes": 19.99,
+      "descuento": 40
+    }
+  ],
+  "sueltos": {
+    "3823590": {
+      "usd": 11.99,
+      "gratis": false
+    }
+  },
+  "descripcion": "Prosigue tu aventura en Pandora con la expansión Desde las Cenizas, inspirada en la nueva película Avatar: Fuego y Ceniza.",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "19 DIC 2025",
+  "metacritic": null,
+  "nombreSteam": "Expansión Desde las Cenizas de Avatar: Frontiers of Pandora™",
+  "acerca": [
+    [
+      "p",
+      "Necesitas tener el juego principal para jugar."
+    ],
+    [
+      "p",
+      "Prosigue tu aventura en Pandora con la expansión Desde las Cenizas, inspirada en la nueva película Avatar: Fuego y Ceniza."
+    ],
+    [
+      "h",
+      "EMPRENDE UNA AVENTURA IMPULSADA POR LA VENGANZA"
+    ],
+    [
+      "p",
+      "Regresa a Pandora como So'lek, un guerrero na'vi torturado por su pasado. La paz interior sigue siendo una quimera para él. Una vez más, tendrá que enfrentarse a un nuevo y atroz enemigo para rescatar a su familia Sarentu."
+    ],
+    [
+      "h",
+      "JUEGA A UNA NUEVA EXPERIENCIA EN TERCERA PERSONA"
+    ],
+    [
+      "p",
+      "Emprende la batalla por la Frontera Occidental como un poderoso guerrero na'vi en esta aventura que, aunque diseñada para ser jugada en tercera persona, también puedes disfrutar en primera persona si así lo decides. Gracias a un sistema de progreso optimizado, combate mejorado y unos brutales remates, lucha por tus seres queridos empleando el sigilo o sacando toda la artillería."
+    ],
+    [
+      "h",
+      "ENFRÉNTATE A LOS TUYOS CON NUEVAS MECÁNICAS DE COMBATE"
+    ],
+    [
+      "p",
+      "Enfréntate al Clan de la Ceniza, unos na'vi implacables que pretenden dominar Pandora. Lucha contra esta nueva amenaza con un combate mejorado y en épicas peleas contra jefes en las que el Clan de la Ceniza aprovechará todo su conocimiento sobre tus puntos fuertes y débiles para imponer su dominio."
+    ],
+    [
+      "h",
+      "EXPLORA UN MUNDO ASOLADO POR LA DESTRUCCIÓN"
+    ],
+    [
+      "p",
+      "Descubre el caos que oculta el Bosque de Kinglor, antaño próspero y ahora en llamas por culpa de una RDA más crecida que nunca y un grupo bélico de guerreros del Clan de la Ceniza."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Contenido descargable",
+    "Logros de Steam",
+    "Subtítulos descriptivos disponibles",
+    "Compras dentro de la aplicación",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Compat. parcial con mando",
+    "HDR disponible"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/8daa13d0b8202ee3fbf376de2c33ec32cf59c4d4/ss_8daa13d0b8202ee3fbf376de2c33ec32cf59c4d4.600x338.jpg?t=1766495786",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/8daa13d0b8202ee3fbf376de2c33ec32cf59c4d4/ss_8daa13d0b8202ee3fbf376de2c33ec32cf59c4d4.1920x1080.jpg?t=1766495786"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/677e28bd124044c324d2825774bc47b27a5b68cd/ss_677e28bd124044c324d2825774bc47b27a5b68cd.600x338.jpg?t=1766495786",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/677e28bd124044c324d2825774bc47b27a5b68cd/ss_677e28bd124044c324d2825774bc47b27a5b68cd.1920x1080.jpg?t=1766495786"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/64655c6974bdc716f16d4fe84d28dcaccb728035/ss_64655c6974bdc716f16d4fe84d28dcaccb728035.600x338.jpg?t=1766495786",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/64655c6974bdc716f16d4fe84d28dcaccb728035/ss_64655c6974bdc716f16d4fe84d28dcaccb728035.1920x1080.jpg?t=1766495786"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/9e68588e4da2ceb38854f0ed819c1ae474f71c8d/ss_9e68588e4da2ceb38854f0ed819c1ae474f71c8d.600x338.jpg?t=1766495786",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/9e68588e4da2ceb38854f0ed819c1ae474f71c8d/ss_9e68588e4da2ceb38854f0ed819c1ae474f71c8d.1920x1080.jpg?t=1766495786"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/96ded7b79380fb7a0faec18250b68dd61d9ef611/ss_96ded7b79380fb7a0faec18250b68dd61d9ef611.600x338.jpg?t=1766495786",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/96ded7b79380fb7a0faec18250b68dd61d9ef611/ss_96ded7b79380fb7a0faec18250b68dd61d9ef611.1920x1080.jpg?t=1766495786"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/d5151f6b3a0e1b4ddf3c4441bcfd9829ac24c3fb/ss_d5151f6b3a0e1b4ddf3c4441bcfd9829ac24c3fb.600x338.jpg?t=1766495786",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/d5151f6b3a0e1b4ddf3c4441bcfd9829ac24c3fb/ss_d5151f6b3a0e1b4ddf3c4441bcfd9829ac24c3fb.1920x1080.jpg?t=1766495786"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/5a7a06cb03f195ca8187483697307a5b88022874/ss_5a7a06cb03f195ca8187483697307a5b88022874.600x338.jpg?t=1766495786",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/5a7a06cb03f195ca8187483697307a5b88022874/ss_5a7a06cb03f195ca8187483697307a5b88022874.1920x1080.jpg?t=1766495786"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/72c0857a1b9ae4800e724ba8536210ca35b994ad/ss_72c0857a1b9ae4800e724ba8536210ca35b994ad.600x338.jpg?t=1766495786",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823590/72c0857a1b9ae4800e724ba8536210ca35b994ad/ss_72c0857a1b9ae4800e724ba8536210ca35b994ad.1920x1080.jpg?t=1766495786"
+    }
+  ],
+  "web": "https://www.ubisoft.com/en-us/game/avatar/frontiers-of-pandora",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 13,
   "igdbIntentado": true,
   "v": 7,
-  "consultado": "2026-11-29T02:41:45.445Z"
+  "consultado": "2026-12-02T05:45:28.814Z"
 }
