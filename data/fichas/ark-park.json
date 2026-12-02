@@ -1,0 +1,263 @@
+{
+  "clave": "ark park",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-11ff-72c9-8edd-02836e7a512f",
+  "appid": "529910",
+  "lanzamiento": "2018-03-22",
+  "desarrolladores": [
+    "Snail Games"
+  ],
+  "editores": [
+    "Snail Games"
+  ],
+  "etiquetas": [
+    "Adventure",
+    "Dinosaurs",
+    "VR",
+    "Action",
+    "Survival"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 44,
+      "cantidad": 418,
+      "url": "https://store.steampowered.com/app/529910/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 47,
+      "cantidad": 26,
+      "url": "https://metacritic.com/game/ark-park/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "127461",
+      "nombre": "ARK Park - Base Game",
+      "apps": [
+        {
+          "appid": "529910",
+          "nombre": "ARK Park"
+        }
+      ],
+      "usd": 18.99,
+      "antes": 18.99,
+      "descuento": 0
+    },
+    {
+      "packageid": "251235",
+      "nombre": "ARK Park - Tek Edition (Cosmetic Outfit x 2, Dino Skin x 1)",
+      "apps": [
+        {
+          "appid": "529910",
+          "nombre": "ARK Park"
+        }
+      ],
+      "usd": 22.08,
+      "antes": 22.08,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "529910": {
+      "usd": 18.99,
+      "gratis": false
+    }
+  },
+  "descripcion": "In ARK Park, engage in close encounters with primal species through a series of theme park attractions. Enter by yourself or with a group of adventurous friends, and witness dinosaurs roaming in the wild with your own eyes!",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "21 MAR 2018",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "ARK Park",
+  "acerca": [
+    [
+      "h",
+      "About ARK Park"
+    ],
+    [
+      "p",
+      "ARK Park is a virtual reality multiplayer adventure game designed from the ground up to immerse players in a realistic dinosaur theme park. This interactive experience will fulfill your dreams of entering a world where living, breathing dinosaurs still roam the Earth. Freely explore this grand, virtual world where there's no set plot line or schedule. Join your friends in multiplayer park tours to share the thrill of witnessing over a hundred prehistoric creatures up-close and personal."
+    ],
+    [
+      "h",
+      "Game Features:"
+    ],
+    [
+      "li",
+      "Explore the Expansive Scenery of ARK Park: Visit over 10 unique scenes alone or with a group of friends."
+    ],
+    [
+      "li",
+      "Collect Dinosaur DNA, Gather Materials, and Craft Items: Collect DNA and materials from the dinosaurs you encounter on your excursions, trade them for Engrams at your base camp, then use those Engrams to craft helpful items."
+    ],
+    [
+      "li",
+      "Raise Your Very Own Dinosaurs: During your excursions throughout the park, you may be lucky enough to collect a rare dino egg. Take good care of it until it hatches, and you’ll be able to raise your own dinosaurs from hatchlings to adulthood. Some dinos may even grow to be large enough to ride!"
+    ],
+    [
+      "li",
+      "Defend Vital Technology: Dinosaurs aren’t the most docile creatures - band together with other ARK Park visitors to defend important research outposts and valuable technology from rampaging dinos!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ a pantalla (com)partida",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Coop. a pantalla (com)partida",
+    "Detección de mov. en mando",
+    "Solo para RV",
+    "Remote Play Together",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows 7 SP1, Windows 8.1 or later, Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ I5-4690K"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce® GTX 970 / AMD equivalent or greater"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "25 GB de espacio disponible"
+      ],
+      [
+        "Compatibilidad con RV",
+        "SteamVR or Oculus PC"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO *",
+        "Windows 7 SP1, Windows 8.1 or later, Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel® i7-5960X"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce® GTX 1080 / AMD equivalent or greater"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "30 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_f45fca80a3a5acd8e4ddc39065b7de62edde2219.600x338.jpg?t=1764705616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_f45fca80a3a5acd8e4ddc39065b7de62edde2219.1920x1080.jpg?t=1764705616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_4f3905a5b4d4ac5433d3253f0a2465c5c97347b0.600x338.jpg?t=1764705616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_4f3905a5b4d4ac5433d3253f0a2465c5c97347b0.1920x1080.jpg?t=1764705616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_1d10a0403986d8e0585ec7600c41f1919f6e91df.600x338.jpg?t=1764705616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_1d10a0403986d8e0585ec7600c41f1919f6e91df.1920x1080.jpg?t=1764705616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_698459a0abedbc332aeb05bb50de794bf0295c9e.600x338.jpg?t=1764705616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_698459a0abedbc332aeb05bb50de794bf0295c9e.1920x1080.jpg?t=1764705616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_dddac20506fb2c46eb20f5b30daa614981588d2f.600x338.jpg?t=1764705616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_dddac20506fb2c46eb20f5b30daa614981588d2f.1920x1080.jpg?t=1764705616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_5e7fa79e656a7555b54f70ecbe94248b94d8bef4.600x338.jpg?t=1764705616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_5e7fa79e656a7555b54f70ecbe94248b94d8bef4.1920x1080.jpg?t=1764705616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_cde4104041fcd0c7ce82515a8a9f75350016a19a.600x338.jpg?t=1764705616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_cde4104041fcd0c7ce82515a8a9f75350016a19a.1920x1080.jpg?t=1764705616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_8f129da857d5d47051402c6e4bc1bcf5a3098df0.600x338.jpg?t=1764705616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529910/ss_8f129da857d5d47051402c6e4bc1bcf5a3098df0.1920x1080.jpg?t=1764705616"
+    }
+  ],
+  "web": "http://arkparkvr.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 31250,
+  "youtube": [
+    {
+      "id": "foVslSYOQus",
+      "nombre": "Dev Diary"
+    },
+    {
+      "id": "7VsJZmRZrmM",
+      "nombre": "Teaser"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-02T07:21:16.989Z"
+}

@@ -1,0 +1,315 @@
+{
+  "clave": "elex",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937e-f9ab-730d-8a8a-d34fd585f591",
+  "appid": "411300",
+  "lanzamiento": "2017-10-17",
+  "desarrolladores": [
+    "Piranha Bytes"
+  ],
+  "editores": [
+    "THQ Nordic",
+    "THQ Nordic GmbH",
+    "680",
+    "Piranha Bytes"
+  ],
+  "etiquetas": [
+    "RPG",
+    "Open World",
+    "Singleplayer",
+    "Post-apocalyptic",
+    "Sci-fi"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 72,
+      "cantidad": 12463,
+      "url": "https://store.steampowered.com/app/411300/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 67,
+      "cantidad": 31,
+      "url": "https://metacritic.com/game/elex/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 61,
+      "cantidad": 1072,
+      "url": "https://metacritic.com/game/elex/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 61,
+      "cantidad": 71,
+      "url": "https://opencritic.com/game/4612/elex"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "81995",
+      "nombre": "ELEX",
+      "apps": [
+        {
+          "appid": "411300",
+          "nombre": "ELEX"
+        }
+      ],
+      "usd": 14.99,
+      "antes": 14.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "411300": {
+      "usd": 14.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "732860",
+      "nombre": "ELEX Digital Extras",
+      "gratis": false,
+      "usd": 5.79,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "ELEX es una experiencia artesanal de rol de acción de los premiados creadores de la serie Gothic, ambientado en un nuevo universo postapocalíptico de ciencia ficción fantástica que pone al jugador en un enorme y constante mundo de juego lleno de originales personajes, criaturas mutantes, profundas decisiones morales y una poderosa acción.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Rol"
+  ],
+  "lanzamientoTexto": "17 OCT 2017",
+  "metacritic": {
+    "puntaje": 67,
+    "url": "https://www.metacritic.com/game/pc/elex?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "ELEX",
+  "acerca": [
+    [
+      "p",
+      "ELEX es una experiencia artesanal de rol de acción de los premiados creadores de la serie Gothic, ambientado en un nuevo universo postapocalíptico de ciencia ficción fantástica que pone al jugador en un enorme y constante mundo de juego lleno de originales personajes, criaturas mutantes, profundas decisiones morales y una potente acción."
+    ],
+    [
+      "p",
+      "En ELEX vas a la guerra por un poderoso recurso que da a la gente grandes poderes casi mágicos, pero los convierte en criaturas frías e indiferentes. Tú decides qué controlará el mundo de Magalan: las emociones y la humanidad o la fría lógica sintética."
+    ],
+    [
+      "p",
+      "Características:"
+    ],
+    [
+      "li",
+      "Una constante experiencia de mundo abierto sin barreras y zonas de carga para la experiencia de exploración definitiva"
+    ],
+    [
+      "li",
+      "Exploración vertical: Usa la mochila propulsora para llegar a cualquier lugar del juego"
+    ],
+    [
+      "li",
+      "Un mundo de juego simulado donde todo reacciona a las acciones de los jugadores y produce una atmósfera auténtica"
+    ],
+    [
+      "li",
+      "Un sistema de misiones altamente interconectado que permite elecciones reales al jugador"
+    ],
+    [
+      "li",
+      "Un sistema de combate táctico y desafiante para las batallas cuerpo a cuerpo y a distancia"
+    ],
+    [
+      "li",
+      "Situado en un universo postapocalíptico de ciencia ficción fantástica que combina los aspectos más interesantes de todos los géneros"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Remote Play en TV",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "64-bit Windows 7, Windows 8.1, Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 3570, AMD FX-6350"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GTX 660 2GB, AMD Radeon 7850 2GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "35 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible Sound card"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO *",
+        "64-bit Windows 7, Windows 8.1, Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-4790, AMD FX-8350"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GTX 1060 3GB, AMD RX 480 4GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "35 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible Sound card"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_ca6e4a0a5da94a2002aa7153f80711e40fe6d4f8.600x338.jpg?t=1744710669",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_ca6e4a0a5da94a2002aa7153f80711e40fe6d4f8.1920x1080.jpg?t=1744710669"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_f6eb4ae0d565c937e720776fd91b7c91d115adae.600x338.jpg?t=1744710669",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_f6eb4ae0d565c937e720776fd91b7c91d115adae.1920x1080.jpg?t=1744710669"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_0ba9793767f5234b04066ea96474d7375bd3d211.600x338.jpg?t=1744710669",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_0ba9793767f5234b04066ea96474d7375bd3d211.1920x1080.jpg?t=1744710669"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_f53307d6b7eff854d643dc5a1babe55487e42ba9.600x338.jpg?t=1744710669",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_f53307d6b7eff854d643dc5a1babe55487e42ba9.1920x1080.jpg?t=1744710669"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_dc5c7a26b5587030ab89aae71640c875d0d7a5db.600x338.jpg?t=1744710669",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_dc5c7a26b5587030ab89aae71640c875d0d7a5db.1920x1080.jpg?t=1744710669"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_8221459f8595187de88fd9df58a4f7d2de0f70f8.600x338.jpg?t=1744710669",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_8221459f8595187de88fd9df58a4f7d2de0f70f8.1920x1080.jpg?t=1744710669"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_738bec164a6118a7653a267e8e2f1bb4bfbfc452.600x338.jpg?t=1744710669",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_738bec164a6118a7653a267e8e2f1bb4bfbfc452.1920x1080.jpg?t=1744710669"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_29172397cb2363c7a146c763461a16d6872e82ca.600x338.jpg?t=1744710669",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_29172397cb2363c7a146c763461a16d6872e82ca.1920x1080.jpg?t=1744710669"
+    }
+  ],
+  "web": "http://elexgame.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 11567,
+  "youtube": [
+    {
+      "id": "UmrW9Su6EMs",
+      "nombre": "Prologue Trailer"
+    },
+    {
+      "id": "judBRBCzxYs",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "ATteGV6RsR8",
+      "nombre": "Alb Guild Trailer"
+    },
+    {
+      "id": "xPH5BflHA8Q",
+      "nombre": "Cinematic trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-02T07:21:55.023Z"
+}
