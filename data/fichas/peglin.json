@@ -1,0 +1,293 @@
+{
+  "clave": "peglin",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-4229-7065-b452-12949597d47d",
+  "appid": "1296610",
+  "lanzamiento": "2024-08-27",
+  "desarrolladores": [
+    "Red Nexus Games Inc."
+  ],
+  "editores": [
+    "IndieArk",
+    "Red Nexus Games Inc."
+  ],
+  "etiquetas": [
+    "Deckbuilding",
+    "Roguelike",
+    "Roguelite",
+    "Pinball",
+    "Turn-Based"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 83,
+      "cantidad": 16805,
+      "url": "https://store.steampowered.com/app/1296610/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 67,
+      "cantidad": 31,
+      "url": "https://metacritic.com/game/peglin/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 72,
+      "cantidad": 15,
+      "url": "https://opencritic.com/game/17243/peglin"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "452290",
+      "nombre": "Peglin",
+      "apps": [
+        {
+          "appid": "1296610",
+          "nombre": "Peglin"
+        }
+      ],
+      "usd": 5.03,
+      "antes": 8.39,
+      "descuento": 40
+    }
+  ],
+  "sueltos": {
+    "1296610": {
+      "usd": 5.03,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "4528840",
+      "nombre": "Peglin - Supporter's Pack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2407280",
+      "nombre": "Peglin Original Soundtrack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 40
+    }
+  ],
+  "descripcion": "Peglin is a Pachinko Roguelike - Fight enemies by collecting special orbs and popping pegs to deal damage. Acquire special relics that radically change the game and ensure no two runs are the same. Aim carefully to survive in this unique turn-based RPG!",
+  "generos": [
+    "Casual",
+    "Indie",
+    "Rol",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "27 AGO 2024",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Peglin",
+  "acerca": [
+    [
+      "p",
+      "The dragons have been popping peglins and stealing all of your gold for as long as you can remember. Enough is enough. It's time to venture through the woods, conquer the fortress, and delve into the heart of the dragon's lair to take back what's yours and teach those dragons a lesson."
+    ],
+    [
+      "p",
+      "Peglin plays like a combination of Peggle and Slay the Spire. The enemies are tough, and if you're defeated your run is over, but you've got powerful orbs with special effects and incredible relics that influence both your enemies and the physics you'll use to defeat them."
+    ],
+    [
+      "h",
+      "Features:"
+    ],
+    [
+      "p",
+      "Collect and upgrade powerful orbs and relics to defeat the monsters and bosses that stand in your way."
+    ],
+    [
+      "p",
+      "Fight enemies with Pachinko-like gameplay - hit more pegs to do more damage. Use crit potions, refresh potions, and bombs wisely."
+    ],
+    [
+      "p",
+      "Explore a new map every time , with different orbs, enemies, and surprises along the way."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Estadísticas",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7"
+      ],
+      [
+        "Procesador",
+        "2.0GHz"
+      ],
+      [
+        "Memoria",
+        "2048 MB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Integrated Graphics"
+      ],
+      [
+        "Almacenamiento",
+        "300 MB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_1a2afdad48b809a7adecea90516889316d4f21bc.600x338.jpg?t=1779945876",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_1a2afdad48b809a7adecea90516889316d4f21bc.1920x1080.jpg?t=1779945876"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_71770eca91f44432783fbb971543b36f5f1023e1.600x338.jpg?t=1779945876",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_71770eca91f44432783fbb971543b36f5f1023e1.1920x1080.jpg?t=1779945876"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_a2148dcb2289ea71fe88911e39267f389e3488f5.600x338.jpg?t=1779945876",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_a2148dcb2289ea71fe88911e39267f389e3488f5.1920x1080.jpg?t=1779945876"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_ac8f1e46cf60585360ff4f0fc9bd5044c9fd1b59.600x338.jpg?t=1779945876",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_ac8f1e46cf60585360ff4f0fc9bd5044c9fd1b59.1920x1080.jpg?t=1779945876"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_7f3795f1512e60d0b75a501bdfe01f7006f0e939.600x338.jpg?t=1779945876",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_7f3795f1512e60d0b75a501bdfe01f7006f0e939.1920x1080.jpg?t=1779945876"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_320848b6c9ab0e7c1c350e3e3b254cb94535c59a.600x338.jpg?t=1779945876",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_320848b6c9ab0e7c1c350e3e3b254cb94535c59a.1920x1080.jpg?t=1779945876"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_d9500deafacd3157289e864bdd60067a702b9b54.600x338.jpg?t=1779945876",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_d9500deafacd3157289e864bdd60067a702b9b54.1920x1080.jpg?t=1779945876"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_949ba19379dde78882c778cf4499f9a3a3a0e179.600x338.jpg?t=1779945876",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_949ba19379dde78882c778cf4499f9a3a3a0e179.1920x1080.jpg?t=1779945876"
+    }
+  ],
+  "web": "https://rednexus.games/",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 133512,
+  "youtube": [
+    {
+      "id": "hoSRP-w-5K0",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "5LbH3gaKX-0",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "MMt97Szjjls",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-02T00:23:20.472Z"
+}

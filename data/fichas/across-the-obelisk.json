@@ -1,0 +1,447 @@
+{
+  "clave": "across the obelisk",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-4642-739b-8bbb-33ee280ee65d",
+  "appid": "1385380",
+  "lanzamiento": "2022-08-15",
+  "desarrolladores": [
+    "Dreamsite Games"
+  ],
+  "editores": [
+    "Paradox Interactive",
+    "Paradox Arc",
+    "Paradox Interactive AB",
+    "Paradox",
+    "Dreamsite Games"
+  ],
+  "etiquetas": [
+    "Casual",
+    "Adventure",
+    "Tactical",
+    "Turn-Based Strategy",
+    "Roguelike Deckbuilder"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 80,
+      "cantidad": 10766,
+      "url": "https://store.steampowered.com/app/1385380/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 71,
+      "cantidad": 14,
+      "url": "https://metacritic.com/game/across-the-obelisk/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "486147",
+      "nombre": "Across the Obelisk",
+      "apps": [
+        {
+          "appid": "1385380",
+          "nombre": "Across the Obelisk"
+        }
+      ],
+      "usd": 4.19,
+      "antes": 11.99,
+      "descuento": 65
+    },
+    {
+      "packageid": "1669718",
+      "nombre": "Across the Obelisk - Essential Edition",
+      "apps": [
+        {
+          "appid": "1385380",
+          "nombre": "Across the Obelisk"
+        },
+        {
+          "appid": "2666340",
+          "nombre": "Across the Obelisk: Amelia, the Queen"
+        },
+        {
+          "appid": "2325780",
+          "nombre": "Across the Obelisk: The Wolf Wars"
+        }
+      ],
+      "usd": 6.99,
+      "antes": 17.49,
+      "descuento": 60
+    }
+  ],
+  "sueltos": {
+    "1385380": {
+      "usd": 4.19,
+      "gratis": false
+    },
+    "2325780": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "2666340": {
+      "usd": 2.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 16,
+  "dlcLista": [
+    {
+      "appid": "4868680",
+      "nombre": "Across the Obelisk: Deadly Sins Season Pack",
+      "gratis": false,
+      "usd": 3.14,
+      "descuento": 10
+    },
+    {
+      "appid": "3930240",
+      "nombre": "Across the Obelisk: The Shattered Remnant",
+      "gratis": false,
+      "usd": 2.19,
+      "descuento": 0
+    },
+    {
+      "appid": "4194030",
+      "nombre": "Across the Obelisk: Frostforged Season Pack",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 20
+    },
+    {
+      "appid": "3875470",
+      "nombre": "Across the Obelisk: Necropolis Of The Damned",
+      "gratis": false,
+      "usd": 8.59,
+      "descuento": 0
+    },
+    {
+      "appid": "4013420",
+      "nombre": "Across the Obelisk: Golden Season Pack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3473700",
+      "nombre": "Across the Obelisk: Tulah, the Spider Queen",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3473720",
+      "nombre": "Across the Obelisk: The Sunken Temple",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3185630",
+      "nombre": "Across the Obelisk: Shores of Sahti",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3185640",
+      "nombre": "Across the Obelisk: Bernard, the Alchemist",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3185650",
+      "nombre": "Across the Obelisk: Sigrun, the Valkyrie",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2879690",
+      "nombre": "Across the Obelisk: The Obsidian Uprising",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2879680",
+      "nombre": "Across the Obelisk: Nenukil, the Engineer",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2666340",
+      "nombre": "Across the Obelisk: Amelia, the Queen",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2168960",
+      "nombre": "Across the Obelisk: Spooky Night in Senenthia",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2325780",
+      "nombre": "Across the Obelisk: The Wolf Wars",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2511580",
+      "nombre": "Across the Obelisk: Sands of Ulminin",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Un título de construcción de mazos roguelite donde cada decisión cuenta! Crea mazos de un poder abrumador. Viaja en solitario o con hasta tres amigos. ¡Planea el camino de tu grupo y enfréntate a poderosos enemigos en tu misión de salvar el reino de Senenthia en Across the Obelisk!",
+  "generos": [
+    "Aventura",
+    "Indie",
+    "Rol",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "16 AGO 2022",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Across the Obelisk",
+  "acerca": [
+    [
+      "p",
+      "¡Aúna fuerzas con tus amigos y vive la experiencia de construcción de mazos roguelite como nunca!"
+    ],
+    [
+      "p",
+      "Crea mazos de un enorme poder y lidera a tu grupo en una misión apasionante para rescatar un reino sumido en el caos."
+    ],
+    [
+      "p",
+      "Elige bien; tus decisiones tienen consecuencias. ¿Te atreves a cruzar el obelisco?"
+    ],
+    [
+      "li",
+      "Planea tu estrategia, pero debes estar preparado para adaptarte cuando te encuentres con eventos generados por procedimientos."
+    ],
+    [
+      "li",
+      "Crea mazos a partir de más de 500 cartas, con más de 300 objetos y 16 héroes de cuatro clases distintas."
+    ],
+    [
+      "li",
+      "Toma el control de tu grupo de cuatro héroes o trae a otros aventureros a tu aventura en el modo cooperativo para entre 2 y 4 jugadores."
+    ],
+    [
+      "li",
+      "Coordina a tu grupo en el combate táctico y experimenta con combinaciones de distintas clases para descubrir formas totalmente distintas de jugar."
+    ],
+    [
+      "li",
+      "Enfréntate a jefes poderosos y supera eventos y misiones donde tus decisiones afectarán al desarrollo de la historia."
+    ],
+    [
+      "li",
+      "Disfruta de una rejugabilidad ilimitada con tres modos de juego en profundidad para dominar."
+    ],
+    [
+      "p",
+      "Tu misión entraña un alto riesgo: rescatar a la hija del rey de las garras del traicionero lord Hanshek antes de que la elimine."
+    ],
+    [
+      "p",
+      "El destino de tu grupo y el de Senenthia está en tus manos. ¿Qué harás?"
+    ],
+    [
+      "li",
+      "El objetivo de tu misión está escrito en piedra, pero a cada paso hay nuevos giros y sorpresas. ¿Cómo te las apañarás si no hay dos aventuras iguales?"
+    ],
+    [
+      "li",
+      "Tus decisiones cuentan. ¿Qué camino tomarás esta vez? ¿A quién salvarás? ¿A quién dejarás atrás?"
+    ],
+    [
+      "li",
+      "¡La cooperación es fundamental! Decide con tus compañeros qué es lo mejor para el grupo. ¿Ayudarás al pueblo de Senenthia en tu aventura o buscarás egoístamente un botín épico?"
+    ],
+    [
+      "li",
+      "Gana EXP y desbloquea puntos de ventajas para personalizar y mejorar tus mazos. Enfréntate a cuatro actos; cada uno con su propio jefe temible, ¡pero ten cuidado con los eventos aleatorios!"
+    ],
+    [
+      "li",
+      "Construye tu mazo entre una enorme selección de cartas y objetos que se pueden mejorar. Cada vez que entres a Senenthia, tendrás nuevos combos más poderosos a tu disposición."
+    ],
+    [
+      "li",
+      "Combina las clases de personajes de distintas formas para encontrar el estilo de juego que va contigo. ¿Abrumarás a tus enemigos con poderosos guerreros o te valdrás de tu astucia y mandarás a exploradores escurridizos?"
+    ],
+    [
+      "li",
+      "¿Buscas un desafío roguelike de cuidado? Prueba el modo Obelisco. ¡Crea mazos exclusivos y embárcate en una aventura aleatoria donde la clave es prepararse para cualquier cosa!"
+    ],
+    [
+      "li",
+      "Descubre combinaciones interminables de cartas, objetos, héroes y clases. Y el mismo número de formas de planificar tu ascenso a la gloria."
+    ],
+    [
+      "li",
+      "Las actualizaciones y lanzamientos de contenido periódicos te harán regresar a Senenthia una y otra vez."
+    ],
+    [
+      "li",
+      "¿Quieres medirte con otros jugadores? Prueba el modo de desafío semanal. El mazo y el mapa son predeterminados, así que el éxito depende de tu habilidad."
+    ],
+    [
+      "li",
+      "Aúna fuerzas con otros jugadores, sea cual sea su plataforma, gracias al crossplay."
+    ],
+    [
+      "li",
+      "Invita a tus amigos a acompañarte en tu aventura cuando se compartan los DLC de historia entre todas las plataformas de tu grupo."
+    ],
+    [
+      "li",
+      "«Una partidita más». Disfruta de una jugabilidad interminable de una variedad incomparable: ¡Across the Obelisk recompensa la experimentación para que siempre vuelvas a por más!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Steam Cloud",
+    "Tablas de clasificación de Steam",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "2.0 Ghz"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "1Gb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable)"
+      ],
+      [
+        "Almacenamiento",
+        "1 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": null
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/32f3bd9d23e4bdfe81494bef4cdbb9ba672c0b83/ss_32f3bd9d23e4bdfe81494bef4cdbb9ba672c0b83.600x338.jpg?t=1795793773",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/32f3bd9d23e4bdfe81494bef4cdbb9ba672c0b83/ss_32f3bd9d23e4bdfe81494bef4cdbb9ba672c0b83.1920x1080.jpg?t=1795793773"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/dda9af3fe21a7864acaa5b48991f9959972c9c61/ss_dda9af3fe21a7864acaa5b48991f9959972c9c61.600x338.jpg?t=1795793773",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/dda9af3fe21a7864acaa5b48991f9959972c9c61/ss_dda9af3fe21a7864acaa5b48991f9959972c9c61.1920x1080.jpg?t=1795793773"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/c0fd97b514bc02215beea35cc3fa86f1a874db97/ss_c0fd97b514bc02215beea35cc3fa86f1a874db97.600x338.jpg?t=1795793773",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/c0fd97b514bc02215beea35cc3fa86f1a874db97/ss_c0fd97b514bc02215beea35cc3fa86f1a874db97.1920x1080.jpg?t=1795793773"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/9c3a2c2d03cf323a21853ff20144415a184efcde/ss_9c3a2c2d03cf323a21853ff20144415a184efcde.600x338.jpg?t=1795793773",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/9c3a2c2d03cf323a21853ff20144415a184efcde/ss_9c3a2c2d03cf323a21853ff20144415a184efcde.1920x1080.jpg?t=1795793773"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/a8556fdfe01f1843a168c3fb2770f606bc06935a/ss_a8556fdfe01f1843a168c3fb2770f606bc06935a.600x338.jpg?t=1795793773",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/a8556fdfe01f1843a168c3fb2770f606bc06935a/ss_a8556fdfe01f1843a168c3fb2770f606bc06935a.1920x1080.jpg?t=1795793773"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/58c9fccbbdf7978e5826b0031b3a9a791c76679c/ss_58c9fccbbdf7978e5826b0031b3a9a791c76679c.600x338.jpg?t=1795793773",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/58c9fccbbdf7978e5826b0031b3a9a791c76679c/ss_58c9fccbbdf7978e5826b0031b3a9a791c76679c.1920x1080.jpg?t=1795793773"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/0725e5d26b68956ea39e1b4a41583a1f871bff84/ss_0725e5d26b68956ea39e1b4a41583a1f871bff84.600x338.jpg?t=1795793773",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/0725e5d26b68956ea39e1b4a41583a1f871bff84/ss_0725e5d26b68956ea39e1b4a41583a1f871bff84.1920x1080.jpg?t=1795793773"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/68a27bb1920410186166f39ce75b9a44819fe590/ss_68a27bb1920410186166f39ce75b9a44819fe590.600x338.jpg?t=1795793773",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/68a27bb1920410186166f39ce75b9a44819fe590/ss_68a27bb1920410186166f39ce75b9a44819fe590.1920x1080.jpg?t=1795793773"
+    }
+  ],
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "igdbIntentado": true,
+  "igdb": 143000,
+  "youtube": [
+    {
+      "id": "G3MF2yo_fJQ",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "fYkPwFQZmdA",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-02T00:24:19.409Z"
+}

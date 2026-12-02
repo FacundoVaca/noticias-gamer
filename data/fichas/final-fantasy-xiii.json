@@ -1,0 +1,291 @@
+{
+  "clave": "final fantasy xiii",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-0120-723c-be2b-6037706890d2",
+  "appid": "292120",
+  "lanzamiento": "2014-10-09",
+  "desarrolladores": [
+    "Square Enix",
+    "Square Enix."
+  ],
+  "editores": [
+    "Square Enix"
+  ],
+  "etiquetas": [
+    "JRPG",
+    "RPG",
+    "Female Protagonist",
+    "Great Soundtrack",
+    "Linear"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 74,
+      "cantidad": 16473,
+      "url": "https://store.steampowered.com/app/292120/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 65,
+      "cantidad": 6,
+      "url": "https://metacritic.com/game/final-fantasy-xiii/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 64,
+      "cantidad": 2090,
+      "url": "https://metacritic.com/game/final-fantasy-xiii/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 52,
+      "cantidad": 4,
+      "url": "https://opencritic.com/game/11967/final-fantasy-xiii"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "44036",
+      "nombre": "FINAL FANTASY XIII",
+      "apps": [
+        {
+          "appid": "292120",
+          "nombre": "FINAL FANTASY® XIII"
+        }
+      ],
+      "usd": 5.19,
+      "antes": 12.99,
+      "descuento": 60
+    }
+  ],
+  "sueltos": {
+    "292120": {
+      "usd": 5.19,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 3,
+  "dlcLista": [
+    {
+      "appid": "3372140",
+      "nombre": "FINAL FANTASY XIII Original Soundtrack",
+      "gratis": false,
+      "usd": 10.8,
+      "descuento": 10
+    },
+    {
+      "appid": "3372150",
+      "nombre": "FINAL FANTASY XIII Original Soundtrack PLUS",
+      "gratis": false,
+      "usd": 6.84,
+      "descuento": 10
+    },
+    {
+      "appid": "4425330",
+      "nombre": "Piano Collections FINAL FANTASY XIII",
+      "gratis": false,
+      "usd": 8.9,
+      "descuento": 10
+    }
+  ],
+  "descripcion": "Final Fantasy XIII es un juego de rol en el que unos valientes humanos se enfrentan a su destino en la utópica urbe flotante del Nido y el prístino mundo de Paals. Sigue a Lightning a través de intensos combates y aventúrate en un nuevo y misterioso mundo.",
+  "generos": [
+    "Rol"
+  ],
+  "lanzamientoTexto": "9 OCT 2014",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "FINAL FANTASY® XIII",
+  "acerca": [
+    [
+      "p",
+      "¿TIENES EL CORAJE NECESARIO PARA ENFRENTARTE A TU DESTINO?"
+    ],
+    [
+      "p",
+      "Cuando un terrible peligro amenaza con sumir el mundo flotante del Nido en el caos, la vida de un grupo de desconocidos da un giro inesperado al quedar marcados como enemigos del estado. La población, aterrada, pide a gritos su sangre y el ejército parece más que dispuesto a derramarla en aras de la paz. Su única esperanza es emprender la huída. Únete en su lucha desesperada contra las fuerzas que rigen su destino y evita una catástrofe sin precedentes."
+    ],
+    [
+      "p",
+      "Gracias a su historia inolvidable, un sistema de combate inigualable que une acción y estrategia y unos gráficos y unas secuencias de vídeo que te dejarán con la boca abierta, FINAL FANTASY XIII es el futuro de los videojuegos."
+    ],
+    [
+      "li",
+      "Final Fantasy XIII ha sido optimizado para PC, donde se ejecuta a 60fps y es compatible con el modo de pantalla completa."
+    ],
+    [
+      "li",
+      "Contará con voces en inglés y japonés."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Dificultad ajustable",
+    "Jugable sin restricciones de tiempo",
+    "Sonido estéreo",
+    "Sonido envolvente",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Remote Play en móvil",
+    "Remote Play en tableta",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows® XP SP2 or later"
+      ],
+      [
+        "Procesador",
+        "2GHz Dual Core CPU"
+      ],
+      [
+        "Memoria",
+        "1 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® Geforce® 8 Series/ ATI Radeon™ HD 2000 series VRAM 256MB or later"
+      ],
+      [
+        "DirectX",
+        "Versión 9.0c"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Sound card compatible with DirectX® 9.0c"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO *",
+        "Windows® Vista/ 7/ 8"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ 2 Quad (2.66 GHz)/ AMD Phenom™ II X4 (2.8 GHz) processor"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® Geforce® GTX™ 460/ ATI Radeon™ HD 5870"
+      ],
+      [
+        "DirectX",
+        "Versión 9.0c"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX® 9.0C compatible sound card"
+      ],
+      [
+        "*Maximum supported frame rate",
+        "60fps"
+      ],
+      [
+        "",
+        "*A game controller using Xinput is recomended for this game. (If using a DirectInput based controller, please use the driver side key configuration to adjust settings as required )"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_0cec13de14f2bfaecc1e66fe5ec2051e3acd0679.600x338.jpg?t=1775176878",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_0cec13de14f2bfaecc1e66fe5ec2051e3acd0679.1920x1080.jpg?t=1775176878"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_02d9c5fd6308948221b1bef8509dfd6000e7d7d9.600x338.jpg?t=1775176878",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_02d9c5fd6308948221b1bef8509dfd6000e7d7d9.1920x1080.jpg?t=1775176878"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_c0dc1ccba0c459e86c03b13ab98121a9d4900075.600x338.jpg?t=1775176878",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_c0dc1ccba0c459e86c03b13ab98121a9d4900075.1920x1080.jpg?t=1775176878"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_9f9c7917deb65825d0f953e8435d30991081569b.600x338.jpg?t=1775176878",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_9f9c7917deb65825d0f953e8435d30991081569b.1920x1080.jpg?t=1775176878"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_b0b5fab50e290f1225a19d98b85458c7c6f4f27c.600x338.jpg?t=1775176878",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_b0b5fab50e290f1225a19d98b85458c7c6f4f27c.1920x1080.jpg?t=1775176878"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_129084b82f27e7d526bd2d91cde741e73885b786.600x338.jpg?t=1775176878",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/ss_129084b82f27e7d526bd2d91cde741e73885b786.1920x1080.jpg?t=1775176878"
+    }
+  ],
+  "web": "http://www.square-enix.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 13,
+  "igdbIntentado": true,
+  "igdb": 389,
+  "youtube": [
+    {
+      "id": "Nh7_ZZUsPss",
+      "nombre": "Final Fantasy XIII Trailer 2"
+    },
+    {
+      "id": "ZgzuJ2rBS84",
+      "nombre": "Final Fantasy XIII Trailer 1"
+    },
+    {
+      "id": "WCFiSz8ezRI",
+      "nombre": "PC Trailer"
+    },
+    {
+      "id": "mDjT2TkHSyQ",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-02T00:24:25.086Z"
+}
