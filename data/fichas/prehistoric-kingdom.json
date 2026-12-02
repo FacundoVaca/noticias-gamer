@@ -1,0 +1,296 @@
+{
+  "clave": "prehistoric kingdom",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-1eca-7317-833c-124f015aba11",
+  "appid": "666150",
+  "lanzamiento": "2022-04-27",
+  "desarrolladores": [
+    "Blue Meridian"
+  ],
+  "editores": [
+    "Crytivo Games Inc",
+    "Crytivo",
+    "GMG Label Limited",
+    "Crytivo Games",
+    "Crytivo Inc."
+  ],
+  "etiquetas": [
+    "Dinosaurs",
+    "Management",
+    "Building",
+    "Sandbox",
+    "Simulation"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 91,
+      "cantidad": 5915,
+      "url": "https://store.steampowered.com/app/666150/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 68,
+      "cantidad": 10,
+      "url": "https://metacritic.com/game/prehistoric-kingdom/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "189214",
+      "nombre": "Prehistoric Kingdom",
+      "apps": [
+        {
+          "appid": "666150",
+          "nombre": "Prehistoric Kingdom"
+        }
+      ],
+      "usd": 11.24,
+      "antes": 14.99,
+      "descuento": 25
+    }
+  ],
+  "sueltos": {
+    "666150": {
+      "usd": 11.24,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "2562770",
+      "nombre": "Prehistoric Kingdom: Digital Artbook, Vol. 1",
+      "gratis": false,
+      "usd": 2.69,
+      "descuento": 25
+    },
+    {
+      "appid": "2563080",
+      "nombre": "Prehistoric Kingdom: Soundtrack, Vol. 1",
+      "gratis": false,
+      "usd": 1.86,
+      "descuento": 25
+    }
+  ],
+  "descripcion": "Ponte al frente de un parque y diseña el zoo ideal para las criaturas más extraordinarias de la naturaleza.",
+  "generos": [
+    "Indie",
+    "Simuladores",
+    "Estrategia",
+    "Acceso anticipado"
+  ],
+  "lanzamientoTexto": "27 ABR 2022",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Prehistoric Kingdom",
+  "acerca": [
+    [
+      "p",
+      "Ponte al frente de un parque y diseña el zoo ideal para las criaturas más extraordinarias de la naturaleza."
+    ],
+    [
+      "p",
+      "Descubre decenas de especies extintas, cría animales en incubadoras y libéralos en tu parque. Construye un parque de éxito capaz de satisfacer las necesidades cada vez mayores de los visitantes, el personal y los animales hambrientos."
+    ],
+    [
+      "p",
+      "Desde el majestuoso mamut lanudo hasta el imponente espinosaurio, revierte la extinción y devuelve la vida a una variada selección de más de 50 especies de animales prehistóricos."
+    ],
+    [
+      "p",
+      "Observa cómo pasan gradualmente de crías a adultos mientras sus proporciones, sonidos y comportamientos cambian en tiempo real. Necesitan comer, beber, dormir y satisfacer sus necesidades sociales mediante comportamientos dinámicos, como formar manadas e interactuar con otros miembros de su especie."
+    ],
+    [
+      "p",
+      "Diseña parques espectaculares en una enorme área de juego y atrae a multitudes de todo el mundo. Excava ríos, eleva montañas o construye instalaciones pieza a pieza con herramientas de creación de gran precisión."
+    ],
+    [
+      "p",
+      "Elige entre una selección de construcciones prefabricadas temáticas o utiliza Steam Workshop para compartir o descargar estructuras listas para usar, como restaurantes, aseos y plataformas de observación."
+    ],
+    [
+      "p",
+      "Organiza la logística de tu zoo y coloca las infraestructuras esenciales en puntos estratégicos para que todo funcione con la máxima eficiencia."
+    ],
+    [
+      "p",
+      "Importa o produce recursos y distribúyelos por todo el zoo con la ayuda de empleados a los que puedes formar, para mantener abastecidos los quioscos y los comederos. ¡Y no te olvides de recoger esos montones de excrementos!"
+    ],
+    [
+      "p",
+      "Descubre tu zoo de cerca con el modo en primera persona y explóralo desde otra perspectiva. Mira a través de unos prismáticos, entra en los recintos de los animales o siéntate un rato en un banco en este modo inmersivo e interactivo."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Steam Workshop",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7/8/8.1/10 64bit"
+      ],
+      [
+        "Procesador",
+        "Intel i5-2300/AMD FX-4300"
+      ],
+      [
+        "Memoria",
+        "12 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "nVidia GTX 1060 (4GB)/AMD R9 380 (4GB)"
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7/8/8.1/10 64bit"
+      ],
+      [
+        "Procesador",
+        "Intel i7-4770/AMD FX-8350"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "nVidia RTX 2060 (6GB)/AMD RX 5600 XT (6GB)"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/ss_d21a16d1784a7f0577933a898b4145a6e69a5d65.600x338.jpg?t=1792601341",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/ss_d21a16d1784a7f0577933a898b4145a6e69a5d65.1920x1080.jpg?t=1792601341"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/756b7fea6a0b859aa048bea19bb330871e7ebc8b/ss_756b7fea6a0b859aa048bea19bb330871e7ebc8b.600x338.jpg?t=1792601341",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/756b7fea6a0b859aa048bea19bb330871e7ebc8b/ss_756b7fea6a0b859aa048bea19bb330871e7ebc8b.1920x1080.jpg?t=1792601341"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/ea4456ba038d4d4b514e413f992d7f8e2494286a/ss_ea4456ba038d4d4b514e413f992d7f8e2494286a.600x338.jpg?t=1792601341",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/ea4456ba038d4d4b514e413f992d7f8e2494286a/ss_ea4456ba038d4d4b514e413f992d7f8e2494286a.1920x1080.jpg?t=1792601341"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/17aa4e50df9a4392a0b8c14d5dd459f20528f677/ss_17aa4e50df9a4392a0b8c14d5dd459f20528f677.600x338.jpg?t=1792601341",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/17aa4e50df9a4392a0b8c14d5dd459f20528f677/ss_17aa4e50df9a4392a0b8c14d5dd459f20528f677.1920x1080.jpg?t=1792601341"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/8a4a74c14a8386bf50de85ace4682aa1a21d115a/ss_8a4a74c14a8386bf50de85ace4682aa1a21d115a.600x338.jpg?t=1792601341",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/8a4a74c14a8386bf50de85ace4682aa1a21d115a/ss_8a4a74c14a8386bf50de85ace4682aa1a21d115a.1920x1080.jpg?t=1792601341"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/6edc3615f6f08884c2c2cda664c7db6ded059324/ss_6edc3615f6f08884c2c2cda664c7db6ded059324.600x338.jpg?t=1792601341",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/6edc3615f6f08884c2c2cda664c7db6ded059324/ss_6edc3615f6f08884c2c2cda664c7db6ded059324.1920x1080.jpg?t=1792601341"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/ss_0536560bcbf55d243ea84becda834c23280f306c.600x338.jpg?t=1792601341",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/ss_0536560bcbf55d243ea84becda834c23280f306c.1920x1080.jpg?t=1792601341"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/ss_985f8cf3c0cd45b77e89f130e1d29406a165d241.600x338.jpg?t=1792601341",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666150/ss_985f8cf3c0cd45b77e89f130e1d29406a165d241.1920x1080.jpg?t=1792601341"
+    }
+  ],
+  "web": "http://prehistorickingdom.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 54499,
+  "youtube": [
+    {
+      "id": "YxMYHWlZMbg",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "-rVka6WoUFs",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "QFhSK9qcH1M",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "yKrvqjhPD8M",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-02T23:23:33.674Z"
+}
