@@ -1,0 +1,470 @@
+{
+  "clave": "victoria 3",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-507f-7246-b194-8bdf32662c2c",
+  "appid": "529340",
+  "lanzamiento": "2022-10-25",
+  "desarrolladores": [
+    "Paradox",
+    "Paradox Development Studio"
+  ],
+  "editores": [
+    "Paradox Interactive",
+    "Paradox",
+    "Paradox Interactive AB",
+    "Paradox Development Studio"
+  ],
+  "etiquetas": [
+    "Strategy",
+    "Simulation",
+    "Grand Strategy",
+    "Economy",
+    "Political Sim"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 71,
+      "cantidad": 41590,
+      "url": "https://store.steampowered.com/app/529340/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 81,
+      "cantidad": 36,
+      "url": "https://metacritic.com/game/victoria-3/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 55,
+      "cantidad": 278,
+      "url": "https://metacritic.com/game/victoria-3/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 82,
+      "cantidad": 42,
+      "url": "https://opencritic.com/game/13881/victoria-3"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "754114",
+      "nombre": "Victoria 3",
+      "apps": [
+        {
+          "appid": "529340",
+          "nombre": "Victoria 3"
+        }
+      ],
+      "usd": 10.49,
+      "antes": 34.99,
+      "descuento": 70
+    },
+    {
+      "packageid": "1576066",
+      "nombre": "Victoria 3: New Player's Choice",
+      "apps": [
+        {
+          "appid": "529340",
+          "nombre": "Victoria 3"
+        },
+        {
+          "appid": "2071471",
+          "nombre": "Victoria 3: American Buildings Pack"
+        },
+        {
+          "appid": "3450170",
+          "nombre": "Victoria 3: Charters of Commerce - Mechanics Pack"
+        },
+        {
+          "appid": "2411231",
+          "nombre": "Victoria 3: Sphere of Influence - Expansion"
+        }
+      ],
+      "usd": 24.49,
+      "antes": 48.99,
+      "descuento": 50
+    }
+  ],
+  "sueltos": {
+    "529340": {
+      "usd": 10.49,
+      "gratis": false
+    },
+    "2071471": {
+      "usd": 24.49,
+      "gratis": false
+    },
+    "2411231": {
+      "usd": 14.69,
+      "gratis": false
+    },
+    "3450170": {
+      "usd": 11.19,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 17,
+  "dlcLista": [
+    {
+      "appid": "4314670",
+      "nombre": "Victoria 3: Century of Strife - Immersion Pack",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4314630",
+      "nombre": "Victoria 3: Volume 3",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4314650",
+      "nombre": "Victoria 3: The Great Wave - Expansion",
+      "gratis": false,
+      "usd": 20.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3450170",
+      "nombre": "Victoria 3: Charters of Commerce - Mechanics Pack",
+      "gratis": false,
+      "usd": 11.19,
+      "descuento": 20
+    },
+    {
+      "appid": "2411231",
+      "nombre": "Victoria 3: Sphere of Influence - Expansion",
+      "gratis": false,
+      "usd": 14.69,
+      "descuento": 30
+    },
+    {
+      "appid": "4314660",
+      "nombre": "Victoria 3: State and Revolution - Immersion Pack",
+      "gratis": false,
+      "usd": 10.49,
+      "descuento": 0
+    },
+    {
+      "appid": "3562890",
+      "nombre": "Victoria 3: Iberian Twilight - Immersion Pack",
+      "gratis": false,
+      "usd": 5.59,
+      "descuento": 20
+    },
+    {
+      "appid": "3562730",
+      "nombre": "Victoria 3: National Awakening - Immersion Pack",
+      "gratis": false,
+      "usd": 5.24,
+      "descuento": 25
+    },
+    {
+      "appid": "3174360",
+      "nombre": "Victoria 3: Pivot of Empire - Immersion Pack",
+      "gratis": false,
+      "usd": 4.19,
+      "descuento": 40
+    },
+    {
+      "appid": "2800730",
+      "nombre": "Victoria 3: Trains - Bonus Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2591240",
+      "nombre": "Victoria 3: Colossus of the South - Region Pack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 40
+    },
+    {
+      "appid": "2282100",
+      "nombre": "Victoria 3: Voice of the People - Immersion Pack",
+      "gratis": false,
+      "usd": 5.24,
+      "descuento": 50
+    },
+    {
+      "appid": "3562810",
+      "nombre": "Victoria 3: Songs of the Homeland - Music Pack",
+      "gratis": false,
+      "usd": 2.44,
+      "descuento": 30
+    },
+    {
+      "appid": "2411230",
+      "nombre": "Victoria 3: Dawn of Wonder - Art Pack",
+      "gratis": false,
+      "usd": 2.09,
+      "descuento": 40
+    },
+    {
+      "appid": "2348450",
+      "nombre": "Victoria 3: Melodies for the Masses - Music Pack",
+      "gratis": false,
+      "usd": 1.74,
+      "descuento": 50
+    },
+    {
+      "appid": "3562940",
+      "nombre": "Victoria 3: Trade Ships - Bonus Pack",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4314640",
+      "nombre": "Victoria 3: Warships - Bonus Pack",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Paradox Development Studio te invita a formar tu sociedad ideal en el tumulto del siglo XIX, con todas sus emociones y transformaciones. Equilibra los intereses contrapuestos de tu sociedad y hazte un hueco en Victoria 3, uno de los juegos más esperados de la historia de Paradox.",
+  "generos": [
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "25 OCT 2022",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Victoria 3",
+  "acerca": [
+    [
+      "p",
+      "Paradox Development Studio te invita a formar tu sociedad ideal en el tumulto del siglo XIX, con todas sus emociones y transformaciones. Equilibra los intereses contrapuestos de tu sociedad y hazte un hueco en Victoria 3, uno de los juegos más esperados de la historia de Paradox."
+    ],
+    [
+      "p",
+      "Lidera a docenas de naciones de todo el mundo desde 1836 hasta 1936. Agrícola o industrial, tradicional o radical, pacífica o expansionista... Tú eliges."
+    ],
+    [
+      "p",
+      "Grupos de población detallados con sus propias aspiraciones políticas y necesidades económicas."
+    ],
+    [
+      "p",
+      "Reforma tu gobierno y la constitución para aprovechar las innovaciones sociales o bien conserva la estabilidad de la nación aferrándote a la tradición frente a los revolucionarios."
+    ],
+    [
+      "p",
+      "Investiga nuevas tecnologías o ideas transformadoras para mejorar la situación de tu nación."
+    ],
+    [
+      "p",
+      "Amplía tu industria para aprovechar los bienes lucrativos y grava los beneficios para contribuir a la prosperidad nacional."
+    ],
+    [
+      "p",
+      "Importa materias primas baratas para cubrir tus necesidades básicas mientras encuentras nuevos mercados para tus artículos procesados."
+    ],
+    [
+      "p",
+      "Asegura los bienes vitales para impulsar tu economía avanzada y controlar el destino de los imperios."
+    ],
+    [
+      "p",
+      "Balancea la mano de obra disponible con las necesidades de nuevos tipos de trabajadores."
+    ],
+    [
+      "p",
+      "Usa tus artimañas diplomáticas para tejer una enmarañada red mundial de pactos, relaciones, alianzas y rivalidades con las que afianzar tu posición diplomática en la escena mundial."
+    ],
+    [
+      "p",
+      "Sírvete de amenazas, destreza militar y faroles para convencer a tus enemigos de que les conviene retirarse de los conflictos."
+    ],
+    [
+      "p",
+      "Aumenta tu fuerza económica y militar a expensas de tus rivales."
+    ],
+    [
+      "p",
+      "Acumula prestigio y el respeto de tus enemigos a medida que levantas un gigante industrial en tu nación o en un imperio del extranjero."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Steam Workshop",
+    "Alternativas de color",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Opción solo teclado",
+    "Opción solo ratón",
+    "Jugable sin restricciones de tiempo",
+    "Guardar en cualquier momento"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows® 10 Home 64 Bit"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5-3470 | AMD® FX™ 9370 (AVX support required)"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia® GeForce™ GTX 660 (2GB) | AMD® Radeon™ R7 370 (2GB) or Intel® Iris® Xe Graphics or AMD® Radeon™ Vega 8"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows® 10 64 Bit or Windows® 11"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5-6600K | AMD® Ryzen™ 5 2600X (AVX support required)"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia® GeForce™ GTX 1660 (6GB) | AMD® Radeon™ RX 5600 XT (6GB) | Intel® Arc™ A580 (8GB)"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/4a1da4d1f072d157c25645ca8459c6573a0d5671/ss_4a1da4d1f072d157c25645ca8459c6573a0d5671.600x338.jpg?t=1796311884",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/4a1da4d1f072d157c25645ca8459c6573a0d5671/ss_4a1da4d1f072d157c25645ca8459c6573a0d5671.1920x1080.jpg?t=1796311884"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/5c1c7e53f8f05c984026bf58a7805d7c4d7782a0/ss_5c1c7e53f8f05c984026bf58a7805d7c4d7782a0.600x338.jpg?t=1796311884",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/5c1c7e53f8f05c984026bf58a7805d7c4d7782a0/ss_5c1c7e53f8f05c984026bf58a7805d7c4d7782a0.1920x1080.jpg?t=1796311884"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/f355c9c563eb159ae5a7cb13affef6c35b00f419/ss_f355c9c563eb159ae5a7cb13affef6c35b00f419.600x338.jpg?t=1796311884",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/f355c9c563eb159ae5a7cb13affef6c35b00f419/ss_f355c9c563eb159ae5a7cb13affef6c35b00f419.1920x1080.jpg?t=1796311884"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/39978f2ba06ed77e4ac0fad8e6b0e125071e3c09/ss_39978f2ba06ed77e4ac0fad8e6b0e125071e3c09.600x338.jpg?t=1796311884",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/39978f2ba06ed77e4ac0fad8e6b0e125071e3c09/ss_39978f2ba06ed77e4ac0fad8e6b0e125071e3c09.1920x1080.jpg?t=1796311884"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/04236626eaedf33a2780869b4381df7573e5042d/ss_04236626eaedf33a2780869b4381df7573e5042d.600x338.jpg?t=1796311884",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/04236626eaedf33a2780869b4381df7573e5042d/ss_04236626eaedf33a2780869b4381df7573e5042d.1920x1080.jpg?t=1796311884"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/a4da6e3ca33b0023bbe6b3cf49a30e497004052f/ss_a4da6e3ca33b0023bbe6b3cf49a30e497004052f.600x338.jpg?t=1796311884",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/a4da6e3ca33b0023bbe6b3cf49a30e497004052f/ss_a4da6e3ca33b0023bbe6b3cf49a30e497004052f.1920x1080.jpg?t=1796311884"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/67b8a722d24c05abe47444df64ad6201f893678d/ss_67b8a722d24c05abe47444df64ad6201f893678d.600x338.jpg?t=1796311884",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/67b8a722d24c05abe47444df64ad6201f893678d/ss_67b8a722d24c05abe47444df64ad6201f893678d.1920x1080.jpg?t=1796311884"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/677898aa35dbc404ac08a23c190f7534c547b80a/ss_677898aa35dbc404ac08a23c190f7534c547b80a.600x338.jpg?t=1796311884",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/677898aa35dbc404ac08a23c190f7534c547b80a/ss_677898aa35dbc404ac08a23c190f7534c547b80a.1920x1080.jpg?t=1796311884"
+    }
+  ],
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "igdbIntentado": true,
+  "igdb": 148372,
+  "youtube": [
+    {
+      "id": "5ftmdd1g4hE",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "siZXs4d5Gqg",
+      "nombre": "Announcement Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T17:45:42.905Z"
+}

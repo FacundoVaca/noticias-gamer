@@ -1,0 +1,417 @@
+{
+  "clave": "dayz",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-0fa6-72ce-88cc-960788c91718",
+  "appid": "221100",
+  "lanzamiento": "2018-12-13",
+  "desarrolladores": [
+    "Bohemia Interactive"
+  ],
+  "editores": [
+    "Bohemia Interactive",
+    "Bohemia Interactive Studio",
+    "Bohemia Interactive a.s."
+  ],
+  "etiquetas": [
+    "Survival",
+    "Open World",
+    "Zombies",
+    "Online Co-Op",
+    "Multiplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 78,
+      "cantidad": 391941,
+      "url": "https://store.steampowered.com/app/221100/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 45,
+      "cantidad": 419,
+      "url": "https://metacritic.com/game/dayz/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 41,
+      "cantidad": 18,
+      "url": "https://opencritic.com/game/1736/dayz"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "35220",
+      "nombre": "DayZ",
+      "apps": [
+        {
+          "appid": "221100",
+          "nombre": "DayZ"
+        }
+      ],
+      "usd": 22.49,
+      "antes": 49.99,
+      "descuento": 55
+    },
+    {
+      "packageid": "1072570",
+      "nombre": "DayZ Deluxe Edition",
+      "apps": [
+        {
+          "appid": "221100",
+          "nombre": "DayZ"
+        }
+      ],
+      "usd": 29.99,
+      "antes": 59.99,
+      "descuento": 50
+    },
+    {
+      "packageid": "1174595",
+      "nombre": "DayZ Cool Edition",
+      "apps": [
+        {
+          "appid": "221100",
+          "nombre": "DayZ"
+        }
+      ],
+      "usd": 41.99,
+      "antes": 69.99,
+      "descuento": 40
+    }
+  ],
+  "sueltos": {
+    "221100": {
+      "usd": 22.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 3,
+  "dlcLista": [
+    {
+      "appid": "3816030",
+      "nombre": "DayZ Badlands",
+      "gratis": false,
+      "usd": 19.99,
+      "descuento": 20
+    },
+    {
+      "appid": "2968040",
+      "nombre": "DayZ Frostline",
+      "gratis": false,
+      "usd": 13.49,
+      "descuento": 50
+    },
+    {
+      "appid": "2622430",
+      "nombre": "DayZ Soundtrack",
+      "gratis": false,
+      "usd": 4.49,
+      "descuento": 50
+    }
+  ],
+  "descripcion": "¿Cuánto podrás sobrevivir en un mundo posapocalíptico? Una tierra plagada de zombis infectados donde compites con otros supervivientes por recursos escasos. ¿Colaborarás con desconocidos y permaneceréis juntos? ¿O irás de lobo solitario para evitar traiciones? Esto es DayZ. Esta es tu historia.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Multijugador masivo"
+  ],
+  "lanzamientoTexto": "13 DIC 2018",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "DayZ",
+  "acerca": [
+    [
+      "p",
+      "Esta es tu historia"
+    ],
+    [
+      "p",
+      "DayZ es un exigente mundo abierto multijugador centrado en la supervivencia. En el yermo posapocalíptico tan solo tienes un objetivo: sobrevivir. No hay tareas ni misiones. Escribirás tu historia enfrentándote a los impredecibles desafíos que te presentarán el entorno, los infectados y las interacciones con otros supervivientes. Cada decisión es tuya. Esta es la historia de supervivencia definitiva."
+    ],
+    [
+      "p",
+      "Inmersión ante todo"
+    ],
+    [
+      "p",
+      "No encontrarás marcadores, minimapas ni interfaces de orientación. Toda la información, como la de enfermedades, inmunidad al hambre y temperatura corporal, se trasmite por medio de una interfaz mínima que se puede desactivar y, sobre todo, de tus propias observaciones. Para sobrevivir, debes buscar personalmente cada herramienta, ración y elemento de equipo. Tu supervivencia depende de comprender el entorno, vigilar el estado de tu personaje y saquear con capacidad estratégica."
+    ],
+    [
+      "p",
+      "Dos mapas que explorar"
+    ],
+    [
+      "p",
+      "DayZ está ambientado en países ficticios creados con la autenticidad como objetivo. El juego básico trae dos mapas diferentes: la legendaria Chernarus y los misteriosos bosques de Livonia."
+    ],
+    [
+      "p",
+      "Chernarus es un vasto paisaje postsoviético de 230 km² que sigue suponiendo la experiencia fundamental de DayZ. El mapa favorito de la comunidad ofrece un terreno hecho a mano e inspirado en lugares del mundo real, en concreto de la Bohemia Septentrional, en la República Checa."
+    ],
+    [
+      "p",
+      "Livonia presenta un desafío diferente. Este mapa de 168 km² puede parecer más habitable por sus bosques densos y vivaces, pero las apariencias engañan. Bajo su superficie hay un oscuro secreto que supone una novedosa prueba de supervivencia incluso para los jugadores más experimentados."
+    ],
+    [
+      "p",
+      "Supervivencia frenética"
+    ],
+    [
+      "p",
+      "Todo quiere matarte. Los peligros acechan tanto a plena vista como entre las sombras, desde agresivos infectados que atacan nada más verte hasta lobos y osos que merodean por los bosques. Pero eso no es todo. También deberás lidiar con diversas enfermedades, aprender a diagnosticarlas observando los síntomas y conseguir los tratamientos necesarios."
+    ],
+    [
+      "p",
+      "El botín y el equipamiento escasean, pero las funciones de fabricación ayudan a suplir esas carencias. Remienda la ropa dañada, haz una hoguera para cocinar las raciones, fabrica herramientas improvisadas y saquea pueblos y ciudades engañosamente tranquilos y peligrosos."
+    ],
+    [
+      "p",
+      "Amigo o enemigo: tú decides"
+    ],
+    [
+      "p",
+      "Ten presente que habrá hasta 60 jugadores a la vez intentando sobrevivir a tu alrededor. Pueden ser un obstáculo que eliminar, una ayuda que agradecer o algo entre una cosa y otra. Haz un gesto y di que eres amigo por el chat de voz. Puede que acabes con el cañón de un arma en la cara, atado y amordazado con un trapo en la boca... O puede que consigas la ayuda de un veterano y haciendo un amigo para toda la vida. En DayZ, las posibilidades son infinitas. Cada encuentro es una experiencia única."
+    ],
+    [
+      "p",
+      "Más allá de la supervivencia"
+    ],
+    [
+      "p",
+      "Establece una base, cultiva plantas, caza, pesca y pon trampas para proteger tu espacio. O arregla un coche o una camioneta y cruza el yermo junto a un amigo en busca de botines de alto nivel en diversos eventos dinámicos como choques de trenes, convoyes militares abandonados, zonas de intensa actividad JcJ, puntos de interés y muchos más. Hasta hay trajes NBQ de cuerpo entero para acceder a peligrosas zonas contaminadas. El arsenal que puedes buscar es enorme, con más de 50 tipos de armas de fuego y municiones y cargadores únicos para ellas."
+    ],
+    [
+      "p",
+      "No será fácil. Y no habrá dos vidas iguales."
+    ],
+    [
+      "p",
+      "Únete a la comunidad de DayZ"
+    ],
+    [
+      "p",
+      "El lema «Esto es DayZ, esta es tu historia» no solo es una filosofía de diseño, sino que está integrado en la identidad del juego. Como surgió de la comunidad de DayZ, valoramos muchísimo y apoyamos de forma continuada a modders y propietarios de servidores privados."
+    ],
+    [
+      "p",
+      "Descubre un rico ecosistema con miles de mods y servidores gestionados por la comunidad que te permitirán adaptar la experiencia a tu gusto. Puedes configurarlo todo con facilidad directamente desde el programa iniciador del juego."
+    ],
+    [
+      "p",
+      "Más allá del propio juego hay una dinámica red de creadores de contenido, organizadores de eventos y líderes de la comunidad que no dejan de ofrecer nuevas formas de divertirse y participar. Tu historia está a la espera de que la escribas."
+    ],
+    [
+      "p",
+      "Más de 10 años de evolución"
+    ],
+    [
+      "p",
+      "El equipo de DayZ ha ido creciendo con el juego para proporcionar mejoras de estabilidad, contenido y funcionalidad a lo largo de todo el año durante más de una década. Este soporte constante ha permitido establecer una comunidad de DayZ rica y sólida de la que puedes pasar a formar parte hoy mismo."
+    ]
+  ],
+  "caracteristicas": [
+    "Multijugador",
+    "Multijugador masivo",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Steam Workshop",
+    "Steam Cloud",
+    "Con sist. antitrampas de Valve"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-4430 or AMD Ryzen 5 2600 Six-Core"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 760 or AMD R9 270X"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "25 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX®-compatible"
+      ],
+      [
+        "Notas adicionales",
+        "Internet connection"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10 / 11 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-6600K or AMD R5 1600X"
+      ],
+      [
+        "Memoria",
+        "12 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1060 or AMD RX 580"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "30 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX®-compatible"
+      ],
+      [
+        "Notas adicionales",
+        "Internet connection"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_bf0e5d5538d95a1cb943a7963489ba4df2782942.600x338.jpg?t=1792059745",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_bf0e5d5538d95a1cb943a7963489ba4df2782942.1920x1080.jpg?t=1792059745"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_4b71f0ac633c88e8af8de1c4eec0b5b263f989cc.600x338.jpg?t=1792059745",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_4b71f0ac633c88e8af8de1c4eec0b5b263f989cc.1920x1080.jpg?t=1792059745"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_0487147f80e9350d9c655deb7f3d25b3876a1958.600x338.jpg?t=1792059745",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_0487147f80e9350d9c655deb7f3d25b3876a1958.1920x1080.jpg?t=1792059745"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_06f0e97dd31b322d38dfd137b268d793ff62f86f.600x338.jpg?t=1792059745",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_06f0e97dd31b322d38dfd137b268d793ff62f86f.1920x1080.jpg?t=1792059745"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_9517bb26b6811f70b5b19ece4bce3e90452378d3.600x338.jpg?t=1792059745",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_9517bb26b6811f70b5b19ece4bce3e90452378d3.1920x1080.jpg?t=1792059745"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_54729794426ffcfb74cb90176edd80b2225eb4fc.600x338.jpg?t=1792059745",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_54729794426ffcfb74cb90176edd80b2225eb4fc.1920x1080.jpg?t=1792059745"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_476f76f47921785509466357004a1c0d7b50d9f6.600x338.jpg?t=1792059745",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_476f76f47921785509466357004a1c0d7b50d9f6.1920x1080.jpg?t=1792059745"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_430c62f7756548725429ec13d025dc8a1db70049.600x338.jpg?t=1792059745",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/ss_430c62f7756548725429ec13d025dc8a1db70049.1920x1080.jpg?t=1792059745"
+    }
+  ],
+  "web": "https://www.dayz.com",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 17,
+  "avisoContenido": "This game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence or Gore, General Mature Content DayZ is a multiplayer-focused sandbox game. Other players might behave unpredictably and impact the game experience significantly. Voice chat and text chat can be disabled from the in-game options menu.",
+  "igdbIntentado": true,
+  "igdb": 2117,
+  "youtube": [
+    {
+      "id": "3ss1dckHhfI",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "mC5F8ECQnFE",
+      "nombre": "Gameplay Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T17:45:13.750Z"
+}

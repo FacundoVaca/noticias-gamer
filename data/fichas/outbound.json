@@ -1,0 +1,351 @@
+{
+  "clave": "outbound",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d9c54-f29b-736e-8d3e-4392bedcceca",
+  "appid": "2681030",
+  "lanzamiento": "2026-05-11",
+  "desarrolladores": [
+    "Square Glade Games"
+  ],
+  "editores": [
+    "Square Glade Games"
+  ],
+  "etiquetas": [
+    "Cozy",
+    "Exploration",
+    "Online Co-Op",
+    "Base Building",
+    "Relaxing"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 75,
+      "cantidad": 2103,
+      "url": "https://store.steampowered.com/app/2681030/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 64,
+      "cantidad": 23,
+      "url": "https://metacritic.com/game/outbound/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 55,
+      "cantidad": 26,
+      "url": "https://metacritic.com/game/outbound/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 63,
+      "cantidad": 45,
+      "url": "https://opencritic.com/game/20234/outbound"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "960368",
+      "nombre": "Outbound",
+      "apps": [
+        {
+          "appid": "2681030",
+          "nombre": "Outbound"
+        }
+      ],
+      "usd": 8.74,
+      "antes": 12.49,
+      "descuento": 30
+    }
+  ],
+  "sueltos": {
+    "2681030": {
+      "usd": 8.74,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "4148860",
+      "nombre": "Outbound | Aventuras del bus escolar",
+      "gratis": false,
+      "usd": 1.39,
+      "descuento": 30
+    },
+    {
+      "appid": "4314620",
+      "nombre": "Outbound Soundtrack",
+      "gratis": false,
+      "usd": 2.09,
+      "descuento": 30
+    }
+  ],
+  "descripcion": "Explora un mundo lleno de color y crea tu acogedor hogar sobre ruedas. Fabrica estaciones de trabajo y aprovecha la energía del sol, el viento y el agua. Mejora y personaliza tu vehículo, cultiva y vive de manera sostenible e independiente en un grupo de hasta cuatro jugadores.",
+  "generos": [
+    "Aventura",
+    "Casual",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "11 MAY 2026",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Outbound",
+  "acerca": [
+    [
+      "p",
+      "Outbound es un juego de exploración de mundo abierto ambientado en un futuro cercano y utópico. Empezarás con una autocaravana vacía y poco a poco la irás transformando en el hogar de tus sueños, ya sea en solitario o con tus amigos. Construye y explora a tu ritmo. Consigue materiales, fabrica y construye dentro y fuera de tu vehículo con piezas modulares. Mejora tu tecnología y usa la energía de manera eficiente para cargar tu hogar."
+    ],
+    [
+      "h",
+      "Explora"
+    ],
+    [
+      "p",
+      "Explora un mundo lleno de color con tu autocaravana eléctrica aprovechando la energía del sol, el viento o el agua. Descubre puntos de referencia icónicos en distintos biomas."
+    ],
+    [
+      "h",
+      "Construye y fabrica"
+    ],
+    [
+      "p",
+      "Construye tu base móvil con un sistema de construcción modular. Personaliza tu vehículo con pintura, adornos y muebles para crear un hogar acogedor a tu gusto."
+    ],
+    [
+      "h",
+      "Cultiva"
+    ],
+    [
+      "p",
+      "Crea huertos donde cultivar una gran variedad de delicadas y deliciosas plantas y setas. Cómetelas crudas o cocina platos deliciosos con ellas para tener buena salud en la carretera."
+    ],
+    [
+      "h",
+      "Mejores amigos para siempre"
+    ],
+    [
+      "p",
+      "Adopta un nuevo amigo en el Refugio Patas y Bigotes. Tendrás que alimentarlo, acariciarlo y adiestrarlo para que te ayude."
+    ],
+    [
+      "h",
+      "Juega con tus amigos"
+    ],
+    [
+      "p",
+      "Disfruta de un viaje por carretera por distintos biomas y construye tu hogar sobre ruedas de forma individual o en modo cooperativo con hasta cuatro personas en línea."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Comodidad de la cámara",
+    "Controles de volumen personalizados",
+    "Jugable sin restricciones de tiempo",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Sonido estéreo"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false
+    },
+    {
+      "nombre": "Turco",
+      "voces": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false
+    },
+    {
+      "nombre": "Indonesio",
+      "voces": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10-64 bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3 10100F | Ryzen 3 3100 or equivalent"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GTX 1050 | AMD RX 570 or equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "16 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX Compatible Sound Card"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 11 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel i3-12100F | Ryzen 7 1700 or better"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA RTX 3060 | AMD RX 7600XT or better"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "16 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX Compatible Sound Card"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/ss_c43741ddc5853e68dd4486a86e8dd0b03f475fe9.600x338.jpg?t=1796312012",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/ss_c43741ddc5853e68dd4486a86e8dd0b03f475fe9.1920x1080.jpg?t=1796312012"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/ad4b338cd2f3331f93007f7b5d29db7da974337d/ss_ad4b338cd2f3331f93007f7b5d29db7da974337d.600x338.jpg?t=1796312012",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/ad4b338cd2f3331f93007f7b5d29db7da974337d/ss_ad4b338cd2f3331f93007f7b5d29db7da974337d.1920x1080.jpg?t=1796312012"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/98467c8bbedfc9575009f7fe47e5d413c2fb1959/ss_98467c8bbedfc9575009f7fe47e5d413c2fb1959.600x338.jpg?t=1796312012",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/98467c8bbedfc9575009f7fe47e5d413c2fb1959/ss_98467c8bbedfc9575009f7fe47e5d413c2fb1959.1920x1080.jpg?t=1796312012"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/2a511a8ea7917122912d7299e3a022c805c0150f/ss_2a511a8ea7917122912d7299e3a022c805c0150f.600x338.jpg?t=1796312012",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/2a511a8ea7917122912d7299e3a022c805c0150f/ss_2a511a8ea7917122912d7299e3a022c805c0150f.1920x1080.jpg?t=1796312012"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/74f08428d852bc8a8bdfe88fdfc2a66c9efc8f02/ss_74f08428d852bc8a8bdfe88fdfc2a66c9efc8f02.600x338.jpg?t=1796312012",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/74f08428d852bc8a8bdfe88fdfc2a66c9efc8f02/ss_74f08428d852bc8a8bdfe88fdfc2a66c9efc8f02.1920x1080.jpg?t=1796312012"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/36f95b6506277ea100c3d23257150c8254bc5fc7/ss_36f95b6506277ea100c3d23257150c8254bc5fc7.600x338.jpg?t=1796312012",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/36f95b6506277ea100c3d23257150c8254bc5fc7/ss_36f95b6506277ea100c3d23257150c8254bc5fc7.1920x1080.jpg?t=1796312012"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/ed826cd4ad308a7cc4425013362d0d6a847d2153/ss_ed826cd4ad308a7cc4425013362d0d6a847d2153.600x338.jpg?t=1796312012",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/ed826cd4ad308a7cc4425013362d0d6a847d2153/ss_ed826cd4ad308a7cc4425013362d0d6a847d2153.1920x1080.jpg?t=1796312012"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/505cb03cf258bd81017eaf2434da5d0603c44551/ss_505cb03cf258bd81017eaf2434da5d0603c44551.600x338.jpg?t=1796312012",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/505cb03cf258bd81017eaf2434da5d0603c44551/ss_505cb03cf258bd81017eaf2434da5d0603c44551.1920x1080.jpg?t=1796312012"
+    }
+  ],
+  "web": "https://www.squareglade.games",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 286869,
+  "youtube": [
+    {
+      "id": "_SZZosjkD5A",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "7pFcV-7cD3w",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "tvTyMmd7ouM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "-Wx6wSEABkQ",
+      "nombre": "Gameplay Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T17:45:55.649Z"
+}
