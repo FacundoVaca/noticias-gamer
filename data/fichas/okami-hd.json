@@ -1,0 +1,294 @@
+{
+  "clave": "okami hd",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-0092-708b-a363-41c4428d7adb",
+  "appid": "587620",
+  "lanzamiento": "2017-12-11",
+  "desarrolladores": [
+    "Capcom",
+    "Capcom Co., Ltd."
+  ],
+  "editores": [
+    "Capcom Japan Inc.",
+    "Capcom Ltd",
+    "Capcom Co., Ltd.",
+    "CAPCOM CO. LTD",
+    "Capcom",
+    "Capcom (JP)"
+  ],
+  "etiquetas": [
+    "Adventure",
+    "Mythology",
+    "Great Soundtrack",
+    "Story Rich",
+    "Singleplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 92,
+      "cantidad": 8287,
+      "url": "https://store.steampowered.com/app/587620/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 92,
+      "cantidad": 10,
+      "url": "https://metacritic.com/game/okami-hd/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 88,
+      "cantidad": 520,
+      "url": "https://metacritic.com/game/okami-hd/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 87,
+      "cantidad": 113,
+      "url": "https://opencritic.com/game/5112/okami-hd"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "227415",
+      "nombre": "OKAMI HD / 大神 絶景版",
+      "apps": [
+        {
+          "appid": "587620",
+          "nombre": "Okami HD"
+        }
+      ],
+      "usd": 14.99,
+      "antes": 14.99,
+      "descuento": 0
+    },
+    {
+      "packageid": "1186207",
+      "nombre": "Okami + Kunitsu-Gami Bundle",
+      "apps": [
+        {
+          "appid": "2510710",
+          "nombre": "Kunitsu-Gami: Path of the Goddess"
+        },
+        {
+          "appid": "587620",
+          "nombre": "Okami HD"
+        }
+      ],
+      "usd": 39.99,
+      "antes": 39.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "587620": {
+      "usd": 14.99,
+      "gratis": false
+    },
+    "2510710": {
+      "usd": 29.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 5,
+  "dlcLista": [
+    {
+      "appid": "1568870",
+      "nombre": "Okami Original Soundtrack Vol. 1",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1568860",
+      "nombre": "Okami Original Soundtrack Vol. 2",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1568850",
+      "nombre": "Okami Original Soundtrack Vol. 3",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1568840",
+      "nombre": "Okami Original Soundtrack Vol. 4",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1568830",
+      "nombre": "Okami Original Soundtrack Vol. 5",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Disfruta de esta aclamada obra maestra con sus célebres gráficos estilo sumi-e en espectacular alta resolución.",
+  "generos": [
+    "Aventura"
+  ],
+  "lanzamientoTexto": "12 DIC 2017",
+  "metacritic": {
+    "puntaje": 92,
+    "url": "https://www.metacritic.com/game/pc/okami-hd?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Okami HD",
+  "acerca": [
+    [
+      "p",
+      "Disfruta de esta aclamada obra maestra con sus célebres gráficos estilo sumi-e en espectacular alta resolución. Conviértete en Amaterasu, la diosa japonesa del sol que ha adoptado la forma de una legendaria loba blanca, en su misión de derrotar a Orochi, un demonio de ocho cabezas y monstruo tiránico que está convirtiendo el mundo de Nippon en una tierra en ruinas."
+    ],
+    [
+      "p",
+      "Los jugadores pueden elegir entre el moderno modo panorámico o el modo 4:3 del original. Incluye, además, las pantallas de carga interactivas del juego original."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "WINDOWS® 10 (64-BIT Required)"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5-2500,3.3GHz"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 470"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "34 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectSound compatible (must support DirectX® 9.0c or higher)"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "WINDOWS® 10 (64-BIT Required)"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i7 3770 3.4GHz"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 950"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "34 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectSound compatible (must support DirectX® 9.0c or higher)"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_3da8f9bf08227a90ecf03819f391a49ba18d521a.600x338.jpg?t=1733787035",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_3da8f9bf08227a90ecf03819f391a49ba18d521a.1920x1080.jpg?t=1733787035"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_21797469f5b8a59e5013944931b111b39af37401.600x338.jpg?t=1733787035",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_21797469f5b8a59e5013944931b111b39af37401.1920x1080.jpg?t=1733787035"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_71f6af1f989df2aa6bc4e07a9ae407609c264b2e.600x338.jpg?t=1733787035",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_71f6af1f989df2aa6bc4e07a9ae407609c264b2e.1920x1080.jpg?t=1733787035"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_cd53a4f4e19997789b43d4ffbfae495a338da93e.600x338.jpg?t=1733787035",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_cd53a4f4e19997789b43d4ffbfae495a338da93e.1920x1080.jpg?t=1733787035"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_710d81600bb11d79bb0f9335a408f5c242183ec2.600x338.jpg?t=1733787035",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_710d81600bb11d79bb0f9335a408f5c242183ec2.1920x1080.jpg?t=1733787035"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 20744,
+  "youtube": [
+    {
+      "id": "vekiiMbA-Zw",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T09:51:18.410Z"
+}
