@@ -1,0 +1,294 @@
+{
+  "clave": "date everything",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "0190ebbf-9db9-71f9-9c2e-59be8046e9e8",
+  "appid": "2201320",
+  "lanzamiento": "2025-06-17",
+  "desarrolladores": [
+    "Sassy Chap Games"
+  ],
+  "editores": [
+    "Team17",
+    "Team 17",
+    "Team17 Digital Ltd",
+    "Sassy Chap Games",
+    "Team 17 Digital Ltd",
+    "Team17 Digital"
+  ],
+  "etiquetas": [
+    "Dating Sim",
+    "Sexual Content",
+    "LGBTQ+",
+    "Romance",
+    "Simulation"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 93,
+      "cantidad": 6816,
+      "url": "https://store.steampowered.com/app/2201320/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 78,
+      "cantidad": 22,
+      "url": "https://metacritic.com/game/date-everything/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 66,
+      "cantidad": 65,
+      "url": "https://metacritic.com/game/date-everything/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 80,
+      "cantidad": 74,
+      "url": "https://opencritic.com/game/17743/date-everything-"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1323524",
+      "nombre": "Date Everything! - Lavish Edition",
+      "apps": [
+        {
+          "appid": "2201320",
+          "nombre": "Date Everything!"
+        },
+        {
+          "appid": "3043470",
+          "nombre": "Date Everything! - Lavish DLC"
+        }
+      ],
+      "usd": 5.87,
+      "antes": 23.49,
+      "descuento": 75
+    },
+    {
+      "packageid": "1323522",
+      "nombre": "Date Everything!",
+      "apps": [
+        {
+          "appid": "2201320",
+          "nombre": "Date Everything!"
+        }
+      ],
+      "usd": 19.99,
+      "antes": 19.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "2201320": {
+      "usd": 5.87,
+      "gratis": false
+    },
+    "3043470": {
+      "usd": 4.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "3043470",
+      "nombre": "Date Everything! - Lavish DLC",
+      "gratis": false,
+      "usd": 4.49,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Date Everything! es un simulador de citas sandbox ambientado en la comodidad de tu hogar, ¡con 100 personajes para salir que están doblados por actores de voz! Que surja el amor entre tu cama, el detector de humos y... ¿la abrumadora sensación de angustia existencial? ¿Listo para Date Everything?",
+  "generos": [
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "17 JUN 2025",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Date Everything!",
+  "acerca": [
+    [
+      "h",
+      "Date Everything! supone un giro nuevo y emocionante en el género de los simuladores de citas."
+    ],
+    [
+      "p",
+      "Por desgracia, tu licenciatura en atención al cliente deja de ser útil cuando te despiden para darle tu trabajo a una IA. Sin embargo, un misterioso desconocido te envía un regalo: unas gafas mágicas llamadas «dateviators», ¡que harán que tu casa cobre vida y puedas tener citas con lo que hay en ella!"
+    ],
+    [
+      "p",
+      "Todos los objetos con los que puedes salir tendrán sus propias historias, podrán sincerarse contigo y convertirse en tus amantes, amigos o enemigos. El juego cuenta con un gran elenco de actores de voz conocidos para acompañarte en tu viaje."
+    ],
+    [
+      "p",
+      "Características: -"
+    ],
+    [
+      "p",
+      "• 100 personajes con los que salir."
+    ],
+    [
+      "p",
+      "• Personajes completamente doblados."
+    ],
+    [
+      "p",
+      "• Narrativas ramificadas."
+    ],
+    [
+      "p",
+      "• Un mínimo de 3 finales para cada personaje."
+    ],
+    [
+      "p",
+      "• ¡Con montones de juegos de palabras!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-2500 or AMD FX-4350"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 660, 2 GB or AMD Radeon R9 270, 2 GB or Intel Arc A310, 4 GB"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Low 1080p @ 30 FPS"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-6600 or AMD Ryzen 5 1600X"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1650, 4 GB or AMD Radeon RX 570, 4 GB or Intel Arc A380, 6 GB"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "High 1080p @ 60 FPS"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/64c3e5afccddf668077d36f716dd632be5e5d1de/ss_64c3e5afccddf668077d36f716dd632be5e5d1de.600x338.jpg?t=1786456292",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/64c3e5afccddf668077d36f716dd632be5e5d1de/ss_64c3e5afccddf668077d36f716dd632be5e5d1de.1920x1080.jpg?t=1786456292"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ss_03248e784d058aa1e60f36513def41641a420d0d.600x338.jpg?t=1786456292",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ss_03248e784d058aa1e60f36513def41641a420d0d.1920x1080.jpg?t=1786456292"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/bd45e652c0791c024b800ae4528729482b2d13f1/ss_bd45e652c0791c024b800ae4528729482b2d13f1.600x338.jpg?t=1786456292",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/bd45e652c0791c024b800ae4528729482b2d13f1/ss_bd45e652c0791c024b800ae4528729482b2d13f1.1920x1080.jpg?t=1786456292"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/de7dcf943b576f3708c96f5f37791c3970bf13ea/ss_de7dcf943b576f3708c96f5f37791c3970bf13ea.600x338.jpg?t=1786456292",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/de7dcf943b576f3708c96f5f37791c3970bf13ea/ss_de7dcf943b576f3708c96f5f37791c3970bf13ea.1920x1080.jpg?t=1786456292"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/548f9a89a59014c4ab994bcf51a56967d42e1a7a/ss_548f9a89a59014c4ab994bcf51a56967d42e1a7a.600x338.jpg?t=1786456292",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/548f9a89a59014c4ab994bcf51a56967d42e1a7a/ss_548f9a89a59014c4ab994bcf51a56967d42e1a7a.1920x1080.jpg?t=1786456292"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/5a7cfc7bf77b910627004f88a417f14894206d75/ss_5a7cfc7bf77b910627004f88a417f14894206d75.600x338.jpg?t=1786456292",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/5a7cfc7bf77b910627004f88a417f14894206d75/ss_5a7cfc7bf77b910627004f88a417f14894206d75.1920x1080.jpg?t=1786456292"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/912d6f850f6ffbca900fb7716154037393836cc9/ss_912d6f850f6ffbca900fb7716154037393836cc9.600x338.jpg?t=1786456292",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/912d6f850f6ffbca900fb7716154037393836cc9/ss_912d6f850f6ffbca900fb7716154037393836cc9.1920x1080.jpg?t=1786456292"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ss_07f17200e4d2008256195462c32c4bd9aedf5da0.600x338.jpg?t=1786456292",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ss_07f17200e4d2008256195462c32c4bd9aedf5da0.1920x1080.jpg?t=1786456292"
+    }
+  ],
+  "web": "https://dateeverything.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Bad Language Sexual Inuendo Narrative Contains Sexual Reference Alcohol Reference and Use Tobacco Reference",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 310545,
+  "youtube": [
+    {
+      "id": "oz8PSM8TTZE",
+      "nombre": "Release Date Trailer"
+    },
+    {
+      "id": "dlxxzmOXRf0",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "XPftknErjMA",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "iaKI_0MUsEE",
+      "nombre": "Launch Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:52:38.061Z"
+}

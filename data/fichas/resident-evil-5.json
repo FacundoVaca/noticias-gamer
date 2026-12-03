@@ -1,0 +1,307 @@
+{
+  "clave": "resident evil 5",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937e-feb8-71a3-8819-21b3f9d400b8",
+  "appid": "21690",
+  "lanzamiento": "2009-09-18",
+  "desarrolladores": [
+    "Capcom"
+  ],
+  "editores": [
+    "Capcom",
+    "Capcom Japan Inc.",
+    "Capcom Ltd",
+    "Capcom (JP)"
+  ],
+  "etiquetas": [
+    "Co-op",
+    "Action",
+    "Zombies",
+    "Co-op Campaign",
+    "Online Co-Op"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 87,
+      "cantidad": 50228,
+      "url": "https://store.steampowered.com/app/21690/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 86,
+      "cantidad": 30,
+      "url": "https://metacritic.com/game/resident-evil-5/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 72,
+      "cantidad": 1759,
+      "url": "https://metacritic.com/game/resident-evil-5/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "62118",
+      "nombre": "Resident Evil 5 Gold Edition",
+      "apps": [
+        {
+          "appid": "21690",
+          "nombre": "Resident Evil 5"
+        }
+      ],
+      "usd": 3.75,
+      "antes": 15,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "21690": {
+      "usd": 3.75,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "352000",
+      "nombre": "Resident Evil 5 - UNTOLD STORIES BUNDLE",
+      "gratis": false,
+      "usd": 12,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Este juego es una conversión de la versión que se lanzó para Games for Windows - Live en 2009. Si compras el Untold Stories Bundle en Steam, conseguirás lo mismo que con la Resident Evil 5 Gold Edition.",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "15 SEP 2009",
+  "metacritic": {
+    "puntaje": 86,
+    "url": "https://www.metacritic.com/game/pc/resident-evil-5?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "Resident Evil 5",
+  "acerca": [
+    [
+      "h",
+      "Argumento"
+    ],
+    [
+      "p",
+      "La corporación Umbrella y sus reservas de virus letales han sido destruidas y contenidas. Pero ha surgido una amenaza nueva y más peligrosa. Años después de sobrevivir a los acontecimientos de Raccoon City, Chris Redfield se ha dedicado a luchar contra la lacra del armamento bioorgánico en todo el mundo. Como miembro de la Bio-terrorism Security Assessment Alliance (BSAA), Chris recibe la misión de ir a África a investigar un agente biológico que está transformando a la población en criaturas agresivas y perturbadoras. Tanto él como Sheva Alomar, una agente local de la BSAA, deben unir fuerzas para descubrir la verdad detrás de esta sucesión de desgracias."
+    ],
+    [
+      "h",
+      "Descripción del contenido"
+    ],
+    [
+      "p",
+      "Este juego es una conversión de la versión que se lanzó para Games for Windows - Live en 2009. Si compras el Untold Stories Bundle en Steam, conseguirás lo mismo que con la Resident Evil 5 Gold Edition."
+    ],
+    [
+      "h",
+      "Precauciones"
+    ],
+    [
+      "li",
+      "Este juego no permite el uso de NVIDIA GeForce 3D Vision, que apareció con la versión original para Games for Windows - Live."
+    ],
+    [
+      "li",
+      "El modo multijugador funciona a través de emparejamientos en línea: no se puede jugar a pantalla partida."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Tablas de clasificación de Steam",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "Supported OS",
+        "Windows®10"
+      ],
+      [
+        "Processor",
+        "Intel Core™ 2 Quad 2.4GHz or better, AMD Phenom™ II x4 3.4GHZ or better"
+      ],
+      [
+        "Memory",
+        "4GB or better"
+      ],
+      [
+        "Graphics",
+        "512 MB VRAM, NVIDIA® GeForce 9800 series or better, ATI Radeon HD 7770 or better"
+      ],
+      [
+        "Display",
+        "Minimum 800 x 600 pixel resolution"
+      ],
+      [
+        "Sound",
+        "DirectSound Compatible (DirectX 9.0c or higher)"
+      ],
+      [
+        "DirectX®",
+        "DirectX 9.0c / Shader 3.0 or better"
+      ],
+      [
+        "Hard Drive",
+        "15 GB free hard drive space"
+      ],
+      [
+        "Peripherals",
+        "Keyboard and mouse"
+      ]
+    ],
+    "recomendado": [
+      [
+        "Supported OS",
+        "Windows®10"
+      ],
+      [
+        "Processor",
+        "Intel Core™ i5-3570 or better, AMD Phenom™ II x4 3.4GHZ or better"
+      ],
+      [
+        "Memory",
+        "4GB or better"
+      ],
+      [
+        "Graphics",
+        "512 MB VRAM, NVIDIA(R) GeForce® GTX 650 or better, ATI Radeon HD 7770 or better"
+      ],
+      [
+        "Display",
+        "Minimum 1280 x 720 pixel resolution"
+      ],
+      [
+        "Sound",
+        "DirectSound Compatible (DirectX 9.0c or higher)"
+      ],
+      [
+        "DirectX®",
+        "DirectX 9.0c / Shader 3.0 or better"
+      ],
+      [
+        "Hard Drive",
+        "15 GB free hard drive space"
+      ],
+      [
+        "Peripherals",
+        "Keyboard and mouse, controller supported"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_88c3dc8ebcdc75b1bfc588f9db597604110741a3.600x338.jpg?t=1768960574",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_88c3dc8ebcdc75b1bfc588f9db597604110741a3.1920x1080.jpg?t=1768960574"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_b45879022ff47044cfe8efe6ff6f5b52727330a4.600x338.jpg?t=1768960574",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_b45879022ff47044cfe8efe6ff6f5b52727330a4.1920x1080.jpg?t=1768960574"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_ae5285a9d30103cc9a5ca107d4e9c597bbd0b6cd.600x338.jpg?t=1768960574",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_ae5285a9d30103cc9a5ca107d4e9c597bbd0b6cd.1920x1080.jpg?t=1768960574"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_a941c302f0855214a3514a09b6adeed52d9826ef.600x338.jpg?t=1768960574",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_a941c302f0855214a3514a09b6adeed52d9826ef.1920x1080.jpg?t=1768960574"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_e4cf1413831742a7452a1d9f02ae5e4d9ab4d1db.600x338.jpg?t=1768960574",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_e4cf1413831742a7452a1d9f02ae5e4d9ab4d1db.1920x1080.jpg?t=1768960574"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_db067f4edb0a2ab83409d055cb91d8a8b3aa6a49.600x338.jpg?t=1768960574",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_db067f4edb0a2ab83409d055cb91d8a8b3aa6a49.1920x1080.jpg?t=1768960574"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_8527493efab604778221ef47e7bc153a0cf8ea34.600x338.jpg?t=1768960574",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_8527493efab604778221ef47e7bc153a0cf8ea34.1920x1080.jpg?t=1768960574"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_4f48c4879a77f582f9b24704eee4cf640993c06f.600x338.jpg?t=1768960574",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_4f48c4879a77f582f9b24704eee4cf640993c06f.1920x1080.jpg?t=1768960574"
+    }
+  ],
+  "web": "http://www.residentevil.com/5/",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 17,
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 847,
+  "youtube": [
+    {
+      "id": "KHyw3Z_6q9M",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:52:49.184Z"
+}

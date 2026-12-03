@@ -1,0 +1,676 @@
+{
+  "clave": "resident evil 2",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-781e-716d-acee-7650541ad533",
+  "appid": "883710",
+  "lanzamiento": "2019-01-25",
+  "desarrolladores": [
+    "Capcom Co., Ltd.",
+    "Capcom",
+    "CAPCOM Co. Ltd."
+  ],
+  "editores": [
+    "Capcom Co., Ltd.",
+    "Capcom",
+    "Capcom Japan Inc.",
+    "Capcom Ltd",
+    "CAPCOM CO. LTD",
+    "Capcom (JP)",
+    "Tiger Electronics"
+  ],
+  "etiquetas": [
+    "Zombies",
+    "Survival Horror",
+    "Horror",
+    "Singleplayer",
+    "Remake"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 97,
+      "cantidad": 161993,
+      "url": "https://store.steampowered.com/app/883710/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "280800",
+      "nombre": "RESIDENT EVIL 2 / BIOHAZARD RE:2 Standard Edition",
+      "apps": [
+        {
+          "appid": "883710",
+          "nombre": "Resident Evil 2"
+        }
+      ],
+      "usd": 5.8,
+      "antes": 29,
+      "descuento": 80
+    },
+    {
+      "packageid": "281610",
+      "nombre": "RESIDENT EVIL 2 / BIOHAZARD RE:2 Deluxe Edition",
+      "apps": [
+        {
+          "appid": "883710",
+          "nombre": "Resident Evil 2"
+        },
+        {
+          "appid": "920564",
+          "nombre": "Resident Evil 2 - Claire Costume: Elza Walker"
+        },
+        {
+          "appid": "920562",
+          "nombre": "Resident Evil 2 - Claire Costume: Military"
+        },
+        {
+          "appid": "920563",
+          "nombre": "Resident Evil 2 - Claire Costume: Noir"
+        },
+        {
+          "appid": "920568",
+          "nombre": "Resident Evil 2 - Deluxe Weapon: Samurai Edge - Albert Model"
+        },
+        {
+          "appid": "920560",
+          "nombre": "Resident Evil 2 - Leon Costume: Arklay Sheriff"
+        },
+        {
+          "appid": "920561",
+          "nombre": "Resident Evil 2 - Leon Costume: Noir"
+        },
+        {
+          "appid": "920567",
+          "nombre": "Resident Evil 2 - Original Ver. Soundtrack Swap"
+        }
+      ],
+      "usd": 7.8,
+      "antes": 39,
+      "descuento": 80
+    },
+    {
+      "packageid": "597332",
+      "nombre": "RACCOON CITY EDITION",
+      "apps": [
+        {
+          "appid": "883710",
+          "nombre": "Resident Evil 2"
+        },
+        {
+          "appid": "952060",
+          "nombre": "Resident Evil 3"
+        },
+        {
+          "appid": "952070",
+          "nombre": "RESIDENT EVIL RESISTANCE"
+        }
+      ],
+      "usd": 9,
+      "antes": 45,
+      "descuento": 80
+    },
+    {
+      "packageid": "1142889",
+      "nombre": "Resident Evil Remake Trilogy",
+      "apps": [
+        {
+          "appid": "883710",
+          "nombre": "Resident Evil 2"
+        },
+        {
+          "appid": "920564",
+          "nombre": "Resident Evil 2 - Claire Costume: Elza Walker"
+        },
+        {
+          "appid": "920562",
+          "nombre": "Resident Evil 2 - Claire Costume: Military"
+        },
+        {
+          "appid": "920563",
+          "nombre": "Resident Evil 2 - Claire Costume: Noir"
+        },
+        {
+          "appid": "920568",
+          "nombre": "Resident Evil 2 - Deluxe Weapon: Samurai Edge - Albert Model"
+        },
+        {
+          "appid": "920560",
+          "nombre": "Resident Evil 2 - Leon Costume: Arklay Sheriff"
+        },
+        {
+          "appid": "920561",
+          "nombre": "Resident Evil 2 - Leon Costume: Noir"
+        },
+        {
+          "appid": "920567",
+          "nombre": "Resident Evil 2 - Original Ver. Soundtrack Swap"
+        },
+        {
+          "appid": "952060",
+          "nombre": "Resident Evil 3"
+        },
+        {
+          "appid": "1158730",
+          "nombre": "RESIDENT EVIL 3 - Pack de atuendos clásicos"
+        },
+        {
+          "appid": "2050650",
+          "nombre": "Resident Evil 4"
+        },
+        {
+          "appid": "2109310",
+          "nombre": "Resident Evil 4: Accesorio de Leon: \"Gafas de sol (deportivas)\""
+        },
+        {
+          "appid": "2109308",
+          "nombre": "Resident Evil 4: Arma deluxe: \"Sentinel Nine\""
+        },
+        {
+          "appid": "2109309",
+          "nombre": "Resident Evil 4: Arma deluxe: \"Skull Shaker\""
+        },
+        {
+          "appid": "2109307",
+          "nombre": "Resident Evil 4: Banda sonora clásica"
+        },
+        {
+          "appid": "2109300",
+          "nombre": "Resident Evil 4: Caminos distintos"
+        },
+        {
+          "appid": "2109301",
+          "nombre": "Resident Evil 4: Mapa de tesoros: Expansión"
+        },
+        {
+          "appid": "2109315",
+          "nombre": "Resident Evil 4: Mercenarios"
+        },
+        {
+          "appid": "2109305",
+          "nombre": "Resident Evil 4: Traje de Leon y filtro: \"Héroe\""
+        },
+        {
+          "appid": "2109306",
+          "nombre": "Resident Evil 4: Traje de Leon y filtro: \"Villano\""
+        },
+        {
+          "appid": "2109303",
+          "nombre": "Resident Evil 4: Trajes de Leon y Ashley: \"Alternativos\""
+        },
+        {
+          "appid": "2109304",
+          "nombre": "Resident Evil 4: Trajes de Leon y Ashley: \"Románticos\""
+        },
+        {
+          "appid": "952070",
+          "nombre": "RESIDENT EVIL RESISTANCE"
+        }
+      ],
+      "usd": 22.26,
+      "antes": 53,
+      "descuento": 58
+    }
+  ],
+  "sueltos": {
+    "883710": {
+      "usd": 5.8,
+      "gratis": false
+    },
+    "920560": {
+      "usd": 2.24,
+      "gratis": false
+    },
+    "920561": {
+      "usd": 2.24,
+      "gratis": false
+    },
+    "920562": {
+      "usd": 2.24,
+      "gratis": false
+    },
+    "920563": {
+      "usd": 2.24,
+      "gratis": false
+    },
+    "920564": {
+      "usd": 2.24,
+      "gratis": false
+    },
+    "920567": {
+      "usd": 1.68,
+      "gratis": false
+    },
+    "920568": {
+      "usd": 1.49,
+      "gratis": false
+    },
+    "952060": {
+      "usd": 5.8,
+      "gratis": false
+    },
+    "952070": {
+      "usd": 9,
+      "gratis": false
+    },
+    "1158730": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2050650": {
+      "usd": 7.25,
+      "gratis": false
+    },
+    "2109300": {
+      "usd": 9.99,
+      "gratis": false
+    },
+    "2109301": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2109303": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2109304": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2109305": {
+      "usd": 2.24,
+      "gratis": false
+    },
+    "2109306": {
+      "usd": 2.24,
+      "gratis": false
+    },
+    "2109307": {
+      "usd": 1.68,
+      "gratis": false
+    },
+    "2109308": {
+      "usd": 1.49,
+      "gratis": false
+    },
+    "2109309": {
+      "usd": 1.49,
+      "gratis": false
+    },
+    "2109310": {
+      "usd": 0.74,
+      "gratis": false
+    },
+    "2109315": {
+      "usd": null,
+      "gratis": true
+    }
+  },
+  "dlcTotal": 13,
+  "dlcLista": [
+    {
+      "appid": "920560",
+      "nombre": "Resident Evil 2 - Leon Costume: Arklay Sheriff",
+      "gratis": false,
+      "usd": 2.24,
+      "descuento": 25
+    },
+    {
+      "appid": "920561",
+      "nombre": "Resident Evil 2 - Leon Costume: Noir",
+      "gratis": false,
+      "usd": 2.24,
+      "descuento": 25
+    },
+    {
+      "appid": "920565",
+      "nombre": "Resident Evil 2 - Leon Costume: 98'",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "920562",
+      "nombre": "Resident Evil 2 - Claire Costume: Military",
+      "gratis": false,
+      "usd": 2.24,
+      "descuento": 25
+    },
+    {
+      "appid": "920563",
+      "nombre": "Resident Evil 2 - Claire Costume: Noir",
+      "gratis": false,
+      "usd": 2.24,
+      "descuento": 25
+    },
+    {
+      "appid": "920564",
+      "nombre": "Resident Evil 2 - Claire Costume: Elza Walker",
+      "gratis": false,
+      "usd": 2.24,
+      "descuento": 25
+    },
+    {
+      "appid": "920566",
+      "nombre": "Resident Evil 2 - Claire Costume: 98'",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "920570",
+      "nombre": "Resident Evil 2 - Deluxe Weapon: Samurai Edge - Chris Model",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 25
+    },
+    {
+      "appid": "920569",
+      "nombre": "Resident Evil 2 - Deluxe Weapon: Samurai Edge - Jill Model",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 25
+    },
+    {
+      "appid": "920568",
+      "nombre": "Resident Evil 2 - Deluxe Weapon: Samurai Edge - Albert Model",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 25
+    },
+    {
+      "appid": "920567",
+      "nombre": "Resident Evil 2 - Original Ver. Soundtrack Swap",
+      "gratis": false,
+      "usd": 1.68,
+      "descuento": 25
+    },
+    {
+      "appid": "920571",
+      "nombre": "Resident Evil 2 - All In-game Rewards Unlocked",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 60
+    },
+    {
+      "appid": "1335170",
+      "nombre": "Resident Evil 2 Original Soundtrack",
+      "gratis": false,
+      "usd": 18.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Publicado originalmente en 1998, Resident Evil 2, uno de los juegos más icónicos de todos los tiempos, regresa completamente reinventado para las consolas de nueva generación.",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "24 ENE 2019",
+  "metacritic": {
+    "puntaje": 89,
+    "url": "https://www.metacritic.com/game/pc/resident-evil-2?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Resident Evil 2",
+  "acerca": [
+    [
+      "p",
+      "Vuelve Resident Evil 2, la obra maestra que definió un género, completamente renovado para una narrativa aún más intensa. Con el motor gráfico RE propietario de Capcom, Resident Evil 2 supone un nuevo enfoque de esta saga clásica del survival horror, con gráficos espectacularmente realistas, estremecedor sonido inmersivo, una nueva vista sobre el hombro y nuevos controles, además de modos de juego del título original."
+    ],
+    [
+      "p",
+      "Resident Evil 2 supone la vuelta de la acción clásica, la exploración tensa y las mecánicas de resolución de rompecabezas que definieron la serie. Los jugadores acompañarán al policía novato Leon S. Kennedy y a la estudiante universitaria Claire Redfield, que se ven atrapados en una apocalíptica epidemia en Racoon City que ha transformado a su población en zombis mortíferos. Ambos personajes tienen sus propias campañas jugables, lo que permite a los jugadores ver la historia desde dos puntos de vista. El destino de ambos personajes, favoritos de los fans, está en manos de los jugadores, que deberán hacerlos colaborar y llegar hasta el fondo de lo que se esconde tras este terrorífico ataque a la ciudad. ¿Lograrán sobrevivir?"
+    ],
+    [
+      "p",
+      "・Una espeluznante versión rediseñada de un clásico del terror: basado en el título original de 1998, el nuevo juego se ha rediseñado completamente para una narrativa aún más intensa."
+    ],
+    [
+      "p",
+      "・Una nueva perspectiva: la nueva vista sobre el hombro y los nuevos controles te permiten disfrutar de un enfoque más moderno del género survival horror, y despertará la nostalgia de los jugadores con los modos de juego originales de la versión de 1998."
+    ],
+    [
+      "p",
+      "・Espeluznantes gráficos realistas: Resident Evil 2 usa el motor gráfico RE para que disfrutes de espectaculares gráficos fotorrealistas, y la increíble iluminación crea una experiencia intima, intensa y atmosférica mientras vagas por los pasillos de la comisaría de la policía de Raccoon City."
+    ],
+    [
+      "p",
+      "・Enfréntate a hordas terroríficas: los zombis toman vida con un efecto de gore húmedo espeluznantemente realista, y reaccionan con efectos de daños visibles en tiempo real. Cada bala cuenta."
+    ],
+    [
+      "p",
+      "・Mecánica icónica que definió esta saga: enfréntate en frenéticos combates con enemigos, explora ominosos pasillos oscuros, resuelve rompecabezas para acceder a áreas y usa los objetos que encuentres en el entorno en una lucha constante por sobrevivir."
+    ],
+    [
+      "p",
+      "・Descubre una nueva cara de tus personajes favoritos: únete al policía novato Leon S. Kennedy en su primer día de trabajo y a la estudiante universitaria Claire Redfield, que busca a su hermano en medio de una terrorífica epidemia zombi."
+    ],
+    [
+      "p",
+      "・Ponte en la piel de estos dos personajes inexpertos: juega campañas separadas para Leo y Claire, lo que te permitirá vivir la historia desde la perspectiva de ambos."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Remote Play en tableta",
+    "Remote Play en TV",
+    "HDR disponible",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "WINDOWS® 10 (64-BIT Required)"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5-4460 or AMD FX™-6300 or better"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "26 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "This game is expected to run at 1080p/30 FPS. If you have don't have enough graphics memory to run the game at your selected texture quality, you must go to Options > Graphics and lower the texture quality or shadow quality, or decrease the resolution. An internet connection is required for product activation. (Network connectivity uses Steam® developed by Valve® Corporation.)"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "WINDOWS® 10 (64-BIT Required)"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i7-3770 or AMD FX™-9590 or better"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 1060 or AMD Radeon™ RX 480 with 3GB VRAM"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "26 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "This game is expected to run at 1080p/60 FPS. An internet connection is required for product activation. (Network connectivity uses Steam® developed by Valve® Corporation.)"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_1392581cd29817e44099cf05416b70ffb159c58b.600x338.jpg?t=1779433152",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_1392581cd29817e44099cf05416b70ffb159c58b.1920x1080.jpg?t=1779433152"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_153bd5afa0b45e74b0242a3805dc29aab9f1685e.600x338.jpg?t=1779433152",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_153bd5afa0b45e74b0242a3805dc29aab9f1685e.1920x1080.jpg?t=1779433152"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cb998634747b70bbcf2dba34a2aef34808d039bf.600x338.jpg?t=1779433152",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cb998634747b70bbcf2dba34a2aef34808d039bf.1920x1080.jpg?t=1779433152"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cd289d2e809b3fcb236a4f193a43a16787c6bc87.600x338.jpg?t=1779433152",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cd289d2e809b3fcb236a4f193a43a16787c6bc87.1920x1080.jpg?t=1779433152"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_bfbd61cde09efcfa36f6bc0b976b1ce5fda77bfe.600x338.jpg?t=1779433152",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_bfbd61cde09efcfa36f6bc0b976b1ce5fda77bfe.1920x1080.jpg?t=1779433152"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_2a5d36713b40b27d1b8ed68ddcbf408af76ec1a1.600x338.jpg?t=1779433152",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_2a5d36713b40b27d1b8ed68ddcbf408af76ec1a1.1920x1080.jpg?t=1779433152"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_3d6d32d7e17c139e81a6fc64954ef35c73e5478d.600x338.jpg?t=1779433152",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_3d6d32d7e17c139e81a6fc64954ef35c73e5478d.1920x1080.jpg?t=1779433152"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_a4adb597c2d4387df495fd997a3636d58ffeeac1.600x338.jpg?t=1779433152",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_a4adb597c2d4387df495fd997a3636d58ffeeac1.1920x1080.jpg?t=1779433152"
+    }
+  ],
+  "web": "http://www.residentevil2.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 17,
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 19686,
+  "youtube": [
+    {
+      "id": "Qrm3j05YGKM",
+      "nombre": "Gameplay video"
+    },
+    {
+      "id": "ahu9VmQ6RcY",
+      "nombre": "Gameplay video"
+    },
+    {
+      "id": "CWl0hOeJvzA",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "KyGk4KTJu5w",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:49:58.953Z"
+}

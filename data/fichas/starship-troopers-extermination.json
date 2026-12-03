@@ -1,0 +1,483 @@
+{
+  "clave": "starship troopers extermination",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-677c-7197-9877-b255219f126e",
+  "appid": "1268750",
+  "lanzamiento": "2023-05-17",
+  "desarrolladores": [
+    "Offworld Industries Ltd.",
+    "Offworld",
+    "Offworld Industries Ltd"
+  ],
+  "editores": [
+    "Offworld Industries",
+    "Offworld",
+    "Offworld Industries Ltd.",
+    "Offworld Industries Ltd"
+  ],
+  "etiquetas": [
+    "Online Co-Op",
+    "Action",
+    "FPS",
+    "Sci-fi",
+    "First-Person"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 80,
+      "cantidad": 29851,
+      "url": "https://store.steampowered.com/app/1268750/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 61,
+      "cantidad": 11,
+      "url": "https://metacritic.com/game/starship-troopers-extermination/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 54,
+      "cantidad": 14,
+      "url": "https://metacritic.com/game/starship-troopers-extermination/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 63,
+      "cantidad": 40,
+      "url": "https://opencritic.com/game/15034/starship-troopers-extermination"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "441501",
+      "nombre": "Starship Troopers: Extermination",
+      "apps": [
+        {
+          "appid": "1268750",
+          "nombre": "Starship Troopers: Extermination"
+        }
+      ],
+      "usd": 4.94,
+      "antes": 14.99,
+      "descuento": 67
+    },
+    {
+      "packageid": "1555337",
+      "nombre": "Starship Troopers: Extermination Sky Marshal Edition",
+      "apps": [
+        {
+          "appid": "1268750",
+          "nombre": "Starship Troopers: Extermination"
+        },
+        {
+          "appid": "3205220",
+          "nombre": "Starship Troopers: Extermination - Agni Prime Supporter Pack"
+        },
+        {
+          "appid": "3205240",
+          "nombre": "Starship Troopers: Extermination - Boreas Cosmetic Pack"
+        },
+        {
+          "appid": "3205230",
+          "nombre": "Starship Troopers: Extermination - Planet X-11 Cosmetic Pack"
+        },
+        {
+          "appid": "3842930",
+          "nombre": "Starship Troopers: Extermination - Sparta Supporter Pack"
+        },
+        {
+          "appid": "3353190",
+          "nombre": "Starship Troopers: Extermination - Stinging Fury Supporter Pack"
+        },
+        {
+          "appid": "3205210",
+          "nombre": "Starship Troopers: Extermination - Valaka Cosmetic Pack"
+        },
+        {
+          "appid": "3353210",
+          "nombre": "Starship Troopers: Extermination - Warrior Supporter Pack"
+        }
+      ],
+      "usd": 9.49,
+      "antes": 18.99,
+      "descuento": 50
+    }
+  ],
+  "sueltos": {
+    "1268750": {
+      "usd": 4.94,
+      "gratis": false
+    },
+    "3205210": {
+      "usd": 1.49,
+      "gratis": false
+    },
+    "3205220": {
+      "usd": 1.49,
+      "gratis": false
+    },
+    "3205230": {
+      "usd": 1.49,
+      "gratis": false
+    },
+    "3205240": {
+      "usd": 1.49,
+      "gratis": false
+    },
+    "3353190": {
+      "usd": 1.49,
+      "gratis": false
+    },
+    "3353210": {
+      "usd": 0.99,
+      "gratis": false
+    },
+    "3842930": {
+      "usd": 1.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 14,
+  "dlcLista": [
+    {
+      "appid": "3842930",
+      "nombre": "Starship Troopers: Extermination - Sparta Supporter Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "3353190",
+      "nombre": "Starship Troopers: Extermination - Stinging Fury Supporter Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "3353210",
+      "nombre": "Starship Troopers: Extermination - Warrior Supporter Pack",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 50
+    },
+    {
+      "appid": "3205230",
+      "nombre": "Starship Troopers: Extermination - Planet X-11 Cosmetic Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "3205210",
+      "nombre": "Starship Troopers: Extermination - Valaka Cosmetic Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "3205220",
+      "nombre": "Starship Troopers: Extermination - Agni Prime Supporter Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "3205240",
+      "nombre": "Starship Troopers: Extermination - Boreas Cosmetic Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "3353220",
+      "nombre": "Starship Troopers: Extermination - The General's Supporter Pack",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 50
+    },
+    {
+      "appid": "3714670",
+      "nombre": "Starship Troopers: Extermination - Path to Citizenship MEGA Supporter Pack",
+      "gratis": false,
+      "usd": 2.89,
+      "descuento": 50
+    },
+    {
+      "appid": "4319560",
+      "nombre": "Starship Troopers: Extermination - Tigers Supporter Pack",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 50
+    },
+    {
+      "appid": "4319570",
+      "nombre": "Starship Troopers: Extermination - Giants Supporter Pack",
+      "gratis": false,
+      "usd": 1.09,
+      "descuento": 50
+    },
+    {
+      "appid": "4735900",
+      "nombre": "Starship Troopers: Extermination - Hydro Hydra  Supporter Pack",
+      "gratis": false,
+      "usd": 1.64,
+      "descuento": 50
+    },
+    {
+      "appid": "4735910",
+      "nombre": "Starship Troopers: Extermination - Toxic Sunrise Supporter Pack",
+      "gratis": false,
+      "usd": 1.64,
+      "descuento": 50
+    },
+    {
+      "appid": "5182960",
+      "nombre": "Starship Troopers: Extermination - Gore Supporter Pack",
+      "gratis": false,
+      "usd": 3.29,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Starship Troopers: Extermination es un FPS cooperativo de 16 jugadores que te sitúa en una guerra contra los insectos. Forma equipo, agarra tu fusil y cumple con tu deber como parte de la Vanguardia del Espacio Profundo para recuperar los planetas ocupados por los arácnidos.",
+  "generos": [
+    "Acción",
+    "Indie"
+  ],
+  "lanzamientoTexto": "10 OCT 2024",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "Starship Troopers: Extermination",
+  "acerca": [
+    [
+      "p",
+      "Starship Troopers: Extermination es un emocionante shooter cooperativo en primera persona. Únete a la Vanguardia del Espacio Profundo, una tropa de élite de las Fuerzas Especiales de la Infantería Móvil, en la lucha contra los insectos ¡y vence por la humanidad!"
+    ],
+    [
+      "p",
+      "Tu fiable fusil de asalto Morita, las herramientas de ayuda y los compañeros soldados de la Vanguardia son lo que te mantendrá con vida al explorar la hostil superficie de estos feos planetas, de estos... planetas de bichos."
+    ],
+    [
+      "p",
+      "¿Quieres saber más?"
+    ],
+    [
+      "h",
+      "¡EL ESFUERZO BÉLICO NECESITA DE TU ESFUERZO!"
+    ],
+    [
+      "p",
+      "Retoma y reconstruye bases, construye refinerías y completa diferentes misiones secundarias para arrebatarle el control del planeta a la amenaza arácnida. Enormes y detallados mapas con varias zonas únicas contribuyen a su increíble rejugabilidad. En los combates contra enjambres integrados por cientos de bichos enemigos tendrás la sensación de estar participando en una sobrecogedora lucha planetaria."
+    ],
+    [
+      "h",
+      "BIENVENIDOS A LA NUEVA VANGUARDIA"
+    ],
+    [
+      "p",
+      "Elige entre seis clases diferentes la que mejor se adapte a tu estilo de juego y ayuda al resto de tu escuadrón. Desde el ranger y el francotirador, siempre listos para atacar, hasta el catastrófico demoledor o el médico salvavidas, la Vanguardia del Espacio Profundo tiene cabida para todo tipo de jugadores. A medida que vayas progresando en cada clase, desbloquearás nuevas armas, equipamiento y ventajas, además de opciones estéticas que te ayudarán a estar a la altura de un auténtico guerrero de élite."
+    ],
+    [
+      "h",
+      "EL ÚNICO BICHO BUENO..."
+    ],
+    [
+      "p",
+      "El aumento de los niveles de amenaza de los insectos trae consigo enemigos más grandes y peligrosos, tendrás que ponerte las pilas para tener alguna oportunidad. Construye muros, torres, estaciones de munición y más para hacer retroceder a los bichos hasta que la flota pueda venir a rescatarte. Te encontrarás con drones, guerreros, artilleros, granaderos de plasma y muchos otros malnacidos arácnidos. Cuidado con ese tigre de élite..."
+    ]
+  ],
+  "caracteristicas": [
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-8100 or AMD Ryzen 3 3300X"
+      ],
+      [
+        "Memoria",
+        "12 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GTX 970 or AMD RX 570"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "20 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel i7-8700K or AMD Ryzen 5 3600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GTX 1070 8 GB or AMD Equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "20 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/316b281183e7aa7edf411d5ebe83ba85c238c328/ss_316b281183e7aa7edf411d5ebe83ba85c238c328.600x338.jpg?t=1796324196",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/316b281183e7aa7edf411d5ebe83ba85c238c328/ss_316b281183e7aa7edf411d5ebe83ba85c238c328.1920x1080.jpg?t=1796324196"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_5807199b9c1f5fde54a64e16c5f41fe0afdf0409.600x338.jpg?t=1796324196",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_5807199b9c1f5fde54a64e16c5f41fe0afdf0409.1920x1080.jpg?t=1796324196"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/fc645fd1d35373e07740f72070ba719303de91fd/ss_fc645fd1d35373e07740f72070ba719303de91fd.600x338.jpg?t=1796324196",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/fc645fd1d35373e07740f72070ba719303de91fd/ss_fc645fd1d35373e07740f72070ba719303de91fd.1920x1080.jpg?t=1796324196"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_91c54dda0ddece1731fe24693e0d863873501e86.600x338.jpg?t=1796324196",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_91c54dda0ddece1731fe24693e0d863873501e86.1920x1080.jpg?t=1796324196"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_dc878bd302caba7c9fbe280176a8e48a2d4029bc.600x338.jpg?t=1796324196",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_dc878bd302caba7c9fbe280176a8e48a2d4029bc.1920x1080.jpg?t=1796324196"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_f81668ede3638e31e0e57377ed1a6c7b18098e6c.600x338.jpg?t=1796324196",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_f81668ede3638e31e0e57377ed1a6c7b18098e6c.1920x1080.jpg?t=1796324196"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_2abe674ac3d496c4445aa1e9497be077c0557cc8.600x338.jpg?t=1796324196",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_2abe674ac3d496c4445aa1e9497be077c0557cc8.1920x1080.jpg?t=1796324196"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_329b31ca55e107934e4d6b43c7e4b4e59db4e27f.600x338.jpg?t=1796324196",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/ss_329b31ca55e107934e4d6b43c7e4b4e59db4e27f.1920x1080.jpg?t=1796324196"
+    }
+  ],
+  "web": "https://starshiptroopersextermination.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Players and Bugs bleed when hit. The troopers occasionally use rough language.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 228175,
+  "youtube": [
+    {
+      "id": "yBgP8tDqQEQ",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "E8FRZR728u8",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "Eu66WQmV800",
+      "nombre": "Teaser"
+    },
+    {
+      "id": "nWZmbqBujD8",
+      "nombre": "Dev Diary"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:50:51.012Z"
+}

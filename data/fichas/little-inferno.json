@@ -1,0 +1,276 @@
+{
+  "clave": "little inferno",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937e-f0af-73c0-9329-c8b1e5c15615",
+  "appid": "221260",
+  "lanzamiento": "2012-11-18",
+  "desarrolladores": [
+    "Tomorrow Corporation"
+  ],
+  "editores": [
+    "Tomorrow Corporation"
+  ],
+  "etiquetas": [
+    "Casual",
+    "Indie",
+    "Puzzle",
+    "Singleplayer",
+    "Funny"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 96,
+      "cantidad": 9211,
+      "url": "https://store.steampowered.com/app/221260/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 68,
+      "cantidad": 17,
+      "url": "https://metacritic.com/game/little-inferno/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 76,
+      "cantidad": 133,
+      "url": "https://metacritic.com/game/little-inferno/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "18082",
+      "nombre": "Little Inferno",
+      "apps": [
+        {
+          "appid": "221260",
+          "nombre": "Little Inferno"
+        }
+      ],
+      "usd": 0.79,
+      "antes": 7.99,
+      "descuento": 90
+    },
+    {
+      "packageid": "391387",
+      "nombre": "Little Inferno - Commercial License",
+      "apps": [
+        {
+          "appid": "221260",
+          "nombre": "Little Inferno"
+        }
+      ],
+      "usd": 14.99,
+      "antes": 14.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "221260": {
+      "usd": 0.79,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "1270140",
+      "nombre": "Little Inferno Soundtrack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2108900",
+      "nombre": "Little Inferno: Ho Ho Holiday",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    }
+  ],
+  "descripcion": "De los diseñadores de World of Goo y Henry Hatsworth. Echa tus juguetes al fuego y juega con ellos mientras arden. Quédate en casa calentito. Ya nadie recuerda cuánto tiempo lleva nevando...",
+  "generos": [
+    "Aventura",
+    "Casual",
+    "Indie"
+  ],
+  "lanzamientoTexto": "19 NOV 2012",
+  "metacritic": {
+    "puntaje": 68,
+    "url": "https://www.metacritic.com/game/pc/little-inferno?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Little Inferno",
+  "acerca": [
+    [
+      "p",
+      "*** ¡Más de 1 millón de copias vendidas! ***"
+    ],
+    [
+      "p",
+      "¡Felicidades por la adquisición de tu flamante Chimenea Interactiva Little Inferno! Echa tus juguetes al fuego y juega con ellos mientras arden. Quédate en casa calentito. Ya nadie recuerda cuánto tiempo lleva nevando..."
+    ],
+    [
+      "p",
+      "Quema leña, robots, tarjetas de crédito, pilas, peces, globos, peces globo, artefactos nucleares inestables y galaxias diminutas. Esta aventura, que tiene lugar casi íntegramente delante de una chimenea, trata en realidad de lo que hay chimenea arriba, arriba, arriba, y del mundo que se congela al otro lado del muro."
+    ],
+    [
+      "p",
+      "- De los diseñadores de \"World of Goo\" y \"Henry Hatsworth en la aventura rompecabezas\""
+    ],
+    [
+      "p",
+      "- 100% independiente: hecho por tres tipos, sin oficina ni distribuidora ni financiación"
+    ],
+    [
+      "p",
+      "- Libre de In-App-Purchases (compras desde la aplicación): simplemente el juego, sin spam, anuncios ni contenido adicional o expansiones de pago"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "OS *",
+        "Win 7, Vista and XP"
+      ],
+      [
+        "Processor",
+        "1.5 Ghz"
+      ],
+      [
+        "RAM",
+        "1GB"
+      ],
+      [
+        "Hard Drive",
+        "200 MB"
+      ],
+      [
+        "Video Card",
+        "You will need a graphics card that supports Shader Model 2.0 or greater and DirectX 9.0c."
+      ]
+    ],
+    "recomendado": null
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/ss_2e2c4f55eabb732d2e15c73654e861a68767a125.600x338.jpg?t=1668741117",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/ss_2e2c4f55eabb732d2e15c73654e861a68767a125.1920x1080.jpg?t=1668741117"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/ss_98e9d0fb4a0473c69e123a55765ec497d7f57f0d.600x338.jpg?t=1668741117",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/ss_98e9d0fb4a0473c69e123a55765ec497d7f57f0d.1920x1080.jpg?t=1668741117"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/ss_21eabe703450d20e865292fff89d41569bf8f316.600x338.jpg?t=1668741117",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/ss_21eabe703450d20e865292fff89d41569bf8f316.1920x1080.jpg?t=1668741117"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/ss_784e42789149f8147a39eef4c8dc02cdb851cb15.600x338.jpg?t=1668741117",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/ss_784e42789149f8147a39eef4c8dc02cdb851cb15.1920x1080.jpg?t=1668741117"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/ss_4f3939c32ef8ae8a6b0425df21e245f3fac23d21.600x338.jpg?t=1668741117",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/ss_4f3939c32ef8ae8a6b0425df21e245f3fac23d21.1920x1080.jpg?t=1668741117"
+    }
+  ],
+  "web": "http://LittleInferno.com",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "igdbIntentado": true,
+  "igdb": 1363,
+  "youtube": [
+    {
+      "id": "En8cIVlj2Jc",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "-0TniR3Ghxc",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:51:27.340Z"
+}

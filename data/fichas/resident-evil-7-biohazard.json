@@ -1,0 +1,491 @@
+{
+  "clave": "resident evil 7 biohazard",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937e-fa07-73ce-a8ee-b9fa1e674392",
+  "appid": "418370",
+  "lanzamiento": "2017-01-23",
+  "desarrolladores": [
+    "Capcom Co., Ltd.",
+    "Capcom",
+    "CAPCOM Co. Ltd."
+  ],
+  "editores": [
+    "Capcom Co., Ltd.",
+    "Capcom",
+    "Capcom Japan Inc.",
+    "Capcom Ltd",
+    "CAPCOM CO. LTD",
+    "Capcom (JP)",
+    "株式会社 カプコン"
+  ],
+  "etiquetas": [
+    "Horror",
+    "Survival Horror",
+    "First-Person",
+    "Singleplayer",
+    "VR"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 95,
+      "cantidad": 90451,
+      "url": "https://store.steampowered.com/app/418370/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 83,
+      "cantidad": 17,
+      "url": "https://metacritic.com/game/resident-evil-7-biohazard/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 82,
+      "cantidad": 6586,
+      "url": "https://metacritic.com/game/resident-evil-7-biohazard/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 86,
+      "cantidad": 179,
+      "url": "https://opencritic.com/game/2886/resident-evil-7-biohazard"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "131416",
+      "nombre": "RESIDENT EVIL 7",
+      "apps": [
+        {
+          "appid": "418370",
+          "nombre": "Resident Evil 7 Biohazard"
+        }
+      ],
+      "usd": 6,
+      "antes": 15,
+      "descuento": 60
+    },
+    {
+      "packageid": "1252652",
+      "nombre": "Resident Evil 7 Gold Edition & Village Gold Edition",
+      "apps": [
+        {
+          "appid": "529930",
+          "nombre": "Banned Footage Vol.1"
+        },
+        {
+          "appid": "530610",
+          "nombre": "Banned Footage Vol.2"
+        },
+        {
+          "appid": "530611",
+          "nombre": "End of Zoe"
+        },
+        {
+          "appid": "564190",
+          "nombre": "Not A Hero"
+        },
+        {
+          "appid": "540340",
+          "nombre": "Resident Evil 7 - Season Pass"
+        },
+        {
+          "appid": "418370",
+          "nombre": "Resident Evil 7 Biohazard"
+        },
+        {
+          "appid": "1196590",
+          "nombre": "Resident Evil Village"
+        },
+        {
+          "appid": "1731080",
+          "nombre": "Resident Evil Village - Expansión de los Winters"
+        },
+        {
+          "appid": "1456360",
+          "nombre": "Resident Evil Village - Pack traumático"
+        }
+      ],
+      "usd": 14.85,
+      "antes": 45,
+      "descuento": 67
+    },
+    {
+      "packageid": "1012983",
+      "nombre": "5-Coin Set & Madhouse Mode Unlock",
+      "apps": [
+        {
+          "appid": "530596",
+          "nombre": "Attack Coin & Madhouse Mode Unlock"
+        },
+        {
+          "appid": "530595",
+          "nombre": "Defense Coin & Madhouse Mode Unlock"
+        },
+        {
+          "appid": "530597",
+          "nombre": "Instinct Coin & Madhouse Mode Unlock"
+        },
+        {
+          "appid": "530598",
+          "nombre": "Reload Coin & Madhouse Mode Unlock"
+        },
+        {
+          "appid": "530599",
+          "nombre": "Universal Coin & Madhouse Mode Unlock"
+        }
+      ],
+      "usd": 1.99,
+      "antes": 1.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "418370": {
+      "usd": 6,
+      "gratis": false
+    },
+    "529930": {
+      "usd": 2.49,
+      "gratis": false
+    },
+    "530595": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "530596": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "530597": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "530598": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "530599": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "530610": {
+      "usd": 3,
+      "gratis": false
+    },
+    "530611": {
+      "usd": 3,
+      "gratis": false
+    },
+    "540340": {
+      "usd": 5.75,
+      "gratis": false
+    },
+    "564190": {
+      "usd": null,
+      "gratis": true
+    },
+    "1196590": {
+      "usd": 7.25,
+      "gratis": false
+    },
+    "1456360": {
+      "usd": 8.25,
+      "gratis": false
+    },
+    "1731080": {
+      "usd": 7.5,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 6,
+  "dlcLista": [
+    {
+      "appid": "564190",
+      "nombre": "Not A Hero",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "530611",
+      "nombre": "End of Zoe",
+      "gratis": false,
+      "usd": 3,
+      "descuento": 75
+    },
+    {
+      "appid": "540340",
+      "nombre": "Resident Evil 7 - Season Pass",
+      "gratis": false,
+      "usd": 5.75,
+      "descuento": 75
+    },
+    {
+      "appid": "529930",
+      "nombre": "Banned Footage Vol.1",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 75
+    },
+    {
+      "appid": "530610",
+      "nombre": "Banned Footage Vol.2",
+      "gratis": false,
+      "usd": 3,
+      "descuento": 75
+    },
+    {
+      "appid": "583810",
+      "nombre": "Resident Evil 7 biohazard Original Soundtrack",
+      "gratis": false,
+      "usd": 9.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "El peligro y la soledad emanan de las decrépitas paredes de una granja abandonada en el sur de los EE. UU. «7» marca un nuevo inicio para el género del survival horror, con el cambio a la aterradora perspectiva de jugador «vista aislada». Con el RE Engine, el terror llega a nuevas cotas de fotorrealismo.",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "23 ENE 2017",
+  "metacritic": {
+    "puntaje": 83,
+    "url": "https://www.metacritic.com/game/pc/resident-evil-7-biohazard?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Resident Evil 7 Biohazard",
+  "acerca": [
+    [
+      "p",
+      "Resident Evil 7 biohazard es la siguiente gran entrega de la renombrada serie Resident Evil y supone un nuevo hito para la franquicia, puesto que se aprovecha de sus raíces y abre la puerta a una experiencia de miedo realmente terrorífica. Con su gran cambio a la vista en primera persona y un estilo fotorrealista gracias al nuevo motor de Capcom RE Engine, Resident Evil 7 trae un nivel sin precedentes de inmersión que logra una experiencia de terror muy cercana y personal."
+    ],
+    [
+      "p",
+      "Ambientado en la América rural moderna y continuando la historia de los dramáticos sucesos de Resident Evil® 6, los jugadores experimentarán el terror directamente desde la perspectiva en primera persona. Resident Evil 7 encarna los elementos distintivos de la serie de exploración y atmósfera tensa con los que se acuñó el género de “terror de supervivencia” hace ya veinte años. Ahora, una completa actualización del sistema de juego lleva la experiencia del terror de supervivencia al siguiente nivel."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "HDR disponible",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "WINDOWS® 10 (64-BIT Required)"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5-4460, 2.70GHz or AMD FX™-6300 or better"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "24 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectSound compatible (must support DirectX® 9.0c or higher)"
+      ],
+      [
+        "Notas adicionales",
+        "Hardware specification target 1080P/30FPS. May require reduction in Texture Quality settings or turning Texture streaming to OFF due to high VRAM requirements. *Internet connection required for game activation."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "WINDOWS® 10 (64-BIT Required) / Windows 11 (64-BIT Required)"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i7 3770 3.4GHz or AMD equivalent or better"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 1060 with 3GB VRAM"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "24 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectSound compatible (must support DirectX® 9.0c or higher)"
+      ],
+      [
+        "Notas adicionales",
+        "Hardware specification target 1080P/60FPS. *Internet connection required for game activation."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_d07fd9fca3644350782356667ce78d436c574680.600x338.jpg?t=1778464947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_d07fd9fca3644350782356667ce78d436c574680.1920x1080.jpg?t=1778464947"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_93663d90ead22ac9481b7c75eaea57509cdf41cb.600x338.jpg?t=1778464947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_93663d90ead22ac9481b7c75eaea57509cdf41cb.1920x1080.jpg?t=1778464947"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_4ba2efde83e86ad41dd962b6802c45029efbe75d.600x338.jpg?t=1778464947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_4ba2efde83e86ad41dd962b6802c45029efbe75d.1920x1080.jpg?t=1778464947"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_48bece562e150aa557b7debda63af059ef5ca1be.600x338.jpg?t=1778464947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_48bece562e150aa557b7debda63af059ef5ca1be.1920x1080.jpg?t=1778464947"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_4f42f8bb0c4eda5b0911a25a18b4812cb25d8e34.600x338.jpg?t=1778464947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_4f42f8bb0c4eda5b0911a25a18b4812cb25d8e34.1920x1080.jpg?t=1778464947"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_26cee827684c0b0ba39764add124c764979022d3.600x338.jpg?t=1778464947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_26cee827684c0b0ba39764add124c764979022d3.1920x1080.jpg?t=1778464947"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 17,
+  "avisoContenido": "This Game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence or Gore, General Mature Content",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 19562,
+  "youtube": [
+    {
+      "id": "h3hvpxSe4h8",
+      "nombre": "Launch Trailer"
+    },
+    {
+      "id": "L7ljCTiiLIw",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "IlkPYxj-j3s",
+      "nombre": "Gameplay Video"
+    },
+    {
+      "id": "0osKz2rOTHo",
+      "nombre": "Announcement Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:49:09.787Z"
+}

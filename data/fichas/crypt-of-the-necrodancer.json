@@ -1,0 +1,403 @@
+{
+  "clave": "crypt of the necrodancer",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937e-fa0e-702f-90c0-227f81281fe7",
+  "appid": "247080",
+  "lanzamiento": "2015-04-23",
+  "desarrolladores": [
+    "Brace Yourself Games"
+  ],
+  "editores": [
+    "Brace Yourself Games",
+    "Klei Entertainment"
+  ],
+  "etiquetas": [
+    "Rhythm",
+    "Roguelike",
+    "Great Soundtrack",
+    "Pixel Graphics",
+    "Dungeon Crawler"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 95,
+      "cantidad": 23686,
+      "url": "https://store.steampowered.com/app/247080/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 87,
+      "cantidad": 45,
+      "url": "https://metacritic.com/game/crypt-of-the-necrodancer/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 78,
+      "cantidad": 311,
+      "url": "https://metacritic.com/game/crypt-of-the-necrodancer/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 87,
+      "cantidad": 47,
+      "url": "https://opencritic.com/game/897/crypt-of-the-necrodancer"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "47831",
+      "nombre": "Crypt of the NecroDancer",
+      "apps": [
+        {
+          "appid": "247080",
+          "nombre": "Crypt of the NecroDancer"
+        }
+      ],
+      "usd": 0.69,
+      "antes": 6.99,
+      "descuento": 90
+    },
+    {
+      "packageid": "232598",
+      "nombre": "Crypt of the NecroDancer - Commercial License",
+      "apps": [
+        {
+          "appid": "247080",
+          "nombre": "Crypt of the NecroDancer"
+        }
+      ],
+      "usd": 14.99,
+      "antes": 14.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "247080": {
+      "usd": 0.69,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 14,
+  "dlcLista": [
+    {
+      "appid": "2828720",
+      "nombre": "Crypt of the NecroDancer: Hatsune Miku Character DLC",
+      "gratis": false,
+      "usd": 0.96,
+      "descuento": 26
+    },
+    {
+      "appid": "3884150",
+      "nombre": "Crypt of the NecroDancer: DLC de personaje Shovel Knight",
+      "gratis": false,
+      "usd": 0.96,
+      "descuento": 26
+    },
+    {
+      "appid": "2094810",
+      "nombre": "Crypt of the NecroDancer: SYNCHRONY",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 25
+    },
+    {
+      "appid": "554000",
+      "nombre": "Crypt of the NecroDancer: AMPLIFIED",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "4022920",
+      "nombre": "Crypt of the NecroDancer: Mejora de patrocinador",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "314680",
+      "nombre": "Crypt of the Necrodancer Original Danny Baranowsky Soundtrack",
+      "gratis": false,
+      "usd": 1.15,
+      "descuento": 80
+    },
+    {
+      "appid": "366080",
+      "nombre": "Crypt of the NecroDancer Extended Soundtrack",
+      "gratis": false,
+      "usd": 0.59,
+      "descuento": 80
+    },
+    {
+      "appid": "467300",
+      "nombre": "Crypt of the NecroDancer Extended Soundtrack 2",
+      "gratis": false,
+      "usd": 0.59,
+      "descuento": 80
+    },
+    {
+      "appid": "584380",
+      "nombre": "Crypt of the NecroDancer: AMPLIFIED OST - Danny Baranowsky",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 50
+    },
+    {
+      "appid": "584381",
+      "nombre": "Crypt of the NecroDancer: AMPLIFIED OST - FamilyJules and A_Rival",
+      "gratis": false,
+      "usd": 0.74,
+      "descuento": 50
+    },
+    {
+      "appid": "584382",
+      "nombre": "Crypt of the NecroDancer: AMPLIFIED OST - Virt and Girlfriend Records",
+      "gratis": false,
+      "usd": 0.74,
+      "descuento": 50
+    },
+    {
+      "appid": "584383",
+      "nombre": "Crypt of the NecroDancer: AMPLIFIED OST - OC ReMix",
+      "gratis": false,
+      "usd": 1.24,
+      "descuento": 50
+    },
+    {
+      "appid": "698890",
+      "nombre": "Crypt of the NecroDancer: AMPLIFIED OST - Chipzel",
+      "gratis": false,
+      "usd": 1.24,
+      "descuento": 50
+    },
+    {
+      "appid": "379400",
+      "nombre": "Crypt of the NecroDancer Extras",
+      "gratis": false,
+      "usd": 0.52,
+      "descuento": 65
+    }
+  ],
+  "descripcion": "Crypt of the NecroDancer es un galardonado juego hardcore estilo roguelike rítmico. ¡Muévete con la música y da palizas con el ritmo! Baila con la epica música de Danny Baranowsky, ¡o elige canciones de tu propia colección MP3!",
+  "generos": [
+    "Acción",
+    "Indie",
+    "Rol"
+  ],
+  "lanzamientoTexto": "23 ABR 2015",
+  "metacritic": {
+    "puntaje": 87,
+    "url": "https://www.metacritic.com/game/pc/crypt-of-the-necrodancer?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Crypt of the NecroDancer",
+  "acerca": [
+    [
+      "h",
+      "¡REPARTE GOLPES AL COMPÁS!"
+    ],
+    [
+      "p",
+      "Crypt of the NecroDancer es un galardonado e intenso juego de ritmo roguelike. Muévete al compás para avanzar por una mazmorra en constante cambio mientras te enfrentas a esqueletos bailarines, zombis, dragones y más. ¡Baila al son de la banda sonora épica de Danny Baranowsky o escoge canciones de tu propia colección de MP3!"
+    ],
+    [
+      "h",
+      "CARACTERÍSTICAS:"
+    ],
+    [
+      "li",
+      "¡Desciende a la cripta con 15 personajes jugables, cada uno con un estilo de juego y desafíos únicos!"
+    ],
+    [
+      "li",
+      "¡Disfruta al ritmo de más de 40 canciones originales de la galardonada banda sonora de Danny Baranowsky o selecciona tus propios temas de entre tu colección de MP3!"
+    ],
+    [
+      "li",
+      "¡Todo un concierto de juegos de palabras y chistes a cada paso!"
+    ],
+    [
+      "li",
+      "¡Juega con teclado, mando o incluso con una plataforma de baile USB!"
+    ],
+    [
+      "li",
+      "¡Aspectos oficiales de los personajes de Danganronpa y compatibilidad con mods!"
+    ],
+    [
+      "li",
+      "BONUS: Incluye 6 remixes jugables de la banda sonora. ¡Remixes de FamilyJules, A_Rival, Chipzel, OCRemix, Girlfriend Records y Virt!"
+    ],
+    [
+      "h",
+      "TE ESPERAN ORO Y RIQUEZAS"
+    ],
+    [
+      "p",
+      "Consigue diamantes para desbloquear mejoras permanentes y equipo y así avanzar hacia la guarida del NecroDancer. Cuanto más profundo te adentres, más peligrosos serán los enemigos que encuentres."
+    ],
+    [
+      "h",
+      "LLEGA MÁS ALTO QUE NADIE"
+    ],
+    [
+      "p",
+      "Llega a lo más alto mientras el ritmo te guía hacia lo más profundo de la cripta. Ya aspires a conseguir la puntuación más alta o completar intentos en el menor tiempo posible, podrás competir contra una comunidad sólida de jugadores en un amplio catálogo de desafíos permanentes y diarios para todos los jugadores."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Coop. a pantalla (com)partida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Subtítulos descriptivos disponibles",
+    "Steam Workshop",
+    "Comodidad de la cámara",
+    "Alternativas de color",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Opción solo teclado"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows XP, service pack 3"
+      ],
+      [
+        "Procesador",
+        "2GHz"
+      ],
+      [
+        "Memoria",
+        "1000 MB de RAM"
+      ],
+      [
+        "Gráficos",
+        "512MB VRAM"
+      ],
+      [
+        "Almacenamiento",
+        "1600 MB de espacio disponible"
+      ]
+    ],
+    "recomendado": null
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_849069b2208a21d5adfc00d67e5b8b428e2d0677.600x338.jpg?t=1791916929",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_849069b2208a21d5adfc00d67e5b8b428e2d0677.1920x1080.jpg?t=1791916929"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_b4235572ee102297ff0e5f6768867dd5e3e8c94a.600x338.jpg?t=1791916929",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_b4235572ee102297ff0e5f6768867dd5e3e8c94a.1920x1080.jpg?t=1791916929"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_0443ee22038468f7db4bba200484d012a21fa8c5.600x338.jpg?t=1791916929",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_0443ee22038468f7db4bba200484d012a21fa8c5.1920x1080.jpg?t=1791916929"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_8a00ea53e9208fb954e2b2e5037ac35f495b5dd2.600x338.jpg?t=1791916929",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_8a00ea53e9208fb954e2b2e5037ac35f495b5dd2.1920x1080.jpg?t=1791916929"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_1fd6270b5f94c9a6bc5a44ccef7cb357b1b46c68.600x338.jpg?t=1791916929",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_1fd6270b5f94c9a6bc5a44ccef7cb357b1b46c68.1920x1080.jpg?t=1791916929"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_09402e960ff5dfec24f559769ee29163b7b14afb.600x338.jpg?t=1791916929",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_09402e960ff5dfec24f559769ee29163b7b14afb.1920x1080.jpg?t=1791916929"
+    }
+  ],
+  "web": "http://necrodancer.com",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 7886,
+  "youtube": [
+    {
+      "id": "CENF14Iloxw",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "JCT-lPx5708",
+      "nombre": "Gameplay video"
+    },
+    {
+      "id": "-HiQUw5Np8o",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:52:20.066Z"
+}

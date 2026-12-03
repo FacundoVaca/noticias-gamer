@@ -1,0 +1,283 @@
+{
+  "clave": "superhot vr",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-0618-71dc-a9d5-b4af2881fd97",
+  "appid": "617830",
+  "lanzamiento": "2016-12-05",
+  "desarrolladores": [
+    "SUPERHOT Team"
+  ],
+  "editores": [
+    "Superhot Sp. Z o.o.",
+    "IMGN.PRO",
+    "314",
+    "SUPERHOT Team"
+  ],
+  "etiquetas": [
+    "VR",
+    "Shooter",
+    "Bullet Time",
+    "FPS",
+    "Puzzle"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 82,
+      "cantidad": 8059,
+      "url": "https://store.steampowered.com/app/617830/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 83,
+      "cantidad": 19,
+      "url": "https://metacritic.com/game/superhot-vr/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 77,
+      "cantidad": 165,
+      "url": "https://metacritic.com/game/superhot-vr/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "165761",
+      "nombre": "SUPERHOT VR",
+      "apps": [
+        {
+          "appid": "617830",
+          "nombre": "SUPERHOT VR"
+        }
+      ],
+      "usd": 3.99,
+      "antes": 9.99,
+      "descuento": 60
+    }
+  ],
+  "sueltos": {
+    "617830": {
+      "usd": 3.99,
+      "gratis": false
+    }
+  },
+  "descripcion": "Pierde la noción de la realidad. Entrégate en cuerpo y mente. Enfréntate al evocativo y elegantemente brutal mundo de SUPERHOT VR. Los enemigos entran desde todas direcciones, una docena de balas cruza la estancia... un momento. Aquí hay algo distinto...",
+  "generos": [
+    "Acción",
+    "Indie"
+  ],
+  "lanzamientoTexto": "25 MAY 2017",
+  "metacritic": {
+    "puntaje": 83,
+    "url": "https://www.metacritic.com/game/pc/superhot-vr?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "No compatible",
+  "nombreSteam": "SUPERHOT VR",
+  "acerca": [
+    [
+      "p",
+      "En SUPERHOT VR, el shooter de realidad virtual donde el tiempo solo se mueve si tú lo haces, se desdibuja la frontera entre estrategia precavida y caos desatado. Sin barras de salud que se regeneren ni alijos de munición en sitios convenientes. Solo estás tú, superado en número y recogiendo armas de los enemigos para disparar, dar tajos y maniobrar entre un aluvión de balas a cámara lenta."
+    ],
+    [
+      "p",
+      "SUPERHOT VR, el indiscutible ganador de docenas de premios al juego de RV del año, ha sido rediseñado para la realidad virtual y los mandos con sensor de movimiento. Es el fruto de más de tres años de desarrollo, que dirige la acción visceral de SUPERHOT a tu mente y alma. Y ahora, además, a tu VR headset."
+    ],
+    [
+      "p",
+      "🏆 Juego del año de realidad inmersiva de los DICE Awards 2017"
+    ],
+    [
+      "p",
+      "🏆 Juego de realidad virtual de la Unity Vision Summit 2017"
+    ],
+    [
+      "p",
+      "🏆 Mejor juego de realidad virtual de los Pixel.Awards 2017"
+    ],
+    [
+      "p",
+      "🏆 Mejor juego de realidad virtual de los Digital Dragons 2017"
+    ],
+    [
+      "p",
+      "🏆 Nominado al mejor juego de realidad virtual de los GDCA"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Detección de mov. en mando",
+    "Solo para RV",
+    "Coleccionables de SteamVR",
+    "Tablas de clasificación de Steam",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel i5-4590 equivalent or greater"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GTX 970 / AMD Radeon R9 290 or greater"
+      ],
+      [
+        "Almacenamiento",
+        "4 GB de espacio disponible"
+      ],
+      [
+        "Compatibilidad con RV",
+        "SteamVR. Standing Only"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel i5-4590 equivalent or greater"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GTX 970 / AMD Radeon R9 290 or greater"
+      ],
+      [
+        "Almacenamiento",
+        "4 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_4b3a840f1b1865066a1723c9b1a35d20af487f1d.600x338.jpg?t=1789468028",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_4b3a840f1b1865066a1723c9b1a35d20af487f1d.1920x1080.jpg?t=1789468028"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_6f08622e9dce0b8d03f52b249df81a7c5b293f4e.600x338.jpg?t=1789468028",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_6f08622e9dce0b8d03f52b249df81a7c5b293f4e.1920x1080.jpg?t=1789468028"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_ff098e22d95090cf6ec23cfc788a7d056f9f6705.600x338.jpg?t=1789468028",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_ff098e22d95090cf6ec23cfc788a7d056f9f6705.1920x1080.jpg?t=1789468028"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_10e9a16266485b0e2a8280bf87558d37306585fe.600x338.jpg?t=1789468028",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_10e9a16266485b0e2a8280bf87558d37306585fe.1920x1080.jpg?t=1789468028"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_10d972067c6b5de3033da051046863eecd3a3f58.600x338.jpg?t=1789468028",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_10d972067c6b5de3033da051046863eecd3a3f58.1920x1080.jpg?t=1789468028"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_a1bdd0d675730f3902626c08253355b11b01c59a.600x338.jpg?t=1789468028",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_a1bdd0d675730f3902626c08253355b11b01c59a.1920x1080.jpg?t=1789468028"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_c7486ff53d10ccc9e54fd429c87c27635a19cb47.600x338.jpg?t=1789468028",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_c7486ff53d10ccc9e54fd429c87c27635a19cb47.1920x1080.jpg?t=1789468028"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_14b83b7eae84233c2428b67bb089347c187443a5.600x338.jpg?t=1789468028",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/ss_14b83b7eae84233c2428b67bb089347c187443a5.1920x1080.jpg?t=1789468028"
+    }
+  ],
+  "web": "https://superhotgame.com",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 25632,
+  "youtube": [
+    {
+      "id": "pzG7Wc6mbwE",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "vdZJvg7rNRw",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "U6hTapLQEf0",
+      "nombre": "Accolades Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:53:37.902Z"
+}

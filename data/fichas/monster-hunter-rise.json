@@ -1,0 +1,728 @@
+{
+  "clave": "monster hunter rise",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-4cef-73ec-ad65-759f7ae219ea",
+  "appid": "1446780",
+  "lanzamiento": "2022-01-12",
+  "desarrolladores": [
+    "Capcom Co., Ltd.",
+    "Capcom",
+    "CAPCOM Co. Ltd."
+  ],
+  "editores": [
+    "Capcom Co., Ltd.",
+    "Capcom",
+    "Capcom Japan Inc.",
+    "Capcom Ltd",
+    "CAPCOM CO. LTD",
+    "Capcom (JP)"
+  ],
+  "etiquetas": [
+    "Action",
+    "Hunting",
+    "Online Co-Op",
+    "Character Customization",
+    "RPG"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 84,
+      "cantidad": 82056,
+      "url": "https://store.steampowered.com/app/1446780/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 86,
+      "cantidad": 43,
+      "url": "https://metacritic.com/game/monster-hunter-rise/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 83,
+      "cantidad": 1331,
+      "url": "https://metacritic.com/game/monster-hunter-rise/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 87,
+      "cantidad": 224,
+      "url": "https://opencritic.com/game/10841/monster-hunter-rise"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "626191",
+      "nombre": "MONSTER HUNTER RISE",
+      "apps": [
+        {
+          "appid": "1446780",
+          "nombre": "MONSTER HUNTER RISE"
+        }
+      ],
+      "usd": 5.8,
+      "antes": 29,
+      "descuento": 80
+    },
+    {
+      "packageid": "692569",
+      "nombre": "Monster Hunter Rise + Sunbreak",
+      "apps": [
+        {
+          "appid": "1446780",
+          "nombre": "MONSTER HUNTER RISE"
+        },
+        {
+          "appid": "1880360",
+          "nombre": "Monster Hunter Rise: Sunbreak"
+        }
+      ],
+      "usd": 7.2,
+      "antes": 45,
+      "descuento": 84
+    },
+    {
+      "packageid": "692570",
+      "nombre": "Monster Hunter Rise + Sunbreak Deluxe",
+      "apps": [
+        {
+          "appid": "1913711",
+          "nombre": "Kit Deluxe de Monster Hunter Rise: Sunbreak"
+        },
+        {
+          "appid": "1446780",
+          "nombre": "MONSTER HUNTER RISE"
+        },
+        {
+          "appid": "1748411",
+          "nombre": "MONSTER HUNTER RISE Deluxe Kit"
+        },
+        {
+          "appid": "1880360",
+          "nombre": "Monster Hunter Rise: Sunbreak"
+        }
+      ],
+      "usd": 13.25,
+      "antes": 53,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "1446780": {
+      "usd": 5.8,
+      "gratis": false
+    },
+    "1748411": {
+      "usd": 6,
+      "gratis": false
+    },
+    "1880360": {
+      "usd": 4.35,
+      "gratis": false
+    },
+    "1913711": {
+      "usd": 4.8,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 252,
+  "dlcLista": [
+    {
+      "appid": "1880360",
+      "nombre": "Monster Hunter Rise: Sunbreak",
+      "gratis": false,
+      "usd": 4.35,
+      "descuento": 85
+    },
+    {
+      "appid": "1913711",
+      "nombre": "Kit Deluxe de Monster Hunter Rise: Sunbreak",
+      "gratis": false,
+      "usd": 4.8,
+      "descuento": 60
+    },
+    {
+      "appid": "1748411",
+      "nombre": "MONSTER HUNTER RISE Deluxe Kit",
+      "gratis": false,
+      "usd": 6,
+      "descuento": 50
+    },
+    {
+      "appid": "2167466",
+      "nombre": "Monster Hunter Rise - Pieza de armadura superpuesta \"Cabeza salvaje\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2167467",
+      "nombre": "Monster Hunter Rise - Pieza de armadura superpuesta \"Cuerpo salvaje\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2306790",
+      "nombre": "Monster Hunter Rise - Pieza de armadura superpuesta \"Brazos salvajes\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2306791",
+      "nombre": "Monster Hunter Rise - Pieza de armadura superpuesta \"Cintura salvaje\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2306792",
+      "nombre": "Monster Hunter Rise - Pieza de armadura superpuesta \"Piernas salvajes\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2306793",
+      "nombre": "Monster Hunter Rise - Set de armadura superpuesta \"Rondine\"",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2306794",
+      "nombre": "Monster Hunter Rise - Pintura facial \"Mecánica\"",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2306795",
+      "nombre": "Monster Hunter Rise - Pintura facial \"Elevado\"",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2306796",
+      "nombre": "Monster Hunter Rise - Peinado \"Rizos Bahari\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2306797",
+      "nombre": "Monster Hunter Rise - Peinado \"Corte asimétrico\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2306798",
+      "nombre": "Monster Hunter Rise - Voz: Oboro",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2306799",
+      "nombre": "Monster Hunter Rise - Voz: Jae",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2306800",
+      "nombre": "Monster Hunter Rise - Temas musicales \"Stage & Title Music: Chill Version\"",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2306801",
+      "nombre": "Monster Hunter Rise - Set de pegatinas \"Pegatinas especiales 14\"",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167450",
+      "nombre": "Monster Hunter Rise - Set de armadura superpuesta \"Bisoño\"",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167451",
+      "nombre": "Monster Hunter Rise - Set de armadura superpuesta \"Frenética\"",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167452",
+      "nombre": "Monster Hunter Rise - Set de armadura superpuesta \"Minoto\"",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167453",
+      "nombre": "Monster Hunter Rise - Set de armadura superpuesta para camarada Felyne \"Minino\"",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167454",
+      "nombre": "Monster Hunter Rise - Set de armadura superpuesta para Canyne \"Chucho\"",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167455",
+      "nombre": "Monster Hunter Rise - Set de gestos \"Desfile de modelos\"",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167456",
+      "nombre": "Monster Hunter Rise - Set de poses \"Musical\"",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167457",
+      "nombre": "Monster Hunter Rise - Maquillaje \"Camarada Felyne\"",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167458",
+      "nombre": "Monster Hunter Rise - Pintura facial \"Bubo\"",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167459",
+      "nombre": "Monster Hunter Rise - Peinado \"Corte Jae\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2167460",
+      "nombre": "Monster Hunter Rise - Peinado \"Elegante\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2167461",
+      "nombre": "Monster Hunter Rise - Voz \"Minayle\"",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167462",
+      "nombre": "Monster Hunter Rise - Voz \"Tadori\"",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167463",
+      "nombre": "Monster Hunter Rise - Temas musicales \"Monster & Stage Music: Chiptune Version\"",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167464",
+      "nombre": "Monster Hunter Rise - Set de pegatinas \"Pegatinas especiales 13\"",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2167465",
+      "nombre": "Monster Hunter Rise - Set de armadura superpuesta para camarada Canyne \"Velkhana\"",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2078191",
+      "nombre": "Monster Hunter Rise - Pieza de armadura superpuesta \"Gorro de pelo suave\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2133120",
+      "nombre": "Monster Hunter Rise - Pieza de armadura superpuesta \"Túnica de pelo suave\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2133121",
+      "nombre": "Monster Hunter Rise - Pieza de armadura superpuesta \"Guantes de pelo suave\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2133122",
+      "nombre": "Monster Hunter Rise - Pieza de armadura superpuesta \"Cinturón de pelo suave\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2133123",
+      "nombre": "Monster Hunter Rise - Pieza de armadura superpuesta \"Botas de pelo suave\"",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "2133124",
+      "nombre": "Monster Hunter Rise - Set de armadura superpuesta \"Hinoa\"",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2133125",
+      "nombre": "Monster Hunter Rise - Set de armadura superpuesta \"Pelo suave F\" para Felyne",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Acepta el reto y apúntate a la caza! En Monster Hunter Rise, la entrega más reciente de la galardonada y superexitosa serie Monster Hunter, te convertirás en cazador, explorarás mapas nuevos y usarás muchas armas diferentes para acabar con monstruos temibles en una historia totalmente nueva.",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "12 ENE 2022",
+  "metacritic": {
+    "puntaje": 86,
+    "url": "https://www.metacritic.com/game/pc/monster-hunter-rise?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "MONSTER HUNTER RISE",
+  "acerca": [
+    [
+      "p",
+      "¡Acepta el reto y apúntate a la caza! En Monster Hunter Rise, la entrega más reciente de la galardonada y superexitosa serie Monster Hunter, te convertirás en cazador, explorarás mapas nuevos y usarás muchas armas diferentes para acabar con monstruos temibles en una historia totalmente nueva. La versión para PC también incluye montones de optimizaciones visuales y de mejora del rendimiento adicionales."
+    ],
+    [
+      "p",
+      "Monstruos feroces con una ecología única"
+    ],
+    [
+      "p",
+      "Caza una enorme variedad de monstruos con un comportamiento propio y de una ferocidad letal. Desde el regreso de clásicos a criaturas completamente nuevas inspiradas en el folklore japonés, incluido el monstruo insignia, el wyvern Magnamalo. ¡Deberás pensar rápido y aprender sus particularidades si es que quieres hacerte con alguna de las recompensas!"
+    ],
+    [
+      "p",
+      "Elige un arma y demuestra tus habilidades"
+    ],
+    [
+      "p",
+      "Usa 14 tipos de armas diferentes con estilos de juego únicos, tanto a corta como larga distancia. Ataca y pega fuerte con la devastadora gran espada, elimina monstruos espectacularmente con la elegante espada larga, conviértete en un letal torbellino de filos cortantes con las fulgurantes espadas dobles, carga con la demoledora lanza en ristre o dispara desde lejos con el arco y las ballestas. Estos son solo algunos de los tipos de armas que hallarás en el juego, por lo que siempre encontrarás una perfecta para ti."
+    ],
+    [
+      "p",
+      "Caza, reúne materiales y fabrica para convertirte en el depredador supremo"
+    ],
+    [
+      "p",
+      "Cada monstruo que caces te proporciona materiales con los que crear nuevas armas y armaduras, y mejorar tu equipo actual. ¡Vuelve a salir a la naturaleza para cazar monstruos aún más fieros y conseguir recompensas todavía mejores! Cambia de arma cuando quieras en una de las cajas de equipo. ¡Las posibilidades son ilimitadas!"
+    ],
+    [
+      "p",
+      "Caza a los monstruos en solitario o en equipo"
+    ],
+    [
+      "p",
+      "En la sala de reunión de cazadores encontrarás misiones multijugador donde colaborarán hasta cuatro jugadores. La dificultad se adapta para que la lucha siempre sea justa, tanto si decides ir por tu cuenta como en un grupo de cuatro al completo."
+    ],
+    [
+      "p",
+      "Gráficos impresionantes, fotogramas por segundo no limitados y otras optimizaciones para PC"
+    ],
+    [
+      "p",
+      "Disfruta de gráficos fantásticos con una resolución de hasta 4K con HDR y compatibilidad con funciones como monitores ultraanchos y fotogramas por segundo no limitados para una caza de monstruos verdaderamente inmersiva. Los cazadores también tendrán acceso inmediato a varias actualizaciones del juego gratis, incluyendo nuevos monstruos, misiones, equipo y mucho más."
+    ],
+    [
+      "p",
+      "Disfruta de una emocionante nueva historia ambientada en la Aldea Kamura"
+    ],
+    [
+      "p",
+      "Este tranquilo poblado está habitado por un variopinto elenco de aldeanos que vive atemorizado desde hace tiempo por El Frenesí, un ataque en masa de una horda interminable de monstruos. 50 años después del último El Frenesí, deberás colaborar con ellos para enfrentaros a esta catástrofe."
+    ],
+    [
+      "p",
+      "Nuevas mecánicas de caza con el cordóptero"
+    ],
+    [
+      "p",
+      "El cordóptero será una pieza integral de tus útiles de caza. Dispara una seda especial que te permite trepar por muros y atravesar los mapas, y con la que puedes incluso ejecutar una serie de ataques especiales únicos para cada uno de los 14 tipos de arma diferentes."
+    ],
+    [
+      "p",
+      "Quien tiene un amigo tiene un tesoro"
+    ],
+    [
+      "p",
+      "A los camaradas Felyne que ya conoces y adoras de juegos anteriores de Monster Hunter se unen ahora los nuevos camaradas Canyne."
+    ],
+    [
+      "p",
+      "Siembra el caos controlando monstruos"
+    ],
+    [
+      "p",
+      "¡Domina monstruos furiosos con la montura wyvern para infligir daños masivos a tus objetivos!"
+    ],
+    [
+      "p",
+      "Repele a las hordas de monstruos en El Frenesí"
+    ],
+    [
+      "p",
+      "¡Protege la Aldea Kamura de hordas de monstruos en un tipo de misión completamente nuevo! ¡Prepárate para cazar monstruos a una escala sin precedentes!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "HDR disponible",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64-bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-4130 / Intel Core i5-3470 / AMD FX-6100"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GT 1030 (DDR4) / AMD Radeon RX 550"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "36 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "1080p/30fps when graphics settings are set to \"Low\"."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64-bit) / Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-4460 / AMD FX-8300"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1060 (VRAM 3GB) / AMD Radeon RX 570 (VRAM 4GB)"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "36 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "1080p/30fps when graphics settings are set to \"Average\". If you are using Windows 11, please ensure that your system meets the Windows 11 system requirements."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_f8249da14987e3c2d10fd4024736f28774c713da.600x338.jpg?t=1792548454",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_f8249da14987e3c2d10fd4024736f28774c713da.1920x1080.jpg?t=1792548454"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_25686086b61ca88a859bc20d588682be92ab4d63.600x338.jpg?t=1792548454",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_25686086b61ca88a859bc20d588682be92ab4d63.1920x1080.jpg?t=1792548454"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_d8d96313f1049c800d37a3fc521f06f926fca3ac.600x338.jpg?t=1792548454",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_d8d96313f1049c800d37a3fc521f06f926fca3ac.1920x1080.jpg?t=1792548454"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_961c552a99c5c64689bebf0e272b13c80947f644.600x338.jpg?t=1792548454",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_961c552a99c5c64689bebf0e272b13c80947f644.1920x1080.jpg?t=1792548454"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_3f1a758231a78ab3cdd76c2f8f04d5bbec45faeb.600x338.jpg?t=1792548454",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_3f1a758231a78ab3cdd76c2f8f04d5bbec45faeb.1920x1080.jpg?t=1792548454"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_5a601d6ecee22fcd0cb6142aec5ff7de1e1de091.600x338.jpg?t=1792548454",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_5a601d6ecee22fcd0cb6142aec5ff7de1e1de091.1920x1080.jpg?t=1792548454"
+    }
+  ],
+  "web": "https://www.monsterhunter.com/rise-steam/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 138950,
+  "youtube": [
+    {
+      "id": "a6C5lH5b-f4",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "PhxcYiAxbsM",
+      "nombre": "Gameplay Video"
+    },
+    {
+      "id": "3pna-XDoVLo",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "XEWaonqiwYw",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:49:44.557Z"
+}

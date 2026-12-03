@@ -1,0 +1,396 @@
+{
+  "clave": "we were here tomorrow",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "019c9b52-cfdd-72f9-807a-64681be88ae9",
+  "appid": "2315050",
+  "lanzamiento": "2026-10-20",
+  "desarrolladores": [
+    "Total Mayhem Games"
+  ],
+  "editores": [
+    "Total Mayhem Games",
+    "TMG Studios B.V."
+  ],
+  "etiquetas": [
+    "Co-op",
+    "Puzzle",
+    "Adventure",
+    "Sci-fi",
+    "Mystery"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 41,
+      "cantidad": 2930,
+      "url": "https://store.steampowered.com/app/2315050/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 70,
+      "cantidad": 10,
+      "url": "https://metacritic.com/game/we-were-here-tomorrow/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 81,
+      "cantidad": 17,
+      "url": "https://metacritic.com/game/we-were-here-tomorrow/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 74,
+      "cantidad": 24,
+      "url": "https://opencritic.com/game/21557/we-were-here-tomorrow"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "831257",
+      "nombre": "We Were Here Tomorrow",
+      "apps": [
+        {
+          "appid": "2315050",
+          "nombre": "We Were Here Tomorrow"
+        }
+      ],
+      "usd": 8.79,
+      "antes": 10.99,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "2315050": {
+      "usd": 8.79,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "5202800",
+      "nombre": "We Were Here Tomorrow Soundtrack",
+      "gratis": false,
+      "usd": 2.69,
+      "descuento": 0
+    },
+    {
+      "appid": "5202830",
+      "nombre": "We Were Here Tomorrow: Fan Edition",
+      "gratis": false,
+      "usd": 4.69,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Tu compañero y tú despertáis en una misteriosa instalación de Norček sin apenas recuerdo de haber entrado. Comunicaos, cooperad y desvelad sus secretos en esta aventura cooperativa asimétrica. Solo juntos podréis decidir qué será del mañana...",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Casual",
+    "Indie"
+  ],
+  "lanzamientoTexto": "20 OCT 2026",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "We Were Here Tomorrow",
+  "acerca": [
+    [
+      "p",
+      "En una expedición para rescatar a otros Exploradores, las circunstancias os juegan una mala pasada a tu compañero y a ti y quedáis atrapados bajo el hielo de la Antártida."
+    ],
+    [
+      "p",
+      "Al despertaros, el mundo que os rodea no es el que recordabais. Sin apenas recuerdo de lo sucedido, os encontráis dentro de unas instalaciones de Norček Industries, en las que os espera la carismática directora Kathleen Bowe."
+    ],
+    [
+      "p",
+      "Su equipo estaba a punto de lograr un revolucionario descubrimiento, pero su fortuita desaparición dejó la faena a medio hacer. Ante la inminencia de una crisis mundial, la directora recurre a tu compañero y a ti para que continuéis su labor."
+    ],
+    [
+      "p",
+      "Para ello, tendréis que asumir una serie de complejas tareas por todas las instalaciones. En más de una ocasión, os veréis separados y tendréis que valeros de vuestros walkie-talkies para comunicaros. Describid lo que veáis, contaos lo que descubráis y combinad vuestros puntos de vista para resolver los acertijos que se interpongan en vuestro cometido."
+    ],
+    [
+      "p",
+      "Pero tened cuidado: cuanto más os adentréis en las instalaciones de Norček, más incógnitas empezarán a rondaros la cabeza. ¿Qué pretende conseguir Norček? ¿Por qué os trajeron aquí? ¿Y qué fue de los que vinieron antes?"
+    ],
+    [
+      "p",
+      "Solo juntos podréis desvelar los misterios que rodean Norček Industries y descubrir la verdad. Solo juntos podréis decidir qué será del mañana."
+    ],
+    [
+      "h",
+      "Características destacadas"
+    ],
+    [
+      "p",
+      "Una aventura en común: cuando el destino toma un giro inesperado, dos Exploradores se ven atrapados dentro de unas misteriosas instalaciones. Valiéndose solo del apoyo del otro, habrán de descubrir sus secretos y decidir lo que les aguardará el mañana."
+    ],
+    [
+      "p",
+      "Acertijos cooperativos asimétricos: cada Explorador vivirá las instalaciones a su manera. Confiad en vuestro compañero, comunicaos por vuestros walkie-talkies y combinad vuestros puntos de vista únicos para resolver acertijos que doblegan las leyes del tiempo, la gravedad y el espacio."
+    ],
+    [
+      "p",
+      "Dos jugadores y dos objetivos: tu compañero y tú desempeñaréis papeles distintos, con artilugios tecnológicos propios a vuestra disposición. Cooperad y usad vuestro equipamiento de manera creativa para superar obstáculos que, de otra manera, os resultarían imposibles de vencer."
+    ],
+    [
+      "p",
+      "Un misterio en un futuro ochentero: explorad Norček Industries y descubrid los secretos tras sus experimentos y sus investigadores desaparecidos. Recorred un mundo retrofuturista que cobra vida gracias a espectaculares entornos y una nostálgica banda sonora synthwave."
+    ],
+    [
+      "h",
+      "La franquicia We Were Here"
+    ],
+    [
+      "p",
+      "Todos los juegos de la franquicia We Were Here son aventuras cooperativas en línea independientes. Sus historias están conectadas, pero no hay por qué jugarlas en orden."
+    ],
+    [
+      "p",
+      "En esta franquicia de juegos de escape, es importantísimo que los jugadores jueguen y se comuniquen bien. Los acertijos asimétricos ofrecen perspectivas distintas y solo pueden resolverse cooperando."
+    ],
+    [
+      "p",
+      "AVISO: este juego solo se puede jugar en modo cooperativo. Se necesitan dos jugadores con un micrófono compatible y una conexión a internet."
+    ]
+  ],
+  "caracteristicas": [
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Compat. parcial con mando",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 3600 or equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GTX 1660Ti 6 GB or equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "25 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "A working PC-compatible microphone"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 5600X or equivalent"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce RTX 3060 or equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "25 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "A working PC-compatible microphone"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/03a4cbca3dc50a73f19498da0a8485c1e976f796/ss_03a4cbca3dc50a73f19498da0a8485c1e976f796.600x338.jpg?t=1792695687",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/03a4cbca3dc50a73f19498da0a8485c1e976f796/ss_03a4cbca3dc50a73f19498da0a8485c1e976f796.1920x1080.jpg?t=1792695687"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/8fd56762493db7cbf672aa4db1b6c01964738370/ss_8fd56762493db7cbf672aa4db1b6c01964738370.600x338.jpg?t=1792695687",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/8fd56762493db7cbf672aa4db1b6c01964738370/ss_8fd56762493db7cbf672aa4db1b6c01964738370.1920x1080.jpg?t=1792695687"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/8d190def38170c95aabcdc4e8833c0b9974f70ce/ss_8d190def38170c95aabcdc4e8833c0b9974f70ce.600x338.jpg?t=1792695687",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/8d190def38170c95aabcdc4e8833c0b9974f70ce/ss_8d190def38170c95aabcdc4e8833c0b9974f70ce.1920x1080.jpg?t=1792695687"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/1310a09bf6c05dcf57fc2bb59e168ab773c7a47f/ss_1310a09bf6c05dcf57fc2bb59e168ab773c7a47f.600x338.jpg?t=1792695687",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/1310a09bf6c05dcf57fc2bb59e168ab773c7a47f/ss_1310a09bf6c05dcf57fc2bb59e168ab773c7a47f.1920x1080.jpg?t=1792695687"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/728667abe30f3a7492ec71564cda46cc712334bd/ss_728667abe30f3a7492ec71564cda46cc712334bd.600x338.jpg?t=1792695687",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/728667abe30f3a7492ec71564cda46cc712334bd/ss_728667abe30f3a7492ec71564cda46cc712334bd.1920x1080.jpg?t=1792695687"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/c1a5f38dd9de65c6eaff1e4daf4f0b19027d2ea2/ss_c1a5f38dd9de65c6eaff1e4daf4f0b19027d2ea2.600x338.jpg?t=1792695687",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/c1a5f38dd9de65c6eaff1e4daf4f0b19027d2ea2/ss_c1a5f38dd9de65c6eaff1e4daf4f0b19027d2ea2.1920x1080.jpg?t=1792695687"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/f376758764ad167e538b52aeb69e9686c8fcae69/ss_f376758764ad167e538b52aeb69e9686c8fcae69.600x338.jpg?t=1792695687",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/f376758764ad167e538b52aeb69e9686c8fcae69/ss_f376758764ad167e538b52aeb69e9686c8fcae69.1920x1080.jpg?t=1792695687"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/b125fdd7d2b19ffbe7cc2188b4855f709e1b81c0/ss_b125fdd7d2b19ffbe7cc2188b4855f709e1b81c0.600x338.jpg?t=1792695687",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/b125fdd7d2b19ffbe7cc2188b4855f709e1b81c0/ss_b125fdd7d2b19ffbe7cc2188b4855f709e1b81c0.1920x1080.jpg?t=1792695687"
+    }
+  ],
+  "web": "https://totalmayhemgames.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 393015,
+  "youtube": [
+    {
+      "id": "lEruovfOaKY",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "2SNBt9rPc-U",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "Tu2C169MgTE",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "VSLMgO3ypD0",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:52:02.662Z"
+}

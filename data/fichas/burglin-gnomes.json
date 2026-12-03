@@ -1,0 +1,297 @@
+{
+  "clave": "burglin gnomes",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "019898d7-a6f3-72fc-b318-23eaeed87405",
+  "appid": "3844970",
+  "lanzamiento": "2026-06-10",
+  "desarrolladores": [
+    "Fobri"
+  ],
+  "editores": [
+    "Fobri"
+  ],
+  "etiquetas": [
+    "Co-op",
+    "Funny",
+    "Multiplayer",
+    "First-Person",
+    "PvE"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 83,
+      "cantidad": 6236,
+      "url": "https://store.steampowered.com/app/3844970/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 47,
+      "cantidad": 6,
+      "url": "https://metacritic.com/game/burglin-gnomes/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1352033",
+      "nombre": "Burglin' Gnomes",
+      "apps": [
+        {
+          "appid": "3844970",
+          "nombre": "Burglin' Gnomes"
+        }
+      ],
+      "usd": 3.47,
+      "antes": 5.79,
+      "descuento": 40
+    }
+  ],
+  "sueltos": {
+    "3844970": {
+      "usd": 3.47,
+      "gratis": false
+    }
+  },
+  "descripcion": "Un juego cooperativo en línea sobre colarse en casas y sembrar el caos como un gnomo diminuto. Evita peligros, reaprovecha objetos robados y completa tareas para cumplir las exigencias del gnomo supremo. Fabrica equipo y mejora tu hogar para que tus misiones sean más sencillas y exitosas.",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "10 JUN 2026",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Burglin' Gnomes",
+  "acerca": [
+    [
+      "p",
+      "Conviértete en un gnomo"
+    ],
+    [
+      "p",
+      "Prepárate para invadir las casas de humanos incautos junto con hasta 5 amigos de tu elección. Llévate todo lo que quieras tras encontrar el modo de entrar. ¡Las leyes humanas no se aplican a los gnomos! Pero intenta emplear el sigilo..."
+    ],
+    [
+      "p",
+      "Haz tu trabajo"
+    ],
+    [
+      "p",
+      "Aunque los robos son una actividad muy productiva de por sí, también tendrás que hacer tu trabajo. El gnomo supremo no te lleva por ahí para que te des un paseo, ¡así que debes completar las tareas que te asigne para congraciarte con él! Si no completas suficientes tareas, podría despedirte..."
+    ],
+    [
+      "p",
+      "Fabrica y mejora"
+    ],
+    [
+      "p",
+      "Algunas de las cosas que encuentras son útiles de por sí, pero normalmente hacen falta algunos retoques para adecuarlas a las necesidades de los gnomos. Fabrica equipo, crea muebles funcionales y mejora tu casa con el botín de tus robos."
+    ],
+    [
+      "p",
+      "Ten cautela"
+    ],
+    [
+      "p",
+      "Los gnomos son pequeños y frágiles, y suelen ser presa de otros seres. Interactúa con el entorno y usa tu equipo para ralentizar a cualquier criatura hostil. Presta atención y prepárate para rescatar a los demás si es necesario. Al gnomo supremo no le gusta tener que resucitar a gnomos inútiles..."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Jugable sin restricciones de tiempo",
+    "Sonido estéreo",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Finés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-9400F"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1650"
+      ],
+      [
+        "Almacenamiento",
+        "7 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-9700K"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1070"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "7 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/2c1ab0bb442cb4ac91082077cb087aa870415a4b/ss_2c1ab0bb442cb4ac91082077cb087aa870415a4b.600x338.jpg?t=1787427131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/2c1ab0bb442cb4ac91082077cb087aa870415a4b/ss_2c1ab0bb442cb4ac91082077cb087aa870415a4b.1920x1080.jpg?t=1787427131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/b04d965e112ecd25886d28d5c25a0669b9afd339/ss_b04d965e112ecd25886d28d5c25a0669b9afd339.600x338.jpg?t=1787427131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/b04d965e112ecd25886d28d5c25a0669b9afd339/ss_b04d965e112ecd25886d28d5c25a0669b9afd339.1920x1080.jpg?t=1787427131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/fae64ea549aa50dc2cfd467409c32eb9e1400b9c/ss_fae64ea549aa50dc2cfd467409c32eb9e1400b9c.600x338.jpg?t=1787427131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/fae64ea549aa50dc2cfd467409c32eb9e1400b9c/ss_fae64ea549aa50dc2cfd467409c32eb9e1400b9c.1920x1080.jpg?t=1787427131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/b5fd061c650a6573c9224687be9e60bd4b1b50dc/ss_b5fd061c650a6573c9224687be9e60bd4b1b50dc.600x338.jpg?t=1787427131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/b5fd061c650a6573c9224687be9e60bd4b1b50dc/ss_b5fd061c650a6573c9224687be9e60bd4b1b50dc.1920x1080.jpg?t=1787427131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/3b85e0cfde11d7d4ec689eab772c46dbfa90c9ee/ss_3b85e0cfde11d7d4ec689eab772c46dbfa90c9ee.600x338.jpg?t=1787427131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/3b85e0cfde11d7d4ec689eab772c46dbfa90c9ee/ss_3b85e0cfde11d7d4ec689eab772c46dbfa90c9ee.1920x1080.jpg?t=1787427131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/7ff827bfa3f49375c49a8e27b1d5bd658ec86ae5/ss_7ff827bfa3f49375c49a8e27b1d5bd658ec86ae5.600x338.jpg?t=1787427131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/7ff827bfa3f49375c49a8e27b1d5bd658ec86ae5/ss_7ff827bfa3f49375c49a8e27b1d5bd658ec86ae5.1920x1080.jpg?t=1787427131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/c877d28ed418c38821ef20ed83c7f1a31808ca89/ss_c877d28ed418c38821ef20ed83c7f1a31808ca89.600x338.jpg?t=1787427131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/c877d28ed418c38821ef20ed83c7f1a31808ca89/ss_c877d28ed418c38821ef20ed83c7f1a31808ca89.1920x1080.jpg?t=1787427131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/074ccd4c939cca64199911b589b0e202969f4428/ss_074ccd4c939cca64199911b589b0e202969f4428.600x338.jpg?t=1787427131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/074ccd4c939cca64199911b589b0e202969f4428/ss_074ccd4c939cca64199911b589b0e202969f4428.1920x1080.jpg?t=1787427131"
+    }
+  ],
+  "web": "https://burglingnomes.gg",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "The human in the game might appear nude to perform activities such as taking a bath. The nudity is censored and can be fully turned off optionally. The gnomes can get dismembered and die in other brutal ways.",
+  "igdbIntentado": true,
+  "igdb": 383882,
+  "youtube": [
+    {
+      "id": "FD5lB7JbQVU",
+      "nombre": "Release Date Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:52:13.328Z"
+}

@@ -1,0 +1,441 @@
+{
+  "clave": "planet zoo 2",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "019e6eab-d3fd-72a2-97f3-8fde9de74aad",
+  "appid": "3219030",
+  "lanzamiento": "2026-10-13",
+  "desarrolladores": [
+    "Frontier Developments"
+  ],
+  "editores": [
+    "Frontier Developments"
+  ],
+  "etiquetas": [
+    "Simulation",
+    "Strategy",
+    "Sandbox",
+    "Casual",
+    "Zoo"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 68,
+      "cantidad": 7607,
+      "url": "https://store.steampowered.com/app/3219030/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 84,
+      "cantidad": 23,
+      "url": "https://metacritic.com/game/planet-zoo-2/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 60,
+      "cantidad": 44,
+      "url": "https://metacritic.com/game/planet-zoo-2/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 82,
+      "cantidad": 40,
+      "url": "https://opencritic.com/game/20786/planet-zoo-2"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1141182",
+      "nombre": "Planet Zoo 2",
+      "apps": [
+        {
+          "appid": "3219030",
+          "nombre": "Planet Zoo 2"
+        }
+      ],
+      "usd": 18.39,
+      "antes": 22.99,
+      "descuento": 20
+    },
+    {
+      "packageid": "1646791",
+      "nombre": "Planet Zoo 2: Deluxe Edition",
+      "apps": [
+        {
+          "appid": "3219030",
+          "nombre": "Planet Zoo 2"
+        }
+      ],
+      "usd": 23.99,
+      "antes": 29.99,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "3219030": {
+      "usd": 18.39,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 3,
+  "dlcLista": [
+    {
+      "appid": "4515760",
+      "nombre": "Planet Zoo 2: Deluxe Upgrade Pack",
+      "gratis": false,
+      "usd": 7.96,
+      "descuento": 20
+    },
+    {
+      "appid": "4515770",
+      "nombre": "Planet Zoo 2: Bonus Content Pack",
+      "gratis": false,
+      "usd": 1.75,
+      "descuento": 20
+    },
+    {
+      "appid": "4515750",
+      "nombre": "You, Me & Sanctuary, The Music of Planet Zoo 2",
+      "gratis": false,
+      "usd": 4.63,
+      "descuento": 20
+    }
+  ],
+  "descripcion": "Construye un mundo más salvaje en Planet Zoo 2. Crea zoológicos únicos por todo el mundo, llenos de animales asombrosos, aves y especies acuáticas, y luego lleva la experiencia más allá de sus fronteras liberándolos en amplias reservas naturales.",
+  "generos": [
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "13 OCT 2026",
+  "metacritic": {
+    "puntaje": 84,
+    "url": "https://www.metacritic.com/game/pc/planet-zoo-2?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Planet Zoo 2",
+  "acerca": [
+    [
+      "p",
+      "Construye un mundo más salvaje en Planet Zoo 2, la secuela del popular juego de simulación de zoológicos. Da rienda suelta a tu creatividad construyendo y gestionando zoológicos únicos por todo el mundo, llenos de animales asombrosos que, por primera vez en la historia de la serie, incluyen también aves y especies acuáticas. Además, podrás impulsar estrategias de conservación de especies amenazadas liberando a los animales en grandes reservas naturales personalizables."
+    ],
+    [
+      "h",
+      "ANIMALES ASOMBROSOS"
+    ],
+    [
+      "p",
+      "Descubre una amplia variedad de especies con distintas necesidades y comportamientos. A las más populares, como el león o el chimpancé occidental, se unen otras nuevas para crear zoos increíbles con un nivel de detalle espectacular."
+    ],
+    [
+      "p",
+      "Construye preciosos hábitats en los que tus animales podrán interactuar con todo realismo con el mundo que los rodea. Verás comportamientos genuinos de las manadas y podrás presenciar cómo pastan en la vegetación que les has proporcionado. Descubre un salto generacional en el extraordinario nivel de inmersión y detalle de unos animales con movimientos increíblemente naturales y emociones expresivas que les insuflan vida como nunca."
+    ],
+    [
+      "h",
+      "ACUÁTICOS ALUCINANTES"
+    ],
+    [
+      "p",
+      "¡Prepara el traje de buceo! Las especies acuáticas debutan a lo grande en la saga. Construye espectaculares acuarios personalizados de agua dulce o salada para albergar una increíble variedad de animales. Te espera un nuevo mundo bajo el agua, lleno de coloridos bancos de peces, tiburones de arrecife de puntas negras, tortugas carey y muchas cosas más."
+    ],
+    [
+      "h",
+      "VOLADORES VIAJEROS"
+    ],
+    [
+      "p",
+      "Elévate a grandes cotas con una combinación variada de aves magníficas entre las que se incluyen especies tan alucinantes como el brillante tucán toco o el majestuoso secretario. Colócalas en aviarios personalizables construidos con barreras y postes de apoyo, y cubiertos de malla dinámicas para que vuelen con libertad y seguridad. Observa sus comportamientos en tierra y en el cielo mientras planean sobre unos hábitats únicos."
+    ],
+    [
+      "h",
+      "CRÍA, LIBERA, CONSERVA"
+    ],
+    [
+      "p",
+      "¡La conservación va más allá del zoo! Participa en proyectos globales de conservación y cumple requisitos específicos para liberar a tus animales en enormes reservas naturales de todo el mundo, ecosistemas vivos creados y personalizados por ti."
+    ],
+    [
+      "h",
+      "DEJA VOLAR LA CREATIVIDAD"
+    ],
+    [
+      "p",
+      "Construye el zoo de tus sueños en múltiples biomas, con cuatro nuevas colecciones de decoración con arquitectura emblemática de todos los rincones del mundo y otras cinco que regresan del Planet Zoo original. Dispondrás de una enorme variedad de objetos decorativos para construir y crear."
+    ],
+    [
+      "p",
+      "Diseña fácilmente tu zoológico con planos listos para colocar o da rienda suelta a tu creatividad con las herramientas de construcción pieza por pieza que han dado fama a la franquicia. Tus ideas cobrarán vida."
+    ],
+    [
+      "p",
+      "Sumérgete en todos los detalles con sencillas herramientas de escalado, coloreado flexible y trazado de caminos, junto con nuevos pinceles de terreno y follaje para aplicar cambios fantásticos a tus zoos y reservas naturales."
+    ],
+    [
+      "h",
+      "GRAN GESTIÓN"
+    ],
+    [
+      "p",
+      "Construye los hábitats perfectos para que los animales más fascinantes atraigan a los visitantes. Si estos quedan contentos, mejorarán la calificación del zoológico, lo que te permitirá obtener fondos para financiar nuevas ampliaciones."
+    ],
+    [
+      "p",
+      "Gestiona la vida diaria de la institución y crea espacios envolventes para tus visitantes, cargados de oportunidades de aprendizaje en cada rincón. Para que pasen el día perfecto, ofréceles todo lo que buscan con distintas tiendas y servicios."
+    ],
+    [
+      "h",
+      "TE ESPERA UN MUNDO MÁS SALVAJE"
+    ],
+    [
+      "p",
+      "Únete a la red de fauna y ecosistemas FEN en una divertida aventura por todo el mundo en el modo Carrera. Construye una red global de zoológicos y reservas naturales e intercambia animales con otros jugadores en el modo Franquicia o disfruta de una creatividad ilimitada en el modo Creación."
+    ],
+    [
+      "h",
+      "COMUNIDAD CONECTADA"
+    ],
+    [
+      "p",
+      "Descubre un mundo de contenido de la comunidad en Frontier Workshop. Explora con entera libertad y descarga planos y creaciones de otros jugadores de distintas plataformas. Suscríbete a tus favoritos para colocarlos en tus zoológicos."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Tamaño del texto ajustable",
+    "Comodidad de la cámara",
+    "Alternativas de color",
+    "Controles de volumen personalizados",
+    "#category_playable_at_your_own_pace",
+    "Jugable sin restricciones de tiempo",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Guardar en cualquier momento",
+    "Sonido estéreo"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Danés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10, 11"
+      ],
+      [
+        "Procesador",
+        "Intel i7-8700K / AMD Ryzen 5 3600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce RTX 2060 (6GB VRAM) / AMD Radeon RX 5600XT (6GB VRAM) / Intel Arc A750 (8GB VRAM)"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "40 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD Recommended. Microsoft has ended support for Windows 10 meaning we cannot guarantee ongoing compatibility."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel i7-10700K / AMD Ryzen 7 5800X"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce RTX 3070 (8GB VRAM) / AMD Radeon RX 6700XT (12GB VRAM) / Intel Arc A770 (16GB VRAM)"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "40 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD Required"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/cd9c22ffb7ab15497c8db78764fac7c4a9ed95ac/ss_cd9c22ffb7ab15497c8db78764fac7c4a9ed95ac.600x338.jpg?t=1796056795",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/cd9c22ffb7ab15497c8db78764fac7c4a9ed95ac/ss_cd9c22ffb7ab15497c8db78764fac7c4a9ed95ac.1920x1080.jpg?t=1796056795"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/7e0fc0eaf7fda772d542c0d0a7bed81fa696b821/ss_7e0fc0eaf7fda772d542c0d0a7bed81fa696b821.600x338.jpg?t=1796056795",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/7e0fc0eaf7fda772d542c0d0a7bed81fa696b821/ss_7e0fc0eaf7fda772d542c0d0a7bed81fa696b821.1920x1080.jpg?t=1796056795"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/4648b7f1f7f7646aab4a4058d8297f80cd298c82/ss_4648b7f1f7f7646aab4a4058d8297f80cd298c82.600x338.jpg?t=1796056795",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/4648b7f1f7f7646aab4a4058d8297f80cd298c82/ss_4648b7f1f7f7646aab4a4058d8297f80cd298c82.1920x1080.jpg?t=1796056795"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/da740b79f5ed40cc1db031352cbe28fda8ef0431/ss_da740b79f5ed40cc1db031352cbe28fda8ef0431.600x338.jpg?t=1796056795",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/da740b79f5ed40cc1db031352cbe28fda8ef0431/ss_da740b79f5ed40cc1db031352cbe28fda8ef0431.1920x1080.jpg?t=1796056795"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/c4466cde5bd6f41dc16ce7265b6decfcc24151c4/ss_c4466cde5bd6f41dc16ce7265b6decfcc24151c4.600x338.jpg?t=1796056795",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/c4466cde5bd6f41dc16ce7265b6decfcc24151c4/ss_c4466cde5bd6f41dc16ce7265b6decfcc24151c4.1920x1080.jpg?t=1796056795"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/c4a96f5b0e761e5af6fd5f6b93caf382693835fe/ss_c4a96f5b0e761e5af6fd5f6b93caf382693835fe.600x338.jpg?t=1796056795",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/c4a96f5b0e761e5af6fd5f6b93caf382693835fe/ss_c4a96f5b0e761e5af6fd5f6b93caf382693835fe.1920x1080.jpg?t=1796056795"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/fced1b961dc0855e786d27dd6c89fc3e10a4201c/ss_fced1b961dc0855e786d27dd6c89fc3e10a4201c.600x338.jpg?t=1796056795",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/fced1b961dc0855e786d27dd6c89fc3e10a4201c/ss_fced1b961dc0855e786d27dd6c89fc3e10a4201c.1920x1080.jpg?t=1796056795"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/1d1ee1497be58cc62254e1d5430b1e5cae09c8a4/ss_1d1ee1497be58cc62254e1d5430b1e5cae09c8a4.600x338.jpg?t=1796056795",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/1d1ee1497be58cc62254e1d5430b1e5cae09c8a4/ss_1d1ee1497be58cc62254e1d5430b1e5cae09c8a4.1920x1080.jpg?t=1796056795"
+    }
+  ],
+  "web": "https://www.planetzoogame.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 402959,
+  "youtube": [
+    {
+      "id": "p3Iz1m6FKl0",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "rtQbl8EDaX8",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "G6-yj80Guxg",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "zLOTKPLpemA",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:48:10.805Z"
+}

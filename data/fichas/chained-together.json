@@ -1,0 +1,274 @@
+{
+  "clave": "chained together",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-74b7-71cc-bca7-1c020b4674e9",
+  "appid": "2567870",
+  "lanzamiento": "2024-06-19",
+  "desarrolladores": [
+    "Anegar Games",
+    "Lab42"
+  ],
+  "editores": [
+    "Secret Mode",
+    "Secret Mode Limited",
+    "Anegar Games"
+  ],
+  "etiquetas": [
+    "Co-op",
+    "Adventure",
+    "Platformer",
+    "Casual",
+    "Multiplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 89,
+      "cantidad": 55920,
+      "url": "https://store.steampowered.com/app/2567870/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 63,
+      "cantidad": 80,
+      "url": "https://metacritic.com/game/chained-together/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "922271",
+      "nombre": "Chained Together",
+      "apps": [
+        {
+          "appid": "2567870",
+          "nombre": "Chained Together"
+        }
+      ],
+      "usd": 2.39,
+      "antes": 2.99,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "2567870": {
+      "usd": 2.39,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "4948770",
+      "nombre": "Chained Together - The Restless Souls Pack",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    },
+    {
+      "appid": "4948760",
+      "nombre": "Chained Together - Supporter Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Desde las profundidades del infierno, escala encadenado a tus amigos a través de diversos mundos. Solo o en cooperativo, intenta alcanzar la cumbre y descubre lo que te espera allí...",
+  "generos": [
+    "Aventura",
+    "Casual",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "19 JUN 2024",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "Chained Together",
+  "acerca": [
+    [
+      "h",
+      "¡Escala o muere!"
+    ],
+    [
+      "p",
+      "Afronta el desafío de este vil y cañero juego de plataformas por tu cuenta o encadenándote a hasta tres amigos."
+    ],
+    [
+      "p",
+      "Sube lo más alto que puedas para huir del infierno. Coordina tus trepadas y perfecciona tus saltos para superar inclementes plataformas y escapar del calor abrasador. Cada estrato pone en riesgo tu ascenso con retos únicos, cada cual más duro que el anterior."
+    ],
+    [
+      "h",
+      "¿Llegarás a la cima o morirás antes de la gloria?"
+    ],
+    [
+      "p",
+      "Características"
+    ],
+    [
+      "p",
+      "Elige tu dificultad: capea el inmisericorde modo Normal, juega con puntos de control en el modo Beginner o compite contra las incesantes llamas en el modo Lava. ¡Esto es el paraíso del «masocore»!"
+    ],
+    [
+      "p",
+      "Cooperativo local y en línea: jugad juntos en persona o en línea."
+    ],
+    [
+      "p",
+      "Modo Race de 2 contra 2: corred por vuestra vida y escalad más alto que el otro equipo en carreras contrarreloj."
+    ],
+    [
+      "p",
+      "Física de cadenas realista: la cadena sigue una simulación detallada y se enrolla en las plataformas. Haz buen uso de su poder."
+    ],
+    [
+      "p",
+      "Clasificaciones: compara tus escaladas con el mundo."
+    ],
+    [
+      "p",
+      "Recompensas suculentas: las clasificaciones y los logros son únicamente validos en los modos Normal y Lava."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Compat. parcial con mando",
+    "Remote Play Together",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 8/10/11 (64-Bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-6600@ 3.1 GHz or AMD R5 1600X @ 3.5 GHz or equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1650 or equivalent"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "A high-speed internet connection and a good connection between players are required to play online"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 8/10/11 (64-Bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce RTX 3060 or equivalent"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "A high-speed internet connection and a good connection between players are required to play online"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_b321a9c6a20052b905dba4255680b1cee1f21edc.600x338.jpg?t=1793107565",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_b321a9c6a20052b905dba4255680b1cee1f21edc.1920x1080.jpg?t=1793107565"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_4a3cc896599f535905fda9aae0c964a5fcff4bb3.600x338.jpg?t=1793107565",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_4a3cc896599f535905fda9aae0c964a5fcff4bb3.1920x1080.jpg?t=1793107565"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_4e06bbb5e1ab4cfe7d38d87bbe45af23f6a0e0c7.600x338.jpg?t=1793107565",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_4e06bbb5e1ab4cfe7d38d87bbe45af23f6a0e0c7.1920x1080.jpg?t=1793107565"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_c251b216a011fdb93df75a648d9f264a8b1833c3.600x338.jpg?t=1793107565",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_c251b216a011fdb93df75a648d9f264a8b1833c3.1920x1080.jpg?t=1793107565"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_066316445c78e76d89550a4fc26defbce2404726.600x338.jpg?t=1793107565",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_066316445c78e76d89550a4fc26defbce2404726.1920x1080.jpg?t=1793107565"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_1d46aa1eb09ce978532e05ea051c44b052811f96.600x338.jpg?t=1793107565",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_1d46aa1eb09ce978532e05ea051c44b052811f96.1920x1080.jpg?t=1793107565"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_9046b6173d0dc618d49da2474a9bcda29c83e42e.600x338.jpg?t=1793107565",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_9046b6173d0dc618d49da2474a9bcda29c83e42e.1920x1080.jpg?t=1793107565"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_45ab3aee89b88e81f3b64243d3a284598f157b93.600x338.jpg?t=1793107565",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_45ab3aee89b88e81f3b64243d3a284598f157b93.1920x1080.jpg?t=1793107565"
+    }
+  ],
+  "web": "https://linktr.ee/AnegarGames",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "This game features depictions of Hell, Purgatory and Heaven, including structures made of bones and human remains. Screams of the damned can be heard in the background.",
+  "igdbIntentado": true,
+  "igdb": 265111,
+  "youtube": [
+    {
+      "id": "mZxGfsXQGX8",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "lVVyMT_HEgY",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "8PvjKlUvouY",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T21:50:56.462Z"
+}
