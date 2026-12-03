@@ -1,0 +1,444 @@
+{
+  "clave": "welcome to paradize",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "Microsoft Store",
+    "IGDB"
+  ],
+  "itad": "018d937f-7adc-73e2-94ff-7c22d84de34d",
+  "appid": "1519090",
+  "lanzamiento": "2024-02-29",
+  "desarrolladores": [
+    "Eko Software"
+  ],
+  "editores": [
+    "Nacon",
+    "Plug In Digital",
+    "Eko Software"
+  ],
+  "etiquetas": [
+    "Action",
+    "Co-op",
+    "Zombies",
+    "Singleplayer",
+    "Multiplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 67,
+      "cantidad": 1135,
+      "url": "https://store.steampowered.com/app/1519090/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 71,
+      "cantidad": 9,
+      "url": "https://metacritic.com/game/welcome-to-paradize/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 66,
+      "cantidad": 19,
+      "url": "https://metacritic.com/game/welcome-to-paradize/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 69,
+      "cantidad": 14,
+      "url": "https://opencritic.com/game/16380/welcome-to-paradize"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "535441",
+      "nombre": "Welcome to ParadiZe",
+      "apps": [
+        {
+          "appid": "1519090",
+          "nombre": "Welcome to ParadiZe"
+        }
+      ],
+      "usd": 15.99,
+      "antes": 15.99,
+      "descuento": 0
+    },
+    {
+      "packageid": "980003",
+      "nombre": "Welcome to ParadiZe - Supporter Edition",
+      "apps": [
+        {
+          "appid": "1519090",
+          "nombre": "Welcome to ParadiZe"
+        },
+        {
+          "appid": "2582040",
+          "nombre": "Welcome to ParadiZe - Archeology Quest"
+        },
+        {
+          "appid": "2582020",
+          "nombre": "Welcome to ParadiZe - Dark Fantasy Cosmetic Pack"
+        },
+        {
+          "appid": "2582000",
+          "nombre": "Welcome to ParadiZe - Holidays Cosmetic Pack"
+        },
+        {
+          "appid": "2643230",
+          "nombre": "Welcome to ParadiZe - ParadiZe Zombot Skin"
+        },
+        {
+          "appid": "2582010",
+          "nombre": "Welcome to ParadiZe - Phantasm Cosmetic Pack"
+        },
+        {
+          "appid": "2582030",
+          "nombre": "Welcome to ParadiZe - Uniforms Cosmetic Pack"
+        }
+      ],
+      "usd": 19.99,
+      "antes": 19.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1519090": {
+      "usd": 15.99,
+      "gratis": false
+    },
+    "2582000": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "2582010": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "2582020": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "2582030": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "2582040": {
+      "usd": 4.99,
+      "gratis": false
+    },
+    "2643230": {
+      "usd": 0.89,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 8,
+  "dlcLista": [
+    {
+      "appid": "2582040",
+      "nombre": "Welcome to ParadiZe - Archeology Quest",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2581990",
+      "nombre": "Welcome to ParadiZe - Military Cosmetic Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2582000",
+      "nombre": "Welcome to ParadiZe - Holidays Cosmetic Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2582010",
+      "nombre": "Welcome to ParadiZe - Phantasm Cosmetic Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2582020",
+      "nombre": "Welcome to ParadiZe - Dark Fantasy Cosmetic Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2582030",
+      "nombre": "Welcome to ParadiZe - Uniforms Cosmetic Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2643230",
+      "nombre": "Welcome to ParadiZe - ParadiZe Zombot Skin",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 0
+    },
+    {
+      "appid": "2832290",
+      "nombre": "Welcome to ParadiZe - 4K Textures",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "El paraíso no es lo que esperabas: ¡está infestado de zombis! Por suerte, puedes controlarlos. Captúralos y enséñales a cultivar o pelear. Te ayudarán a construir y defender tu campamento mientras exploras el mundo en busca de... un nuevo paraíso.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Rol"
+  ],
+  "lanzamientoTexto": "29 FEB 2024",
+  "metacritic": {
+    "puntaje": 71,
+    "url": "https://www.metacritic.com/game/pc/welcome-to-paradize?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "Welcome to ParadiZe",
+  "acerca": [
+    [
+      "p",
+      "¿Quieres tu propio compañero zombi? ¿Un fiel amigo que te proteja de sus congéneres y te acompañe en todas tus aventuras? ¡En ParadiZe lo hacemos posible! Aquí los zombis hacen todo el trabajo sucio."
+    ],
+    [
+      "p",
+      "En el bello país de ParadiZe, los ingeniosos supervivientes están probando una tecnología que puede utilizarse para controlar a los zombis que han invadido el mundo. Una vez dominados, se convierten en aliados valiosísimos, aunque no son demasiado listos y a veces resultan bastante inestables."
+    ],
+    [
+      "p",
+      "No todo es color de rosas en ParadiZe, pero si eres razonablemente inteligente y hábil, tal vez consigas sobrevivir..."
+    ],
+    [
+      "p",
+      "Explora ParadiZe y conoce a un pintoresco elenco de personajes extraordinarios. La inusual flora y fauna te sorprenderá a cada paso. Embárcate en una aventura, en la nieve o el desierto, a solas o con tus compañeros zombis, y deshazte libremente de las alimañas que intenten perturbar tu estancia con nosotros."
+    ],
+    [
+      "p",
+      "¿Te apetece una expedición a tierras salvajes o prefieres holgazanear en tu campamento? Tú eliges, ¡así que diseña tu estancia como te parezca!"
+    ],
+    [
+      "p",
+      "No obstante, recomendamos no acercarse demasiado a los lugareños: pueden ser un poco... agresivos."
+    ],
+    [
+      "p",
+      "Poco después de tu llegada, tendrás que construir tu campamento, un nidito acogedor que podrás mejorar poco a poco. La comodidad es importante, ¡pero no te olvides de montar defensas! Añade múltiples trampas y fortificaciones para repeler a los zombis, que tienen la mala costumbre de no dejarte nunca en paz."
+    ],
+    [
+      "p",
+      "Cuesta mantener un campamento, pero si no te gustan esas labores de poca monta, no te preocupes: como ya te hemos dicho, aquí los zombis hacen todo el trabajo sucio."
+    ],
+    [
+      "p",
+      "Durante tu estancia puedes ser un solitario o más sociable."
+    ],
+    [
+      "p",
+      "Invita a hasta tres de tus amigos para que disfruten de esta experiencia inolvidable contigo."
+    ],
+    [
+      "p",
+      "¡ParadiZe da la bienvenida a todo el mundo con los brazos abiertos!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Remote Play Together",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-3770 or AMD Ryzen 5 1400"
+      ],
+      [
+        "Memoria",
+        "12 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1050 Ti, 4 GB or AMD Radeon RX 6400, 6 GB or Intel Arc A380, 6 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "30 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-8600K or AMD Ryzen 5 3600X"
+      ],
+      [
+        "Memoria",
+        "12 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce RTX 2060, 6 GB or AMD Radeon RX 5700, 8 GB or Intel Arc A750, 8 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "30 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1519090/ss_c7f8ced02b4184a90a9f0afbab706797eea0d158.600x338.jpg?t=1778175155",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1519090/ss_c7f8ced02b4184a90a9f0afbab706797eea0d158.1920x1080.jpg?t=1778175155"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1519090/ss_d129fc81bff82e21d91121c8b048c7b6068f0c6b.600x338.jpg?t=1778175155",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1519090/ss_d129fc81bff82e21d91121c8b048c7b6068f0c6b.1920x1080.jpg?t=1778175155"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1519090/ss_5281c8f9a770b688320dd9269cf904022bdacf1e.600x338.jpg?t=1778175155",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1519090/ss_5281c8f9a770b688320dd9269cf904022bdacf1e.1920x1080.jpg?t=1778175155"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1519090/ss_f6ed64c7b63ebd9e1756f80bbf21fc46ba025aeb.600x338.jpg?t=1778175155",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1519090/ss_f6ed64c7b63ebd9e1756f80bbf21fc46ba025aeb.1920x1080.jpg?t=1778175155"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1519090/ss_89a85ffd1cbfd1a9a0fe11a1e08ee0f0823a96b6.600x338.jpg?t=1778175155",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1519090/ss_89a85ffd1cbfd1a9a0fe11a1e08ee0f0823a96b6.1920x1080.jpg?t=1778175155"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 17,
+  "avisoContenido": "This game features violence, blood and gore.",
+  "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 4.2,
+    "cantidad": 469,
+    "escala": 5
+  },
+  "xbox": "9P1FZ4X1QC5C",
+  "igdbIntentado": true,
+  "igdb": 208418,
+  "youtube": [
+    {
+      "id": "jA-ZVK9XWqc",
+      "nombre": "Announcement Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T12:07:41.557Z"
+}

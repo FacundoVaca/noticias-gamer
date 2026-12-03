@@ -1,0 +1,301 @@
+{
+  "clave": "speed limit",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "Microsoft Store",
+    "IGDB"
+  ],
+  "itad": "018d937f-2639-7260-aff9-e0b234cef860",
+  "appid": "1058280",
+  "lanzamiento": "2021-02-17",
+  "desarrolladores": [
+    "Gamechuck"
+  ],
+  "editores": [
+    "Game Chuck",
+    "Gamechuck"
+  ],
+  "etiquetas": [
+    "Arcade",
+    "Fast-Paced",
+    "Difficult",
+    "Pixel Graphics",
+    "Retro"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 80,
+      "cantidad": 136,
+      "url": "https://store.steampowered.com/app/1058280/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 88,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/speed-limit/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 76,
+      "cantidad": 16,
+      "url": "https://opencritic.com/game/10921/speed-limit"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "353588",
+      "nombre": "Speed Limit",
+      "apps": [
+        {
+          "appid": "1058280",
+          "nombre": "Speed Limit"
+        }
+      ],
+      "usd": 9.99,
+      "antes": 9.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1058280": {
+      "usd": 9.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "1543220",
+      "nombre": "Speed Limit Arcadecraft Artbook",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1543230",
+      "nombre": "Speed Limit Soundtrack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Speed Limit es una experiencia arcade frenética y rompedora que no entiende de descansos. Speed Limit, una vorágine caótica a todo trapo, es todo un espectáculo de acción a la vieja usanza que lo tiene muy claro: es adictivo, rápido y letal.",
+  "generos": [
+    "Acción",
+    "Indie",
+    "Carreras"
+  ],
+  "lanzamientoTexto": "17 FEB 2021",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Speed Limit",
+  "acerca": [
+    [
+      "p",
+      "Speed Limit es una experiencia arcade frenética y rompedora que no entiende de descansos. Speed Limit, una vorágine caótica a todo trapo, es todo un espectáculo de acción a la vieja usanza que lo tiene muy claro: es adictivo, rápido y letal."
+    ],
+    [
+      "p",
+      "En cuanto creas que has aprendido las mecánicas del juego, el género dará un vuelco brutal y te transportarás a la era dorada de los arcades."
+    ],
+    [
+      "p",
+      "Lucha en un shooter de locos con desplazamiento lateral , corre hasta la meta en una explosiva persecución vertical por carretera , alza el vuelo en un apasionante combate aéreo en un falso 3D y espérate cualquier cosa. Speed Limit es una sucesión perfecta de estilos donde la jugabilidad se transforma y ofrece nuevos desafíos en cuanto te confías."
+    ],
+    [
+      "p",
+      "Corre, conduce, vuela y muere (¡infinidad de veces!) - Desde que empieces a jugar hasta que mueras, el control está en tus manos."
+    ],
+    [
+      "p",
+      "Y morirás. Hasta la saciedad."
+    ],
+    [
+      "li",
+      "Una emocionante montaña rusa que pasa por todos los géneros y pone a prueba tus reflejos al límite"
+    ],
+    [
+      "li",
+      "Modo Infinito desbloqueable"
+    ],
+    [
+      "li",
+      "Aquí no hay transiciones ni historias: todos los gráficos están dibujados a mano cuadro por cuadro"
+    ],
+    [
+      "li",
+      "¡El buque insignia del galardonado Gamechuck Arcade ya está disponible en Steam!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows 7"
+      ],
+      [
+        "Procesador",
+        "Any x86 CPU"
+      ],
+      [
+        "Memoria",
+        "1 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Intel HD Graphics or better"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Any x86 CPU"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 980 / Radeon R9 FURY or better"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_3806c1a7db9460566f2f0f21259b00c6bd131af9.600x338.jpg?t=1680501130",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_3806c1a7db9460566f2f0f21259b00c6bd131af9.1920x1080.jpg?t=1680501130"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_0c74a60ead38d77c5d989a74806b9710e8ff8dcb.600x338.jpg?t=1680501130",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_0c74a60ead38d77c5d989a74806b9710e8ff8dcb.1920x1080.jpg?t=1680501130"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_9335f31196f01bd21c3ef9501b8037201680a79e.600x338.jpg?t=1680501130",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_9335f31196f01bd21c3ef9501b8037201680a79e.1920x1080.jpg?t=1680501130"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_d20dd0b3284ed4ff27cde30c91ad85c689b1c5ab.600x338.jpg?t=1680501130",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_d20dd0b3284ed4ff27cde30c91ad85c689b1c5ab.1920x1080.jpg?t=1680501130"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_5f672fce602b754ec249893fced247026313f11c.600x338.jpg?t=1680501130",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_5f672fce602b754ec249893fced247026313f11c.1920x1080.jpg?t=1680501130"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_add92b1dcdf8422befa32c5f72e1c853f2c0274e.600x338.jpg?t=1680501130",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_add92b1dcdf8422befa32c5f72e1c853f2c0274e.1920x1080.jpg?t=1680501130"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_fcfb0c7c984733b88fb3843c76a67525f7765676.600x338.jpg?t=1680501130",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_fcfb0c7c984733b88fb3843c76a67525f7765676.1920x1080.jpg?t=1680501130"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_5982334cee32662cf715f07878614e98da0c281b.600x338.jpg?t=1680501130",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058280/ss_5982334cee32662cf715f07878614e98da0c281b.1920x1080.jpg?t=1680501130"
+    }
+  ],
+  "web": "https://game-chuck.com/speed-limit/?utm_source=steampage",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "El juego incluye sangre y violencia en estilo de dibujo pixel-art.",
+  "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 3.8,
+    "cantidad": 72,
+    "escala": 5
+  },
+  "xbox": "9PBMTNM9S0L3",
+  "igdbIntentado": true,
+  "igdb": 117106,
+  "youtube": [
+    {
+      "id": "DG-2_RmOoKQ",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "NiNMaHEsI3c",
+      "nombre": "Gamescom 2020 Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-03T12:09:13.167Z"
+}

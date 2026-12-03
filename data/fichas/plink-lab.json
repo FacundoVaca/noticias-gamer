@@ -1,0 +1,262 @@
+{
+  "clave": "plink lab",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam"
+  ],
+  "itad": "019f6eee-2890-70a3-9ed6-488276d15ad0",
+  "appid": "4614970",
+  "lanzamiento": "2026-12-03",
+  "desarrolladores": [
+    "Type Ten"
+  ],
+  "editores": [
+    "Gamersky Games",
+    "Type Ten",
+    "Drillhounds"
+  ],
+  "etiquetas": [
+    "incremental",
+    "Idler",
+    "Economy",
+    "Physics",
+    "Capitalism"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 100,
+      "cantidad": 12,
+      "url": "https://store.steampowered.com/app/4614970/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1607923",
+      "nombre": "Plink Lab",
+      "apps": [
+        {
+          "appid": "4614970",
+          "nombre": "Plink Lab"
+        }
+      ],
+      "usd": 2.13,
+      "antes": 3.29,
+      "descuento": 35
+    }
+  ],
+  "sueltos": {
+    "4614970": {
+      "usd": 2.13,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "4812530",
+      "nombre": "Plink Lab Playtest",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "A satisfying active plinko incremental where you drop and bounce fantastic creatures (tiny humans for starters) to clear pegs and earn a trillion $! Wacky balls, massive tech tree, total physics-based chaos, and a very chatty goblin shop owner.",
+  "generos": [
+    "Casual",
+    "Indie",
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "3 DIC 2026",
+  "metacritic": null,
+  "nombreSteam": "Plink Lab",
+  "acerca": [
+    [
+      "h",
+      "¡Lanza una bola y gana una fortuna!"
+    ],
+    [
+      "p",
+      "¡Lanza las bolas y que empiece el espectáculo! Míralas rebotar locamente entre las clavijas, destruir objetivos y, con cada \"ding\", ¡hacer que lluevan monedas en tus bolsillos! No requiere controles complejos; progresa hasta desencadenar explosiones en cadena por toda la pantalla para una satisfacción absoluta. ¡Hacerse rico en minutos ya no es un sueño!"
+    ],
+    [
+      "h",
+      "¡Tecnología absurda, crecimiento infinito!"
+    ],
+    [
+      "p",
+      "¿Ganaste algo de dinero? ¡Es hora de conseguir mejoras! El juego ofrece un enorme árbol de progresión: ¡diferentes bolas únicas, una gran variedad de clavijas y canales increíbles! ¿Quieres más rebote, divisiones o cadenas de rayos? ¡Ningún problema! ¡Crea tu propio estilo de juego y rompe el límite de los números!"
+    ],
+    [
+      "h",
+      "¡Cero frustración, pura diversión!"
+    ],
+    [
+      "p",
+      "¿Se acabó el tiempo? ¿No destruiste todas las clavijas? ¡No pasa nada, aquí no hay castigo por fallar! Incluso si la cuenta regresiva llega a cero, te llevas todo el dinero que hayas ganado. Invierte tu dinero en el árbol de habilidades, vuelve al tablero con estadísticas mucho más fuertes y arrasa con los niveles gracias a tus números absurdos. ¡Hazte más fuerte con cada intento!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Controles de volumen personalizados",
+    "Opción solo ratón",
+    "Jugable sin restricciones de tiempo",
+    "Guardar en cualquier momento",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false
+    },
+    {
+      "nombre": "Húngaro",
+      "voces": false
+    },
+    {
+      "nombre": "Indonesio",
+      "voces": false
+    },
+    {
+      "nombre": "Turco",
+      "voces": false
+    },
+    {
+      "nombre": "Checo",
+      "voces": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false
+    },
+    {
+      "nombre": "Vietnamita",
+      "voces": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10 or Windows 11"
+      ],
+      [
+        "Procesador",
+        "x86, x64 architecture with SSE2 instruction set support"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Graphics card with DX10 (Shader Model 4.0) capabilities"
+      ],
+      [
+        "Almacenamiento",
+        "300 MB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Mouse required"
+      ]
+    ],
+    "recomendado": null
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/bf109336d90e1f697608b741965709ac39cabc44/ss_bf109336d90e1f697608b741965709ac39cabc44.600x338.jpg?t=1796285040",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/bf109336d90e1f697608b741965709ac39cabc44/ss_bf109336d90e1f697608b741965709ac39cabc44.1920x1080.jpg?t=1796285040"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/f29b8bac96f1ed3171d9f3a379cf034168270f82/ss_f29b8bac96f1ed3171d9f3a379cf034168270f82.600x338.jpg?t=1796285040",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/f29b8bac96f1ed3171d9f3a379cf034168270f82/ss_f29b8bac96f1ed3171d9f3a379cf034168270f82.1920x1080.jpg?t=1796285040"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/c551def19d4c814c0fe0348fa0cf32bb02009778/ss_c551def19d4c814c0fe0348fa0cf32bb02009778.600x338.jpg?t=1796285040",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/c551def19d4c814c0fe0348fa0cf32bb02009778/ss_c551def19d4c814c0fe0348fa0cf32bb02009778.1920x1080.jpg?t=1796285040"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/26abe94309c92c3a14655c06f2b79d11448fd94d/ss_26abe94309c92c3a14655c06f2b79d11448fd94d.600x338.jpg?t=1796285040",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/26abe94309c92c3a14655c06f2b79d11448fd94d/ss_26abe94309c92c3a14655c06f2b79d11448fd94d.1920x1080.jpg?t=1796285040"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/e0a1abd55dcaca7f61cb43ea241e73cf19844669/ss_e0a1abd55dcaca7f61cb43ea241e73cf19844669.600x338.jpg?t=1796285040",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/e0a1abd55dcaca7f61cb43ea241e73cf19844669/ss_e0a1abd55dcaca7f61cb43ea241e73cf19844669.1920x1080.jpg?t=1796285040"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/fa264168be2deb73c95cb2821850de29fe20801f/ss_fa264168be2deb73c95cb2821850de29fe20801f.600x338.jpg?t=1796285040",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/fa264168be2deb73c95cb2821850de29fe20801f/ss_fa264168be2deb73c95cb2821850de29fe20801f.1920x1080.jpg?t=1796285040"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/cfabd2c52ed3178d4816de5c5da2c58ede6c998f/ss_cfabd2c52ed3178d4816de5c5da2c58ede6c998f.600x338.jpg?t=1796285040",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/cfabd2c52ed3178d4816de5c5da2c58ede6c998f/ss_cfabd2c52ed3178d4816de5c5da2c58ede6c998f.1920x1080.jpg?t=1796285040"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/bf3768386526dc648f37f5e70587eb8edfc9f62a/ss_bf3768386526dc648f37f5e70587eb8edfc9f62a.600x338.jpg?t=1796285040",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/bf3768386526dc648f37f5e70587eb8edfc9f62a/ss_bf3768386526dc648f37f5e70587eb8edfc9f62a.1920x1080.jpg?t=1796285040"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "v": 7,
+  "consultado": "2026-12-03T12:09:56.355Z"
+}
