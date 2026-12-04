@@ -1,0 +1,401 @@
+{
+  "clave": "citydriver",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6ebf-7293-b5f2-4962f6b2c12e",
+  "appid": "2064810",
+  "lanzamiento": "2023-06-05",
+  "desarrolladores": [
+    "ViewApp"
+  ],
+  "editores": [
+    "Aerosoft GmbH"
+  ],
+  "etiquetas": [
+    "Simulation",
+    "Casual",
+    "Automobile Sim",
+    "Realistic",
+    "Driving"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 42,
+      "cantidad": 802,
+      "url": "https://store.steampowered.com/app/2064810/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "893683",
+      "nombre": "CityDriver - Standard-Edition",
+      "apps": [
+        {
+          "appid": "2064810",
+          "nombre": "CityDriver"
+        }
+      ],
+      "usd": 14.99,
+      "antes": 14.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "2064810": {
+      "usd": 14.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 3,
+  "dlcLista": [
+    {
+      "appid": "2294480",
+      "nombre": "CityDriver - Alvarez-Lentz Marathon 420 CTI",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2563150",
+      "nombre": "CityDriver - Autobahn Nord",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2294481",
+      "nombre": "CityDriver - Moruga Turbo",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Conducir de forma realista en una ciudad real por primera vez: ¡diversión y entrenamiento de conducción con CityDriver! La nueva simulación de ViewApp te ofrece la oportunidad de explorar las calles de Múnich con varios coches.",
+  "generos": [
+    "Casual",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "5 JUN 2023",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "CityDriver",
+  "acerca": [
+    [
+      "p",
+      "CityDrive r te ofrece la oportunidad de explorar las calles de Múnich con varios coches. Domina diversas misiones y desafíos, disfruta de la diversión de conducir tu coche de forma cómoda o deportiva y entrena tu habilidad al volante contra los demás usuarios de la carretera, todo ello con una física de vehículos auténtica."
+    ],
+    [
+      "p",
+      "GAMEPLAY"
+    ],
+    [
+      "p",
+      "En el modo de juego libre , empiezas a explorar Múnich con el vehículo que quieras desde una de las diversas localizaciones. Aquí las opciones de juego son completamente personalizables: ¿Quieres que se apliquen las normas de tráfico habituales? ¿Deben activarse las colisiones con la IA? Tú decides. Durante el juego libre se te ofrecerán misiones aleatorias que puedes aceptar o rechazar."
+    ],
+    [
+      "p",
+      "Demuestra tus habilidades en el Entrenamiento de Conducción . ¿Tienes tanto control sobre tu coche que ni el slalom ni los virajes son un problema para ti? CityDriver te pone a prueba."
+    ],
+    [
+      "p",
+      "Puedes conducir las siguientes clases de vehículos en CityDriver:"
+    ],
+    [
+      "li",
+      "Sedán"
+    ],
+    [
+      "li",
+      "Todoterreno"
+    ],
+    [
+      "li",
+      "Coupé"
+    ],
+    [
+      "li",
+      "Coche compacto"
+    ],
+    [
+      "li",
+      "Coche deportivo"
+    ],
+    [
+      "p",
+      "El juego incluye los siguientes tipos de motor y transmisión:"
+    ],
+    [
+      "li",
+      "Motor de combustión interna"
+    ],
+    [
+      "li",
+      "Motor eléctrico"
+    ],
+    [
+      "li",
+      "Transmisión automática"
+    ],
+    [
+      "li",
+      "Transmisión semiautomática"
+    ],
+    [
+      "li",
+      "Transmisión manual"
+    ],
+    [
+      "p",
+      "Los coches se han recreado con todo detalle y son totalmente interactivos desde el interior y el exterior."
+    ],
+    [
+      "p",
+      "¡Crea tu propio vehículo con las herramientas de modding! Puedes compartir tus mods con la comunidad a través de Steam Workshop después y así ampliar tu parque de vehículos estándar."
+    ],
+    [
+      "p",
+      "El control del juego es posibles con los dispositivos más comunes:"
+    ],
+    [
+      "li",
+      "Ratón y teclado"
+    ],
+    [
+      "li",
+      "Volante, pedales y palanca de cambios"
+    ],
+    [
+      "li",
+      "Controlador del juego"
+    ],
+    [
+      "p",
+      "GAMEWORLD"
+    ],
+    [
+      "p",
+      "En la réplica virtual de Múnich le esperan recreaciones detalladas de monumentos, edificios históricos, estatuas, vallas publicitarias, señales de tráfico y otros objetos locales. Explora partes del centro de la ciudad y utiliza la Autobahn y la carretera estatal para desplazarte más rápido."
+    ],
+    [
+      "li",
+      "Física, gráficos y sonidos de los vehículos cercanos a la realidad"
+    ],
+    [
+      "li",
+      "Elija entre varias clases de vehículos con motor eléctrico o de combustión, con transmisión automática o manual"
+    ],
+    [
+      "li",
+      "Conducción auténtica en una ciudad real con normas de tráfico reales"
+    ],
+    [
+      "li",
+      "Comportamiento realista de la IA con diversos vehículos y peatones"
+    ],
+    [
+      "li",
+      "Un área a escala 1:1 del centro de la ciudad de Múnich y de la autopista / autovía / carretera estatal"
+    ],
+    [
+      "li",
+      "Repostar o cargar el coche en gasolineras o estaciones de carga"
+    ],
+    [
+      "li",
+      "Dominar varias misiones en las prácticas de conducción, así como en el área de entrenamiento de tráfico"
+    ],
+    [
+      "li",
+      "Modo de juego libre con misiones variadas y situaciones de tráfico cotidianas"
+    ],
+    [
+      "li",
+      "Modelabilidad: Puedes crear tus propios coches o modificar los existentes y compartir tus mods con la comunidad"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Steam Workshop",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10 (64-bit) or Windows 11"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 5600 or Intel Core i5-11400F (6 cores, 12 threads, ~3.5 GHz)"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce RTX 2060 or AMD Radeon RX 6700, each with 8 GB VRAM or better"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "30 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "integrated or dedicated compatible soundcard"
+      ],
+      [
+        "Notas adicionales",
+        "For optimal performance, we recommend installing the game on an SSD and keeping your graphics drivers up to date. Some system configurations may still experience compatibility issues that can impact functionality or performance."
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10 (64-bit) or Windows 11"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 7 5800X or Intel Core i7-12700 (8+4 cores, 16 threads)"
+      ],
+      [
+        "Memoria",
+        "32 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce RTX 3080 or AMD Radeon RX 7900 XT, with 12 GB VRAM or better"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "30 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "integrated or dedicated compatible soundcard"
+      ],
+      [
+        "Notas adicionales",
+        "For optimal performance, we recommend installing the game on an SSD and keeping your graphics drivers up to date. Some system configurations may still experience compatibility issues that can impact functionality or performance."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_66511f0793c7a5f55e0e8ec36bb09ce5ed7f008c.600x338.jpg?t=1793799058",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_66511f0793c7a5f55e0e8ec36bb09ce5ed7f008c.1920x1080.jpg?t=1793799058"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_4a5a868468d4553fe60b3a70a096a10158c907e3.600x338.jpg?t=1793799058",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_4a5a868468d4553fe60b3a70a096a10158c907e3.1920x1080.jpg?t=1793799058"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_a1a6c4d95972f7c82eec18620750e85bd18a6d09.600x338.jpg?t=1793799058",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_a1a6c4d95972f7c82eec18620750e85bd18a6d09.1920x1080.jpg?t=1793799058"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_6ed76f06a4fcd1be7a84905e877fe78d9ddc78d6.600x338.jpg?t=1793799058",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_6ed76f06a4fcd1be7a84905e877fe78d9ddc78d6.1920x1080.jpg?t=1793799058"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_5136af44fb8e5ab04593df7f2af418e75ea1b1e2.600x338.jpg?t=1793799058",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_5136af44fb8e5ab04593df7f2af418e75ea1b1e2.1920x1080.jpg?t=1793799058"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_51f3e058ed152381f1fb451f6f24b83b1b8bef1c.600x338.jpg?t=1793799058",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_51f3e058ed152381f1fb451f6f24b83b1b8bef1c.1920x1080.jpg?t=1793799058"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_91730660aeb66fd8ec25f8047978a0c7528e9636.600x338.jpg?t=1793799058",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_91730660aeb66fd8ec25f8047978a0c7528e9636.1920x1080.jpg?t=1793799058"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_faf97cff70451c1d167e15b2a80fd4eef7013813.600x338.jpg?t=1793799058",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064810/ss_faf97cff70451c1d167e15b2a80fd4eef7013813.1920x1080.jpg?t=1793799058"
+    }
+  ],
+  "web": "https://www.city-driver.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 217210,
+  "youtube": [
+    {
+      "id": "oqB7qNrMrrw",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-04T09:47:38.492Z"
+}
