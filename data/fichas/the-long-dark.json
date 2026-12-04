@@ -1,7 +1,491 @@
 {
   "clave": "the long dark",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-1073-726a-978d-52c0ba637dec",
+  "appid": "305620",
+  "lanzamiento": "2017-08-01",
+  "desarrolladores": [
+    "Hinterland Studio Inc.",
+    "Hinterland Studio Inc"
+  ],
+  "editores": [
+    "Hinterland Studio Inc.",
+    "Hinterland Studio Inc"
+  ],
+  "etiquetas": [
+    "Survival",
+    "Open World Survival Craft",
+    "Open World",
+    "Exploration",
+    "Atmospheric"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 89,
+      "cantidad": 112292,
+      "url": "https://store.steampowered.com/app/305620/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 77,
+      "cantidad": 16,
+      "url": "https://metacritic.com/game/the-long-dark/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 69,
+      "cantidad": 741,
+      "url": "https://metacritic.com/game/the-long-dark/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 77,
+      "cantidad": 54,
+      "url": "https://opencritic.com/game/4403/the-long-dark"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "797627",
+      "nombre": "The Long Dark: Survival Mode",
+      "apps": [
+        {
+          "appid": "305620",
+          "nombre": "The Long Dark"
+        }
+      ],
+      "usd": 2.24,
+      "antes": 8.99,
+      "descuento": 75
+    },
+    {
+      "packageid": "54332",
+      "nombre": "The Long Dark",
+      "apps": [
+        {
+          "appid": "305620",
+          "nombre": "The Long Dark"
+        }
+      ],
+      "usd": 3.62,
+      "antes": 14.49,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "305620": {
+      "usd": 2.24,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 6,
+  "dlcLista": [
+    {
+      "appid": "4922630",
+      "nombre": "The Long Dark: Iron Road",
+      "gratis": false,
+      "usd": 11.69,
+      "descuento": 10
+    },
+    {
+      "appid": "2091330",
+      "nombre": "The Long Dark: Tales from the Far Territory",
+      "gratis": false,
+      "usd": 2.24,
+      "descuento": 75
+    },
+    {
+      "appid": "2095000",
+      "nombre": "The Long Dark: WINTERMUTE",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 80
+    },
+    {
+      "appid": "690180",
+      "nombre": "Music for The Long Dark -- Volume One",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 75
+    },
+    {
+      "appid": "1328170",
+      "nombre": "Music for The Long Dark -- Volume Two",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 75
+    },
+    {
+      "appid": "2225180",
+      "nombre": "Music for The Long Dark -- Volume Three",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 75
+    }
+  ],
+  "descripcion": "The Long Dark ofrece una experiencia de exploración y supervivencia que desafía a los jugadores a pensar por sí mismos en territorios fríos y salvajes tras las consecuencias de un desastre geomagnético. Aquí no hay zombis, solo tú, el frío y cualquier amenaza que la madre naturaleza pueda presentarte.",
+  "generos": [
+    "Aventura",
+    "Indie",
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "1 AGO 2017",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "The Long Dark",
+  "acerca": [
+    [
+      "p",
+      "Luces brillantes relampaguean en el cielo nocturno. El viento sopla furibundo fuera de tu modesta cabaña de madera. Un lobo aúlla en la distancia. Echas un vistazo a las escasas provisiones de tu mochila, y añoras los días antes del misterioso apagón. ¿Te crees capaz de sobrevivir?"
+    ],
+    [
+      "p",
+      "Te damos la bienvenida a The Long Dark , la innovadora experiencia de exploración y supervivencia que la revista Wired considera el apogeo del género."
+    ],
+    [
+      "p",
+      "The Long Dark ofrece una experiencia de exploración y supervivencia que desafía a los jugadores a pensar por sí mismos en territorios fríos y salvajes tras las consecuencias de un desastre geomagnético. Aquí no hay zombis, solo tú, el frío y cualquier amenaza que la madre naturaleza pueda presentarte."
+    ],
+    [
+      "p",
+      "El modo historia por episodios de The Long Dark, WINTERMUTE, incluye cuatro de los cinco episodios que componen la primera temporada. Ambos se remodelaron por completo en diciembre del 2018 como parte de la actualización REDUX. Entre otras cosas, se han renovado la estructura de las misiones, algunas partes de la historia, los diálogos y las animaciones."
+    ],
+    [
+      "h",
+      "EPISODIO 1: No entres dócilmente"
+    ],
+    [
+      "p",
+      "El piloto Will Mackenzie (el jugador) y la doctora Astrid Greenwood se pierden de vista cuando su avión se estrella en el norte de Canadá, en plena naturaleza, tras un misterioso resplandor en el cielo. Luchando por sobrevivir mientras busca desesperadamente a Astrid, Mackenzie explora el pequeño pueblo de Milton, donde empieza a comprender la magnitud de este apocalipsis silencioso."
+    ],
+    [
+      "h",
+      "EPISODIO 2: Fuga de luminosidad"
+    ],
+    [
+      "p",
+      "Mackenzie sigue adentrándose en la salvaje naturaleza invernal mientras busca a Astrid. Un misterioso cazador podría ser la clave para encontrarla, pero ¿seguro que es de fiar?"
+    ],
+    [
+      "p",
+      "Los cuatro primeros episodios de WINTERMUTE abarcan aproximadamente 30 horas de juego. Los episodio 5 está incluidos en el precio del juego, y se desbloquearán de forma gratuita a medida que esté disponibles."
+    ],
+    [
+      "p",
+      "Con las actuaciones de Jennifer Hale, Mark Meer, David Hayter y Elias Toufexis (episodio 3) y la música de Cris Velasco."
+    ],
+    [
+      "p",
+      "El modo supervivencia es el modo no narrativo en un mundo abierto que se ha ido puliendo durante casi tres años en el acceso anticipado."
+    ],
+    [
+      "p",
+      "La supervivencia es tu única meta y la muerte, tu único final. Escribe tu propia historia de supervivencia en cada partida."
+    ],
+    [
+      "h",
+      "¡SIN LLEVARTE DE LA MANO!"
+    ],
+    [
+      "p",
+      "El juego los desafía a pensar por sí mismos, ya que proporciona información, pero no respuestas. ¡Hay que ganarse el derecho a sobrevivir!"
+    ],
+    [
+      "h",
+      "¡MUERTE PERMANENTE!"
+    ],
+    [
+      "p",
+      "Si mueres en el modo supervivencia, se borrará la partida, así que cada decisión cuenta. (En WINTERMUTE la muerte permanente está desactivada)."
+    ],
+    [
+      "h",
+      "¡ESTADO Y CALORÍAS!"
+    ],
+    [
+      "p",
+      "Controla el hambre, la sed, el cansancio y la temperatura corporal mientras luchas por administrar tus recursos con la energía necesaria para obtenerlos. Todas las acciones gastan calorías, y el tiempo es tu bien más preciado. Elige tu camino con cautela."
+    ],
+    [
+      "h",
+      "¡EXPLORA EL MUNDO PARA CONSEGUIR SUMINISTROS!"
+    ],
+    [
+      "p",
+      "Podrás encontrar más de 100 objetos de equipo, como herramientas, fuentes de luz, armas, suministros de primeros auxilios, ropa ¡y mucho más!"
+    ],
+    [
+      "h",
+      "¡UN ENORME MUNDO VIVO!"
+    ],
+    [
+      "p",
+      "Explora un paraje de 50 kilómetros cuadrados de naturaleza salvaje al norte de Canadá mientras buscas valiosos suministros en pleno invierno. La hora del día, el clima o la presencia de fauna son lo bastante dinámicos para asegurar el desafío."
+    ],
+    [
+      "h",
+      "¡SUPERVIVENCIA DE LOS MÁS APTOS!"
+    ],
+    [
+      "p",
+      "Caza, pesca, coloca trampas, escala, dibuja mapas, busca comida y objetos de equipo. Todo esto mientras evitas morir de hipotermia, congelación, disentería o entre las fauces de la fauna hostil, entre otras dolencias incómodas. Además, recuerda buscar y mantener a punto tu equipo de supervivencia. Encontrarás lobos, osos, alces, conejos, ciervos, cuervos y más animales que se irán incluyendo en próximas actualizaciones."
+    ],
+    [
+      "h",
+      "¡ELIGE TU AVENTURA!"
+    ],
+    [
+      "p",
+      "Disfruta de cuatro dificultades de experiencia que te permiten encontrar un desafío a tu nivel. Prueba en Excursionista, un modo más tranquilo y meditativo, o Intrusión, donde solo los supervivientes más veteranos tendrán alguna posibilidad de aguantar una semana. Si ninguna de estas experiencias se adapta a tus gustos, usa los ajustes del modo de experiencia personalizada para crear un modo supervivencia hecho a tu medida."
+    ],
+    [
+      "p",
+      "Con la música de Sascha Dikiciyan."
+    ],
+    [
+      "p",
+      "Múltiples modos de desafío que te ofrecen experiencias con objetivos pensadas para durar entre 1 y 3 horas. En Nevada, por ejemplo, tienes que reunir una gran cantidad de suministros para intentar sobrevivir a una ventisca colosal. En La presa tienes que huir de un oso asesino. Completa estos desafíos para desbloquear hazañas que te proporcionarán beneficios a largo plazo en el modo supervivencia. De momento hay cinco desafíos en el juego, e incluiremos más en futuras actualizaciones."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Tamaño del texto ajustable",
+    "Comodidad de la cámara",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Jugable sin restricciones de tiempo",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Compatible con Steam Input"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Finés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Noruego",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Sueco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Dual-Core Intel i5 CPU @ 2GHz+"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Intel 4xxx Series w/ 512MB VRAM or better"
+      ],
+      [
+        "Almacenamiento",
+        "7 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Any on-board chip will work."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel i7 CPU @ 2.6GHz or higher"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "nVidia GTX 555 w/ 1GB VRAM or better"
+      ],
+      [
+        "Almacenamiento",
+        "7 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Ideally, something with Surround capabilities."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_05c7f5d1b2ec2b2a1cf4ca2aa1ff609c7542f6b5.600x338.jpg?t=1792088805",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_05c7f5d1b2ec2b2a1cf4ca2aa1ff609c7542f6b5.1920x1080.jpg?t=1792088805"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_6b411930012a9f6794fe32e36504517aa54c3e4c.600x338.jpg?t=1792088805",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_6b411930012a9f6794fe32e36504517aa54c3e4c.1920x1080.jpg?t=1792088805"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_aa8de90a92dca3f6365ad5f18216393047f5b2d8.600x338.jpg?t=1792088805",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_aa8de90a92dca3f6365ad5f18216393047f5b2d8.1920x1080.jpg?t=1792088805"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_6e8604e40c58acd67071bb2e1a13f22a1f9fd288.600x338.jpg?t=1792088805",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_6e8604e40c58acd67071bb2e1a13f22a1f9fd288.1920x1080.jpg?t=1792088805"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_28fac78856812a5a76a8663a5cfb53d7d9a7d694.600x338.jpg?t=1792088805",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_28fac78856812a5a76a8663a5cfb53d7d9a7d694.1920x1080.jpg?t=1792088805"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_cd4e6a6dd79d74ab321cad88b03189e4a4eeff52.600x338.jpg?t=1792088805",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_cd4e6a6dd79d74ab321cad88b03189e4a4eeff52.1920x1080.jpg?t=1792088805"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_64ec8f3f82cfc3c3ce09e85af3cc070aaba14323.600x338.jpg?t=1792088805",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_64ec8f3f82cfc3c3ce09e85af3cc070aaba14323.1920x1080.jpg?t=1792088805"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_44eefc1cfde85d0f3ad34866b3da93d0ed3c45f8.600x338.jpg?t=1792088805",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/ss_44eefc1cfde85d0f3ad34866b3da93d0ed3c45f8.1920x1080.jpg?t=1792088805"
+    }
+  ],
+  "web": "http://www.thelongdark.com",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
+  "igdb": 8347,
+  "youtube": [
+    {
+      "id": "WIwjUU_6DIY",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "AmKtKlufjwo",
+      "nombre": "E3 Xbox One Announcement Trailer"
+    },
+    {
+      "id": "KxxrEjO-rTM",
+      "nombre": "Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-12-01T17:46:38.157Z"
+  "consultado": "2026-12-04T21:49:55.749Z"
 }

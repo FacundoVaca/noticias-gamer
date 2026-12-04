@@ -1,0 +1,438 @@
+{
+  "clave": "zephon",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-50b2-7262-9a6e-c864743f1d1b",
+  "appid": "1481170",
+  "lanzamiento": "2024-11-08",
+  "desarrolladores": [
+    "Proxy Studios"
+  ],
+  "editores": [
+    "Proxy Studios"
+  ],
+  "etiquetas": [
+    "Strategy",
+    "Turn-Based",
+    "4X",
+    "Tactical",
+    "Multiplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 83,
+      "cantidad": 1927,
+      "url": "https://store.steampowered.com/app/1481170/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 82,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/zephon/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "521807",
+      "nombre": "ZEPHON",
+      "apps": [
+        {
+          "appid": "1481170",
+          "nombre": "ZEPHON"
+        }
+      ],
+      "usd": 5.99,
+      "antes": 19.99,
+      "descuento": 70
+    }
+  ],
+  "sueltos": {
+    "1481170": {
+      "usd": 5.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 7,
+  "dlcLista": [
+    {
+      "appid": "5557300",
+      "nombre": "ZEPHON - Arsenal of Ruin",
+      "gratis": false,
+      "usd": 3.49,
+      "descuento": 0
+    },
+    {
+      "appid": "4559600",
+      "nombre": "ZEPHON - The Syncretic & The Imperious",
+      "gratis": false,
+      "usd": 6.19,
+      "descuento": 15
+    },
+    {
+      "appid": "4046850",
+      "nombre": "ZEPHON - The Platinum & The Infinite",
+      "gratis": false,
+      "usd": 5.1,
+      "descuento": 30
+    },
+    {
+      "appid": "3607430",
+      "nombre": "ZEPHON - The Twisted & The Hollow",
+      "gratis": false,
+      "usd": 4.37,
+      "descuento": 40
+    },
+    {
+      "appid": "3301460",
+      "nombre": "ZEPHON - Supporter Upgrade",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 40
+    },
+    {
+      "appid": "3301440",
+      "nombre": "ZEPHON - Original Soundtrack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 40
+    },
+    {
+      "appid": "3301470",
+      "nombre": "ZEPHON - Digital Artbook & Wallpapers",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 40
+    }
+  ],
+  "descripcion": "De los creadores de Warhammer 40,000: Gladius, ZEPHON es un estrategia 4X postapocalíptica con el sistema de combate de Proxy Studios. Guía a los supervivientes de un futuro turbulento sorteando desastres, horrores sobrenaturales y monstruos cyberpunk. ¿Qué harás para sobrevivir?",
+  "generos": [
+    "Rol",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "8 NOV 2024",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "ZEPHON",
+  "acerca": [
+    [
+      "p",
+      "La humanidad emerge, vacilante, en un paisaje desolado. Casi nada queda ya del mundo tal como lo conocíamos: asentamientos, bosques, mares, montañas... todo ha quedado irreconocible. Animales con espantosas mutaciones cazan en manadas entre árboles deformes. Herrumbrosos robots militares se mueven dando tumbos entre las ruinas; sus sensores y centros lógicos se averiaron hace mucho. Soldados alienígenas, antaño increíblemente poderosos, se ocultan ahora en los restos de sus naves, rezando a dioses indiferentes por un rescate que nunca llega."
+    ],
+    [
+      "p",
+      "Controla a los supervivientes de la humanidad en un futuro cercano asolado por un apocalipsis de origen alienígena. Elige tu senda entre las insensibles abominaciones de la Voz y los implacables autómatas de ZEPHON, con administración de ciudades, combates tácticos por turnos, investigaciones impías, maniobras diplomáticas y misiones narrativas ramificadas. Reúne a tus aliados y escoge sabiamente tus acciones."
+    ],
+    [
+      "p",
+      "En el planeta Tierra, que una vez fue cuna de vida, la extinción de la humanidad es inminente."
+    ],
+    [
+      "p",
+      "¿Hasta dónde llegarás con tal de sobrevivir?"
+    ],
+    [
+      "h",
+      "COMBATE"
+    ],
+    [
+      "p",
+      "Intensa estrategia de supervivencia por turnos con modos individual y multijugador."
+    ],
+    [
+      "li",
+      "Lidera más de 50 unidades exclusivas en combate, cada una con sus propios gráficos, voces, sistemas de armamento y conjuntos de rasgos y habilidades."
+    ],
+    [
+      "li",
+      "Planifica el mejor orden de construcción de estructuras en 3 sendas asimétricas (humana, cibernética y la Voz) o combínalas de maneras sorprendentes."
+    ],
+    [
+      "li",
+      "Despliega operaciones tácticas (protocolos de interferencia, himnos sobrenaturales de decadencia e incluso armas nucleares) para hacerte con la ventaja."
+    ],
+    [
+      "li",
+      "Las batallas transcurren en el mapa principal para no tener que cambiar de modo ni resolverlas automáticamente porque se prolongan demasiado."
+    ],
+    [
+      "li",
+      "Usa habilidades de líder distintivas en un modo multijugador completamente implementado para cooperar con tus amigos... o enfrentarte a ellos."
+    ],
+    [
+      "h",
+      "CONSTRUYE"
+    ],
+    [
+      "p",
+      "Desarrolla tus asentamientos desde bases rudimentarias hasta extensas metrópolis a medida que tu facción expande su esfera de influencia."
+    ],
+    [
+      "li",
+      "Localiza y amplía tus ciudades construyendo edificios en casillas: todo lo que construyas necesita espacio."
+    ],
+    [
+      "li",
+      "Optimiza la economía imperial con 11 niveles de recursos que te permitirán especializar tus ciudades según su ubicación."
+    ],
+    [
+      "li",
+      "Identifica tus edificios por su aspecto con tres estilos arquitectónicos distintos según la senda que hayas elegido."
+    ],
+    [
+      "li",
+      "Refuerza puntos estratégicos clave para evitar que los enemigos ataquen tus posiciones. ¡A veces la mejor defensa es una buena defensa!"
+    ],
+    [
+      "h",
+      "EXPLORA"
+    ],
+    [
+      "p",
+      "Recorre la desconocida faz de una Tierra desolada y desentraña sus nuevos y mortíferos secretos."
+    ],
+    [
+      "li",
+      "Descubre docenas de características del terreno y fenómenos repartidos por 6 tipos de entorno: árboles de carne, fábricas de microchips, tormentas de arena errantes, volcanes en erupción y mucho más."
+    ],
+    [
+      "li",
+      "Configura a tu gusto la generación de un nuevo mundo de juego postapocalíptico con acantilados, ruinas y bosques deformes poblados por una fauna feroz y PNJ que actúan según sus propias motivaciones."
+    ],
+    [
+      "li",
+      "Extermina manadas de animales mutantes para recolectar depósitos de recompensas, captura puestos de avanzada y expande tu territorio turno por turno."
+    ],
+    [
+      "h",
+      "INVESTIGA"
+    ],
+    [
+      "p",
+      "Mientras la humanidad se afana por alcanzar a los nuevos amos de la Tierra, tú llevarás a cabo nuevos y extraños descubrimientos que podrían proporcionarte justo lo que necesitas para sobrevivir."
+    ],
+    [
+      "li",
+      "Desbloquea más de 150 tecnologías repartidas en 10 niveles: unidades, edificios, operaciones, armas, habilidades y bonificaciones pasivas."
+    ],
+    [
+      "li",
+      "Evoluciona desde la supervivencia postapocalíptica mediante una combinación de magia y estética cyberpunk hasta alcanzar la trascendencia transhumana."
+    ],
+    [
+      "li",
+      "Observa cada mejora de unidad representada en su modelo: equipa unidades normales, grandes y titánicas con misiles de crucero, clavos de excavación, escudos deflectores y mucho más."
+    ],
+    [
+      "li",
+      "Visualiza los modificadores numéricos exactos en los recuadros de ayuda y un accesible compendio para que no tengas que buscar la información en Internet."
+    ],
+    [
+      "h",
+      "NEGOCIA"
+    ],
+    [
+      "p",
+      "La diplomacia es esencial para evitar la derrota, pero tus rivales observan tus acciones y reaccionan a ellas."
+    ],
+    [
+      "li",
+      "Interpreta tu papel frente a adversarios controlados por IA durante encuentros diplomáticos; cada IA tiene una personalidad propia que determina sus intereses y aversiones."
+    ],
+    [
+      "li",
+      "Establece treguas, acuerdos comerciales y alianzas, o sírvete de tu influencia para enfrentar a tus amigos entre sí."
+    ],
+    [
+      "li",
+      "Elige un bando: ZEPHON, los acrin y los asediadores son facciones no jugables que también habitan el mundo, y es necesario tratar con ellas de algún modo."
+    ],
+    [
+      "h",
+      "DECIDE"
+    ],
+    [
+      "p",
+      "Mientras se recrudece el choque entre ZEPHON y los acrin, tu elección de líder y senda determinará quién sobrevive entre los humeantes rescoldos de la Tierra."
+    ],
+    [
+      "li",
+      "Guía tu imperio durante eventos imprevistos con diversas ramificaciones y etapas: tendrás que lidiar con pesadillas, peticiones de ayuda y crisis económicas."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ en LAN",
+    "JcJ a pantalla (com)partida",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Cooperativo en LAN",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Steam Workshop"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3 / AMD Ryzen 3"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Compatibilidad Vulkan con 2 GB de VRAM (Nvidia serie GeForce 10 / AMD serie Radeon 400)"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 / AMD Ryzen 5"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Vulkan support with 4 GB VRAM (Nvidia GeForce 16 series / AMD Radeon RX 5000 series)"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_e8a849f356a5398380c785cf09e46aec76bd2f43.600x338.jpg?t=1796409518",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_e8a849f356a5398380c785cf09e46aec76bd2f43.1920x1080.jpg?t=1796409518"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_cb6da4aac2f11154ac296ef5942dac2654028594.600x338.jpg?t=1796409518",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_cb6da4aac2f11154ac296ef5942dac2654028594.1920x1080.jpg?t=1796409518"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_d7694f8d47a4de1c0a699c76491a9b1f0230a505.600x338.jpg?t=1796409518",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_d7694f8d47a4de1c0a699c76491a9b1f0230a505.1920x1080.jpg?t=1796409518"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_eb9f7d490920c8d4415b1692b1f4ce56a40eed0e.600x338.jpg?t=1796409518",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_eb9f7d490920c8d4415b1692b1f4ce56a40eed0e.1920x1080.jpg?t=1796409518"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_2fe81ce45959832f1e5b00b3817d0490d368f829.600x338.jpg?t=1796409518",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_2fe81ce45959832f1e5b00b3817d0490d368f829.1920x1080.jpg?t=1796409518"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_80252a7059a1b110be95a30fcd34a07763ffc82c.600x338.jpg?t=1796409518",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_80252a7059a1b110be95a30fcd34a07763ffc82c.1920x1080.jpg?t=1796409518"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_a11c3532123ce9498463b58f0d8bfb12cf4b011a.600x338.jpg?t=1796409518",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_a11c3532123ce9498463b58f0d8bfb12cf4b011a.1920x1080.jpg?t=1796409518"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_57eea41aabe3caff7604f47dac372ad9bcf7d681.600x338.jpg?t=1796409518",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481170/ss_57eea41aabe3caff7604f47dac372ad9bcf7d681.1920x1080.jpg?t=1796409518"
+    }
+  ],
+  "web": "http://proxy.community",
+  "sistemas": [
+    "Windows",
+    "Linux"
+  ],
+  "avisoContenido": "May contain content not appropriate for all ages: frequent violence and gore, general mature content.",
+  "igdbIntentado": true,
+  "igdb": 153065,
+  "youtube": [
+    {
+      "id": "DPD4MiGc2g0",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "xNQ8A5aMweY",
+      "nombre": "Teaser"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-04T21:47:54.678Z"
+}

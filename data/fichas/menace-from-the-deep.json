@@ -1,0 +1,301 @@
+{
+  "clave": "menace from the deep",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-789d-71ef-add1-c90d4cd3e370",
+  "appid": "2644610",
+  "lanzamiento": "2024-11-11",
+  "desarrolladores": [
+    "Flat Lab"
+  ],
+  "editores": [
+    "Gamersky Games",
+    "Flat Lab"
+  ],
+  "etiquetas": [
+    "Lovecraftian",
+    "Roguelike Deckbuilder",
+    "Deckbuilding",
+    "Roguelike",
+    "Card Battler"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 84,
+      "cantidad": 2542,
+      "url": "https://store.steampowered.com/app/2644610/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 66,
+      "cantidad": 11,
+      "url": "https://metacritic.com/game/menace-from-the-deep/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "948068",
+      "nombre": "Menace from the Deep",
+      "apps": [
+        {
+          "appid": "2644610",
+          "nombre": "Menace from the Deep"
+        }
+      ],
+      "usd": 2.24,
+      "antes": 8.99,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "2644610": {
+      "usd": 2.24,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 3,
+  "dlcLista": [
+    {
+      "appid": "3752400",
+      "nombre": "Menace from the Deep - The Rift of Sanity",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 75
+    },
+    {
+      "appid": "3278670",
+      "nombre": "Menace from the Deep Soundtrack",
+      "gratis": false,
+      "usd": 0.69,
+      "descuento": 65
+    },
+    {
+      "appid": "3280710",
+      "nombre": "Menace from the Deep - Digital Artbook",
+      "gratis": false,
+      "usd": 0.69,
+      "descuento": 65
+    }
+  ],
+  "descripcion": "Amenaza desde las Profundidades es un fascinante juego de cartas Roguelike Deckbuilding que se desarrolla en un mundo oscuro, inspirado en Howard Lovecraft y el Mito de Cthulhu.",
+  "generos": [
+    "Aventura",
+    "Indie",
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "11 NOV 2024",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "Menace from the Deep",
+  "acerca": [
+    [
+      "li",
+      "Tres héroes jugables únicos, cada uno con su propio mazo de cartas de combate y estilo de lucha"
+    ],
+    [
+      "li",
+      "3 tipos de objetos de inventario: Reliquias , Equipamiento , Consumibles . La mayoría de las reliquias se pueden ensamblar en poderosas colecciones"
+    ],
+    [
+      "li",
+      "Recoge y mejora numerosas cartas únicas"
+    ],
+    [
+      "li",
+      "Sistema de viaje único basado en cartas de viaje"
+    ],
+    [
+      "li",
+      "Participa en varios eventos del mundo oscuro y visita diferentes ubicaciones"
+    ],
+    [
+      "li",
+      "Recoge materiales de construcción y construye mejoras para hacer que los siguientes viajes sean considerablemente más fáciles"
+    ],
+    [
+      "li",
+      "Historia sombría y trágica de una sociedad secreta y el misterio del extraño monolito llamado Corazón del Mar"
+    ],
+    [
+      "li",
+      "Encuentra aliados para las batallas o invoca ayuda a través de rituales mágicos, objetos o cartas"
+    ],
+    [
+      "li",
+      "Cada miembro de la sociedad secreta esconde su propio secreto . Descúbrelos reuniendo fragmentos de memoria"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Húngaro",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3 3110M 2.4 GHz"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 760"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-8600K 3.60 GHz"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1080"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_8a8fcc90689644feb325c737e2e6152e62ca44e2.600x338.jpg?t=1793697966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_8a8fcc90689644feb325c737e2e6152e62ca44e2.1920x1080.jpg?t=1793697966"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_f8acf9b37d334d82b4e69f73129f7a0a0998093b.600x338.jpg?t=1793697966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_f8acf9b37d334d82b4e69f73129f7a0a0998093b.1920x1080.jpg?t=1793697966"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_5697b5042b502981548c2da57dec99a6369e2d03.600x338.jpg?t=1793697966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_5697b5042b502981548c2da57dec99a6369e2d03.1920x1080.jpg?t=1793697966"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_50b851baa7394cf5ca9231f39e6bb39a793749b2.600x338.jpg?t=1793697966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_50b851baa7394cf5ca9231f39e6bb39a793749b2.1920x1080.jpg?t=1793697966"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_38aed692ef65d2a67e7a64ea43a0e9d60d11f350.600x338.jpg?t=1793697966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_38aed692ef65d2a67e7a64ea43a0e9d60d11f350.1920x1080.jpg?t=1793697966"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_7c92df4ee00e744eec69682e897280ed574969c5.600x338.jpg?t=1793697966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_7c92df4ee00e744eec69682e897280ed574969c5.1920x1080.jpg?t=1793697966"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_4594c248cdc2e6807b4b4a6731408ef22661e026.600x338.jpg?t=1793697966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_4594c248cdc2e6807b4b4a6731408ef22661e026.1920x1080.jpg?t=1793697966"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_217d9381f2a5a884be9e23b71448a5f3bc26be78.600x338.jpg?t=1793697966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/ss_217d9381f2a5a884be9e23b71448a5f3bc26be78.1920x1080.jpg?t=1793697966"
+    }
+  ],
+  "web": "https://flatlab.games/en/games/menace-from-the-deep/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 276632,
+  "youtube": [
+    {
+      "id": "Rz_W4I6Dm2I",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-04T21:49:27.136Z"
+}
