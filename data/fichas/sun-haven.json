@@ -1,0 +1,551 @@
+{
+  "clave": "sun haven",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-4959-7012-9cc1-33534c9d44de",
+  "appid": "1432860",
+  "lanzamiento": "2023-03-11",
+  "desarrolladores": [
+    "Pixel Sprout Studios"
+  ],
+  "editores": [
+    "Pixel Sprout Studios"
+  ],
+  "etiquetas": [
+    "Farming Sim",
+    "Pixel Graphics",
+    "Multiplayer",
+    "Life Sim",
+    "Dating Sim"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 79,
+      "cantidad": 22376,
+      "url": "https://store.steampowered.com/app/1432860/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 68,
+      "cantidad": 37,
+      "url": "https://metacritic.com/game/sun-haven/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "503465",
+      "nombre": "Sun Haven",
+      "apps": [
+        {
+          "appid": "1432860",
+          "nombre": "Sun Haven"
+        }
+      ],
+      "usd": 3.74,
+      "antes": 12.49,
+      "descuento": 70
+    }
+  ],
+  "sueltos": {
+    "1432860": {
+      "usd": 3.74,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 27,
+  "dlcLista": [
+    {
+      "appid": "2305660",
+      "nombre": "Sun Haven Soundtrack Vol. 1",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "2375000",
+      "nombre": "Sun Haven Soundtrack Vol. 2",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "2375130",
+      "nombre": "Sun Haven: Dreamy Pet Pack",
+      "gratis": false,
+      "usd": 1.24,
+      "descuento": 50
+    },
+    {
+      "appid": "2375140",
+      "nombre": "Sun Haven: Spooky Pet Pack",
+      "gratis": false,
+      "usd": 1.24,
+      "descuento": 50
+    },
+    {
+      "appid": "2401500",
+      "nombre": "Sun Haven: Sweet Mounts Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "2401501",
+      "nombre": "Sun Haven: Wicked Mounts Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "2659990",
+      "nombre": "Sun Haven: Dreamy Ram Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "2660000",
+      "nombre": "Sun Haven: Funky Monkey Pack",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 50
+    },
+    {
+      "appid": "2660010",
+      "nombre": "Sun Haven: Cyberpop Pack",
+      "gratis": false,
+      "usd": 3.64,
+      "descuento": 50
+    },
+    {
+      "appid": "2660020",
+      "nombre": "Sun Haven: Rock 'n' Roll Pack",
+      "gratis": false,
+      "usd": 2.89,
+      "descuento": 50
+    },
+    {
+      "appid": "2660030",
+      "nombre": "Sun Haven: Spirit Petal Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "2660040",
+      "nombre": "Sun Haven: Trick or Treat Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "2743900",
+      "nombre": "Sun Haven: Pop Sensation Pack",
+      "gratis": false,
+      "usd": 3.64,
+      "descuento": 50
+    },
+    {
+      "appid": "2743910",
+      "nombre": "Sun Haven: Starlight Pack",
+      "gratis": false,
+      "usd": 2.89,
+      "descuento": 50
+    },
+    {
+      "appid": "2743920",
+      "nombre": "Sun Haven: Toy Pack",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 50
+    },
+    {
+      "appid": "2743930",
+      "nombre": "Sun Haven: Snow Day Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "2743940",
+      "nombre": "Sun Haven: Tis the Season Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2743950",
+      "nombre": "Sun Haven: Sugar Rush Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "2952640",
+      "nombre": "Sun Haven: Deep Sea Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "2952650",
+      "nombre": "Sun Haven: Celestial Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "2952660",
+      "nombre": "Sun Haven: Bloom and Doom Pack",
+      "gratis": false,
+      "usd": 3.64,
+      "descuento": 50
+    },
+    {
+      "appid": "2952670",
+      "nombre": "Sun Haven: Claws and Paws Pack",
+      "gratis": false,
+      "usd": 3.64,
+      "descuento": 50
+    },
+    {
+      "appid": "3139200",
+      "nombre": "Sun Haven: Tea Temple Pack",
+      "gratis": false,
+      "usd": 3.64,
+      "descuento": 50
+    },
+    {
+      "appid": "3139210",
+      "nombre": "Sun Haven: Emerald Elegance Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "3139220",
+      "nombre": "Sun Haven: Flames and Ashes Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "3139230",
+      "nombre": "Sun Haven: Squeaky Clean Pack",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 50
+    },
+    {
+      "appid": "3139240",
+      "nombre": "Sun Haven: Snow Yeti Pack",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 50
+    }
+  ],
+  "descripcion": "Construye tu granja y relaciones con los habitantes de la ciudad, o sigue adelante en una búsqueda de magia, monstruos y dragones. ¡Sube de nivel a través de un árbol de habilidades en multijugador para 8 personas, o aventúrate solo!",
+  "generos": [
+    "Aventura",
+    "Casual",
+    "Indie",
+    "Rol",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "10 MAR 2023",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Sun Haven",
+  "acerca": [
+    [
+      "h",
+      "¡Un simulador de granja de fantasía con un giro de RPG como nunca has experimentado!"
+    ],
+    [
+      "p",
+      "Sumérgete en más de 30,000 líneas de diálogo, enamórate de cualquiera (o de todos...) de los 23 personajes, emprende misiones secundarias, interactúa con cientos de NPCs únicos, resuelve acertijos y descubre secretos a tu alrededor en este mundo rico en historia. Tus acciones pueden moldear tu viaje, pero tus decisiones determinarán tu legado. ¿A dónde te llevará tu aventura?"
+    ],
+    [
+      "h",
+      "¡Sun Haven, un simulador de granja sin barra de energía!"
+    ],
+    [
+      "p",
+      "Cada partida de Sun Haven es completamente personalizable con un montón de configuraciones en el juego. Ajusta la duración de cada día para que sea más rápido o más corto, hazte invencible al daño, desactiva las plagas estacionales que se comen tus cultivos, activa o desactiva los efectos del clima, o simplemente disfruta del juego por defecto con la configuración predeterminada."
+    ],
+    [
+      "h",
+      "¡Transforma tu terreno deteriorado en una granja animada!"
+    ],
+    [
+      "p",
+      "Juega a lo largo de las cuatro estaciones, cada una con su propio clima y efectos estacionales, y utiliza herramientas de agricultura mejorables y hechizos mágicos para cultivar frutas, verduras y flores. ¡Gestiona tu tiempo entre 3 granjas diferentes con cultivos, árboles frutales y animales únicos para cuidar!"
+    ],
+    [
+      "h",
+      "¡Vacas, gallinas y polillas de seda, oh Dios mío!"
+    ],
+    [
+      "p",
+      "Cría ganado clásico de granja como vacas, gallinas, ovejas, cerdos y otras criaturas fantásticas como polillas de seda, grifones bebés, fénix, hombres lobo, babosas de alquitrán y más. Además de los animales de granja, también puedes recolectar una tonelada de mascotas y monturas que pueden acompañarte en tus aventuras. ¿A quién no le encantan los compañeros adorables?"
+    ],
+    [
+      "h",
+      "¡Aventúrate junto a tus amigos o progresa solo!"
+    ],
+    [
+      "p",
+      "Comparte una granja y juega con hasta 8 amigos en línea, o juega solo. Tus personajes conservan sus inventarios y niveles de experiencia, ¡incluso si usas el mismo personaje tanto para el modo individual como para el multijugador!"
+    ],
+    [
+      "h",
+      "¡Decora la granja y casa de tus sueños!"
+    ],
+    [
+      "p",
+      "Mejora y personaliza hasta 8 casas con cientos de opciones de decoración exterior para el techo, las paredes, las ventanas, las puertas y los patios de tu casa, así como más de 30 cobertizos temáticos que se pueden colocar en cualquier parte de tu granja — ¡y eso sin contar la casa del árbol en Nel'Vari y el apartamento en Withergate! Las casas, cobertizos y granjas se pueden amueblar con cientos de muebles y artículos de decoración que se pueden comprar, fabricar, recibir por correo o intercambiar en multijugador."
+    ],
+    [
+      "h",
+      "¡Progresa la historia en cuatro áreas diferentes!"
+    ],
+    [
+      "p",
+      "Explora la ciudad medieval de Sun Haven, los bosques élficos de Nel'Vari, la ciudad de monstruos de Withergate o la misteriosa región submarina de The Brinestone Deeps."
+    ],
+    [
+      "h",
+      "¡Ve de citas, cásate y hasta forma una familia!"
+    ],
+    [
+      "p",
+      "Experimenta eventos conmovedores con 23 candidatos a matrimonio disponibles en las cuatro ciudades a través de regalos, diálogos, eventos, misiones, citas y más. ¡Después de casarte, mejorar tu casa y mantener una buena relación con tu cónyuge, tendrás la opción de tener un hijo a través de la poderosa magia de Sun Haven!"
+    ],
+    [
+      "h",
+      "Un pez, dos peces, pez rojo... ¿pez de alcantarilla?"
+    ],
+    [
+      "p",
+      "Disfruta del minijuego de pesca, fácil de aprender pero difícil de dominar, y atrapa más de 130 peces en todo el mundo. Estos peces se pueden vender, cocinar, donar al Museo de Sun Haven, regalar o usar en varias misiones."
+    ],
+    [
+      "h",
+      "¡Craftea todo lo que quieras!"
+    ],
+    [
+      "p",
+      "Construye y utiliza más de 40 mesas de creación únicas para cocinar, herrería, construcción, agricultura, muebles e incluso alquimia. ¡Las cuatro ciudades también tienen objetos y recetas específicos de cada ciudad!"
+    ],
+    [
+      "h",
+      "¡Lucha contra monstruos en todo el mundo de Sun Haven!"
+    ],
+    [
+      "p",
+      "Lucha contra una gran cantidad de enemigos únicos en las cuatro ciudades. Con espadas, ballestas, báculos y hechizos mágicos, las posibilidades para el combate son infinitas. Compra o mejora tu armadura, come alimentos para aumentar tus estadísticas máximas y desbloquea habilidades en el enorme árbol de habilidades para desatar todo tu potencial."
+    ],
+    [
+      "h",
+      "¡Desbloquea pisos en las minas para recolectar recursos, gemas y minerales!"
+    ],
+    [
+      "p",
+      "Si estás en apuros, puedes desbloquear temporalmente los pisos de las minas con llaves oxidadas, o desbloquearlos permanentemente con llaves fundidas. ¡Toma los cofres en cada piso 10, mejora tu armadura y herramientas con mejores minerales y lucha contra enemigos para obtener botín!"
+    ],
+    [
+      "h",
+      "¡Enfréntate a jefes difíciles solo o en multijugador!"
+    ],
+    [
+      "p",
+      "Pon a prueba tu fuerza en la Arena de Combate solo o con amigos. Lucha a través de múltiples tipos de jefes diferentes y gana un botín increíble si sales victorioso."
+    ],
+    [
+      "h",
+      "¡Una experiencia expansiva de personalización de personajes!"
+    ],
+    [
+      "p",
+      "Personaliza tu personaje a tu gusto con siete razas diferentes, diez profesiones iniciales y cientos de opciones de vestimenta, peinados y otros aspectos de personalización. Si decides que quieres cambiar tu apariencia después de unas horas, no te preocupes, ¡simplemente haz un viaje al Salón de Sun Haven!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compras dentro de la aplicación",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Danés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Sueco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows Vista or greater"
+      ],
+      [
+        "Procesador",
+        "2 GHz"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "3GB Video Memory"
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": null
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_9225c3d02fff6c0057a14176bb7c6b02a613aac8.600x338.jpg?t=1741982676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_9225c3d02fff6c0057a14176bb7c6b02a613aac8.1920x1080.jpg?t=1741982676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_18d2a9b9fed4727d1f161d1acf5f7a6c5027ecd0.600x338.jpg?t=1741982676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_18d2a9b9fed4727d1f161d1acf5f7a6c5027ecd0.1920x1080.jpg?t=1741982676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_a5376988a7fb256085f4821143171e89655c4d8f.600x338.jpg?t=1741982676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_a5376988a7fb256085f4821143171e89655c4d8f.1920x1080.jpg?t=1741982676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_c41006b462221893e3668cc20b163510663c7f02.600x338.jpg?t=1741982676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_c41006b462221893e3668cc20b163510663c7f02.1920x1080.jpg?t=1741982676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_7e48da789c404bf4d92862e4ac57abe470264728.600x338.jpg?t=1741982676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_7e48da789c404bf4d92862e4ac57abe470264728.1920x1080.jpg?t=1741982676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_e4c1601c409bff5a6dd0ec55ab421c3c4e28e080.600x338.jpg?t=1741982676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_e4c1601c409bff5a6dd0ec55ab421c3c4e28e080.1920x1080.jpg?t=1741982676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_1352260ed0ba3cf8f566840bfb754ac2fb97cd0a.600x338.jpg?t=1741982676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_1352260ed0ba3cf8f566840bfb754ac2fb97cd0a.1920x1080.jpg?t=1741982676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_ef51eb7d5b6a50fe7854350b4d33590218d5a4a3.600x338.jpg?t=1741982676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/ss_ef51eb7d5b6a50fe7854350b4d33590218d5a4a3.1920x1080.jpg?t=1741982676"
+    }
+  ],
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "igdbIntentado": true,
+  "igdb": 144098,
+  "youtube": [
+    {
+      "id": "Ih3tS_T7Dc0",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "LROTU2VnGHM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "95ud2aZRD18",
+      "nombre": "Gameplay Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-04T01:47:51.017Z"
+}
