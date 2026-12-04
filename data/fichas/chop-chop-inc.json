@@ -1,0 +1,534 @@
+{
+  "clave": "chop chop inc",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "019c2d5a-7eff-7399-848c-e46e6d3f596b",
+  "appid": "4369130",
+  "lanzamiento": "2026-08-07",
+  "desarrolladores": [
+    "NullRef Entertainment"
+  ],
+  "editores": [
+    "rokaplay select",
+    "Plug In Digital",
+    "rockaplay",
+    "Plug-in Digital",
+    "rokaplay"
+  ],
+  "etiquetas": [
+    "Job Simulator",
+    "Crafting",
+    "Comedy",
+    "Relaxing",
+    "First-Person"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 91,
+      "cantidad": 1742,
+      "url": "https://store.steampowered.com/app/4369130/"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 63,
+      "cantidad": 4,
+      "url": "https://opencritic.com/game/21094/chop-chop-inc-"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1526640",
+      "nombre": "Chop Chop Inc.",
+      "apps": [
+        {
+          "appid": "4369130",
+          "nombre": "Chop Chop Inc."
+        }
+      ],
+      "usd": 5.24,
+      "antes": 7.49,
+      "descuento": 30
+    }
+  ],
+  "sueltos": {
+    "4369130": {
+      "usd": 5.24,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 4,
+  "dlcLista": [
+    {
+      "appid": "5052310",
+      "nombre": "Chop Chop Inc. - Ducks, Dollars and Dark Beginnings (Short Story)",
+      "gratis": false,
+      "usd": 0.97,
+      "descuento": 30
+    },
+    {
+      "appid": "5052930",
+      "nombre": "Chop Chop Inc. - Original Soundtrack",
+      "gratis": false,
+      "usd": 1.88,
+      "descuento": 30
+    },
+    {
+      "appid": "5319060",
+      "nombre": "Chop Chop Inc. - Halloween Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "5319070",
+      "nombre": "Chop Chop Inc. - Christmas Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Construye tu imperio del mueble tras ser despedido de Furnox Corp 🖕. Tala árboles, procesa madera, automatiza tu producción y vende sets de muebles para ganar dinero extra. Explora un mundo lleno de bichos raros, secretos y árboles que piden violencia a gritos.",
+  "generos": [
+    "Aventura"
+  ],
+  "lanzamientoTexto": "7 AGO 2026",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Chop Chop Inc.",
+  "acerca": [
+    [
+      "h",
+      "Tala, Procesa, Crea, Distribuye"
+    ],
+    [
+      "p",
+      "Te han despedido de Furnox Corp 🖕."
+    ],
+    [
+      "p",
+      "Ahora empiezas de cero solo con un hacha, unos pocos árboles y sed de venganza (╯‵□′)╯︵┻━┻"
+    ],
+    [
+      "p",
+      "Tala árboles, convierte troncos en tablones, fabrica muebles y véndelos para ganar dinero. Reinvierte en mejores herramientas, máquinas y una producción más rápida. Lo que empieza como trabajo manual se convertirá en líneas de producción optimizadas y muebles muy caros que te darán beneficios extra."
+    ],
+    [
+      "p",
+      "Desbloquea nuevas zonas, descubre tipos de árboles, expande tu negocio y mejora los atributos de fuerza y resistencia de tu personaje."
+    ],
+    [
+      "h",
+      "🌳 Tala árboles"
+    ],
+    [
+      "p",
+      "Árboles de todas las formas, tamaños, colores y con unas físicas muy cuestionables."
+    ],
+    [
+      "p",
+      "Si está de pie y parece mínimamente talable, felicidades: ¡ahora es leña!"
+    ],
+    [
+      "h",
+      "🪵 Recolecta y procesa recursos"
+    ],
+    [
+      "p",
+      "Convierte la naturaleza salvaje en refinados materiales de construcción usando máquinas que absolutamente nadie debería dejar sin vigilancia."
+    ],
+    [
+      "p",
+      "Los troncos se vuelven tablones."
+    ],
+    [
+      "p",
+      "Los tablones se vuelven muebles."
+    ],
+    [
+      "p",
+      "Los muebles se vuelven billetes. 💰"
+    ],
+    [
+      "h",
+      "🔨 Crea como un maníaco"
+    ],
+    [
+      "p",
+      "Crea muebles, accesorios y herramientas, incluyendo diseños totalmente innecesarios pero muy impresionantes como:"
+    ],
+    [
+      "p",
+      "Un PC de madera (la madera tiene excelentes propiedades térmicas... ¿verdad?)"
+    ],
+    [
+      "p",
+      "Un banco de pesas de madera (¡las astillas te harán más fuerte!)"
+    ],
+    [
+      "p",
+      "Si existe... ¡probablemente puedas hacerlo de madera!"
+    ],
+    [
+      "h",
+      "🚚 Distribuye"
+    ],
+    [
+      "p",
+      "Carga tu caos artesanal y envíalo a la ciudad cercana."
+    ],
+    [
+      "p",
+      "Gana dinero."
+    ],
+    [
+      "p",
+      "Llega a nuevos clientes."
+    ],
+    [
+      "p",
+      "Confunde a todo el mundo."
+    ],
+    [
+      "h",
+      "🛒 Compra componentes"
+    ],
+    [
+      "p",
+      "¿No puedes talarlo? ¿No puedes fabricarlo?"
+    ],
+    [
+      "p",
+      "¡Cómpralo!"
+    ],
+    [
+      "p",
+      "Usa componentes comprados para subir de nivel a tu personaje o mételos en tus creaciones como un verdadero artista."
+    ],
+    [
+      "h",
+      "🌱 ¡Empieza tu negocio!"
+    ],
+    [
+      "p",
+      "Empieza sin nada más que ambición y pésimas decisiones financieras."
+    ],
+    [
+      "p",
+      "Construye tu sede y expándete en un mundo lleno de secretos, recursos y una ética de negocios muy cuestionable."
+    ],
+    [
+      "h",
+      "🦆 Conoce a personajes locos"
+    ],
+    [
+      "p",
+      "Conoce a tipos raros, ayúdalos, hazte su amigo e intégralos en tu cadena de producción"
+    ],
+    [
+      "p",
+      "... de forma totalmente voluntaria, por supuesto..."
+    ],
+    [
+      "p",
+      "⚠️ Advertencia:"
+    ],
+    [
+      "p",
+      "¡Los patos traman algo! 🦆"
+    ],
+    [
+      "p",
+      "Ellos lo saben..."
+    ],
+    [
+      "p",
+      "Tú sabes que ellos lo saben...🔪"
+    ],
+    [
+      "h",
+      "🪑 Domina la fabricación de muebles"
+    ],
+    [
+      "p",
+      "Construye un catálogo de muebles que no para de crecer usando planos, materiales raros y puro caos creativo."
+    ],
+    [
+      "p",
+      "El minimalismo es opcional. Se fomenta la sobreingeniería."
+    ],
+    [
+      "h",
+      "🏗️ Deja huella"
+    ],
+    [
+      "p",
+      "Mejora la ciudad cercana para desbloquear nuevos clientes, misiones, secretos y mejoras."
+    ],
+    [
+      "p",
+      "El desarrollo urbano nunca había implicado tanta... madera."
+    ],
+    [
+      "h",
+      "💎 Árboles únicos"
+    ],
+    [
+      "p",
+      "Árboles de piedra"
+    ],
+    [
+      "p",
+      "Árboles de metal"
+    ],
+    [
+      "p",
+      "Árboles eléctricos"
+    ],
+    [
+      "p",
+      "Nadie sabe por qué existen."
+    ],
+    [
+      "p",
+      "A tu hacha le da igual."
+    ],
+    [
+      "p",
+      "Descubre sus misteriosos orígenes mientras avanzas... o simplemente tala primero y pregunta después."
+    ],
+    [
+      "h",
+      "💪 Estadísticas del personaje"
+    ],
+    [
+      "p",
+      "Mejora tu personaje interactuando con el mundo y usando equipos de ejercicio."
+    ],
+    [
+      "p",
+      "Sí, puedes mejorar tu habilidad carpintera haciendo press de banca."
+    ],
+    [
+      "p",
+      "No, no vamos a explicar la ciencia detrás de eso."
+    ],
+    [
+      "h",
+      "⚙️ Mejoras potentes"
+    ],
+    [
+      "p",
+      "Nuevas máquinas."
+    ],
+    [
+      "p",
+      "Mejores hachas."
+    ],
+    [
+      "p",
+      "Distribución \"más lista\"."
+    ],
+    [
+      "p",
+      "Automatización que hará que tu imperio funcione más suave que un tablón recién lijado."
+    ],
+    [
+      "h",
+      "🍲 Cocina"
+    ],
+    [
+      "p",
+      "Convierte recursos en comidas deliciosas que mejoran tus estadísticas."
+    ],
+    [
+      "p",
+      "Porque nada alimenta mejor la destrucción industrial de madera que un buen guiso."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10, Windows 11"
+      ],
+      [
+        "Procesador",
+        "Core i5-6700 o Ryzen 5 1600"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 1070 Ti o Radeon RX 5600 XT"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "5 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Requiere SSD. Soporta monitores 16:10 y más anchos (NOTA: 5:4 y 4:3 no están soportados) | Se requiere espacio en disco adicional para guardar partidas"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10, Windows 11"
+      ],
+      [
+        "Procesador",
+        "Core i5-11600K or Ryzen 5 5600X"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce RTX 3080 Ti or Radeon RX 6800 XT"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "5 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD required. Supports monitors with 16:10 and wider aspect ratios (NOTE: 5:4 and 4:3 aspect ratios are not supported) | Additional disk space is needed for savegame storage"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/667fb8071e628eabc4d01830b0bafe638e5bce67/ss_667fb8071e628eabc4d01830b0bafe638e5bce67.600x338.jpg?t=1796392760",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/667fb8071e628eabc4d01830b0bafe638e5bce67/ss_667fb8071e628eabc4d01830b0bafe638e5bce67.1920x1080.jpg?t=1796392760"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/ef4be71259c9ff7542440163fd1dde8683c128b4/ss_ef4be71259c9ff7542440163fd1dde8683c128b4.600x338.jpg?t=1796392760",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/ef4be71259c9ff7542440163fd1dde8683c128b4/ss_ef4be71259c9ff7542440163fd1dde8683c128b4.1920x1080.jpg?t=1796392760"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/93f326a95d77302fbe3f5c68154614bcbb46eb94/ss_93f326a95d77302fbe3f5c68154614bcbb46eb94.600x338.jpg?t=1796392760",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/93f326a95d77302fbe3f5c68154614bcbb46eb94/ss_93f326a95d77302fbe3f5c68154614bcbb46eb94.1920x1080.jpg?t=1796392760"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/22c6e206feb460dea332367e6035563aaf1ca2ce/ss_22c6e206feb460dea332367e6035563aaf1ca2ce.600x338.jpg?t=1796392760",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/22c6e206feb460dea332367e6035563aaf1ca2ce/ss_22c6e206feb460dea332367e6035563aaf1ca2ce.1920x1080.jpg?t=1796392760"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/d1b941961a2bf3f9401ac2a177a96a995902e7ad/ss_d1b941961a2bf3f9401ac2a177a96a995902e7ad.600x338.jpg?t=1796392760",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/d1b941961a2bf3f9401ac2a177a96a995902e7ad/ss_d1b941961a2bf3f9401ac2a177a96a995902e7ad.1920x1080.jpg?t=1796392760"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/104ad09503e944cf5cd005a0e693571002426780/ss_104ad09503e944cf5cd005a0e693571002426780.600x338.jpg?t=1796392760",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/104ad09503e944cf5cd005a0e693571002426780/ss_104ad09503e944cf5cd005a0e693571002426780.1920x1080.jpg?t=1796392760"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/f06f0bc36a4a314644dc5eadb1e06c4d46b050a0/ss_f06f0bc36a4a314644dc5eadb1e06c4d46b050a0.600x338.jpg?t=1796392760",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/f06f0bc36a4a314644dc5eadb1e06c4d46b050a0/ss_f06f0bc36a4a314644dc5eadb1e06c4d46b050a0.1920x1080.jpg?t=1796392760"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/4d9ed6f876f217a8d666d0ca63bf8d9267c2cfb8/ss_4d9ed6f876f217a8d666d0ca63bf8d9267c2cfb8.600x338.jpg?t=1796392760",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/4d9ed6f876f217a8d666d0ca63bf8d9267c2cfb8/ss_4d9ed6f876f217a8d666d0ca63bf8d9267c2cfb8.1920x1080.jpg?t=1796392760"
+    }
+  ],
+  "web": "https://www.rokaplay.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 398967,
+  "youtube": [
+    {
+      "id": "_viNxzmlxSg",
+      "nombre": "Announcement Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-04T17:45:20.458Z"
+}
