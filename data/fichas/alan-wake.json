@@ -1,0 +1,373 @@
+{
+  "clave": "alan wake",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-131c-708f-a973-4fc0767e382d",
+  "appid": "108710",
+  "lanzamiento": "2012-01-16",
+  "desarrolladores": [
+    "Remedy Entertainment"
+  ],
+  "editores": [
+    "THQ Nordic GmbH",
+    "THQ Nordic",
+    "680",
+    "Remedy Entertainment"
+  ],
+  "etiquetas": [
+    "Action",
+    "Horror",
+    "Story Rich",
+    "Third Person",
+    "Adventure"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 89,
+      "cantidad": 47031,
+      "url": "https://store.steampowered.com/app/108710/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 83,
+      "cantidad": 30,
+      "url": "https://metacritic.com/game/alan-wake/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 81,
+      "cantidad": 1803,
+      "url": "https://metacritic.com/game/alan-wake/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 77,
+      "cantidad": 4,
+      "url": "https://opencritic.com/game/10047/alan-wake"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "13533",
+      "nombre": "Alan Wake",
+      "apps": [
+        {
+          "appid": "108710",
+          "nombre": "Alan Wake"
+        }
+      ],
+      "usd": 1.19,
+      "antes": 7.99,
+      "descuento": 85
+    },
+    {
+      "packageid": "13535",
+      "nombre": "Alan Wake Collector's Edition",
+      "apps": [
+        {
+          "appid": "108710",
+          "nombre": "Alan Wake"
+        },
+        {
+          "appid": "108726",
+          "nombre": "Alan Wake Collector's Edition Extras"
+        }
+      ],
+      "usd": 1.57,
+      "antes": 10.49,
+      "descuento": 85
+    },
+    {
+      "packageid": "15407",
+      "nombre": "Alan Wake Origins Bundle",
+      "apps": [
+        {
+          "appid": "108710",
+          "nombre": "Alan Wake"
+        },
+        {
+          "appid": "108726",
+          "nombre": "Alan Wake Collector's Edition Extras"
+        },
+        {
+          "appid": "202750",
+          "nombre": "Alan Wake's American Nightmare"
+        }
+      ],
+      "usd": 1.87,
+      "antes": 12.49,
+      "descuento": 85
+    }
+  ],
+  "sueltos": {
+    "108710": {
+      "usd": 1.19,
+      "gratis": false
+    },
+    "108726": {
+      "usd": 0.86,
+      "gratis": false
+    },
+    "202750": {
+      "usd": 0.74,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "108726",
+      "nombre": "Alan Wake Collector's Edition Extras",
+      "gratis": false,
+      "usd": 0.86,
+      "descuento": 85
+    },
+    {
+      "appid": "268560",
+      "nombre": "Alan Wake Bonus Materials",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Una oscura presencia acecha a la pequeña localidad de Bright Falls, empujando a Alan Wake al borde de la locura en su lucha por desentrañar el enigma y salvar a su esposa.",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "16 FEB 2012",
+  "metacritic": {
+    "puntaje": 83,
+    "url": "https://www.metacritic.com/game/pc/alan-wake?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Alan Wake",
+  "acerca": [
+    [
+      "p",
+      "Cuando la esposa del exitoso escritor Alan Wake desaparece durante sus vacaciones, su búsqueda descubre las páginas de un thriller que él ni siquiera recuerda haber escrito. Una presencia oscura acecha en la localidad de Bright Falls, empujando a Wake al borde de la locura en su lucha por desentrañar el misterio y rescatar a la mujer que ama."
+    ],
+    [
+      "p",
+      "Presentado al estilo de una serie de televisión, Alan Wake incluye la narración marca Remedy y trepidantes secuencias de acción. A medida que el jugador ahonda más y más en el misterio, se enfrentará a sobrecogedoras adversidades, giros argumentales y momentos de máximo suspense. Solo dominando la mecánica del Combate con Luz podrá ir un paso por delante de la oscuridad que se propaga a través de Bright Falls."
+    ],
+    [
+      "p",
+      "Con el cuerpo de un juego de acción y la mente de un thriller psicológico, la intensa atmósfera de Alan Wake, su profunda y compleja trama y unas secuencias de lucha excepcionalmente tensas le proporcionan al jugador una experiencia de juego entretenida y original."
+    ],
+    [
+      "h",
+      "Mejorado para PC"
+    ],
+    [
+      "li",
+      "Incluye los episodios especiales “La Señal” y “El Escritor”"
+    ],
+    [
+      "li",
+      "Experimenta al Pacífico Noroeste de Alan Wake en unas resoluciones y fidelidad superiores a las de la versión para Xbox360"
+    ],
+    [
+      "li",
+      "Soporte para ratón y teclado completamente configurable, ¡o si lo prefieres también puedes jugar con un mando de Microsoft conectado a tu PC!"
+    ],
+    [
+      "li",
+      "¡Multitud de ajustes gráficos personalizables y soporte para relaciones de aspecto 4:3, 16:9 y 16:10!"
+    ],
+    [
+      "li",
+      "Motor multiproceso que aprovecha la capacidad de las CPU de cuatro núcleos"
+    ],
+    [
+      "li",
+      "Características adicionales que nuestros seguidores estaban esperando, como el ajuste del campo de visión o la posibilidad de ocultar el HUD"
+    ],
+    [
+      "li",
+      "Compatible con el modo para tres pantallas Eyefinity 3D de AMD"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Remote Play en TV",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows XP SP2"
+      ],
+      [
+        "Procesador",
+        "Dual Core Intel a 2 GHz o AMD a 2.8 GHz"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Gráfica con 512 MB de VRAM y compatible con DirectX 10"
+      ],
+      [
+        "Versión de DirectX®",
+        "9.0c"
+      ],
+      [
+        "Disco Duro",
+        "8 GB de espacio libre"
+      ],
+      [
+        "Sonido",
+        "Dispositivo compatible con DirectX 9.0c"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 7"
+      ],
+      [
+        "Procesador",
+        "Quad Core Intel a 2.66 GHz o AMD a 3.2 GHz"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Gráfica con 1 GB de VRAM y compatible con DirectX 10"
+      ],
+      [
+        "Versión de DirectX®",
+        "10"
+      ],
+      [
+        "Disco Duro",
+        "8 GB de espacio libre"
+      ],
+      [
+        "Sonido",
+        "Dispositivo compatible con DirectX 9.0c"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_a5677f5c091e71a55be04ba6b5e7a691c9e1cb3a.600x338.jpg?t=1769717716",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_a5677f5c091e71a55be04ba6b5e7a691c9e1cb3a.1920x1080.jpg?t=1769717716"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_eefd34b9a772f23775749d108f9c93f35b73ee0c.600x338.jpg?t=1769717716",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_eefd34b9a772f23775749d108f9c93f35b73ee0c.1920x1080.jpg?t=1769717716"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_959a9a23bba22c366f3addac83689a958c600082.600x338.jpg?t=1769717716",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_959a9a23bba22c366f3addac83689a958c600082.1920x1080.jpg?t=1769717716"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_f5f1ec521b6e47a6eb0a94ea3fa9eaa81d74f504.600x338.jpg?t=1769717716",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_f5f1ec521b6e47a6eb0a94ea3fa9eaa81d74f504.1920x1080.jpg?t=1769717716"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_f170826d05d879737d0d3946b5b1f2331bbffa4e.600x338.jpg?t=1769717716",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_f170826d05d879737d0d3946b5b1f2331bbffa4e.1920x1080.jpg?t=1769717716"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_d5204507866c6de70e126b14434bd9dd67dd5024.600x338.jpg?t=1769717716",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_d5204507866c6de70e126b14434bd9dd67dd5024.1920x1080.jpg?t=1769717716"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_d38ba82c0dbd317ac8c44c79c31dd3463486f313.600x338.jpg?t=1769717716",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_d38ba82c0dbd317ac8c44c79c31dd3463486f313.1920x1080.jpg?t=1769717716"
+    }
+  ],
+  "web": "http://www.alanwake.com",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 1062,
+  "youtube": [
+    {
+      "id": "qSGPU3FnD8Q",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "O63AMsLdGxU",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-04T02:34:05.467Z"
+}
