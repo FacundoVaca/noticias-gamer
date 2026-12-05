@@ -1,7 +1,332 @@
 {
   "clave": "contra operation galuga",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-74e6-7235-a64c-16ea1f645cac",
+  "appid": "2235020",
+  "lanzamiento": "2024-03-12",
+  "desarrolladores": [
+    "WayForward"
+  ],
+  "editores": [
+    "Konami (EU)",
+    "Konami",
+    "Konami Digital Entertainment",
+    "WayForward",
+    "Konami (US)"
+  ],
+  "etiquetas": [
+    "Action",
+    "Arcade",
+    "Shooter",
+    "Platformer",
+    "2D Platformer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 87,
+      "cantidad": 819,
+      "url": "https://store.steampowered.com/app/2235020/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 70,
+      "cantidad": 16,
+      "url": "https://metacritic.com/game/contra-operation-galuga/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 70,
+      "cantidad": 57,
+      "url": "https://metacritic.com/game/contra-operation-galuga/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 71,
+      "cantidad": 82,
+      "url": "https://opencritic.com/game/16422/contra-operation-galuga"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "801202",
+      "nombre": "Contra: Operation Galuga",
+      "apps": [
+        {
+          "appid": "2235020",
+          "nombre": "Contra: Operation Galuga"
+        }
+      ],
+      "usd": 9.49,
+      "antes": 18.99,
+      "descuento": 50
+    }
+  ],
+  "sueltos": {
+    "2235020": {
+      "usd": 9.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "3099720",
+      "nombre": "Contra: Operation Galuga Special Soundtrack",
+      "gratis": false,
+      "usd": 6.39,
+      "descuento": 20
+    }
+  ],
+  "descripcion": "¡Vuelve la mítica serie Contra! ¡Esta nueva versión del clásico de los años 80 de acción y disparos incluye nuevos escenarios, nuevos enemigos, nuevas mecánicas de juego y un combate cooperativo hasta para 4 jugadores!",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "12 MAR 2024",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Contra: Operation Galuga",
+  "acerca": [
+    [
+      "p",
+      "¡Llega un nuevo título de la mítica serie Contra! Contra: Operation Galuga es una versión totalmente renovada del clásico de acción y disparos de los años 80 con gráficos y música actualizados, nuevos escenarios, nuevos enemigos y jefes, nuevas mecánicas de juego, un sistema de armas actualizado y un modo Historia con un combate cooperativo brutal para uno o dos jugadores o un modo Arcade para hasta cuatro jugadores!"
+    ],
+    [
+      "p",
+      "Cuando el grupo terrorista Red Falcon conquista las islas Galuga , frente a la costa de Nueva Zelanda, los comandos de élite Contra Bill Rizer y Lance Bean toman cartas en el asunto ¡e inician una guerra sin cuartel de la que depende el destino de la humanidad!"
+    ],
+    [
+      "p",
+      "Corre, salta y avanza a balazo limpio por ocho niveles con un arsenal devastador que incluye el spread shot, laser y homing missiles, ahora con mejoras acumulables ¡y unas increíbles capacidades de Overload! Podrás personalizar la intensidad de la acción con tres niveles de dificultad y una variedad de opciones. ¡El verdadero legado de Contra empieza ya!"
+    ],
+    [
+      "p",
+      "Características principales:"
+    ],
+    [
+      "p",
+      "•¡Vuelve el título original de acción y disparos con más caña que nunca!"
+    ],
+    [
+      "p",
+      "•¡No dejes títere con cabeza en ocho escenarios brutales! ¡Infíltrate en la selva, sube por la cascada, atraviesa una base enemiga a toda mecha en un aerociclo y mucho más!"
+    ],
+    [
+      "p",
+      "•¡Varios personajes jugables con distintas habilidades!"
+    ],
+    [
+      "p",
+      "•¡Batallas de jefe memorables a toda pantalla!"
+    ],
+    [
+      "p",
+      "•Armas nuevas y clásicas, ahora con mejoras acumulables e increíbles capacidades de Overload!"
+    ],
+    [
+      "p",
+      "•Varias opciones de dificultad y mogollón de contenido extra"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Se recomienda usar un mando",
+    "Opción solo teclado",
+    "Jugable sin restricciones de tiempo",
+    "Compatible con DualShock"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 - 64bit"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5-7500 (3.40 GHz) or better"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 770 or AMD Radeon™ RX 570 or better"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "15 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "1280 x 720 monitor resolution or better"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 - 64bit"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i7-7700K (4.20 GHz) or better"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 1060 or better"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "15 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "1920 x 1080 monitor resolution or better"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_7cf25623bf7b9fc10d7c34dc273c4de0f20ab030.600x338.jpg?t=1747196458",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_7cf25623bf7b9fc10d7c34dc273c4de0f20ab030.1920x1080.jpg?t=1747196458"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_a8b62a8e4dfc34659d645a1a6bfd0baa7835c662.600x338.jpg?t=1747196458",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_a8b62a8e4dfc34659d645a1a6bfd0baa7835c662.1920x1080.jpg?t=1747196458"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_5e5f66d944f62b32e7fc97b27e589c1ca63f9ebb.600x338.jpg?t=1747196458",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_5e5f66d944f62b32e7fc97b27e589c1ca63f9ebb.1920x1080.jpg?t=1747196458"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_eabc20dd9ec2881e97ddc65d4c9b6c70de544a26.600x338.jpg?t=1747196458",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_eabc20dd9ec2881e97ddc65d4c9b6c70de544a26.1920x1080.jpg?t=1747196458"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_27a0d553d32ec4ec6e1e44d4ed845dae04cdfd1c.600x338.jpg?t=1747196458",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_27a0d553d32ec4ec6e1e44d4ed845dae04cdfd1c.1920x1080.jpg?t=1747196458"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_6e7f9be8135346a8937b57ce6c0697f30ff35ca3.600x338.jpg?t=1747196458",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_6e7f9be8135346a8937b57ce6c0697f30ff35ca3.1920x1080.jpg?t=1747196458"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_de61b41226376f162b6c647b4658abf711b1c74f.600x338.jpg?t=1747196458",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_de61b41226376f162b6c647b4658abf711b1c74f.1920x1080.jpg?t=1747196458"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_0bdcea23f05dfe0f6b1a0ca62d26dcd0b2c20901.600x338.jpg?t=1747196458",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/ss_0bdcea23f05dfe0f6b1a0ca62d26dcd0b2c20901.1920x1080.jpg?t=1747196458"
+    }
+  ],
+  "web": "https://www.konami.com/games/contra/og/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
+  "igdb": 266684,
+  "youtube": [
+    {
+      "id": "kV-8Of14gD0",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "CV5WaaJSpBk",
+      "nombre": "Gameplay Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-11-29T02:41:58.916Z"
+  "consultado": "2026-12-05T21:32:00.237Z"
 }

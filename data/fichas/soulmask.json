@@ -1,0 +1,419 @@
+{
+  "clave": "soulmask",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d9801-129f-71e4-bf23-a69d51c66d4e",
+  "appid": "2646460",
+  "lanzamiento": "2024-05-30",
+  "desarrolladores": [
+    "Campfire Studio"
+  ],
+  "editores": [
+    "Qooland Games",
+    "Plug In Digital"
+  ],
+  "etiquetas": [
+    "Open World Survival Craft",
+    "Survival",
+    "Base Building",
+    "Open World",
+    "Crafting"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 76,
+      "cantidad": 18908,
+      "url": "https://store.steampowered.com/app/2646460/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 30,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/soulmask/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1606667",
+      "nombre": "Soulmask",
+      "apps": [
+        {
+          "appid": "2646460",
+          "nombre": "Soulmask"
+        }
+      ],
+      "usd": 8.99,
+      "antes": 14.99,
+      "descuento": 40
+    }
+  ],
+  "sueltos": {
+    "2646460": {
+      "usd": 8.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 5,
+  "dlcLista": [
+    {
+      "appid": "5165820",
+      "nombre": "Soulmask - Bone Bash",
+      "gratis": false,
+      "usd": 2.24,
+      "descuento": 10
+    },
+    {
+      "appid": "3966020",
+      "nombre": "Soulmask: Shifting Sands",
+      "gratis": false,
+      "usd": 7.34,
+      "descuento": 30
+    },
+    {
+      "appid": "3731990",
+      "nombre": "Soulmask - The Golden Legend",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3575860",
+      "nombre": "灵魂面甲(Soulmask) Soundtrack",
+      "gratis": false,
+      "usd": 1.04,
+      "descuento": 30
+    },
+    {
+      "appid": "3336600",
+      "nombre": "Soulmask-Cozy Tribe Theme Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Escapas de un ritual mortal de sacrificio y recibes el poder de una misteriosa máscara. Sobrevive a los desafíos de la naturaleza, forma tu propia tribu, explora las distintas civilizaciones y desvela los secretos de la misteriosa máscara.",
+  "generos": [
+    "Aventura",
+    "Indie",
+    "Rol",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "9 ABR 2026",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Soulmask",
+  "acerca": [
+    [
+      "p",
+      "Soulmask es un colosal juego de supervivencia y construcción ambientado en mundos abiertos de antiguas civilizaciones multidimensionales. Ábrete camino en dos reinos únicos: el [Bosque de Niebla] o en [Arenas Movedizas]. La elección es tuya."
+    ],
+    [
+      "p",
+      "Eres un superviviente cuya alma está unida para siempre a una misteriosa máscara. Para sobrevivir en este implacable mundo, debes reclutar a los bárbaros más poderosos, poseerlos con la máscara y liderarlos hacia una gloriosa nueva era de civilización."
+    ],
+    [
+      "h",
+      "Recluta bárbaros con talentos únicos"
+    ],
+    [
+      "p",
+      "En el mundo de Soulmask, no hay dos almas iguales. Con más de 871 talentos, dominios y preferencias únicas, los miembros de tu tribu ofrecen infinitas posibilidades épicas."
+    ],
+    [
+      "p",
+      "Desde guerreros sedientos de sangre y cazadores letales hasta legendarios artesanos y maestros recolectores: reclútalos a todos. Transfiere tu conciencia a través de la máscara para poseer a cualquier miembro de la tribu y convertirlo en tu avatar definitivo y todopoderoso."
+    ],
+    [
+      "p",
+      "La actualización 1.0 permite que tus bárbaros compartan su ancestral sabiduría. Entrénalos y transmíteles habilidades para forjar al guerrero definitivo y único en su especie."
+    ],
+    [
+      "h",
+      "Producción, gestión de la tribu y construcción de bases"
+    ],
+    [
+      "p",
+      "Revive el ascenso glorioso de la civilización: desde humildes chozas de paja hasta impenetrables fortalezas de piedra negra. Observa cómo tu pequeño asentamiento evoluciona hasta convertirse en una majestuosa ciudad que desafía el tiempo."
+    ],
+    [
+      "p",
+      "Desde las primeras semillas de la agricultura hasta el atronador rugido de la maquinaria: experimenta la verdadera evolución de la civilización en Soulmask a través del cultivo, la apicultura, el tejido, la peletería, la fundición y muchas otras artes ancestrales."
+    ],
+    [
+      "p",
+      "No recorres este camino solo. Gracias a un sofisticado sistema de órdenes, tus miembros de la tribu pueden automatizar todas las tareas. Desde la recolección de recursos hasta la logística y las líneas de montaje, puedes diseñar y transformar tu hogar en una potencia industrial completamente automatizada y legendaria."
+    ],
+    [
+      "h",
+      "Máscaras y combate"
+    ],
+    [
+      "p",
+      "En este mundo, la máscara es el símbolo supremo de los dioses. Cada máscara otorga un estilo de combate único, mientras que el sistema de mimetismo te permite encarnar a una deidad y cambiar el curso de la batalla con poderes divinos."
+    ],
+    [
+      "p",
+      "Con 9 clases de armas, 88 habilidades de arma y los infinitos rasgos de tus miembros de la tribu, cada combate se convierte en una emocionante prueba de habilidad y estrategia que vivirás mientras luchas por sobrevivir."
+    ],
+    [
+      "h",
+      "Explora un vasto mundo abierto antiguo"
+    ],
+    [
+      "p",
+      "Explora dos mundos ancestrales de extensión colosal, cada uno con climas y ecosistemas únicos:"
+    ],
+    [
+      "p",
+      "Selvas tropicales, desiertos implacables, montañas nevadas, mesetas e islas misteriosas. Tendrás que adaptarte a cada entorno… o morir en el intento. Cada uno exige usar estrategias de supervivencia específicas."
+    ],
+    [
+      "p",
+      "Busca tesoros ocultos en ruinas milenarias, combate enemigos mecánicos en laberintos mortales o enfréntate tú solo a ciudades enteras de bárbaros. Este mundo es tuyo para explorar y conquistar."
+    ],
+    [
+      "h",
+      "Juega a tu manera, experimenta"
+    ],
+    [
+      "p",
+      "La libertad está en el corazón mismo de Soulmask. Ya sea en modo un jugador, LAN (cooperativo), servidores privados u oficiales, dispones de más de 200 opciones personalizables que te permiten crear un mundo hecho a tu medida."
+    ],
+    [
+      "p",
+      "En la versión 1.0 introducimos tres estilos de juego distintos: Modo tribu, para constructores y líderes visionarios; Modo supervivencia, para los puristas; y Modo guerrero, para aquellos que buscan la emoción del brutal y épico combate. Elige el que más te guste."
+    ],
+    [
+      "p",
+      "Además, es compatible con Steam Workshop y ahora todo el mundo puede soltar la creatividad con los Soulmask Modkits y crear una experiencia Soulmask que no se parezca a nada."
+    ],
+    [
+      "p",
+      "Ponte la máscara ancestral. Domina el poder de los dioses. Posee a cualquiera en tu tribu, recluta seguidores y construye una próspera civilización automatizada. ¡Juega con tus amigos! Sobrevive, conquista y forja tu propio legado en un vasto y antiguo mundo."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ en LAN",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Cooperativo en LAN",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Workshop",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "64bit -win10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-8400 / AMD Ryzen 3 3300X"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GTX 970 4GB / AMD RX 580 4GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "25 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "on board"
+      ],
+      [
+        "Notas adicionales",
+        "SSD(preferred)"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64-bit version) / Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-9700 / AMD Ryzen 7 3700X"
+      ],
+      [
+        "Memoria",
+        "24 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "RTX 3060 / AMD 6700XT"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "25 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "on board"
+      ],
+      [
+        "Notas adicionales",
+        "SSD is highly recommended"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/c01f899978570a049cee82e8a49026fe9a2ee7bf/ss_c01f899978570a049cee82e8a49026fe9a2ee7bf.600x338.jpg?t=1794366233",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/c01f899978570a049cee82e8a49026fe9a2ee7bf/ss_c01f899978570a049cee82e8a49026fe9a2ee7bf.1920x1080.jpg?t=1794366233"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/391bc8f8b77ba186c3bdea7431cf6b39b2dfe26a/ss_391bc8f8b77ba186c3bdea7431cf6b39b2dfe26a.600x338.jpg?t=1794366233",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/391bc8f8b77ba186c3bdea7431cf6b39b2dfe26a/ss_391bc8f8b77ba186c3bdea7431cf6b39b2dfe26a.1920x1080.jpg?t=1794366233"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/60b7288e17daaaf81dc3e666201e536aee824cb9/ss_60b7288e17daaaf81dc3e666201e536aee824cb9.600x338.jpg?t=1794366233",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/60b7288e17daaaf81dc3e666201e536aee824cb9/ss_60b7288e17daaaf81dc3e666201e536aee824cb9.1920x1080.jpg?t=1794366233"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/a7eb710e7fb83e5fddd193d14cf703a4d19e771c/ss_a7eb710e7fb83e5fddd193d14cf703a4d19e771c.600x338.jpg?t=1794366233",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/a7eb710e7fb83e5fddd193d14cf703a4d19e771c/ss_a7eb710e7fb83e5fddd193d14cf703a4d19e771c.1920x1080.jpg?t=1794366233"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/a6d0a42b400069dcb9e2e9ae911776b21ef1a44f/ss_a6d0a42b400069dcb9e2e9ae911776b21ef1a44f.600x338.jpg?t=1794366233",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/a6d0a42b400069dcb9e2e9ae911776b21ef1a44f/ss_a6d0a42b400069dcb9e2e9ae911776b21ef1a44f.1920x1080.jpg?t=1794366233"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/ss_7ef7045926393971406f85db88bdb0cc2dd91b65.600x338.jpg?t=1794366233",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/ss_7ef7045926393971406f85db88bdb0cc2dd91b65.1920x1080.jpg?t=1794366233"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/b5478dbb44eea7e3f3152eafd7f10a976a58ed39/ss_b5478dbb44eea7e3f3152eafd7f10a976a58ed39.600x338.jpg?t=1794366233",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/b5478dbb44eea7e3f3152eafd7f10a976a58ed39/ss_b5478dbb44eea7e3f3152eafd7f10a976a58ed39.1920x1080.jpg?t=1794366233"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/13f083e34345e325d29ae732cba37097ec9512d4/ss_13f083e34345e325d29ae732cba37097ec9512d4.600x338.jpg?t=1794366233",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/13f083e34345e325d29ae732cba37097ec9512d4/ss_13f083e34345e325d29ae732cba37097ec9512d4.1920x1080.jpg?t=1794366233"
+    }
+  ],
+  "web": "https://mask.qoolandgames.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 272600,
+  "youtube": [
+    {
+      "id": "rcVF6dnB7lE",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "PuaFdvysulU",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "Xi1kz6KXbqg",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "sEhHf8FqFXQ",
+      "nombre": "Launch Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-05T21:31:28.180Z"
+}
