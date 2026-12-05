@@ -1,0 +1,295 @@
+{
+  "clave": "bear and breakfast",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-462b-7333-952f-1fdd1f5ec98e",
+  "appid": "1136370",
+  "lanzamiento": "2022-07-28",
+  "desarrolladores": [
+    "Gummy Cat"
+  ],
+  "editores": [
+    "Armor Games Inc",
+    "Armor Games Studios"
+  ],
+  "etiquetas": [
+    "Economy",
+    "Crafting",
+    "Cartoon",
+    "Life Sim",
+    "Relaxing"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 89,
+      "cantidad": 4639,
+      "url": "https://store.steampowered.com/app/1136370/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 72,
+      "cantidad": 13,
+      "url": "https://metacritic.com/game/bear-and-breakfast/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 60,
+      "cantidad": 33,
+      "url": "https://metacritic.com/game/bear-and-breakfast/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 75,
+      "cantidad": 25,
+      "url": "https://opencritic.com/game/13463/bear-and-breakfast"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "386509",
+      "nombre": "Bear and Breakfast",
+      "apps": [
+        {
+          "appid": "1136370",
+          "nombre": "Bear and Breakfast"
+        }
+      ],
+      "usd": 10.49,
+      "antes": 10.49,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1136370": {
+      "usd": 10.49,
+      "gratis": false
+    }
+  },
+  "descripcion": "Bear and Breakfast es una aventura relajada de gestión en la cual construyes un hostal... pero siendo un oso.",
+  "generos": [
+    "Aventura",
+    "Casual",
+    "Rol",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "28 JUL 2022",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Bear and Breakfast",
+  "acerca": [
+    [
+      "h",
+      "Sobre los osos"
+    ],
+    [
+      "p",
+      "Bear and Breakfast es una aventura relajada de gestión en la que encarnas a un oso bonachón que intenta llevar un hostal en el bosque. Hank y sus amigos encuentran una cabaña abandonada y, guiados por su instinto juvenil, lo convierten en un hostal para turistas."
+    ],
+    [
+      "p",
+      "Al tiempo que expandes tu negocio, Hank ira desentrañando un misterio que se extiende más allá de la fauna y flora del bosque."
+    ],
+    [
+      "h",
+      "Construye y gestiona"
+    ],
+    [
+      "li",
+      "Construye y personaliza tu hostal con decenas de habitaciones, baños, salones y entretenimientos."
+    ],
+    [
+      "li",
+      "Cada sala se puede personalizar de forma individual con el mobiliario y otros elementos."
+    ],
+    [
+      "li",
+      "Invita a los huéspedes a quedarse en tu hostal en el bosque. ¡Mantenlos satisfechos para conseguir reputación, dinero y atraer nuevos clientes!"
+    ],
+    [
+      "li",
+      "Completa misiones para desbloquear objetos y ventajas para el hostal."
+    ],
+    [
+      "h",
+      "Amigos y no tan amigos"
+    ],
+    [
+      "p",
+      "Mientras exploras el mundo lleno de historias de Bear and Breakfast te encontrarás con un montón de tipos interesantes, algunos tan raros como tú."
+    ],
+    [
+      "p",
+      "La mayoría tendrá algo que decir sobre tu negocio, y si te preocupas en escucharles puede que te ayuden a mejorar la cabaña."
+    ],
+    [
+      "h",
+      "Explora el bosque"
+    ],
+    [
+      "p",
+      "Aunque no todos son ni tan generosos, ni tan útiles. ¿Eres lo suficientemente oso como para buscar en lo más profundo del bosque y de tu alma y desentrañar los misterios que te aguardan?"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Compatible con DualShock",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-6300 (2 * 3000), or Intel Core i3-530 (2 * 2930), or equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GT 440 (1024 MB VRAM) or Radeon HD 6750 (1024 VRAM)"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-3240 (2 * 3400), or AMD A8-3850 (4 * 2900), or equivalent"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 460 (2048 MB VRAM) or Radeon HD 7770 (2048 VRAM)"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_8fbe29d9ae37ee7781ef92d8bec33e24247be91f.600x338.jpg?t=1726580385",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_8fbe29d9ae37ee7781ef92d8bec33e24247be91f.1920x1080.jpg?t=1726580385"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_3f28b57e1df7bc800106a2f8d6a303f64d47d4bf.600x338.jpg?t=1726580385",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_3f28b57e1df7bc800106a2f8d6a303f64d47d4bf.1920x1080.jpg?t=1726580385"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_443405f2a5c84a440d51bd73579ae330673f1bda.600x338.jpg?t=1726580385",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_443405f2a5c84a440d51bd73579ae330673f1bda.1920x1080.jpg?t=1726580385"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_cd82ac9ff2a0bfa7d2a6619fec75dd843a83d5b3.600x338.jpg?t=1726580385",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_cd82ac9ff2a0bfa7d2a6619fec75dd843a83d5b3.1920x1080.jpg?t=1726580385"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_4f4c8416b31f6db40ae92b56e450c7625410d544.600x338.jpg?t=1726580385",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_4f4c8416b31f6db40ae92b56e450c7625410d544.1920x1080.jpg?t=1726580385"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_5b84fa0363261db581e20e50d971e5542db06c5d.600x338.jpg?t=1726580385",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_5b84fa0363261db581e20e50d971e5542db06c5d.1920x1080.jpg?t=1726580385"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_9ab181d70969ea3ae62c5ece65278d7974532c77.600x338.jpg?t=1726580385",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_9ab181d70969ea3ae62c5ece65278d7974532c77.1920x1080.jpg?t=1726580385"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_1d593954d09d7e221ede946b48ed2da90fd94f2c.600x338.jpg?t=1726580385",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1136370/ss_1d593954d09d7e221ede946b48ed2da90fd94f2c.1920x1080.jpg?t=1726580385"
+    }
+  ],
+  "web": "https://www.bear.game/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 136772,
+  "youtube": [
+    {
+      "id": "GjoqP6XjrRE",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "VB5fckpDtj4",
+      "nombre": "Release Date Trailer"
+    },
+    {
+      "id": "qCMybaR7dTA",
+      "nombre": "Teaser"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-05T09:47:53.265Z"
+}
