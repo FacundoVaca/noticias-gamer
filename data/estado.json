@@ -1,694 +1,6 @@
 {
   "pool": [
     {
-      "id": "c2c53d9185c1f114",
-      "fuente": "GameSpot",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "More Than 9,000 New Steam Releases Couldn’t Find 10 Concurrent Players Last Month",
-      "link": "https://www.gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month/",
-      "fecha": "2026-12-04T14:14:40.000Z",
-      "resumen": "More games than ever are being released on Steam, and barely anyone is playing them. According to a new report by Alinea Analytics head of market analysis Rhys Elliott, the last five years have seen Steam releases skyrocket from around 1,900 titles--including demos and DLC--per month, with last month alone seeing 11,127 new games released.\n\"The yearly discoverability picture is grimmer. Steam has already had over 74K releases this year and will hit 80K by year’s end (up from 47K in 2025),\" Elliott wrote . \"Of the 11,127 games, demos, and DLC that launched on Steam last month, only 1,925 (around 17%) managed to get over 10 players at the same time (concurrent players, or CCUs). The other 83% couldn’t get over 10 CCUs.\"\nAs Elliott noted, these numbers suggest players know slop when they see it and will gravitate toward higher-quality games rather than waste their money on low-effort releases. But while slop games aren't directly depriving proper releases of revenue, they are indirectly affecting developers' fortunes. More AI-coded games mean studios are fighting for discoverability, and if no one knows about your game, no one is going to buy it.\nThe other major problem is getting tho",
-      "contenido": "",
-      "categorias": [
-        "Gaming,News"
-      ]
-    },
-    {
-      "id": "bb8d9744641a3aed",
-      "fuente": "GameSpot",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Sony Selling Preorders For Refurbished PS5 Consoles Is Proof We Live In Hell",
-      "link": "https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/",
-      "fecha": "2026-12-04T12:24:11.000Z",
-      "resumen": "If you're looking for a PlayStation 5 this holiday season, your best bet might be to preorder a refurbished console directly through Sony. With all new consoles completely sold out, the stock situation is apparently so dire that Sony is now offering preorders on used hardware.\nSince the staggeringly huge release of GTA 6 , it's been nearly impossible to buy any PS5 console, with standard, slim, and pro models sold out at all retailers.\nSony has just two purchase options available at the moment--a refurbished digital edition slim console , and a refurbished disc edition slim console . The digital edition comes with a red DualSense controller, while the disc edition comes with a black one--both refurbished consoles come without the PS5 vertical stand, and Sony warns they may have \"minor cosmetic imperfections.\"\nThe refurbished consoles are, at least, $100 cheaper than their brand-new counterparts. The digital edition is retailing for $499, while the disc edition is $549.\nDespite the caveats that come with buying a secondhand console, even these options are unlikely to last long, so get in quick if you're looking for a PS5 ahead of the holiday season. This batch of less-than-new conso",
-      "contenido": "",
-      "categorias": [
-        "Gaming,News"
-      ]
-    },
-    {
-      "id": "6d03d70f00d4247d",
-      "fuente": "PC Gamer",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
-      "link": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
-      "fecha": "2026-12-04T12:53:18.000Z",
-      "resumen": "Microsoft says it is working on a resolution for this problem that will be coming in the near future.",
-      "contenido": "If you are unlucky enough to have downloaded the late October Windows update ( KB5127936 ) and also have Adobe Photoshop Elements 9, or \"older versions of Roxio, Corel, or Sonic disc-burning software\", there's a chance your PC is now refusing to turn on. Turns out it's not just you.\nMicrosoft has confirmed that version 3.1.16 of the PxHlpa64.sys driver, which is installed with any of the above programs, is running into a problem, meaning \"affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen.\"\nIf you don't yet have the latest Windows version and want to prevent this issue, you can find the driver by going to C:\\Windows\\System32\\drivers , then right-clicking on PxHlpa64 , selecting Properties , then hitting Details . Update any of the software above to update the driver, then restart your device, and you should be good to go.\nThe boot problem workaround If, however, you have run into the problem already, Microsoft has detailed the workaround:\nOpen the Windows Recovery Environment by trying to boot up the pc and turning it down a few times until Automatic Repair pops up, then clicking Advanced options. From here, open Command Prompt and type in the following command to find the drive your driver is on. for %d in (C D E F G H I J K L M N O P Q R S T U V W Y Z) do @if exist %d:\\Windows\\System32\\drivers\\PxHlpa64.sys echo ren %d:\\Windows\\System32\\drivers\\PxHlpa64.sys PxHlpa64.sys.old After it finds the drive, note the drive letter (IE D:), then pop that letter into the following command and hit enter. This will bypass the driver and won't attempt to load it during startup. ren D[or whatever drive the driver is on]:\\Windows\\System32\\drivers\\PxHlpa64.sys PxHlpa64.sys.old This will allow you to boot the device, where you can then just update the driver.\nMicrosoft says it is \"working on a resolution for this issue, which is planned to be released in the coming days. More information will be provided when it becomes available.\"",
-      "categorias": [
-        "Windows",
-        "Software",
-        "Operating Systems"
-      ]
-    },
-    {
-      "id": "738b264c1a4f3581",
-      "fuente": "IGN",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "'This Is the New Benchmark for All of Us' — Video Game Developers Explain Why GTA 6 Is So Special",
-      "link": "https://www.ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
-      "fecha": "2026-12-04T12:36:15.000Z",
-      "resumen": "How do other game developers feel about GTA 6? Is it the technological leap it seems to be, and what stands out to other industry professionals the most? IGN asked devs from across the industry to share what makes GTA 6 special for them.",
-      "contenido": "GTA 6 isn’t just the result of a lot of money thrown at developing a video game. It’s also proof that keeping a development team together across many projects results in better work, and it’s a vindication of all the research and development Rockstar has invested in over the years.\nWe wouldn’t have GTA 6 without GTA 4 and 5, but we also wouldn’t have it without Red Dead Redemption 2, which innovated with its novel interaction mechanic, allowing you to aim and talk with any NPC. We’d have none of the modern GTA games without Rockstar Games Presents Table Tennis, which was a testbed for the unique advanced physics simulation bubbling away under modern Rockstar games — it’s the reason why every video you see of Jason launching basketballs at NPC heads in GTA 6 is endlessly entertaining.\nBut how do other game developers feel about GTA 6? Is it the technological leap it seems to be, and what stands out to other industry professionals the most? IGN asked devs from across the industry to share what makes GTA 6 special for them.\nHarvey Smith — Dishonored 2 co-director and co-founder of Black Pony Immersive I love how in media res it feels all the time, with Jason dropped into a situation where Lucia might have troubling contact with someone dangerous, all told by past text messages and social media posts. I'm still early in the game, like 9%, but I can't wait for her to get out of prison.\nAll the little home improvement and personal life stuff is great. It feels well-tuned in terms of frequency; if you had to work out constantly, it would be onerous. (Or if it harassed you to eat, I'd lose my mind, see Ultima.) The series continues its movement toward RPG/life-sim, which appeals to me. I love crime fiction as you know, but sometimes the non-crime elements are fun to play with. I want more of that.\nIt's all gorgeous and detailed. If there's a downside to that, it's that it makes me yearn for more depth. Everyone interesting wants to fight me or tell me to f**k off. I have to provoke or defuse constantly. So part of me wants more connection there, more depth, even if simplified, as it is in the Sims.\nThere's a power fantasy in most games (books and films too). Jason is gruff, but that's fine… not everyone has to be chatty Charlie, and it's a smart contrast with a vibrant Latina. Someone was giving me shit, and when I pressed the more aggressive interact option, Jason just slapped him and he ran off. For some reason it just sent me. I could not stop laughing. The writing is generally great, and as always the satire is sharp.\nI saw a plane crash, so I made a madcap effort to get there, reaching it and collecting a bunch of coke before anyone else got to the site. It was a super fun event, reminding me of RDR. On my way to rob the Kingfishers, I heard a weird growl. Eventually I came upon an effigy. Something blacked me out, and I got a Bigfoot (or Wicker forest man) scene. Woke up after who knows what. I like the addition of the weird, especially in a Florida analogue setting. Evokes the idea of a southern gothic True Detective version of the game, which would be creepy.\nAnyway, I am into tragic crime stories, especially about people who love one another deep down. So I am very excited about getting Lucia out. Already, as with the original Mercenaries or Far Cry 2, I've experienced great emergent stories arising from the systems. All these player-devised goals and the systems reacting. The addition of some lite stealth/awareness support adds to that potential. You know I love this stuff.\nArnaldo Licea — world design director at Naughty Dog GTA 6 is a maximalist game by design. It’s a game where the world and its simulation are at the core of the experience. The amount of detail it has may feel gratuitous for the majority of other games, but it’s absolutely necessary for it to immerse you into that world without compromises. Anything less would remove you from the illusion.\nThe ability to produce this amount of content and dynamism while maintaining good story pacing and keeping all types of players engaged is a massive feat for any studio. All these elements, while still familiar in many ways, are working in concert at a quality that hasn’t been done before and will be really hard to match. The bar has been raised.\nMichael Barclay — world design director on Intergalactic: The Heretic Prophet at Naughty Dog Honestly, the more I play the more I’m enjoying their open world mission design. It’s like they’ve really leaned into player agency and back it up with crazy production value. Having multiple outcomes with cutscenes that vary based on your choices to a level I’ve not seen before. So many times where I’d expect a “mission failed” screen but the game keeps on rolling, it’s proper video game magic.\nStéfanie Grandchamp-Dubé — lead UX designer on Lego Fortnite at Epic Games As a UX game designer, this game really highlights what’s possible when the designers are given time to cook and really think their systems through.\nWhen you’re rushed to design gameplay mechanics, you often end up having to “fix it in UI” where you just “show” the information you wanna convey to the player. When you really have time to iterate on those systems (and time/resources to implement), you can find more elegant solutions to communicate the needed feedback.\nOne example of that in GTA 6 is how they subtly demotivate you from just freely attacking every civilian you see without actively preventing you from doing so. They don’t straight up tell you that it will eventually impact your criminal profile (which if bad enough then yeah it’ll tell you so on the HUD), but they will make the NPCs remember you and go after you. You attack someone walking their dog? Dog attacks and kills you. You aim your gun at a civilian enough times? They might pop you that Easter egg of the one NPC coming for you Terminator-style and one-shotting you. So basically you’re still free to do anything but there's friction as a consequence. It’s awesome.\n",
-      "categorias": []
-    },
-    {
-      "id": "4476b2796e1bb835",
-      "fuente": "IGN",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
-      "link": "https://www.ign.com/articles/some-gta-6-players-are-confused-about-how-to-get-the-various-chapter-3-final-mission-endings-heres-how-it-actually-works",
-      "fecha": "2026-12-04T12:21:21.000Z",
-      "resumen": "Some GTA 6 players are confused about how to get the various Chapter 3 final mission endings — here's how it actually works.",
-      "contenido": "Warning: spoilers for chapter three of GTA 6 follow.\nThere are tonnes of little ways in which some of GTA 6’s missions can change depending on your actions. From the way you approach its opening prologue in the lead-up to Lucia’s arrest to whether you decide to save a best man from a shark attack as Jason, missions can end in a variety of different outcomes. But none in Grand Theft Auto 6 quite branch like chapter three’s big bank job finale.\nThe second half of The Cartel Heist can branch so severely that some players have expressed confusion as to what exactly factors into the way it can turn out, creating debate amongst the community. And, admittedly, there is a lot that goes into it, some of which isn't so obvious to see when playing through without a walkthrough. Well, the good news is, we have the definitive answers.\nPerform the “perfect” heist, and you’ll simply drive away from the Sinfrontera National Bank with the maximum amount of cash, a lack of police attention, and your safecracking expert Nicole still alive. This is reasonably difficult to achieve, though, and, frankly, unlikely your first time through the game, seeing as you’ll need to be as efficient as possible.\nThe main thing that factors into the clean escape outcome is time. The moment this mission kicks off, you’ll be very aware of your lack of it, as a timer pops up in the bottom right corner to remind you. To make that window as long as possible, you’ll have needed to prep properly, making sure to have done all of the smaller pre-heist missions with Raul’s crew correctly. For example, planting all three explosive charges on the downtown Vice City towers. You can check out how to do this, plus a full step-by-step guide on how to pull off the perfect heist in our official GTA 6 strategy guide .\nOnce inside the mission itself, there are a few steps you’ll have to do as quickly as possible, but none are more important than cracking the vault itself. Practice is key here, as Lucia has to navigate the intricate insides of the mechanism without triggering the failsafe alarm. Once inside, you’ll need to get all the stacks of marked bills in your bag before the alarm eventually goes off. By this point, though, your fate may well have been long sealed, with only a handful of seconds left in order to stash the cash in.\nMore than likely, you’ll end up playing through the messier version on your first playthrough, but don’t let that dishearten you. If anything, being bad at the heist means you’re in for more fun of a time. Yes, there’s a satisfaction that comes with being an elusive master criminal, but the much more explosive, Heat-like shootout and car chase that comes from messing up is arguably GTA 6’s finest blockbuster sequence, and perhaps Rockstar’s greatest ever mission when done this way.\nWe’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-      "categorias": []
-    },
-    {
-      "id": "bb139f48dbf3420e",
-      "fuente": "Eurogamer",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Dressmaker review",
-      "link": "https://www.eurogamer.net/dressmaker-review",
-      "fecha": "2026-12-04T14:12:10.000Z",
-      "resumen": "I've been fussing in the moonlight over my silk flowers. I'd like to trail their prosecco petals down the neck of my newest dress, but I don't know if Marie would find the style too lachrymose for what's meant to be a romantic Spring Fete. I'm always facing these issues of time and taste as I play the made-to-order fashion sim Dressmaker, but they never deter me. Actually, they're part of the Christmas gift euphoria Dressmaker makes me feel - I haven't experienced this since my nightly routine of playing browser dress-up games in the early 00s. But, even then, no other game has quite captured the creative tension and subsequent eureka moment of meticulously putting an outfit together like Dressmaker.\nRead more",
-      "contenido": "",
-      "categorias": [
-        "Dressmaker",
-        "PC",
-        "Simulation",
-        "Single Player"
-      ]
-    },
-    {
-      "id": "b8e396ef4dc49381",
-      "fuente": "Eurogamer",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-      "link": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-      "fecha": "2026-12-04T13:07:40.000Z",
-      "resumen": "Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive , the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever since. These new controls are similar to Street Fighter 6's controversial 'Modern Controls' : the new method sits alongside a 'Classic' input layout, but everything is simplified and much easier to pull off in the new-fangled setup.\nRead more",
-      "contenido": "",
-      "categorias": [
-        "Arc System Works",
-        "BANDAI NAMCO Studios",
-        "Fighting",
-        "Guilty Gear -Strive-",
-        "Multiplayer Competitive",
-        "PC",
-        "PS4",
-        "PS5"
-      ]
-    },
-    {
-      "id": "4bf8633ac7e1a453",
-      "fuente": "Eurogamer",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
-      "link": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
-      "fecha": "2026-12-04T12:58:10.000Z",
-      "resumen": "It's been close to three years since No Man's Sky follow-up Light No Fire made its intriguing Game Awards debut, and we've seen nothing more of the promising planet simulator since then. In a new interview, Hello Games boss Sean Murray has suggested that isn't likely to change in the immediate term, although he assured eager fans \"it's coming\".\nRead more",
-      "contenido": "",
-      "categorias": [
-        "Exploration",
-        "Fantasy",
-        "Hello Games",
-        "Light No Fire",
-        "Multiplayer Competitive",
-        "Multiplayer Cooperative",
-        "Open World",
-        "PC"
-      ]
-    },
-    {
-      "id": "ee7805e47b147c22",
-      "fuente": "VGC",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Fanatical’s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each",
-      "link": "https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/",
-      "fecha": "2026-12-04T14:47:38.000Z",
-      "resumen": "Games include Until Then and the Gal Gun series",
-      "contenido": "Games include Until Then and the Gal Gun series…\nSource",
-      "categorias": [
-        "News"
-      ]
-    },
-    {
-      "id": "ae26cc03581c44a8",
-      "fuente": "VGC",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Podcast: The Game Informer vault belongs in a museum",
-      "link": "https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/",
-      "fecha": "2026-12-04T14:12:02.000Z",
-      "resumen": "Plus: Kojima's next game will move you",
-      "contenido": "Plus: Kojima's next game will move you…\nSource",
-      "categorias": [
-        "Podcast"
-      ]
-    },
-    {
-      "id": "109b46c36268cac4",
-      "fuente": "VGC",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Amazon Prime’s six ‘free’ games for December include Warhammer 40,000 Space Marine",
-      "link": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
-      "fecha": "2026-12-04T14:03:19.000Z",
-      "resumen": "Amazon Prime subscribers can claim the games to keep via its Luna service",
-      "contenido": "Amazon Prime subscribers can claim the games to keep via its Luna service…\nSource",
-      "categorias": [
-        "News"
-      ]
-    },
-    {
-      "id": "1543fee53b4a0fc5",
-      "fuente": "Rock Paper Shotgun",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1",
-      "link": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
-      "fecha": "2026-12-04T14:55:00.000Z",
-      "resumen": "\"I tried to be heartless in Dispatch , but its characters had too much heart to let me,\" Callum cried amid last year's advent calendar posts . \"Well, guess what kiddo,\" I write amid this year's advent calendar posts, \"AdHoc are working on a second season which'll force you to confront the consequences of any heartlessness you managed to pull off before the charm overwhelmed you.\"\nRead more",
-      "contenido": "",
-      "categorias": [
-        "AdHoc Studio",
-        "Comedy",
-        "Dispatch",
-        "Fantasy",
-        "Indie",
-        "Multiplayer Competitive",
-        "Narrative / Story Driven",
-        "PC"
-      ]
-    },
-    {
-      "id": "1c779bb9913303ca",
-      "fuente": "Rock Paper Shotgun",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
-      "link": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
-      "fecha": "2026-12-04T14:21:40.000Z",
-      "resumen": "When I described the light gem as the \"heart\" of Thief: The Dark Project in our Tarnished Mirror campaign write-up , I was peddling half-truths. Another vital element of Thief's stealth simulation is, of course, the positional 3D sound simulation, which was unique back in 1998 and is still rather extraordinary today. In Thief, different surfaces produce different footstep noises, affected by distance and orientation. Sentries also cough, whistle and mutter somewhat farcically to themselves as they patrol, allowing you to trace them around corners.\nNightdive were naturally keen to do all that justice in Thief: The Dark Project Remastered , which launched this week. In a nice flourish, their sensitivity to Thief's sound design also helped them avoid some angry letters from lawyers, while considering whether to bundle a famous Thief mod campaign with the remaster.\nRead more",
-      "contenido": "",
-      "categorias": [
-        "Atari",
-        "First person",
-        "Nightdive Studios",
-        "Nintendo Switch",
-        "Nintendo Switch 2",
-        "PC",
-        "PS4",
-        "PS5"
-      ]
-    },
-    {
-      "id": "4f4b1f3708d2949a",
-      "fuente": "Rock Paper Shotgun",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "After being handed Halo amid Xbox's mass cuts, Activision acquire a relatively new studio to work on the shooter series' next entry",
-      "link": "https://www.rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry",
-      "fecha": "2026-12-04T12:42:20.000Z",
-      "resumen": "Activision have brought a new studio aboard to develop new Halo entries, after being handed the shooter series by corporate overlords Xbox amid mass cuts which saw Halo Studios reduced to a support studio for existing Halo games. The new custodians of the series about Master Chief and co are Methodical Games, relatively fresh kids on the block, but with some veteran devs who've worked on the likes of Titanfall , Fortnite, and, er, Halo.\nRead more",
-      "contenido": "",
-      "categorias": [
-        "Action Adventure",
-        "Bungie",
-        "First person",
-        "Gearbox Software",
-        "Halo Studios",
-        "Halo: Campaign Evolved",
-        "Halo: Combat Evolved",
-        "Mac"
-      ]
-    },
-    {
-      "id": "3b90eb33df1630e1",
-      "fuente": "PlayStation Blog",
-      "idioma": "en",
-      "oficial": true,
-      "titulo": "Saros: how Rahul Kohli and Housemarque brought Arjun Devraj to life",
-      "link": "https://blog.playstation.com/2026/12/04/saros-how-rahul-kohli-and-housemarque-brought-arjun-devraj-to-life/",
-      "fecha": "2026-12-04T15:00:17.000Z",
-      "resumen": "Saros initially presents Arjun Devraj as a familiar action hero: gruff, capable, determined and ready to fight his way across a mysterious planet. That image slowly fractures as players discover his reasons for coming to the planet aren’t as clear cut as they first appear. Across almost three years of collaboration, Rahul Kohli and Housemarque […]",
-      "contenido": "Saros initially presents Arjun Devraj as a familiar action hero: gruff, capable, determined and ready to fight his way across a mysterious planet. That image slowly fractures as players discover his reasons for coming to the planet aren’t as clear cut as they first appear.\nAcross almost three years of collaboration, Rahul Kohli and Housemarque Creative Director Greg Louden continued to revisit Arjun’s motivations and dialogue as their own understanding of him grew.\nSpoiler Alert: Major spoilers for the full story and ending of Saros follow.\nArjun evolved throughout the production\n“I had an opinion about who he was based on the information from Greg and the scripts,” Kohli explains. “One of the beauties of game development is that you spend so much longer with the character.”\n“I changed over those three years, so even my opinions on him: how they evolved, how the voice evolved…they did fluctuate. I definitely feel like who he was at the beginning was different to who he was by the time we went gold.”\nHousemarque knew the broad outline of the story from the start, but the person completing that journey was found through the collaboration with the cast.\n“We weren’t just looking for an actor,” Louden says. “We were looking for a collaborator and a storyteller.”\n“I think it just makes the game and the story so much more powerful for players by doing this investigative character study work together on who Arjun was. It was super fun and I think the results speak for itself…It’s special to get to go this deeply into a character and really add these nuances to it all.”\nArjun and Nitya’s history was built on the performance capture stage\nKohli and Shunori Ramanthan, the actor playing Nitya, first worked together in Helsinki and Warsaw, capturing the teaser trailer, the beach sequence and the game’s endings.\nBefore blocking a scene, the performers and Louden would sit together and work through the dialogue line by line. Kohli and Ramanthan then joined the wider ensemble cast in Los Angeles around six months later.\n“It was nice that Shunori and I already had that experience together, away from everyone, so we kind of came in as a couple, so to speak.” says Kohli.\n“It was really wonderful to watch the collab and the sparks.” adds Louden. “We did maybe seven takes for the sequence where Nitya leaves [Arjun], and it just kept escalating and getting better and better. It felt so authentic and so real. What Shunori brought, what you brought, and just the emotion of where it went.”\nThe flashbacks let players peel back the layers\nRather than presenting Arjun and Nitya’s history as a chunk of exposition, Housemarque cherrypicked decisive memories for the playable flashbacks. Players see them together as children, revisit the violent events of future London and experience the collapse of Arjun and Nitya’s relationship.\n“‘Come Back Stronger’ isn’t just about gameplay,” Louden explains. “It is about Arjun as a person, coming back from his mistakes.”\nArjun’s memories of the hotel and alleyway are shaped by his perspective, perhaps even by what he wishes had happened. Later, control passes to Nitya as the colour drains from the scene, laid out literally in black and white.\n“There’s no colouring; it’s just the pure truth of Nitya’s perspective of what Arjun did, and Arjun rediscovering that moment for almost an out-of-body experience.” explains Louden.\nFor Kohli, those scenes helped dismantle the action hero presented at the beginning.\n“You’re supposed to go ‘Oh, I know this guy. Oh, I’m a machine. I’m the action guy. I’m the hero.’” he explains. “So I knew that had to be as accurate and relatable as humanly possible. I wanted to give everyone that guy that you’ve played as, and then once you introduce the rest of the crew, you start giving away a little bit more to him.”\nArjun’s breaking point was deliberately saved for one scene\nAfter Kayla analyses the Echelon data core, Arjun is confronted with evidence that everyone he hoped to save is long dead. He remains almost motionless, the anger slowly building on his face before erupting, striking the core from the table and rejecting the truth in front of him.\n“If you are going to hit a 10, do it once for effect,” Kohli says. “Don’t do it too early or too late. There’s a time and a place in every film or show where the character hits their 10, and I think we had decided that this was going to be the one. This is where all hope’s gone. The truth is staring him in the face.”\nThe rest of the cast naturally reacted around him. Kayla shrinks inward, Sheridan moves a hand towards her sidearm and afterwards, Echelon IV stands farther apart from each within the Passage, reflecting the group’s growing divisions.\nThe development team then amplified those performances. A pulsing red light plays across Arjun’s face from the data core, the animation team amplifies the shaking rage on Arjun’s face, the sound drops away before his voice explodes into the space accompanied with a burst of haptic feedback through the DualSense.\n“The red light, the sound design, the haptics, all of those things. They’re just as important as whatever we did on the day.” says Kohli. “It’s a collaborative effort.”\nRahul Kohli physically performed the Yellow King transformation\nWhen Arjun takes the Yellow King’s throne we get to witness a full body horror transformation, that Kohli was very eager to perform himself.\nKohli and Louden worked backwards from the final creature design, mapping where each new limb would emerge and how every contortion would ripple through Arjun’s body.\n“We looked at it from the anatomy, the final form, and then we reversed it and tried to understand how he would have got there.” Kohli explains. “Then I went for it with full contortion and pain and screaming, and it was pretty big…I’ve seen the footage of just the mocap. It’s pretty nasty.”\nKohli also performed as the transformed King, developing its posture, breathing and movements. Ideas such as the additional arms reaching ",
-      "categorias": [
-        "PS5",
-        "Housemarque",
-        "Saros"
-      ]
-    },
-    {
-      "id": "0087fdaa8f4ee481",
-      "fuente": "Push Square",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "You'll Be Able to Buy Iron Man PS5 on Disc Before Sony Deadline",
-      "link": "https://www.pushsquare.com/news/2026/12/youll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadline",
-      "fecha": "2026-12-04T13:30:00.000Z",
-      "resumen": "No microtransactions in EA release.\nMarvel’s Iron Man , the new superhero adventure from EA Motive, will be available physically before Sony’s deadline in January 2028 .\nSpeaking with IGN , representatives for the publisher confirmed its plans to release the game on Blu-ray disc, meaning fans will be able to add it to their collection alongside Insomniac’s Marvel’s Spider-Man games.\nRead the full article on pushsquare.com",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "f430438de675cbeb",
-      "fuente": "Vandal",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Call of Duty Modern Warfare 4 estrena dos de los mapas m�s sorprendentes de la saga: uno es un pasillo",
-      "link": "https://vandal.elespanol.com/noticia/2026338030/call-of-duty-modern-warfare-4-estrena-dos-de-los-mapas-mas-sorprendentes-de-la-saga-uno-es-un-pasillo/",
-      "fecha": "2026-12-04T14:35:00.000Z",
-      "resumen": "Comienza la Temporada 1 de Call of Duty Modern Warfare 4, y entre sus incorporaciones encontramos un mapa que consiste en un pasillo de un hotel.\nCall of Duty: Modern Warfare 4 ha estrenado los dos mapas m�s peque�os de la saga para el multijugador: Hallway y Stairway . El primero en concreto est� dando que hablar entre los fans porque es lo que promete, un pasillo .\nEn Hallway los equipos se enfrentan a lo largo de un largo pasillo de un hotel, con muy pocos obst�culos o espacios para protegerse de los enemigos, lo que te convierte en un blanco muy f�cil cuando se trata de avanzar. Literalmente el para�so para los francotiradores , y las comunidades de fans del juego publicaron clips de las primeras partidas antes de su estreno oficial -debut� en las partidas privadas-.\nStairway consiste en una larga ascensi�n por las escaleras del mismo edificio. Tambi�n es muy simple, aunque la diferencia entre alturas y las esquinas de este recorrido de siete plantas aportan algo m�s de estrategia .\nDos de las novedades de Temporada 1 Recargada\nLas reacciones de los jugadores no han sido negativas. Aunque s� hay jugadores sorprendidos o que directamente se burlan de estos dise�os, tambi�n hay q",
-      "contenido": "",
-      "categorias": [
-        "PC PS5 XSX Switch2"
-      ]
-    },
-    {
-      "id": "5915c99702ab0e0a",
-      "fuente": "Vandal",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Metroid Ravenous se luce en un breve teaser con espectaculares secuencias de gameplay in�ditas",
-      "link": "https://vandal.elespanol.com/noticia/2026338029/metroid-ravenous-se-luce-en-un-breve-teaser-con-espectaculares-secuencias-de-gameplay-ineditas/",
-      "fecha": "2026-12-04T13:13:00.000Z",
-      "resumen": "Nintendo ha publicado un breve teaser de Metroid Ravenous con gameplay in�dito en el que nos ense�an muchos de los combates que deber� librar Samus.\nNintendo ha publicado un nuevo y breve teaser de Metroid Ravenous , la pr�xima gran aventura de Samus Aran que llegar� en exclusiva para Nintendo Switch 2 el pr�ximo 28 de enero y que est� siendo desarrollada por MercurySteam , quienes tambi�n fueron responsables de Metroid Dread .\nLa desesperada lucha de Samus Aran\nEn esta ocasi�n el v�deo apenas tiene 12 segundos de duraci�n , pero en �l podemos ver nuevas e intensas secuencias de gameplay in�ditas hasta la fecha en las que vemos a nuestra hero�na hacer frente a nuevos jefes, combatir sin descanso contra toda clase de enemigos y poner en pr�ctica algunas de sus diferentes habilidades, como un impulso a�reo muy util para esquivar ciertos ataques y llegar a lugares aparentemente inaccesibles de otro modo.\nPor lo que se puede apreciar en este teaser , el desarrollo de la acci�n promete ser especialmente �gil y fren�tico en esta nueva entrega de la saga , con una Samus que parece mucho m�s veloz y agresiva que nunca. Y s�, parece que el parry volver� a ser una maniobra defensiva (y ofens",
-      "contenido": "",
-      "categorias": [
-        "Switch2"
-      ]
-    },
-    {
-      "id": "89c8a4b72fcebebf",
-      "fuente": "Vandal",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Pol�mica con Rayman Legends Retold: los jugadores se quejan de que algunos niveles han sido eliminados",
-      "link": "https://vandal.elespanol.com/noticia/2026338028/polemica-con-rayman-legends-retold-los-jugadores-se-quejan-de-que-algunos-niveles-han-sido-eliminados/",
-      "fecha": "2026-12-04T12:49:00.000Z",
-      "resumen": "Ubisoft parece haber eliminado algunos niveles de Rayman Legends en Rayman Legends Retold y los jugadores no se lo han tomado del todo bien.\nRayman Legends Retold ya est� disponible en las tiendas desde ayer y lo que deber�a haberse convertido en una celebraci�n por todo lo alto del remake de uno de los mejores juegos de plataformas de la �ltima d�cada ha llegado empa�ada por una pol�mica que no est� gustando nada a los jugadores: Ubisoft ha eliminado un buen pu�ado de niveles del juego original .\nEl contenido recortado de Rayman Legends\nTal y como est�n informando en reddit sus primeros jugadores, Retold parece haber recortado un n�mero de fases todav�a sin determinar (se especulaba con 22, pero la cifra no parece ser correcta) entre las que se incluyen las 10 secundarias en las que ten�amos que rescatar princesas, as� como algunas pantallas tan m�ticas como Quick Sand en la que deb�amos escalar a toda velocidad por una torre que se hund�a en el desierto.\nAdem�s, la cosa no termina aqu�, ya que Ubisoft tambi�n ha optado por eliminar los 40 niveles provenientes de Rayman Origins que fueron incluidos en Rayman Legends , una decisi�n que se puede comprender si tenemos en cuenta que R",
-      "contenido": "",
-      "categorias": [
-        "PC PS5 XSX Switch2"
-      ]
-    },
-    {
-      "id": "660ba0fa500e8d5d",
-      "fuente": "Xbox Wire",
-      "idioma": "en",
-      "oficial": true,
-      "titulo": "Next Week on XBOX: New Games for December 7 to 11",
-      "link": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "resumen": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Attack on Titan […]\nThe post Next Week on XBOX: New Games for December 7 to 11 appeared first on XBOX Wire .",
-      "contenido": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in!\nAttack on Titan 3\nKOEI TECMO AMERICA\n☆ ☆ ☆ ☆ ☆\n28\n★ ★ ★ ★ ★\nGet it now\nAttack on Titan 3 – December 10\nThis title is a compilation of the Attack on Titan game series, allowing you to experience the story from its beginning to its conclusion. The game features brand-new story developments in addition to intense new battles against the Nine Titans, who make their first in-game appearance here. Memorable scenes from previous titles have also been rebuilt to offer a fresh experience.\nSTAGE TOUR\nREDOCTANE GAMES LLC.\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\n$39.99\n$35.99\nPre-order\nSTAGE TOUR – December 10\nXBOX Play Anywhere\nStage Tour is the next evolution of music rhythm games. Build your band, hit the stage, and go on tour. Featuring one of the largest launch soundtracks in the history of the genre, there’s never been a better time to step into the spotlight.\nPath of Exile 2 (Game Preview)\nGrinding Gear Games\n☆ ☆ ☆ ☆ ☆\n1401\n★ ★ ★ ★ ★\nGet it now\nPath of Exile 2 (1.0) – December 11\nPath of Exile 2 is a next-generation free-to-play Action RPG created by Grinding Gear Games. Journey across the deadly continent of Wraeclast, meeting multiple immersive cultures while facing off against evil in many forms. Path of Exile 2 features twelve character classes, 240 Skill Gems, hundreds of equipment base types, a six-act campaign, more than a hundred unique boss fights, a deep endgame system and so much more. Play with your friends without losing any progress with couch co-op, cross-play and cross-progression on all available platforms.\nDon't Fret\nDigital Pajamas\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\nGet it now\nDon’t Fret – December 8\nGame Pass / XBOX Play Anywhere\nYou wake as Fret, a sentient guitar trapped at Harmonic Heights, a prestigious music school with a dark secret. Evade the enemies hunting you, use music to complete puzzles and uncover hidden memories that explain why you’re here. Use stealth, logic and an evolving guitar tuner to survive long enough to piece together your past and escape the school.\nThere are No Ghosts at the Grand (Game Preview)\nFriday Sundae\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\nGet it now\nThere Are No Ghosts at the Grand (Game Preview) – December 9\nGame Pass\nWelcome to the Grand. There Are No Ghosts at the Grand is a musical, Lovecraftian renovation adventure. Restore a crumbling English hotel by day and face the ghosts that haunt it by night. We’re a small indie team bringing this ambitious story to life one chapter at a time. Game Preview includes the opening set of missions for Chapter One, with more missions planned over the coming months and the final two chapters planned for 2027.\nSchedule I (Game Preview)\nTVGS\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\nGet it now\nSchedule I (Game Preview) – December 10\nGame Pass\nYou’re a small-time drug dealer rolling into a fresh town with no cash, no product, and no connections. Build your drug empire from the ground up in the grungy west-coast city of Hyland Point. Contend against intensifying law enforcement and deadly cartel competitors to expand your empire and reach the peak of the underworld.\nBeauty and the Beast : Hidden Objects\nCrisp App\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\n$9.99\n$7.99\nPre-order\nBeauty and the Beast: Hidden Objects – December 7\nSmart Delivery / XBOX Play Anywhere\nStep into the magical world of Beauty and the Beast, where the beloved fairy tale is brought to life as an enchanting hidden object adventure designed for casual players, puzzle fans, and families alike. Look past appearances, find every hidden treasure, and help Belle break the ancient curse.\nElements Destiny\nDeck13 Spotlight\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\nGet it now\nElements Destiny – December 8\nYears have passed. The threat from once seems so far away and unreal these days. And yet, the appearance of a stranger changes everything. Airic O’ Fory brings grim news, a warning that another Dark Foray is about to happen. A danger which could consume Solitas forever. A danger also Erika cannot escape as only the descendants of the Clans of Elements have the power and at least the chance to withstand the threat. Not alone of course, only with united forces.\nGuns of Eschaton\n4Divinity\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\n$49.99\n$44.99\nPre-order\nGuns of Eschaton – December 8\nThe Old South is burning, but its legends are not quite (un)dead. Guns of Eschaton is a first-person soulslike shooter set in an apocalyptic Western by legendary art director Viktor Antonov ( Half-Life 2 , Dishonored , Prey , Fallout 4 , Wolfenstein: The New Order ). It is a land of dust, blood, false saints, broken history, and occult horror—a wasteland where the road to salvation is narrow and paved with spent shells and bodies that remember your name.\nPizza Slice\nGaming Factory S.A.\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\nGet it now\nPizza Slice – December 8\nMaster Italian Pizza in the Heart of New York! Take on the role of Tonio and manage the family pizzeria inherited from your grandfather. Experience the full scope of running a restaurant business in the middle of a bustling American metropolis, from shopping for ingredients and doing prep work to baking authentic Italian pizza.\nRaider Kid and the Ruby Chest\nFinite Reflection Studios\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\n$7.99\n$6.79\nPre-order\nRaider Kid and the Ruby Chest – December 8\nXBOX Play Anywhere\nParental supervision is overrated! Play as Alex, a kid who’s itching to explore the nearby ruins while everyone else is busy attending a lecture about… rocks?! As a mysterious voice calls you into action, unraveling the secrets of The Ruby Chest becomes the only way to go back home.\nMad Games Tycoon 2\nMarkt+Technik Verlag GmbH\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\n$19.99\nPre-order\nMad Games Tycoon 2 – December 9\nSmart Delivery / XBOX Play Anywhere\nFrom a studio in the garage to a gaming empire: Make video games history! Start in",
-      "categorias": [
-        "Great Games",
-        "ID@XBOX",
-        "Next Week on Xbox"
-      ]
-    },
-    {
-      "id": "8c34489ec08f092a",
-      "fuente": "Xbox Wire",
-      "idioma": "en",
-      "oficial": true,
-      "titulo": "Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania",
-      "link": "https://news.xbox.com/en-us/2026/12/04/elta-defy-all-gods-brings-companion-action-to-metroidvania/",
-      "fecha": "2026-12-04T14:00:00.000Z",
-      "resumen": "What could tie flowing melee combat, tight platforming and Metroidvania-inspired navigation together? The easy answer is Elta: Defy All Gods, our new action-platformer slated for release on February 2, 2027. Or, more precisely, a single but crucial element of it: the dragon companion that will accompany you on your journey – named, as you might […]\nThe post Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania appeared first on XBOX Wire .",
-      "contenido": "Summary Elta: Defy All Gods launches on February 2, 2027 for XBOX Series X|S. Elta, your dragon-god companion, unlocks new paths in true Metroidvania fashion and helps you in combat with abilities like Grapple, Ice Bomb and Sun Beam. A free demo is available on XBOX Series X|S until January 5, and pre-orders include the Vanguard Armor cosmetic skin.\nWhat could tie flowing melee combat, tight platforming and Metroidvania-inspired navigation together? The easy answer is Elta: Defy All Gods , our new action-platformer slated for release on February 2, 2027. Or, more precisely, a single but crucial element of it: the dragon companion that will accompany you on your journey – named, as you might already have guessed, Elta.\nFrom the inspirations behind Elta’s design to their role in gameplay, here’s how Elta (the dragon) makes Elta (the game) a unique 3D Metroidvania.\nFrom Ancient God to Companion: The Birth of a Duo\nIn this indie action-platformer, you play as Victus, an elite warrior-monk chosen by his space-faring tribe to find their lost god. When you find Elta, however, they’re imprisoned and in a diminished state, changing your mission: once you free them, you need to defeat their captors to find a way forward for your civilization. And your newfound companion will be key throughout the epic adventure you’re about to embark on.\nAs you hone your skills and improve your abilities, Elta grows stronger too: together, you will rise in power to face the increasingly arduous challenges in your way – from demanding platforming sections to group brawls and multi-phase boss fights. Surprisingly for a science-fantasy game, one of the key inspirations behind this duo is Banjo-Kazooie : while it has a completely different, cartoonish tone, the 1998 game helped pave the way for buddy systems in platforming games.\nFollowing the same spirit, Elta stays right by your side, using their powers to shape your progression in both combat and exploration.\nThe Key to Defying Gods? Having a Dragon in Your Toolkit.\nIn classic Metroidvania fashion, Elta often acts as a key, a way to progress further and reach previously inaccessible areas. In the free demo, now available on XBOX Series X|S, you quickly encounter gaps too wide to jump over. After exploring a bit, Elta evolves and grows more imposing wings, allowing you to glide over longer distances – just enough to reach the other side. This approach lets us expand both your toolkit and the playable area as the game progresses. Here are a few examples:\nGrapple: Hook pockets of energy with Elta to fling yourself forward\nIce Bomb: Freeze water, cogs or geysers to create platforms or unlock passageways\nSun Beam: Let Elta fire a beam of concentrated solar energy to heat or burn obstacles\nEltaport: Focus Elta’s energy to warp through space and time, teleporting you ahead\nMore unlockable Elta abilities await in the full game\nIn addition to this lock-and-key progression, Elta’s abilities are also very useful in combat, whether against groups of enemies or imposing bosses. Enemy groups often include Aberrant amplifiers, which are pockets of energy that can be targeted with elemental abilities to affect all foes – freezing them, burning them and more. The Grapple ability can also be used to remove shields, or close the distance with enemies quickly. And that’s not all: most powers can also be upgraded through a dedicated skill tree, for stronger effects.\nWatch Elta Evolve and Defeat the Gods on February 2, 2027\nAs you might have seen in the Companion Gameplay trailer, Elta won’t stay a tiny green dragon for the whole adventure. Defeating bosses will allow Elta to evolve, gain new powers and get closer to their original form: that of a divinity, worshipped by thousands.\nIf you want to try the beginning of this journey yourself, a free demo is available on XBOX Series X|S until January 5 , so now’s the time! Pre-ordering also gets you the Vanguard Armor , a special cosmetic skin for Victus. The full game launches on February 2, 2027 .\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\nGet it now\nThe post Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania appeared first on XBOX Wire .",
-      "categorias": [
-        "Great Games"
-      ]
-    },
-    {
-      "id": "9435925f14bd3053",
-      "fuente": "Nintendo Life",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
-      "link": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
-      "fecha": "2026-12-04T14:45:00.000Z",
-      "resumen": "It ain't looking good, folks.\nNintendo's confirmation that Kirby and the World Beyond is going to be a Game-Key Card went down like a lead balloon this week.\nIt seems, however, that the company might be leaning further toward the controversial format even more in the future, confirming in a recent statement that it determines \"the most suitable format for each game based on its content\". This seems to be a stark contrast to its earlier stance in which it said that Nintendo-developed games would be on full cartridges.\nRead the full article on nintendolife.com",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "3432f15f0cbb79a1",
-      "fuente": "Nintendo Life",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Community: It's Time To Rate Your Favourite Switch 1 & 2 Games This Year",
-      "link": "https://www.nintendolife.com/news/2026/12/community-its-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
-      "fecha": "2026-12-04T14:00:00.000Z",
-      "resumen": "G-O-T-Why? 'Cos I gotta.\nDecember is upon us and the GOTY cometh.\nThe bulk of 2026's video games are now out the door, so it's time to think back on those releases from the early months that couldn't possibly have come out this year...No, that can't be right... *quick google ... blimey, it did.\nRead the full article on nintendolife.com",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "d1863fc29fc9c7d6",
-      "fuente": "3DJuegos",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Maestros de The Witcher 3 y Cyberpunk 2077 están haciendo un 'The Last of Us con aliens'. Su primer tráiler deja claro que será duro y realista",
-      "link": "https://www.3djuegos.com/juegos/perfect-hosts/noticias/maestros-the-witcher-3-cyberpunk-2077-estan-haciendo-the-last-of-us-aliens-su-primer-trailer-deja-claro-que-sera-duro-realista",
-      "fecha": "2026-12-04T14:46:17.000Z",
-      "resumen": "El éxito de The Last of Us y Uncharted ha llevado a muchos estudios a experimentar con la fórmula de Naughty Dog , muy cinematográfica, con una perspectiva de cámara al hombro muy marcada y un sistema de combate pensado para entrar por los ojos. Ahora, un grupo de veteranos de la industria polaca que han trabajado en juegos como The Witcher 3 , Cyberpunk 2077 o Dying Light quiere probar suerte con su propia aventura de acción en tercera persona que emule los éxitos del estudio californiano. Bajo el nombre de Perfect Hosts , el primer videojuego de Bambaa Studio, presentado durante el PC Gaming Show: Most Wanted 2026 de anoche, apuesta por una ambientación y una temática únicas: nos llevará a Noruega tras una invasión extraterrestre que ha traído consigo un parásito que consume a los supervivientes.\nAunque detrás del proyecto encontramos a varios veteranos de la industria, destacan dos nombres: Bartek Witulski y Cezary Albinski, dos creativos con más de 20 años de experiencia en la industria. Mientras que Albinski ha trabajado para Electronic Arts y Ubisoft , Witulski cuenta con una extensísima experiencia en el mundo de la animación cinematográfica y ha trabajado con Pixar y Disney",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "c41efd85efe2d61c",
-      "fuente": "3DJuegos",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Todo lo que puedes perder en el Capítulo 2 de GTA 6",
-      "link": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/todo-que-puedes-perder-capitulo-2-gta-6",
-      "fecha": "2026-12-04T13:27:11.000Z",
-      "resumen": "Aunque tengas ganas de descubrir qué les espera a Jason y Lucia por Vice City, te recomiendo tomarte los capítulos de Grand Theft Auto 6 con mucha —sin pasarse tampoco— calma, ya que hay determinados objetos, misiones y actividades que dejarán de estar disponibles cuando avances en la historia, así que vamos a repasar todo lo que puedes perder en el Capítulo 2.\n¿Cuál es el punto de no retorno en el Capítulo 2?\nAlgo que tenemos que tender claro en cada capítulo si no queremos perdernos el contenido, es cuál es el punto de no retorno. Es decir, qué misión es a la que no tenemos que ir hasta que tengamos o hagamos todo lo que hay en la lista que te dejamos un poco más abajo. En este caso, la misión se llama \"Salida\" , pero tranquilo, no vamos a hacer spoilers.\nTodo lo que puedes perder antes de terminar el Capítulo 2 de GTA 6 A diferencia del Capítulo 1 , en este no perderemos el dinero que hayamos conseguido, por suerte. Sin embargo, podremos perder algunos coleccionables y contenido extra que solo podemos ver durante este capítulo.\nesto es lo que pierdes\nAcceso al Moterl Scarlett\nRevistas y folletos que hay por el Motel (Recepción, Cafetería...)\n3 Cromos coleccionables (Baño del Mot",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "cfe87de9f55308d7",
-      "fuente": "3DJuegos",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "EA quiere que su Iron Man esté a la altura de Spider-Man y ha empezado por renunciar a una de sus ideas más polémicas",
-      "link": "https://www.3djuegos.com/juegos/new-iron-man-video-game/noticias/ea-quiere-que-su-iron-man-este-a-altura-spider-man-ha-empezado-renunciar-a-sus-ideas-polemicas",
-      "fecha": "2026-12-04T13:16:21.000Z",
-      "resumen": "Han tenido que pasar más de cuatro años desde que Electronic Arts anunció que estaba trabajando en un videojuego protagonizado por Iron Man para que, por fin, hayamos podido echar un primer vistazo a la aventura de Tony Stark. Los responsables del remake de Dead Space quieren hacer con el vengador multimillonario lo que Insomniac Games consiguió con Spider-Man . Sin embargo, más allá de lo espectacular de su primer tráiler, Electronic Arts ha confirmado dos detalles que quizá muchos no esperaban de la compañía estadounidense: Marvel's Iron Man no tendrá microtransacciones y su versión física llegará con disco .\nCuriosamente, y aunque EA ha sido considerada una de las firmes defensoras de las microtransacciones y de los pases de batalla, la compañía de Andrew Wilson ha confirmado a IGN que el nuevo juego de Motive Studio prescindirá por completo de las microtransacciones . De hecho, es doblemente interesante porque, en un juego como este, con suficientes trajes y colores para justificar los micropagos, parece que las opciones de personalización estética se limitarán a lo que consigamos en el propio juego .\nPor otro lado, la compañía estadounidense también ha confirmado que Marvel's ",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "710db47343a2cd43",
-      "fuente": "Pure Xbox",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "'Xbox Enjoyed The Biggest Jump' - Series X|S Sales Increase By Over 250% In Latest UK Data",
-      "link": "https://www.purexbox.com/news/2026/12/xbox-enjoyed-the-biggest-jump-series-xs-sales-increase-by-over-250percent-in-latest-uk-data",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "resumen": "For the period of late October to November.\nWe've got some fresh data coming out about console sales in November this week, specifically for the UK market courtesy of The Game Business and Nielsen IQ, and it reveals that Xbox did extremely well for hardware sales.\nAccording to the latest data, Xbox Series X and Xbox Series S sales were up 263% in November compared to October, while they also increased 101% compared to November in 2025.\nRead the full article on purexbox.com",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "4ce7caa1cbb9bcb6",
-      "fuente": "Pure Xbox",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Feature: 25+ Of The Best Discounted Games & Add-Ons From Xbox's Black Friday Beyond Sale",
-      "link": "https://www.purexbox.com/features/25plus-of-the-best-discounted-games-and-add-ons-from-xboxs-black-friday-beyond-sale",
-      "fecha": "2026-12-04T14:00:00.000Z",
-      "resumen": "Games, add-ons and BEYOND!\nBlack Friday simply refuses to end, with Xbox's Black Friday Beyond sale offering a good selection of discounts on games and add-ons.\nThe Beyond sale mostly focuses on add-ons, so we're doing something a little different this time around. Not only will you find deals on full games, but you'll also spot several DLC packs in the mixer too. It's not the only sale active right now either, as Xbox's latest Publisher Spotlight Series slaps some decent discounts on select titles from Bandai Namco, MY.GAMES, Plaion, and PLAYISM.\nRead the full article on purexbox.com",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "2c6e7b97422f5c59",
-      "fuente": "Pure Xbox",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Six Xbox Game Pass Titles Get New Reveals At Most Wanted 2026 Showcase",
-      "link": "https://www.purexbox.com/news/2026/12/six-xbox-game-pass-titles-get-new-reveals-at-most-wanted-2026-showcase",
-      "fecha": "2026-12-04T13:00:00.000Z",
-      "resumen": "Including a brand-new Game Pass announcement.\nLast night, the PC Gaming Show's \"Most Wanted\" stream delivered a plethora of new Xbox reveals.\nOf the 20 Xbox announcements, six upcoming Xbox Game Pass titles received updated release window trailers, including a brand-new addition to the 2027's lineup. We got fresh looks at Stranger Than Heaven , The Expanse: Osiris Reborn , and a few others.\nRead the full article on purexbox.com",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "3d6b44471fb4daa1",
-      "fuente": "Gematsu",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Sanitarium Enhanced launches December 15 for PS5, Xbox Series, PS4, and PC, shortly after for Switch",
-      "link": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch",
-      "fecha": "2026-12-04T14:40:17.000Z",
-      "resumen": "Sanitarium Enhanced, a modernized and improved version of DreamForge Intertainment’s award-winning 1998 cult horror adventure …",
-      "contenido": "Sanitarium Enhanced, a modernized and improved version of DreamForge Intertainment’s award-winning 1998 cult horror adventure …\nSource",
-      "categorias": [
-        "PC",
-        "PS4",
-        "PS5",
-        "Switch",
-        "Xbox Series",
-        "Horror",
-        "Release Dates",
-        "Sanitarium Enhanced"
-      ]
-    },
-    {
-      "id": "0cf851011ad7dba3",
-      "fuente": "Gematsu",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
-      "link": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
-      "fecha": "2026-12-04T13:17:52.000Z",
-      "resumen": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on …",
-      "contenido": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on …\nSource",
-      "categorias": [
-        "PC",
-        "PS5",
-        "Smartphone",
-        "Xbox Series",
-        "Clips",
-        "Genshin Impact",
-        "miHoYo",
-        "Release Dates"
-      ]
-    },
-    {
-      "id": "a7fd562e49c59be8",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "One of Gaming's Best Trilogies Officially Ends Next Year",
-      "link": "https://www.polygon.com/the-talos-principle-3-release-date/",
-      "fecha": "2026-12-04T15:03:17.000Z",
-      "resumen": "The Talos Principle 3 will launch next spring, bringing Croteam's acclaimed puzzle series to a close.",
-      "contenido": "The Talos Principle 3 , the final installment of Croteam's critically acclaimed puzzle series, finally has a release date. It's set to launch on March 11, 2027 for PlayStation 5, Windows PC, and Xbox Series X.",
-      "categorias": [
-        "News",
-        "The Talos Principle 3"
-      ]
-    },
-    {
-      "id": "cd4dac1c56645a69",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Disney’s Hexed Released Date for Disney Plus, Streaming, Blu-ray, and DVD: Our Best Predictions",
-      "link": "https://www.polygon.com/disney-hexed-movie-streaming-release-date-vod-disney-plus/",
-      "fecha": "2026-12-04T15:03:04.000Z",
-      "resumen": "Here’s when you can open a portal to the world of witches in your living room",
-      "contenido": "Hexed puts a witchy spin on the Disney princess movie, following a rebellious teenage girl as she discovers her secret powers and birthright in the magical realm of Hexe. To help all witches and wizards oppressed by the wicked Queen Celeste (Jodie Foster), Billie (Hailee Steinfeld) needs to forge a better relationship with her overprotective mom, Alice (Rashida Jones). If you’re a big Disney fan or looking to prove to your kids that their parents can secretly be super cool, you might be wondering when Hexed will be available to watch at home. Here is our best estimate of when you’ll be able to open a portal to Hexe in your living room.",
-      "categorias": [
-        "FYI",
-        "Hexed",
-        "Disney",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "508fed90c4c940a3",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "'World’s First Soulslike FPS' Misses the Mark in Nearly Every Way",
-      "link": "https://www.polygon.com/guns-of-eschaton-impressions/",
-      "fecha": "2026-12-04T14:00:18.000Z",
-      "resumen": "Guns of Eschaton combines Soulslike genre conventions with FPS mechanics in the wild west to disappointing results.",
-      "contenido": "Melding the brutal difficulty, opaque storytelling, and labyrinthine level design of a Soulslike with the mechanics of a first-person shooter sounds like a winning formula on paper — video games have done nothing if not perfect shooting gameplay. However, Eschatology Entertainment’s approach to its western FPS falters with rigid mechanics that frustrate when fighting more than one enemy.",
-      "categorias": [
-        "Impressions",
-        "Guns of Eschaton",
-        "xbox",
-        "PlayStation",
-        "PC"
-      ]
-    },
-    {
-      "id": "9f961a98bc53c1f6",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "They're casting movies with AI... | Point It Out!",
-      "link": "https://www.polygon.com/video/they-re-casting-movies-with-ai-point-it-out/",
-      "fecha": "2026-12-04T13:51:22.000Z",
-      "resumen": "This week on Point It Out! Patches is walking Simone through the history of bringing actors back from the dead for film ... and now, for games. It's been done with photos and CGI, and now it's being done with AI voices and animation. Is this a matter of ethics... or plain old bad taste?In today's news, we also discuss the RuneScape hack, TGA Player's Voice nominations, and Grand Theft Auto 6's Billboard-topping soundtrack. Also, Patches makes Simone cry.",
-      "contenido": "This week on Point It Out! Patches is walking Simone through the history of bringing actors back from the dead for film ... and now, for games. It's been done with photos and CGI, and now it's being done with AI voices and animation. Is this a matter of ethics... or plain old bad taste?",
-      "categorias": [
-        "Video",
-        "Point It Out"
-      ]
-    },
-    {
-      "id": "4a1e3ad7c277e657",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "15 Years Later, the Star of 'Legend of Korra' Looks Back: \"All These Avatars Leave an Imperfect Past\"",
-      "link": "https://www.polygon.com/janet-varney-interview-avatar-korra-seven-havens/",
-      "fecha": "2026-12-04T13:00:18.000Z",
-      "resumen": "Janet Varney talks Korrassami, the truth behind all the online Korra hate, and her experience watching 'Avatar: Seven Havens'",
-      "contenido": "Varney is here to promote The Legend of Korra in Concert live tour, which kicks off in 2027 to celebrate the show's 15th anniversary, but our conversation touches on everything from her thoughts on Korra 's endlessly debated finale to her theories on where the \" Korra hate \" came from to how the latest Avatar series, Seven Havens , is engaging with the franchise at large. Each question evokes thoughtful and passionate answers from Varney, who's clearly never stopped engaging with the franchise and its fans.",
-      "categorias": [
-        "Interview",
-        "Avatar: Seven Havens",
-        "The Legend of Korra",
-        "Avatar: The Last Airbender",
-        "Avatar Aang: The Last Airbender",
-        "TV",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "161ef73c99884e09",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Lucasfilm Begins Casting for New Star Wars Movie, and It's Brilliant",
-      "link": "https://www.polygon.com/star-wars-episode-x-casting-begun-skywalker-saga/",
-      "fecha": "2026-12-04T12:53:37.000Z",
-      "resumen": "Jon Watts and Simon Kinberg's new Star Wars Skywalker trilogy is already looking for its leads.",
-      "contenido": "A new Star Wars Skywalker Saga is on the way— whether you want it or not . Jon Watts is directing, bringing experience from a galaxy far, far away through his work on Star Wars: Skeleton Crew . Simon Kinberg, known for the X-Men films and Star Wars: Rebels , will pen the story.",
-      "categorias": [
-        "News",
-        "Star Wars"
-      ]
-    },
-    {
-      "id": "7da36af86df2349e",
-      "fuente": "Eurogamer España",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Anunciado Alien Trilogy: Definitive Edition",
-      "link": "https://www.eurogamer.es/anunciado-alien-trilogy-definitive-edition",
-      "fecha": "2026-12-04T12:37:00.000Z",
-      "resumen": "Atari y Nightdive Studios han anunciado su pr&oacute;ximo proyecto conjunto: Alien Trilogy Definitive Edition.\nLeer más",
-      "contenido": "",
-      "categorias": [
-        "Alien Trilogy: Definitive Edition",
-        "Atari",
-        "Nightdive Studios",
-        "Nintendo Switch",
-        "Nintendo Switch 2",
-        "PC",
-        "PS4",
-        "PS5"
-      ]
-    },
-    {
-      "id": "a56b8e3c68ed2fea",
-      "fuente": "Eurogamer España",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Thief: Reign of Ash es lo que nunca esperarías: un roguelike de construcción de mazos de Thief",
-      "link": "https://www.eurogamer.es/thief-reign-of-ash-es-lo-que-nunca-esperarias-un-roguelike-de-construccion-de-mazos-de-thief",
-      "fecha": "2026-12-04T12:21:00.000Z",
-      "resumen": "Waves All Day, el estudio fundado por los co-creadores de la trilog&iacute;a original Thief, Randy Smith Evergreen y Daniel Thron, han anunciado un roguelike de construcci&oacute;n de mazos ambientado en dicha franquicia.\nLeer más",
-      "contenido": "",
-      "categorias": [
-        "PC",
-        "Roguelike",
-        "Sigilo"
-      ]
-    },
-    {
-      "id": "36e0dddee091e18f",
-      "fuente": "IGN",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "More Previously Unseen Clips of Avengers: Doomsday Are Hitting the Internet",
-      "link": "https://www.ign.com/articles/more-previously-unseen-clips-of-avengers-doomsday-are-hitting-the-internet",
-      "fecha": "2026-12-04T14:17:55.000Z",
-      "resumen": "More previously unseen clips of Avengers: Doomsday are hitting the internet as its official release date nears.",
-      "contenido": "More previously unseen clips of Avengers: Doomsday are hitting the internet as its official release date nears.\nGood Morning America today showed off Chris Hemsworth’s Thor battling Robert Downey Jr.’s Doom on the same battlefield we’ve seen so much of in pre-launch trailers and TV spots. We have a better, longer look at how this fight players out in the clip, below. Thor, wielding Stormbreaker, strikes the ground, sending lightning bolting towards Doom. Doom effortlessly defends himself, raising a fist wreathed in green magic that in turns raises material from the ground to form an absorption shield of sorts.\nDoom then uses his other hand to send the material back at Thor, who tries in vain to strike it down. Thor is overwhelmed by the material and, as it snakes around him, is raised into the air. Is this the end of the God of Thunder?\nAt this point, a stretched hand from Pedro Pascal's Reed Richards intervenes, dragging Doom’s fist away and forcing the villain to turn and face Mister Fantastic. “Did you do this?” Richards asks, despair in his face. “Victor did you do this? Answer me Victor!!!!”\n“There is a greater plan,” Doom replies, calmly. It's clear from this clip that Reed Richards and his rubbery limbs pose little threat, but Doom's willingness to listen and even eventually answer Richards' plea suggests the two understand each other on some level.\nRobert Downey Jr., Letitia Wright, Pedro Pascal and Anthony Mackie share an exclusive clip from the highly anticipated \"Avengers: Doomsday.\" https://t.co/J1y5LGEyhI\n— Good Morning America (@GMA) December 4, 2026\nThat’s where the clip ends, but we also have descriptions and even leaked footage of an extended version of the “to me, my X-Men” battle section of the official final Avengers: Doomsday trailer, shown at CCXP Brazil overnight. Yes, predictably, someone filmed the footage on their phone and put it on the internet, despite warnings not to do so.\nHere we see our heroes defeat a number of Sentinels, with Gambit in particular showing what he can do. Richards hurls the much-loved mutant into the air and towards a Sentinel, who he stabs with his staff. Gambit leaps away, loading the robot up with charged cards. He lands and walks towards the camera, saying: “Bang. You dead.” Cyclops then rips his visor off to send an overpowered optic blast into the enemy robots.\nAs we're nearing the release of Avengers: Doomsday, we're getting snippets of new footage that shine a light on what we think is the early part of the movie and this big battle against Doom and the Sentinels. Last month, another TV spot showed Steve Rogers apparently trying to break into a tomb in Latveria , which we think is home to Doom’s deceased son, Malachi von Doom. If that’s true, why is Steve trying to do this? To resurrect him?\nElsewhere, we have news of plans for a special tribute to Patrick Stewart , a first look at Kelsey Grammer's Beast , and fears over Bucky’s fate . We've also had the Avengers: Doomsday scene in Spider-Man: Brand New Day's theatrical re-release leak online , teasing what's to come. This week, the Russo brothers insisted there are really only two MCU movies or TV shows you need to see to understand Avengers: Doomsday , so don't worry too much about homework.",
-      "categorias": []
-    },
-    {
-      "id": "f48dfb7f14bb7ec0",
-      "fuente": "IGN",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Path of Exile 2: First Impressions of the Big 1.0 Release",
-      "link": "https://www.ign.com/articles/path-of-exile-2-first-impressions-of-the-big-10-release",
-      "fecha": "2026-12-04T14:00:00.000Z",
-      "resumen": "Playing these two new classes back-to-back in the same section of Act 5 really did a great job of highlighting just how different Path of Exile 2 plays depending on the character you choose to play as – the fact that they’ll be added to an already impressive roster of classes that offer entirely different experiences is downright impressive. Combined with some of the better levels and bosses Path of Exile 2 has offered so far, this 1.0 is shaping up to be everything I’d hoped it’d become ever since I first started playing early access in 2024.",
-      "contenido": "Key Preview Takeways:\nIt's been fun to return to Oriath and see what it looks like in the wake of the events of Path of Exile 1. The Shadow class is not easy to pick up and play but their stealth capabilities make them very intriguing. The Duelist has a unique parry mechanic and an even more unique squire who follows you around and carries your extra stuff. I’ve already put hundreds of hours into Path of Exile 2’s Early Access version, and even with an incomplete story, an endgame that could use some iteration, and boss fights that tended to drag on a bit too long, it’s already just about the best ARPG you can play right now. But after over six hours playing Act 5 of Path of Exile’s campaign using the extremely badass Duelist and Shadow classes, I’m more confident than ever that this unbelievably complex ARPG is on track to fulfill its true potential when it gets its 1.0 launch next week. The new areas are super creative, filled with optional stuff to find, and have some of my favorite boss fights to-date, and both of the new classes add completely fresh ways to play in a game that’s already got an insane amount of replayability and build diversity. Obviously, I’ve got a couple hundred hours more to play before I can tell how well it stands the test of playtime, but based on this sizable tour of some of its new content, I’m already pretty blown away by how far this game has come.\nAs a big fan of Oriath’s Ancient Rome-inspired aesthetic and its central role in the first Path of Exile game, one of the most exciting parts of my time playing the new content in Path of Exile 2 is returning to this iconic setting. Now in complete ruins after the events of the first game, Oriath now looks a lot closer to what its inspiration looks like today, and its pristine columns and beautiful statues are broken, corrupted, and sometimes literally come alive to try and murder you and your friends. Plus, it's filled with plenty of callbacks to its original manifestation, like one part where I returned to the Grand Arena (which now is looking much worse for wear) to battle its maniac gladiatorial champion.\nBut it's not just the aesthetics and lore that made this new act land as well as it did – it’s also just how much better this act feels overall when compared to the the four we’ve gotten so far. Developer Grinding Gear has clearly leveled up its game when it comes to level design, particularly when it comes to optional activities to find, like puzzles hidden about that dish out some loot when solved, or completely missable bosses that feel much closer to the major mandatory fights in terms of quality and difficulty. Especially in circumstances where I only have a limited time to play, I’m typically the type to make a beeline for the main content since it’s usually the best stuff anyway, but Act 5 made that much harder to do, and I found myself doubling back to check out every nook and cranny a whole lot more than I usually do in ARPGs.\nDeveloper Grinding Gear has clearly leveled up its game when it comes to level design, particularly when it comes to optional activities to find. It certainly helped to keep my attention that I was doing so while playing the two new classes that are being added to PoE 2 as part of its 1.0 debut: the Duelist and the Shadow. How differently each of Path of Exile’s classes play has always been an enormous draw to this ARPG, and these two are certainly no exception.\nI started out playing as the new rogue/stealth-based class called the Shadow, which had me evading the enemy’s attention, deploying a bevy of traps, and dashing around the map like a ninja. I was skeptical about how stealth mechanics would shake out in an ARPG, but my initial impression at least is that this high-skill class works a whole lot better than I imagined. Diving into stealth to heal up, reposition yourself, and lay down traps before diving back into the fray is not only a whole lot of fun, but incredibly deadly if you plan your trap combinations correctly. That said, jumping right into a level 50 build with this class wasn’t very easy to do, and I was frankly pretty rubbish at playing as the Shadow, and got myself killed a whole bunch while trying it out. Still, there’s enough that I liked about it that I could definitely see challenging myself to master this class when I’m able to figure out how it works, one step at a time.\nI also tried out the Shadow in co-op, just to see how the heck stealth mechanics worked when you had another player in the party, and that ended up being a better experience than I expected as well. There was the infrequent occasion when I’d go into stealth and throw a bunch of traps, only for my co-op partner to kill the thing I was planning on blowing up, but for the most part it was actually pretty great to have a friend serve as a distraction while I made myself scarce and prepared my next assault from the shadows. Plus, if things get too hairy, it’s nice to be able to dive into stealth and revive my friend before the bad guys caught up with me.\nThe Duelist, on the other hand, was a lot more immediately approachable – not because it’s simpler, per se, but because its mechanics are a lot more standard fare in other action games. As a swordfighter, the main mechanic of this class is the ability to parry the blows of enemies, opening them up to a world of hurt when you counterattack. In the particular build I was dealt, I relied on bleed damage that did incredible amounts of DPS in a short window, so long as I first had the patience to block the enemy’s attack. I was particularly impressed by how well this character performed when pitted against bosses, and one of the early big bads that was absolutely kicking my butt when I played as the Shadow was brought low on my first try as the Duelist, who stopped his attacks dead in his tracks and laid down the law in response.\nAlso, I’d be remiss if I didn’t mention that I also got to try out the Knight subclass that unlocks as you near the e",
-      "categorias": []
-    },
-    {
-      "id": "6a72d1261c585c52",
-      "fuente": "IGN",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did",
-      "link": "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
-      "fecha": "2026-12-04T13:37:28.000Z",
-      "resumen": "GTA 6 head of development Rob Nelson has explained how the decision to bake the need to accumulate money directly into the game's narrative stemmed from a realisation neither GTA 5 or Red Dead Redemption 2 nailed their approach to its players’ in-game fortunes.",
-      "contenido": "GTA 6 head of development Rob Nelson has explained how the decision to bake the need to accumulate money directly into the game's narrative stemmed from a realisation neither GTA 5 or Red Dead Redemption 2 nailed their approach to its players’ in-game fortunes.\nSpeaking with The Washington Post , Nelson said GTA 5 ultimately left players in “a sort of purgatory” after finishing the story, with enormous fortunes and very little to actually ever spend it on. Indeed, if you played GTA 5’s in-game stock market efficiently, money effectively became meaningless. Nelson believes RDR 2’s donation system was also lacking.\n“The ideas of selfishness and selflessness have been percolating for a while,” said Nelson. “The issue is that we didn’t balance it appropriately. We never made you go out and get money to advance the narrative. It was there, but we didn’t commit to it as fully as we could have.”\nResultingly, GTA 6 is Rockstar’s attempt to actually make money matter more than ever before. That is, you’re not just scraping together cash to purchase guns, cars, customisation, clothes, and consumables — you’re saving to make the future Jason and Lucia are seeking to escape to a reality.\n“What is a GTA, how can we make it different?” said Nelson. “I think if we can give players an objective that is larger than yourself, then you have this friction within yourself as a player. The notion that GTA is an acquisitive power fantasy, it absolutely still is that, but what if there’s something else? How much do you want to sacrifice for your characters, and what they want?”\nWhile Jason and Lucia ultimately find themselves living the high life in the lead up to GTA 6’s closing stanza, Nelson notes their ultimate goal of running away hasn’t changed. It for this reason the idea of Jason and Lucia acquiring real estate and setting up a full-scale criminal empire within Vice City, a GTA Online-inspired philosophy some players are lamenting the lack of in GTA 6, wouldn’t make sense in this particular story.\n“That is what we call your endless summer,” said Nelson. “You can have as much stuff as you want, but your characters aren’t free, and they can’t have what they ultimately set out wanting. To finish, you have to set them free one way or another.”\nWe’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more.",
-      "categorias": []
-    },
-    {
-      "id": "e264231cde0f47c6",
-      "fuente": "Vandal",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "GTA 6 y su m�sica ser�n protagonistas en The Game Awards 2026: anunciada una actuaci�n especial en directo",
-      "link": "https://vandal.elespanol.com/noticia/2026338031/gta-6-y-su-musica-seran-protagonistas-en-the-game-awards-2026-anunciada-una-actuacion-especial-en-directo/",
-      "fecha": "2026-12-04T15:04:00.000Z",
-      "resumen": "Grand Theft Auto VI, gran candidato a llevarse el premio principal de The Game Awards 2026, contar� con una actuaci�n musical de su banda sonora.\nAunque el aut�ntico inter�s por seguir The Game Awards 2026 en la madrugada del 11 de diciembre -a la 1:30 horas en la pen�nsula espa�ola - est� en ver las pr�ximas novedades de la industria, y los juegos premiados del a�o, los fans de Grand Theft Auto VI tienen un motivo m�s para verlo: una actuaci�n especial dedicada a su m�sica.\nEntre premios y nuevos tr�ilers, The Game Awards tambi�n suele ofrecer algunos conciertos de los t�tulos destacados de cada edici�n . En 2025 por ejemplo se pudo escuchar a Evanescence con la interpretaci�n del tema Afterlife para presentar la temporada 2 de la serie de Devil May Cry , y la gala comenz� con uno de los temas de Clair Obscur: Expedition 33 , gran triunfador del a�o pasado.\nAhora el organizador y presentador Geoff Keighley ha publicado en X que una de las actuaciones de la noche ser� The Music of Grand Theft Auto VI . No lo ha mencionado directamente, pero es posible que cuente con la presencia de Justice, compositores de la banda sonora original .\nUna noche donde GTA 6 puede ser el gran protagoni",
-      "contenido": "",
-      "categorias": [
-        "PS5 XSX"
-      ]
-    },
-    {
-      "id": "1ab3fd50a25b0d3b",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Dispatch Season 2 Has Finally Been Officially Announced",
-      "link": "https://www.polygon.com/dispatch-season-2-finally-confirmed/",
-      "fecha": "2026-12-04T15:18:19.000Z",
-      "resumen": "Dispatch developer AdHoc Studio has confirmed the superhero narrative game will get a second season after all",
-      "contenido": "AdHoc Studio's 2025 choice-based superhero comedy Dispatch was a standout in a year packed with great games. Made by a team of former Telltale developers , Dispatch has top-notch writing and a star-studded cast featuring Breaking Bad 's Aaron Paul alongside industry vets like Travis Willingham and Laura Bailey. Fans have been asking for a second season, and the studio has confirmed one is in the works.",
-      "categorias": [
-        "News",
-        "Dispatch",
-        "Comedy"
-      ]
-    },
-    {
-      "id": "affae2cdab0a94c4",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "The 10 Greatest Marvel Video Games In History",
-      "link": "https://www.polygon.com/best-marvel-games/",
-      "fecha": "2026-12-04T15:08:12.000Z",
-      "resumen": "The best Marvel games of all time run the gamut across genres. Here are the best Marvel video games of all time.",
-      "contenido": "Marvel heroes have been mainstays in video games since 1982, when Spider-Man first swung onto the Atari 2600 in a titular outing. But not every attempt to bring the dynamic heroes to digital life has met with success (if you don’t remember The Uncanny X-Men on the NES, your life is better for it).",
-      "categorias": [
-        "Polygon Lists",
-        "Marvel"
-      ]
-    },
-    {
       "id": "45b5547264619a40",
       "fuente": "PC Gamer",
       "idioma": "en",
@@ -878,20 +190,6 @@
       "link": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
       "fecha": "2026-12-04T16:54:34.000Z",
       "resumen": "A new update is out for Marvel's Wolverine , and it brings sizable changes to Insomniac's take on the not-so-merry mutant. Overall, players can expect a new suit, Nightmare Trials, combat updates, quality-of-life improvements, and--ironically for a game about an almost-unkillable mutant--a new permadeath mode. The update follows several other recent updates to Marvel's Wolverine, which added visibility toggles and support for the new QSSR mode on base PS5 consoles.\nFirst off, you can unlock Wolverine's new suit by completing the new Nightmare Trials. Inspired by X-Men '97, Bone Claw Animated is a cel-shaded take on the fan-favorite brown-and-tan costume. As for those new Nightmare Trials, there'll be four in total: an Endless trial, a Boss Rush trial, a Team Up trial, and a Destructive trial. An Endless Gauntlet mode will also let you fight away to your heart's content, and the more waves you claw through, the tougher the mode gets. There's also a slight roguelite edge, as you can choose between various idols to buff your skills or make things even harder with debuffs. Progress will also see several of Wolverine's allies join the fray, like Jean Grey, Mystique, and Sabretooth.\nIf y",
-      "contenido": "",
-      "categorias": [
-        "Gaming,News"
-      ]
-    },
-    {
-      "id": "873ee2a265bfa4a5",
-      "fuente": "GameSpot",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "GTA 6’s Music Will Take Center Stage At The Game Awards",
-      "link": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
-      "fecha": "2026-12-04T15:13:10.000Z",
-      "resumen": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards. A special live musical performance will be held at the show, though it's not yet clear who will be in the lineup.\nThis is part of a longstanding tradition at The Game Awards, where artists behind the soundtracks of critically acclaimed games appear on stage each year. Last year saw Lorién Testard & Alice Duport-Percier perform \"Une vie à t'aimer\" from Clair Obscur: Expedition 33, and other notable musical moments from TGA history include the Old Gods of Asgard doing a live performance of \"Herald of Darkness\" from Alan Wake 2, Hozier & Bear McCreary presenting \"Blood Upon the Snow\" from God of War Ragnarok, and Lyn Inaizumi performed \"Last Surprise\" from Persona 5.\nFor GTA 6, the game has two soundtracks. The first features 34 licensed tracks by multiple artists, including old-school hits like Tom Petty's \"Love Is a Long Road\" and Phil Collins's \"Against All Odds.\" Several of those songs are also woven into memorable montage moments in GTA 6, including Carly Rae Jepsen's \"Run Away With Me,\" which has re-entered several music charts in recent weeks.\nThen there's the original GTA 6 soundtrack produce",
       "contenido": "",
       "categorias": [
         "Gaming,News"
@@ -1401,34 +699,6 @@
       ]
     },
     {
-      "id": "75b2370d3878e4ea",
-      "fuente": "Vandal",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "El nuevo juego de Conan el B�rbaro ya se puede probar en Steam: As� es su RPG de acci�n roguelite",
-      "link": "https://vandal.elespanol.com/noticia/2026338033/el-nuevo-juego-de-conan-el-barbaro-ya-se-puede-probar-en-steam-asi-es-su-rpg-de-accion-roguelite/",
-      "fecha": "2026-12-04T15:18:00.000Z",
-      "resumen": "Conan: The Black Pyramid, el nuevo RPG de acci�n con elementos roguelite ambientado en el universo de Robert E. Howard, ha iniciado su primera prueba cerrada en Steam.\nGrindstone Games ha anunciado que ya est� disponible la primera prueba cerrada de Conan: The Black Pyramid , un nuevo RPG de acci�n con elementos roguelite basado en el universo de fantas�a heroica creado por Robert E. Howard. El juego llegar� a PC a trav�s de Steam en 2027, pero los interesados ya pueden solicitar acceso para probarlo.\nPara participar en esta primera fase de pruebas basta con acceder a la ficha del juego en Steam y pulsar el bot�n 'Solicitar acceso' . Al tratarse de una prueba cerrada, la inscripci�n no garantiza el acceso inmediato al juego.\nUna aventura de acci�n que cambia en cada partida\nPresentado recientemente durante la ceremonia de los Golden Joystick Awards, Conan: The Black Pyramid cuenta con la licencia oficial de las obras de Howard y nos permitir� controlar a tres de sus personajes: Conan el B�rbaro, Solomon Kane y Dark Agnes .\nV�deo:\nLa aventura nos llevar� al interior de una misteriosa pir�mide cuya estructura cambia con cada partida , oblig�ndonos a adaptarnos constantemente a nuevos",
-      "contenido": "",
-      "categorias": [
-        "PC"
-      ]
-    },
-    {
-      "id": "30e3af1021643924",
-      "fuente": "Vandal",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Prep�rate para The Game Awards y consigue los mejores juegos del a�o al mejor precio en Instant Gaming",
-      "link": "https://vandal.elespanol.com/noticia/2026338032/preparate-para-the-game-awards-y-consigue-los-mejores-juegos-del-ano-al-mejor-precio-en-instant-gaming/",
-      "fecha": "2026-12-04T15:15:00.000Z",
-      "resumen": "Instant Gaming, la tienda de claves de videojuegos y otros productos digitales, tiene ofertas de m�s del 50 % de descuento en los candidatos a GOTY y a otras categor�as de The Game Awards.\nOfrecido por Instant Gaming.\nEn la madrugada del 10 al 11 de diciembre conoceremos cu�les son los mejores videojuegos de 2026 , seg�n la opini�n de la prensa y los creadores de contenido internacionales. Para llegar con los deberes hechos, Instant Gaming ofrece descuentos en varios de los candidatos a GOTY y otras categor�as de The Game Awards .\nInstant Gaming es la tienda digital donde los jugadores pueden encontrar ofertas en todos los productos que necesiten: claves de videojuegos para las diferentes plataformas, expansiones, contenidos adicionales, monedas pr�mium y suscripciones a cat�logos de juegos, entre otras cosas. Adem�s, la tienda sortea 50 tarjetas regalo de 20 euros a quienes voten por el GOTY en su Discord .\nSemanalmente, en Vandal seleccionamos una decena de juegos para PC con rebajas atractivas. En esta ocasi�n, nos hemos ce�ido a t�tulos nominados en The Game Awards 2026 , tanto entre los nominados a Juego del A�o como otros t�tulos de calidad que se han ganado su puesto en otra",
-      "contenido": "",
-      "categorias": [
-        "PC"
-      ]
-    },
-    {
       "id": "120e685951929a0f",
       "fuente": "Polygon",
       "idioma": "en",
@@ -1672,20 +942,6 @@
       "contenido": "",
       "categorias": [
         "News,Tabletop & TCGs"
-      ]
-    },
-    {
-      "id": "201598637f46107a",
-      "fuente": "GameSpot",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Game Informer Veterans Respond To GameStop’s Attempt To Auction Off Vault",
-      "link": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/",
-      "fecha": "2026-12-04T15:05:27.000Z",
-      "resumen": "GameStop announced its plans to auction off items from the Game Informer Vault on eBay on December 2 and was met with immediate backlash. Since then, several current and former Game Informer staff members have reacted to the situation, while GameStop appears unconcerned by the backlash.\nGame Informer staff gathered this massive library of games, consoles, and other development-related materials over decades, but GameStop kept it when it shut the publication down in 2024 (the magazine was revived in 2025 by Gunzilla). In a statement provided to GameSpot, though, GameStop saw this vault as an opportunity to sell collectibles rather than a collection it could help preserve.\n\"These items are part of a collection accumulated by Game Informer over the years,\" a GameStop representative said. \"The fact that something was originally distributed for editorial or promotional purposes doesn’t preclude it from becoming a collectible. In fact, limited distribution, rarity, and original provenance are often what make these items desirable to collectors. Promotional movie posters, advance copies of books, and original marketing memorabilia have been bought and sold by collectors for decades. We do",
-      "contenido": "",
-      "categorias": [
-        "Gaming,News"
       ]
     },
     {
@@ -4514,13 +3770,198 @@
       "resumen": "Your mid-December XGP lineup.\nIt's almost time for a new week of Xbox Game Pass titles! There's still quite a lot to come before the end of the month, including seven games expected to join the service between December 7th and 11th.\nThe reason we say \"expected\" is because three of the titles were quietly revealed by Xbox a few days ago, and then suddenly removed from the Coming Soon section of the Xbox Game Pass app a little later. These are the three Bioshock titles scheduled for December 10th, so perhaps they weren't supposed to be revealed so early.\nRead the full article on purexbox.com",
       "contenido": "",
       "categorias": []
+    },
+    {
+      "id": "70e1846afb4816ed",
+      "fuente": "PC Gamer",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+      "link": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+      "fecha": "2026-12-06T15:04:07.000Z",
+      "resumen": "\"We learned a lot about the fundamentals of the engine from System Shock 2.\"",
+      "contenido": "Thief: The Dark Project Remastered is probably the best overhaul Nightdive Studios has produced. But the excellent redux of Looking Glass' classic stealth game didn't arrive from nowhere. Alongside the general experience Nightdive has built up over the last fourteen years, Thief's remaster was more specifically aided by Nightdive's work on last year's redux of System Shock 2 .\nIn a chat over email with PC Gamer's Ted Litchfield, Thief's Remastered's co-producers Daniel Grayshon and Grover Wimberly IV explained how working on Looking Glass' sci-fi horror game helped prepare them for the Thief project. \"A high priority for us was to keep as much of the System Shock 2: 25 th Anniversary Remaster team intact for Thief: The Dark Project Remastered,\" Wimberly explained.\nWimberly emphasised how retaining the team's institutional knowledge contributed to the success of the latter project. \"Adapting and fixing the Dark Engine during the development of SS2 25 th made development of Thief TDP Remastered a lot easier for us. Keeping those learnings from title to title with games using the same engine and using the same team definitely made things quicker and more efficient this time around.\"\nGrayshon echoes Wimberly's point regarding understanding System Shock 2's tech. \"We learnt a lot about the fundamentals of the engine from System Shock 2, and we've been able to establish a rock-solid base in our Kex Engine.\" This doesn't mean remastering Thief was easy, however. Grayshon cites an example where the project posed an unexpected challenge:\n\"As we dug through the code we had, we found that the original Thief script files were missing from the assets. Shock 2's mission structure isn't at all life Thief, so we had to start almost from scratch, working out, reverse engineering what we could, and getting some valuable help from some community members along the way,\" he explains. \"Without that input, we would have struggled even more than we did!\"\nIt might seem obvious that keeping your development team together results in better games, but as has been demonstrated repeatedly by the enormous number of layoffs over the last few years, it's a lesson the games industry seems determined not to learn. This is equally true for big teams as well as smaller ones like Nightdive. At Rockstar Games, for example, 21% of its employees have been at the studio for more than ten years, which undoubtedly had factored into the quality of Grand Theft Auto 6 .\nIt will be interesting to see if and how Nightdive carries this momentum forward, not least because there's one last Dark Engine game yet to be remastered by Nightdive or anyone else— Thief 2: The Metal Age . Back in September, Ted argued that any Thief 2 remaster ought to resurrect the planned, but never realised Thief 2: Gold levels, which would certainly be fascinating. But based on the overall quality of Thief Remastered and its expansion The Tarnished Mirror, built by The Black Parade creators Feuillade Industries, I would happily guzzle down any extra Thief that might be produced by this excellent team.\n2026 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "categorias": [
+        "Sim",
+        "Games"
+      ]
+    },
+    {
+      "id": "a0cd922816a9c32a",
+      "fuente": "PC Gamer",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
+      "link": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/",
+      "fecha": "2026-12-06T15:00:00.000Z",
+      "resumen": "Those geese are going to be the death of me.",
+      "contenido": "As a kid, I could never understand the appeal of mindfulness. Sitting in one place meditating or colouring something in for hours on end—I think I'll pass. But as I've gotten older, I've begun to appreciate the power of a colouring book. Perhaps it's an ache for simpler times, but finding meditative ways to relax sounds pretty good to me now.\nIn comes Woodo , which is essentially the mindfulness colouring book of puzzle games. It follows some simple stories like that of a little fox who moves to the countryside to take a break from all the buzz of the city and the relentless grip of the internet. As the story progresses you fill in the gaps by piecing together each diorama.\nAll you have to do is drag objects to the spot where they should fit, bringing colour and life to the story as you go. It's not a particularly hard puzzle game, but it's still very rewarding. There are farm animals like geese and bulls that are hellbent on causing mischief, like chasing you around and trying to steal your backpack. Once you complete their model, you can actually see them act out their schemes.\nThere's also enough going on in each scene that, on occasion, I'd really have to search for where the last piece goes. I spent an embarrassing amount of time trying to find where to place a little fly. After practically turning the puzzle on its head, I ended up finding its spot on top of one of the window shutters.\nWoodo is simple, sweet, and calming. It's a nice break from my piles of mind-boggling word puzzles or detective games like my beloved Return of the Obra Dinn , because sometimes all you need in your life is a colour puzzle about a little fox and some mischievous geese.\nSteam sale dates : When's the next event?\nEpic Store free games : What's free right now?\nFree PC games : The best freebies you can grab\n2026 games : This year's upcoming releases\nFree Steam games : No purchase necessary",
+      "categorias": [
+        "Puzzle",
+        "Games"
+      ]
+    },
+    {
+      "id": "621d42049e0dd3e1",
+      "fuente": "PC Gamer",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
+      "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+      "fecha": "2026-12-06T13:03:57.000Z",
+      "resumen": "\"Everything you see, touch and play was made by talented human hands.\"",
+      "contenido": "Back in January, Berserk Games announced a massive update for its digital boardgame platform Tabletop Simulator, one that overhauls the game with a massive array of new features. Dubbed Tabletop Simulator 2.0, the update completely replaces the interface with more modern, customisable menus, adds a new object editor, introduces support for 16 players, improves support for VR, refreshes the physics engine, and does significantly more.\nLast week, that update was finally released into public beta. But the response from the community has not been as wildly enthusiastic as you might expect. The Steam discussions for the 2.0 update's announcement post are riddled with accusations that the update has been created using AI. \"I have a lot of concerns with the new UI and potential undisclosed AI usage,\" writes one user. \"Don't force your AI slop down everyone's throats,\" writes another.\nYesterday, Tabletop Simulator's creator took to Reddit to address the community's suspicions, refuting categorically the notion that Tabletop Simulator features AI assets. \"Tabletop simulator has zero AI assets in the game or outside it,\" wrote Jason Henry, who goes by the online handle Knils. \"That's why you won't see an AI disclosure on our Steam store page. Everything you see, touch and play with was made by talented human hands.\"\nAs explained in Berserk Games' Steam post, Tabletop Simulator's 2.0 update does facilitate \"AI-powered modding,\" which may be where some of these accusations have stemmed from. Through CLI (command-line interface) and MCP (model context protocol) integration, the 2.0 update lets users \"connect your own AI assistant to the game, allowing it to help you find and use tools you might have previously overlooked, automate tedious tasks and assist you in building the perfect mods and creations.\"\nTo be clear, this is not the same thing as Tabletop Simulator integrating or being made with AI itself. That said, it's interesting to note that Knils refers specifically to \"AI assets\" rather than AI more broadly, thus leaving open the possibility that AI coding tools were used in the production of Tabletop Simulator's 2.0 update. Numerous comments in the Steam discussions refer to the update as \"vibecoded slop\" or \"LLM slop\", suggesting that the UI looks like something an LLM would come up with.\nAgain, though, this could be a misguided extrapolation based on the 2.0 update's support for third-party AI assistance. It's another example of how, whether justified or not, the mere existence of AI has sowed suspicion into so many of our interactions with everyday software.\nI've reached out to Berserk Games regarding the studio's stance on AI coding tools and will update this story if I receive a response. There's no final release date for Tabletop Simulator's 2.0 update yet, but if you want to take a look at it for yourself, you can do so by enabling the public beta branch via the 'Game Version & Betas' tab in the game's Properties menu on Steam.\n2026 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "categorias": [
+        "Game Development",
+        "Gaming Industry"
+      ]
+    },
+    {
+      "id": "e832da779592fc5f",
+      "fuente": "Gematsu",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Fareidolia AGF 2026 developer commentary demo gameplay",
+      "link": "https://www.gematsu.com/2026/12/fareidolia-agf-2026-developer-commentary-demo-gameplay",
+      "fecha": "2026-12-06T10:15:14.000Z",
+      "resumen": "Publisher Nexon and developer IO DIVISION have released a 20-minute demo gameplay video of Fareidolia, …",
+      "contenido": "Publisher Nexon and developer IO DIVISION have released a 20-minute demo gameplay video of Fareidolia…\nSource",
+      "categorias": [
+        "PC",
+        "Smartphone",
+        "AGF 2026",
+        "Clips",
+        "Fareidolia",
+        "Gameplay",
+        "IO DIVISION",
+        "Nexon"
+      ]
+    },
+    {
+      "id": "850b56484390dd67",
+      "fuente": "Push Square",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Silver Palace's Resident Evil-Inspired Gothic Multiplayer Mode Fully Revealed for PS5",
+      "link": "https://www.pushsquare.com/news/2026/12/silver-palaces-resident-evil-inspired-gothic-multiplayer-mode-fully-revealed-for-ps5",
+      "fecha": "2026-12-06T14:30:00.000Z",
+      "resumen": "Coming free in a future update.\nSilver Palace is a Victorian open world RPG that’s launching on 14th December for PS5, and you can read my full report on its pre-launch blowout through here .\nHowever, you may recall at Gamescom earlier this year, Elementa teased a Resident Evil -inspired online multiplayer mode for the title.\nRead the full article on pushsquare.com",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "21c97845b4ca809f",
+      "fuente": "Push Square",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "This Is Your Next Free PS5 RPG Obsession",
+      "link": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession",
+      "fecha": "2026-12-06T14:00:00.000Z",
+      "resumen": "Fairy tale fun.\nSilver Palace is capping off an extremely busy year for new PS5 releases, but it looks like it’s going to help 2026 go out with a bang. It’s coming out on 14th December.\nI briefly played this upcoming free-to-play RPG earlier in the year and was a little underwhelmed by its similarities to other titles in the genre.\nRead the full article on pushsquare.com",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "02bd1a607767d5f3",
+      "fuente": "Nintendo Life",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Feature: The Proustian Pleasures Of Video Game Remakes",
+      "link": "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes",
+      "fecha": "2026-12-06T14:00:00.000Z",
+      "resumen": "Remembrance of Games Past.\nThe remake of Zelda: Ocarina of Time is a fantastic game whether you’ve played the original or not, but if you did experience the N64 version, back in the day, the remake has some secret unlockable features...\nVideo game remakes have become increasingly commonplace in the last decade. They’ve always been a thing, with Nintendo no stranger to the concept, thanks to early examples such as Super Mario All-Stars on the SNES and Metroid: Zero Mission on the GBA, but previously full remakes were a relative rarity. That all changed with Resident Evil 2 in 2019 (released just recently on Switch 2) when suddenly it became fashionable for publishers to raid their back catalogue and give their best-known games a complete modern makeover.\nRead the full article on nintendolife.com",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "b604f7c5fb914da9",
+      "fuente": "Vandal",
+      "idioma": "es",
+      "oficial": false,
+      "titulo": "GTA 6 incluye un peque�o homenaje a Leo Messi: te ense�amos c�mo puedes encontrarlo",
+      "link": "https://vandal.elespanol.com/noticia/2026340013/gta-6-incluye-un-pequeno-homenaje-a-leo-messi-te-ensenamos-como-puedes-encontrarlo/",
+      "fecha": "2026-12-06T12:45:00.000Z",
+      "resumen": "Rockstar ha incluido en Grand Theft Auto VI un homenaje muy bien escondido al futbolista Leo Messi. En Vandal te ense�amos c�mo encontrarlo.\nGrand Theft Auto VI es un juego que est� atestado de secretos y referencias, por lo que no resulta dif�cil encontrar toda clase de gui�os al mundo real, incluyendo figuras de diversos famosos bien conocidos por todos. Ahora, en Vandal os ense�amos c�mo encontrar un homenaje que Rockstar ha incluido al jugador de f�tbol Leo Messi .\nUn peque�o y sutil homenaje\nSi vais exactamente al punto del mapa que os ense�amos en el v�deo que hemos incluido en esta noticia , llegar�is a una urbanizaci�n con varios edificios y una piscina. Si investig�is estos bloques, encontrar�is un apartamente al que pod�is entrar forzando la puerta , donde tendr�is que buscar una estanter�a que esconde uno de los muchos cromos coleccionables que hay repartidos por toda Le�nida .\nDicho cromo nos muestra a un futbolista de un equipo llamado Vice City Club de F�tbol , una parodia del Inter de Miami en cuyo escudo se pueden ver unos balones id�nticos al que se puede ver en el del F�tbol Club Barcelona. Al darle la vuelta al cromo, podemos ver que el futbolista en cuesti�n es ",
+      "contenido": "",
+      "categorias": [
+        "PS5 XSX"
+      ]
+    },
+    {
+      "id": "4cf86ad320b88a13",
+      "fuente": "Vandal",
+      "idioma": "es",
+      "oficial": false,
+      "titulo": "El motivo por el que Path of Exile 2 es gratis sin que su dise�o se vea afectado por ello",
+      "link": "https://vandal.elespanol.com/noticia/2026340012/el-motivo-por-el-que-path-of-exile-2-es-gratis-sin-que-su-diseno-se-vea-afectado-por-ello/",
+      "fecha": "2026-12-06T12:15:00.000Z",
+      "resumen": "La estructura de Grinding Gear Games, el estudio de Path of Exile, impide que la monetizaci�n influya en el dise�o, nos cuenta su director Jonathan Rogers.\nGrinding Gear Games prometi� desde sus inicios, durante el desarrollo del primer Path of Exile , que nunca habr� microtransacciones pay-to-win en sus videojuegos. En una entrevista con Vandal , Jonathan Rogers , director de Path of Exile 2 , va m�s all� al asegurar que la monetizaci�n no influye al dise�o del juego debido a c�mo se estructura el estudio. Adem�s, argumenta por qu� un juego gratuito con micropagos puede ser mejor que uno de pago �nico.\nAlgunos videojuegos free-to-play , aunque no tienen ventajas claras para los que pagan, s� dejan notar en su dise�o su condici�n de t�tulo gratuito. Por ejemplo, al ofrecer experiencias que se dilatan m�s de lo necesario para que los jugadores pasen m�s tiempo realizando actividades anodinas, con la idea de que, a m�s horas jugadas, m�s probable es que pasen por caja .\nEn una entrevista al tambi�n fundador y director ejecutivo de la desarrolladora australiana, le planteamos esta situaci�n y le preguntamos si la monetizaci�n de Path of Exile influye de alguna manera en el dise�o de j",
+      "contenido": "",
+      "categorias": [
+        "PC PS5 XSX"
+      ]
+    },
+    {
+      "id": "84c166841dfa0437",
+      "fuente": "Pure Xbox",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "30+ Xbox Games Are Reduced By 90-95% To Kick Off The New Month",
+      "link": "https://www.purexbox.com/news/2026/12/30plus-xbox-games-are-reduced-by-90-95percent-to-kick-off-the-new-month",
+      "fecha": "2026-12-06T14:00:00.000Z",
+      "resumen": "Ahead of the upcoming Countdown Sale.\nLooking for some cheap Xbox games as we kick off December 2026?\nWe've already seen a few sales go live on the Xbox Store this month, with over 25 of them being highlighted by us back on Friday . There are loads more 90-95% reductions where those came from through!\nRead the full article on purexbox.com",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "b4ac134cf21fa88f",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass",
+      "link": "https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/",
+      "fecha": "2026-12-06T15:00:17.000Z",
+      "resumen": "Square Enix’s Pixel Remaster version of the original Final Fantasy will leave Microsoft’s subscription service at the end of December.",
+      "contenido": "The early Final Fantasy games have an exasperating habit of hopping on and off subscription services. One month they’re here, the next month they’re gone. The great-grandaddy of modern role-playing games, the original Final Fantasy , will be leaving Xbox Game Pass on Dec. 31. It’s the 2022 Pixel Remaster version, the most pleasant way to experience this enormously influential game.",
+      "categorias": [
+        "What to Play",
+        "Final Fantasy"
+      ]
+    },
+    {
+      "id": "9a3331328dec8142",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
+      "link": "https://www.polygon.com/elder-scrolls-6-fan-plays-early/",
+      "fecha": "2026-12-06T14:37:29.000Z",
+      "resumen": "That fan who got to play The Elder Scrolls 6: Sentinel early says Bethesda 'really take pride in and love the stuff they’re making'",
+      "contenido": "Bethesda Game Studios gave a terminally ill fan the opportunity to visit their studio in Maryland and play The Elder Scrolls 6: Sentinel for an hour and a half. After trying Sentinel out, that fan says the next Elder Scrolls game is \"going to be what the fans want.\"",
+      "categorias": [
+        "News",
+        "The Elder Scrolls 6: Sentinel"
+      ]
+    },
+    {
+      "id": "a2ffbb8ee2f3d0e5",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
+      "link": "https://www.polygon.com/dungeon-crawler-carl-best-books-ranked-by-their-goodreads-score/",
+      "fecha": "2026-12-06T13:08:18.000Z",
+      "resumen": "Matt Dinniman's hit LitRPG series keeps raising the stakes, but which Dungeon Crawler Carl book ranks highest?",
+      "contenido": "Matt Dinniman's Dungeon Crawler Carl takes one of fantasy's oldest setups and throws it into a blender with reality television, apocalyptic horror, and video game logic, creating a series that has evolved into one of the biggest breakout hits in modern speculative fiction. The premise is fairly simple, starting with a fight for survival inside an alien-dominated game show that escalates into a sprawling saga of bizarre monsters, convoluted mechanics, and a talking cat with an ego to match.",
+      "categorias": [
+        "Polygon Lists",
+        "Dungeon Crawler Carl",
+        "Books"
+      ]
     }
   ],
   "usados": [
     "c60ca8a12c7e9865",
-    "660ba0fa500e8d5d",
-    "3d6b44471fb4daa1",
-    "4f4b1f3708d2949a",
     "120e685951929a0f",
     "4b551b17345cb072",
     "382ff08df1646b7e",
@@ -4531,9 +3972,6 @@
     "893133093efff582",
     "269af86b97f04bd6",
     "f00d4985d1046a26",
-    "7da36af86df2349e",
-    "1ab3fd50a25b0d3b",
-    "1543fee53b4a0fc5",
     "c22e84a879787d09",
     "5cf9237f10840d61",
     "2d4ed104856cef72",
@@ -4549,12 +3987,10 @@
     "db7c5b2cd16c9d4c",
     "d1391e55267cb4eb",
     "310ccd8b38f9dcf4",
-    "2c6e7b97422f5c59",
     "232edf7ee946ea50",
     "4636ad6c92b536c8",
     "dfe10b1a3c3e3612",
     "6fcf9f71d45223da",
-    "710db47343a2cd43",
     "2052309c4cdce2f0",
     "c78c1e66cc6a0bad",
     "d78b52d4091a8372",
