@@ -1,0 +1,260 @@
+{
+  "clave": "fortune mill",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "019e74c9-767d-71f0-8c5e-94a1749f779f",
+  "appid": "4731620",
+  "lanzamiento": "2026-06-02",
+  "desarrolladores": [
+    "Lavaflame2"
+  ],
+  "editores": [
+    "Lavaflame2"
+  ],
+  "etiquetas": [
+    "incremental",
+    "Idler",
+    "Automation",
+    "Pixel Graphics",
+    "Economy"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 83,
+      "cantidad": 4634,
+      "url": "https://store.steampowered.com/app/4731620/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 68,
+      "cantidad": 6,
+      "url": "https://metacritic.com/game/fortune-mill/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1646017",
+      "nombre": "Fortune Mill",
+      "apps": [
+        {
+          "appid": "4731620",
+          "nombre": "Fortune Mill"
+        }
+      ],
+      "usd": 3.09,
+      "antes": 4.99,
+      "descuento": 38
+    }
+  ],
+  "sueltos": {
+    "4731620": {
+      "usd": 3.09,
+      "gratis": false
+    }
+  },
+  "descripcion": "¡Un juego incremental donde debes ganar €1,000,000 para escapar! Lanza dardos, juega boletos rasca y gana, desbloquea automatización, deja caer bolas de pachinko y busca sinergias, porque cada juego afecta a TODOS los demás.",
+  "generos": [
+    "Casual",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "2 JUN 2026",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Fortune Mill",
+  "acerca": [
+    [
+      "h",
+      "ENTRANDO EN LA SALA 1 — ¡La RATA GIGANTE bloquea tu camino y exige 1.000.000 de oro!"
+    ],
+    [
+      "p",
+      "Tu primer lanzamiento te da solo 3 de oro. Un millón parece imposible…"
+    ],
+    [
+      "p",
+      "Pero entonces compras mejoras de +750% al valor del oro, te haces amigo de un Ratón Ametrallador, desbloqueas la habilidad de lanzar dardos x2… ¡y ahora ganas la enorme cantidad de 4.723 de oro por lanzamiento!"
+    ],
+    [
+      "h",
+      "ENTRANDO EN LA SALA 2 — ¡La GIGA RANA no te dejará pasar hasta que consigas $1.000.000!"
+    ],
+    [
+      "p",
+      "Al principio solo rascas premios de “1”, y tu primer boleto apenas te da $6. Un millón parece imposible…"
+    ],
+    [
+      "p",
+      "Pero entonces desbloqueas premios más grandes de hasta $10K, contratas a un Sapo Contable experto en evasión fiscal, ¡e incluso consigues un jackpot para obtener una AMETRALLADORA DORADA para la sala anterior!"
+    ],
+    [
+      "h",
+      "¡Cada sala POTENCIA a las demás salas!"
+    ],
+    [
+      "p",
+      "¡Consigue ingresos pasivos en TODAS las salas y compra poderosas mejoras de sinergia!"
+    ],
+    [
+      "p",
+      "Consigue JACKPOTS en la Sala 2 para obtener bonificaciones permanentes, lanza los dados en la Sala 3 para conseguir multiplicadores gigantescos, ¡e incluso prepara sushi en la Sala 4 para desbloquear efectos únicos que cambian completamente la partida!"
+    ],
+    [
+      "h",
+      "Estabas destinado a ser empaquetado en la Caja #724"
+    ],
+    [
+      "p",
+      "Ahora te arrastras por una grieta en la pared, sin tener idea de adónde conduce, esperando que sea una salida… ¿Serás el primero en escapar de FORTUNE MILL?"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10+"
+      ],
+      [
+        "Procesador",
+        "x86_64 CPU with SSE4.2 support, with 4 physical cores or more"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Integrated graphics with full OpenGL 3.3 support or Direct3D 11 support"
+      ],
+      [
+        "Almacenamiento",
+        "1 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Anything capable of producing sound"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/810ed0d8e8465f953a49ab16c15b773293547c54/ss_810ed0d8e8465f953a49ab16c15b773293547c54.600x338.jpg?t=1788113305",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/810ed0d8e8465f953a49ab16c15b773293547c54/ss_810ed0d8e8465f953a49ab16c15b773293547c54.1920x1080.jpg?t=1788113305"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/c72cbc23450054adb1e72aac807dfa5d4d02c334/ss_c72cbc23450054adb1e72aac807dfa5d4d02c334.600x338.jpg?t=1788113305",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/c72cbc23450054adb1e72aac807dfa5d4d02c334/ss_c72cbc23450054adb1e72aac807dfa5d4d02c334.1920x1080.jpg?t=1788113305"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/e79b9e9c8905c5c77fb5af674cbb3579ec705b57/ss_e79b9e9c8905c5c77fb5af674cbb3579ec705b57.600x338.jpg?t=1788113305",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/e79b9e9c8905c5c77fb5af674cbb3579ec705b57/ss_e79b9e9c8905c5c77fb5af674cbb3579ec705b57.1920x1080.jpg?t=1788113305"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/59c579bb453b36f9083f5e97901008de2af27c70/ss_59c579bb453b36f9083f5e97901008de2af27c70.600x338.jpg?t=1788113305",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/59c579bb453b36f9083f5e97901008de2af27c70/ss_59c579bb453b36f9083f5e97901008de2af27c70.1920x1080.jpg?t=1788113305"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/e0aff5438e4cf8734c4089ed540dcf51883e1fc0/ss_e0aff5438e4cf8734c4089ed540dcf51883e1fc0.600x338.jpg?t=1788113305",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/e0aff5438e4cf8734c4089ed540dcf51883e1fc0/ss_e0aff5438e4cf8734c4089ed540dcf51883e1fc0.1920x1080.jpg?t=1788113305"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/e856d9fcad533a45832f9381ae7806b1c5ce5431/ss_e856d9fcad533a45832f9381ae7806b1c5ce5431.600x338.jpg?t=1788113305",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/e856d9fcad533a45832f9381ae7806b1c5ce5431/ss_e856d9fcad533a45832f9381ae7806b1c5ce5431.1920x1080.jpg?t=1788113305"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/f680985a6b60646bc4ffad8cffa98ed3093d3a49/ss_f680985a6b60646bc4ffad8cffa98ed3093d3a49.600x338.jpg?t=1788113305",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/f680985a6b60646bc4ffad8cffa98ed3093d3a49/ss_f680985a6b60646bc4ffad8cffa98ed3093d3a49.1920x1080.jpg?t=1788113305"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/c7e8288666fe86360c7d837109be4bd9cee277a5/ss_c7e8288666fe86360c7d837109be4bd9cee277a5.600x338.jpg?t=1788113305",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/c7e8288666fe86360c7d837109be4bd9cee277a5/ss_c7e8288666fe86360c7d837109be4bd9cee277a5.1920x1080.jpg?t=1788113305"
+    }
+  ],
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "igdbIntentado": true,
+  "igdb": 403497,
+  "youtube": [
+    {
+      "id": "oQkVqTZ2FhY",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-06T21:31:11.942Z"
+}
