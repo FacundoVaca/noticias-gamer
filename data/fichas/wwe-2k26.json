@@ -1,7 +1,503 @@
 {
   "clave": "wwe 2k26",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "019c107e-4424-7105-82cf-a9a6bb0149a9",
+  "appid": "3717070",
+  "lanzamiento": "2026-03-12",
+  "desarrolladores": [
+    "Visual Concepts"
+  ],
+  "editores": [
+    "2K Games",
+    "TAKE-TWO INTERACTIVE",
+    "2K"
+  ],
+  "etiquetas": [
+    "Sports",
+    "Simulation",
+    "3D Fighter",
+    "Wrestling",
+    "Sandbox"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 58,
+      "cantidad": 2753,
+      "url": "https://store.steampowered.com/app/3717070/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 80,
+      "cantidad": 13,
+      "url": "https://metacritic.com/game/wwe-2k26/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 40,
+      "cantidad": 226,
+      "url": "https://metacritic.com/game/wwe-2k26/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 79,
+      "cantidad": 89,
+      "url": "https://opencritic.com/game/20174/wwe-2k26"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1308596",
+      "nombre": "WWE 2K26",
+      "apps": [
+        {
+          "appid": "3717070",
+          "nombre": "WWE 2K26"
+        }
+      ],
+      "usd": 23.09,
+      "antes": 69.99,
+      "descuento": 67
+    },
+    {
+      "packageid": "1491048",
+      "nombre": "WWE 2K26 King of Kings Edition",
+      "apps": [
+        {
+          "appid": "3717070",
+          "nombre": "WWE 2K26"
+        }
+      ],
+      "usd": 99.99,
+      "antes": 99.99,
+      "descuento": 0
+    },
+    {
+      "packageid": "1491043",
+      "nombre": "WWE 2K26 Attitude Era Edition",
+      "apps": [
+        {
+          "appid": "3717070",
+          "nombre": "WWE 2K26"
+        }
+      ],
+      "usd": 129.99,
+      "antes": 129.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "3717070": {
+      "usd": 23.09,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 17,
+  "dlcLista": [
+    {
+      "appid": "5109970",
+      "nombre": "Pack Elite de WWE 2K26 X Street Fighter",
+      "gratis": false,
+      "usd": 6.49,
+      "descuento": 35
+    },
+    {
+      "appid": "4333560",
+      "nombre": "Pase de temporada de WWE 2K26",
+      "gratis": false,
+      "usd": 32.49,
+      "descuento": 35
+    },
+    {
+      "appid": "4181650",
+      "nombre": "WWE 2K26 Pase Ringside Prémium de la Temporada 6",
+      "gratis": false,
+      "usd": 7.49,
+      "descuento": 25
+    },
+    {
+      "appid": "5149930",
+      "nombre": "Pack de cartas de personaje Prémium de WWE 2K26",
+      "gratis": false,
+      "usd": 19.49,
+      "descuento": 35
+    },
+    {
+      "appid": "4181640",
+      "nombre": "Pase Ringside Prémium de la Temporada 5 WWE 2K26",
+      "gratis": false,
+      "usd": 7.49,
+      "descuento": 25
+    },
+    {
+      "appid": "4181630",
+      "nombre": "Pase Ringside Prémium de la Temporada 4 WWE 2K26",
+      "gratis": false,
+      "usd": 6.49,
+      "descuento": 35
+    },
+    {
+      "appid": "4181620",
+      "nombre": "Pase Ringside prémium de la temporada 3 WWE 2K26",
+      "gratis": false,
+      "usd": 5.49,
+      "descuento": 45
+    },
+    {
+      "appid": "4181610",
+      "nombre": "Pase Ringside Prémium de la Temporada 2 WWE 2K26",
+      "gratis": false,
+      "usd": 5.49,
+      "descuento": 45
+    },
+    {
+      "appid": "4181590",
+      "nombre": "WWE 2K26 Pase Ringside Prémium de la Temporada 1",
+      "gratis": false,
+      "usd": 5.49,
+      "descuento": 45
+    },
+    {
+      "appid": "5149920",
+      "nombre": "Pack de cartas de personaje de WWE 2K26",
+      "gratis": false,
+      "usd": 9.74,
+      "descuento": 35
+    },
+    {
+      "appid": "4181580",
+      "nombre": "Pack WrestleMania 42 de WWE 2K26",
+      "gratis": false,
+      "usd": 5.49,
+      "descuento": 45
+    },
+    {
+      "appid": "4181570",
+      "nombre": "WWE 2K26: Monday Night War Edition Pack",
+      "gratis": false,
+      "usd": 14.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4181540",
+      "nombre": "Pack Joe Hendry WWE 2K26",
+      "gratis": false,
+      "usd": 5.49,
+      "descuento": 45
+    },
+    {
+      "appid": "4181560",
+      "nombre": "WWE 2K26: Pack Attitude Era Edition",
+      "gratis": false,
+      "usd": 19.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4181550",
+      "nombre": "WWE 2K26: Pack King of Kings Edition",
+      "gratis": false,
+      "usd": 9.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4357050",
+      "nombre": "Megaimpulso de WWE 2K26 Superstar",
+      "gratis": false,
+      "usd": 19.49,
+      "descuento": 35
+    },
+    {
+      "appid": "4125680",
+      "nombre": "WWE 2K26: Potenciador Mi LEYENDA",
+      "gratis": false,
+      "usd": 5.49,
+      "descuento": 45
+    }
+  ],
+  "descripcion": "The show never stops in WWE 2K26! Step into CM Punk’s 2K Showcase, dominate with 400+ Superstars and Legends, and unleash chaos with all-new match types.",
+  "generos": [
+    "Simuladores",
+    "Deportes"
+  ],
+  "lanzamientoTexto": "12 MAR 2026",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "WWE 2K26",
+  "acerca": [
+    [
+      "h",
+      "EL SHOW NUNCA ACABA"
+    ],
+    [
+      "p",
+      "Dirige el mayor espectáculo del mundo a tu manera y vive al máximo tu pasión por la WWE. Disfruta de la experiencia de juego más amplia hasta la fecha con las rebeldes Leyendas de la Attitude Era y las Superstars de hoy en día."
+    ],
+    [
+      "h",
+      "MÁS SUPERSTARS QUE NUNCA"
+    ],
+    [
+      "p",
+      "Con la formación más completa de la historia de la franquicia, con más de 400 Superstars y Leyendas de la WWE jugables, entre las que se incluyen The Rock, Triple H, John Cena, Rhea Ripley y favoritos de los fans como Rey Fénix, Rusev y Blake Monroe."
+    ],
+    [
+      "h",
+      "2K SHOWCASE"
+    ],
+    [
+      "p",
+      "Reescribe la historia de la lucha libre y revive las mayores rivalidades de CM Punk en un mundo en el que la voz de los sin voz nunca se fue, incluyendo escenarios históricos fantásticos. El ascenso, la rebelión y el regreso de Punk hacen de este el Showcase más personal hasta la fecha."
+    ],
+    [
+      "h",
+      "NUEVOS TIPOS DE COMBATES Y MÁS"
+    ],
+    [
+      "p",
+      "Lleva el caos a todos los rincones del ring con nuevos tipos de combates, como I Quit, Inferno, Contenedor y muchos más. Además, lleva la lucha a The Island en la nueva arena Pelea de Desguace, disfruta de un sistema de progresión actualizado y pon a prueba tus habilidades en Mi FACCIÓN con Cambio rápido, un modo rápido basado en equipos. Disfruta de entradas interactivas, nuevas interacciones con el público y comentarios renovados de Booker T y Wade Barrett."
+    ],
+    [
+      "h",
+      "CONTROLA TU UNIVERSO"
+    ],
+    [
+      "p",
+      "El Escenario de fichajes llega por fin al modo mundo abierto Universo de WWE 2K en WWE 2K26. Crea tu propio universo WWE, donde podrás controlar los programas semanales y los PLE, las rivalidades entre Superstars y los resultados. También incluye un nuevo Asistente de Creación de Universos, el modo Ver Show, mejoras en los cobros de Money in the Bank y más tipos de Promos."
+    ],
+    [
+      "h",
+      "EXPANSIÓN DE CREACIONES DE LA COMUNIDAD"
+    ],
+    [
+      "p",
+      "¡Duplica tu poder creativo con 200 ranuras de guardado CUS! Las Creaciones de la Comunidad ahora cuentan con una mayor capacidad de imágenes, herramientas de transformación de cuerpo y rostro más avanzadas y mezcla de colores de pelo en dos tonos, lo que te brinda una libertad sin precedentes para crear las Superstars, arenas y otras creaciones de tus sueños."
+    ],
+    [
+      "h",
+      "UNA NUEVA ERA DE Mi LEYENDA"
+    ],
+    [
+      "p",
+      "Define el viaje de tu Mi SUPERSTAR a través de dos nuevas historias basadas en divisiones, en las que las decisiones de heel o babyface afectan a tu Mi JUGADOR como nunca antes como parte de su historia de regreso. Sigue jugando incluso después de completar las historias principales, con más contenido desbloqueable y logros que conseguir para aumentar la rejugabilidad."
+    ],
+    [
+      "h",
+      "AVENTÚRATE EN UNA ISLA AMPLIADA"
+    ],
+    [
+      "p",
+      "Explora The Island, el mundo temático de la WWE de 2K, ahora más grande y social que nunca. Elige una de las tres facciones y lucha por el control junto a tus amigos y familiares en el modo cooperativo, con un sistema de progresión renovado. Descubre el nuevo entorno Pelea de Desguace, enfréntate a nuevas torres y explora nuevas tiendas y equipamiento de marca. También incluye un creador Mi SUPERSTAR ampliado con importación de escaneo facial, además de misiones mejoradas con escenas cinemáticas y pantallas de diálogo."
+    ],
+    [
+      "h",
+      "Mi GM"
+    ],
+    [
+      "p",
+      "Mejora tu estrategia en WWE 2K26 con Mi GM. Este año, los combates intergénero, los combates de 5, 6 y 8 personas, además de la compatibilidad con más tipos de combates que nunca, aumentarán enormemente el número de combates y resultados posibles. Más espectáculos por temporada supondrán nuevos retos de gestión."
+    ],
+    [
+      "h",
+      "FORMA TU EQUIPO DE ENSUEÑO EN Mi FACCIÓN"
+    ],
+    [
+      "p",
+      "Forma tu facción de ensueño y compite con Superstars y Leyendas en nuevas formaciones mixtas y combates de Cambio rápido. Colecciona nuevos diseños de cartas y mejora tu rendimiento con la nueva Química de Facción con soporte para entradas en escena."
+    ],
+    [
+      "p",
+      "Es posible que algunas funciones del juego, como el modo multijugador online, la comunicación y otras funciones online, no sean accesibles para las cuentas infantiles. Se considera niño a los jugadores menores de 13 años, a menos que las leyes locales especifiquen lo contrario."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ a pantalla (com)partida",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compras dentro de la aplicación",
+    "Comodidad de la cámara",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "i7-4770 | Ryzen 5 1500x"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "RTX 2060 | RX 5700"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "120 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX 9.0c compatible sound card"
+      ],
+      [
+        "Notas adicionales",
+        "GPU must have at least 6GB of Video Memory | CPU must support AVX2 & F16C"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "i7-7700 | Ryzen 5 2600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "RTX 3060 | RX 6700XT"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "120 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX 9.0c compatible sound card"
+      ],
+      [
+        "Notas adicionales",
+        "At Least 12GB of Video Memory | CPU must support AVX2 & F16C"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/9f01df4c6ab22dcec63781977b0643db390727a8/ss_9f01df4c6ab22dcec63781977b0643db390727a8.600x338.jpg?t=1793220236",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/9f01df4c6ab22dcec63781977b0643db390727a8/ss_9f01df4c6ab22dcec63781977b0643db390727a8.1920x1080.jpg?t=1793220236"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/15c760f9c84f759fc704598463b42ef9e194b834/ss_15c760f9c84f759fc704598463b42ef9e194b834.600x338.jpg?t=1793220236",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/15c760f9c84f759fc704598463b42ef9e194b834/ss_15c760f9c84f759fc704598463b42ef9e194b834.1920x1080.jpg?t=1793220236"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/371b0997e82d438be8faceeb3c1ee14f5808ff91/ss_371b0997e82d438be8faceeb3c1ee14f5808ff91.600x338.jpg?t=1793220236",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/371b0997e82d438be8faceeb3c1ee14f5808ff91/ss_371b0997e82d438be8faceeb3c1ee14f5808ff91.1920x1080.jpg?t=1793220236"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/01e0fedb1d9b67082a1c1dc36d35bc4823183d6c/ss_01e0fedb1d9b67082a1c1dc36d35bc4823183d6c.600x338.jpg?t=1793220236",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/01e0fedb1d9b67082a1c1dc36d35bc4823183d6c/ss_01e0fedb1d9b67082a1c1dc36d35bc4823183d6c.1920x1080.jpg?t=1793220236"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/317cedbd606c31cebf13b3730d3fd0691c5fee34/ss_317cedbd606c31cebf13b3730d3fd0691c5fee34.600x338.jpg?t=1793220236",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/317cedbd606c31cebf13b3730d3fd0691c5fee34/ss_317cedbd606c31cebf13b3730d3fd0691c5fee34.1920x1080.jpg?t=1793220236"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/a0fe562710699e118b3d38a639b5490236cfe38b/ss_a0fe562710699e118b3d38a639b5490236cfe38b.600x338.jpg?t=1793220236",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/a0fe562710699e118b3d38a639b5490236cfe38b/ss_a0fe562710699e118b3d38a639b5490236cfe38b.1920x1080.jpg?t=1793220236"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/dc82c748c5963c75e6a20f69ac4623d4ef165220/ss_dc82c748c5963c75e6a20f69ac4623d4ef165220.600x338.jpg?t=1793220236",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/dc82c748c5963c75e6a20f69ac4623d4ef165220/ss_dc82c748c5963c75e6a20f69ac4623d4ef165220.1920x1080.jpg?t=1793220236"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/0b40c23c3aaf1d1aa1139162e48117c8b5e7058c/ss_0b40c23c3aaf1d1aa1139162e48117c8b5e7058c.600x338.jpg?t=1793220236",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/0b40c23c3aaf1d1aa1139162e48117c8b5e7058c/ss_0b40c23c3aaf1d1aa1139162e48117c8b5e7058c.1920x1080.jpg?t=1793220236"
+    }
+  ],
+  "web": "https://wwe.2k.com/",
+  "sistemas": [
+    "Windows"
+  ],
   "igdbIntentado": true,
+  "igdb": 387782,
+  "youtube": [
+    {
+      "id": "oYd6rXOrz7E",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "xqn9zWMtTmc",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "CJ0pnRhIN5M",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "89e7yn7h1NU",
+      "nombre": "Launch Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-12-03T09:52:14.173Z"
+  "consultado": "2026-12-06T13:45:42.856Z"
 }
