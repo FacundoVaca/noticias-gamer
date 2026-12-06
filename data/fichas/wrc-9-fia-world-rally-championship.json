@@ -1,7 +1,334 @@
 {
   "clave": "wrc 9 fia world rally championship",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-4432-71cb-801f-0cb1a120935b",
+  "appid": "1267540",
+  "lanzamiento": "2020-09-03",
+  "desarrolladores": [
+    "KT Racing"
+  ],
+  "editores": [
+    "Nacon",
+    "Plugin Digital",
+    "Plug In Digital"
+  ],
+  "etiquetas": [
+    "Racing",
+    "Driving",
+    "Automobile Sim",
+    "Sports",
+    "Physics"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 77,
+      "cantidad": 3923,
+      "url": "https://store.steampowered.com/app/1267540/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 80,
+      "cantidad": 16,
+      "url": "https://metacritic.com/game/wrc-9-fia-world-rally-championship/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 61,
+      "cantidad": 67,
+      "url": "https://metacritic.com/game/wrc-9-fia-world-rally-championship/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 79,
+      "cantidad": 69,
+      "url": "https://opencritic.com/game/9765/wrc-9-fia-world-rally-championship"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "441072",
+      "nombre": "WRC 9 FIA World Rally Championship",
+      "apps": [
+        {
+          "appid": "1267540",
+          "nombre": "WRC 9 FIA World Rally Championship"
+        }
+      ],
+      "usd": 1.49,
+      "antes": 14.99,
+      "descuento": 90
+    }
+  ],
+  "sueltos": {
+    "1267540": {
+      "usd": 1.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 5,
+  "dlcLista": [
+    {
+      "appid": "1530500",
+      "nombre": "WRC 9 Audi Quattro A2 1984",
+      "gratis": false,
+      "usd": 1.07,
+      "descuento": 55
+    },
+    {
+      "appid": "1530501",
+      "nombre": "WRC 9 Toyota Corolla 1999",
+      "gratis": false,
+      "usd": 1.07,
+      "descuento": 55
+    },
+    {
+      "appid": "1530502",
+      "nombre": "WRC 9 Barcelona SSS",
+      "gratis": false,
+      "usd": 1.07,
+      "descuento": 55
+    },
+    {
+      "appid": "1530503",
+      "nombre": "WRC 9 Career Starter Upgrades",
+      "gratis": false,
+      "usd": 0.62,
+      "descuento": 55
+    },
+    {
+      "appid": "1530504",
+      "nombre": "WRC 9 FIA Rally Star",
+      "gratis": false,
+      "usd": 2.24,
+      "descuento": 55
+    }
+  ],
+  "descripcion": "WRC es la franquicia líder en simuladores de todoterrenos. Ha regresado con un juego aún más realista y más contenido que nunca: 3 nuevos rallies, 35 nuevas etapas especiales, la posibilidad de crear campeonatos personalizados y una renovación total de los sonidos de los motores.",
+  "generos": [
+    "Carreras",
+    "Simuladores",
+    "Deportes"
+  ],
+  "lanzamientoTexto": "16 SEP 2021",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "WRC 9 FIA World Rally Championship",
+  "acerca": [
+    [
+      "p",
+      "WRC 9 es la franquicia líder en simuladores de todoterrenos, con el apoyo de los mejores pilotos del mundo. Es el juego de rallies más completo del mercado:"
+    ],
+    [
+      "p",
+      "¡3 nuevos rallies (Kenia, Japón, Nueva Zelanda), más de 15 coches clásicos y más de 100 etapas especiales en las que competir!"
+    ],
+    [
+      "p",
+      "WRC 9 ofrece nuevos modos de juego diseñados especialmente para la comunidad, como un sistema de clubes en el que cada jugador puede crear su propio campeonato y competir en él online con el resto del mundo."
+    ],
+    [
+      "p",
+      "Toma el control de todos los pilotos y coches oficiales de 3 categorías del WRC, con física mejorada para aumentar aún más el realismo, entornos rediseñados e indicaciones del copiloto totalmente nuevas para una inmersión máxima."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ a pantalla (com)partida",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Pantalla partida/compartida",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Cloud",
+    "Remote Play Together",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-2100 | AMD FX-4350"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GTX 650, 1 Go | AMD Radeon HD 7770, 1 Go"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "30 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-6600 | AMD Ryzen 5 1600"
+      ],
+      [
+        "Memoria",
+        "6 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GTX 1060, 6 Go | AMD Radeon RX 590, 8 Go"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "30 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_0b966b52f065e919eb8ce07369264e3567bddbb0.600x338.jpg?t=1725354407",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_0b966b52f065e919eb8ce07369264e3567bddbb0.1920x1080.jpg?t=1725354407"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_9641683fbbcce603fb6fc5639c75ff916aefcf70.600x338.jpg?t=1725354407",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_9641683fbbcce603fb6fc5639c75ff916aefcf70.1920x1080.jpg?t=1725354407"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_a69d2e491af98c34571099f2e3a3d41d7f157cca.600x338.jpg?t=1725354407",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_a69d2e491af98c34571099f2e3a3d41d7f157cca.1920x1080.jpg?t=1725354407"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_3bf909cebeb80db4cac74d2084e66697acf36761.600x338.jpg?t=1725354407",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_3bf909cebeb80db4cac74d2084e66697acf36761.1920x1080.jpg?t=1725354407"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_3658b870978046d07b4436f681a8bcc4e3957300.600x338.jpg?t=1725354407",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_3658b870978046d07b4436f681a8bcc4e3957300.1920x1080.jpg?t=1725354407"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_06ac6b05d831235a931e681a7aab3bb4c29df0d3.600x338.jpg?t=1725354407",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/ss_06ac6b05d831235a931e681a7aab3bb4c29df0d3.1920x1080.jpg?t=1725354407"
+    }
+  ],
+  "web": "https://www.wrcthegame.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
+  "igdb": 133773,
+  "youtube": [
+    {
+      "id": "HCDtn8ViQAk",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "4Mrlqpa8WRY",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "-X2Ym-hhgQc",
+      "nombre": "Gameplay Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-11-29T05:45:11.659Z"
+  "consultado": "2026-12-06T09:31:43.122Z"
 }

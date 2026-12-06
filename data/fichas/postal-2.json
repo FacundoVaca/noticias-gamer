@@ -1,0 +1,308 @@
+{
+  "clave": "postal 2",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-1256-71b1-a55b-4e0d94c9a912",
+  "appid": "223470",
+  "lanzamiento": "2003-04-12",
+  "desarrolladores": [
+    "Running With Scissors"
+  ],
+  "editores": [
+    "Running With Scissors",
+    "Running With Scissors Studios LLC",
+    "Plug In Digital"
+  ],
+  "etiquetas": [
+    "Violent",
+    "Dark Humor",
+    "Open World",
+    "First-Person",
+    "Funny"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 96,
+      "cantidad": 119594,
+      "url": "https://store.steampowered.com/app/223470/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 50,
+      "cantidad": 27,
+      "url": "https://metacritic.com/game/postal-2/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 81,
+      "cantidad": 1078,
+      "url": "https://metacritic.com/game/postal-2/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "17915",
+      "nombre": "POSTAL 2",
+      "apps": [
+        {
+          "appid": "223470",
+          "nombre": "POSTAL 2"
+        }
+      ],
+      "usd": 0.57,
+      "antes": 5.79,
+      "descuento": 90
+    },
+    {
+      "packageid": "235346",
+      "nombre": "POSTAL 2 - Commercial License",
+      "apps": [
+        {
+          "appid": "223470",
+          "nombre": "POSTAL 2"
+        }
+      ],
+      "usd": 9.99,
+      "antes": 9.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "223470": {
+      "usd": 0.57,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "360960",
+      "nombre": "POSTAL 2: Paradise Lost",
+      "gratis": false,
+      "usd": 0.57,
+      "descuento": 84
+    },
+    {
+      "appid": "1986830",
+      "nombre": "POSTAL 2 - Official Soundtrack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Live a week in the life of \"The POSTAL Dude\"; a hapless everyman just trying to check off some chores. Buying milk, returning an overdue library book, getting Gary Coleman's autograph, what could possibly go wrong?",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie"
+  ],
+  "lanzamientoTexto": "2 NOV 2012",
+  "metacritic": {
+    "puntaje": 59,
+    "url": "https://www.metacritic.com/game/pc/postal-2-share-the-pain?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "POSTAL 2",
+  "acerca": [
+    [
+      "p",
+      "Live a week in the life of \"The POSTAL Dude\"; a hapless everyman just trying to check off some chores. Buying milk, returning an overdue library book, getting Gary Coleman's autograph, what could possibly go wrong?"
+    ],
+    [
+      "p",
+      "Blast, chop and piss your way through a freakshow of American caricatures in this darkly humorous first-person adventure. Meet Krotchy: the toy mascot gone bad, visit your Uncle Dave at his besieged religious cult compound and battle sewer-dwelling Taliban when you least expect them! Endure the sphincter-clenching challenge of cannibal rednecks, corrupt cops and berserker elephants. Accompanied by Champ, the Dude's semi-loyal pitbull, battle your way through open environments populated with amazingly unpredictable AI. Utilize an arsenal of weapons ranging from a humble shovel to a uniquely hilarious rocket launcher."
+    ],
+    [
+      "p",
+      "Collect a pack of attack dogs! Use cats as silencers! Piss and pour gasoline on anything and everyone! YOU KNOW YOU WANT TO!"
+    ],
+    [
+      "h",
+      "Key Features"
+    ],
+    [
+      "li",
+      "Aggressive vs. Passive: POSTAL 2 is only as violent as you are."
+    ],
+    [
+      "li",
+      "One large non-linear world."
+    ],
+    [
+      "li",
+      "Explore the world and accomplish your errands at your own pace."
+    ],
+    [
+      "li",
+      "Interact with Non-Player Characters"
+    ],
+    [
+      "li",
+      "Survival Mode: If you choose to play as a pacifist, you will still have to deal with the NPC's who may also go POSTAL!"
+    ],
+    [
+      "li",
+      "Based on the Unreal Editor: Easy to use and very powerful, with many mods already available from the community."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Workshop",
+    "Steam Cloud",
+    "Incluye editor de niveles",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "OS *",
+        "Windows XP SP3/Vista/7/8/10"
+      ],
+      [
+        "Processor",
+        "Pentium 3 1133MHz or AMD Athlon 733MHz Processor"
+      ],
+      [
+        "Memory",
+        "128 MB RAM"
+      ],
+      [
+        "Graphics",
+        "32MB GeForce 2 or Radeon Video Card"
+      ],
+      [
+        "DirectX®",
+        "8.0"
+      ],
+      [
+        "Hard Drive",
+        "10 GB available space"
+      ],
+      [
+        "Other Requirements",
+        "Broadband Internet connection"
+      ]
+    ],
+    "recomendado": [
+      [
+        "OS *",
+        "Windows XP SP3/Vista/7/8/10"
+      ],
+      [
+        "Processor",
+        "1.2GHz"
+      ],
+      [
+        "Memory",
+        "384 MB RAM"
+      ],
+      [
+        "Graphics",
+        "64MB GeForce 3 or Radeon 8500 Video Card"
+      ],
+      [
+        "DirectX®",
+        "8.0"
+      ],
+      [
+        "Hard Drive",
+        "10 GB available space"
+      ],
+      [
+        "Other Requirements",
+        "Broadband Internet connection"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_13e460aa2915fb31bdbd723365e7965c9accf117.600x338.jpg?t=1794195312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_13e460aa2915fb31bdbd723365e7965c9accf117.1920x1080.jpg?t=1794195312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_9d4e64b002c7142fa9ddb6ea868c9d54e7a1798b.600x338.jpg?t=1794195312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_9d4e64b002c7142fa9ddb6ea868c9d54e7a1798b.1920x1080.jpg?t=1794195312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_92337c91044cd4ad767c856469db49d31841bf6b.600x338.jpg?t=1794195312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_92337c91044cd4ad767c856469db49d31841bf6b.1920x1080.jpg?t=1794195312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_389ccbcd731e6adf1a596a19aafc03102806ebc1.600x338.jpg?t=1794195312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_389ccbcd731e6adf1a596a19aafc03102806ebc1.1920x1080.jpg?t=1794195312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_0cd804ecb534e4346001f083f0920af543299e89.600x338.jpg?t=1794195312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_0cd804ecb534e4346001f083f0920af543299e89.1920x1080.jpg?t=1794195312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_df69841962a068dbeb740aff9108cb5dde6b3d6c.600x338.jpg?t=1794195312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_df69841962a068dbeb740aff9108cb5dde6b3d6c.1920x1080.jpg?t=1794195312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_4b7640c0d921556fb756095652c06b7fe4c392af.600x338.jpg?t=1794195312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_4b7640c0d921556fb756095652c06b7fe4c392af.1920x1080.jpg?t=1794195312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_9b2701c550ce34697b1870f9855af493cb25622a.600x338.jpg?t=1794195312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_9b2701c550ce34697b1870f9855af493cb25622a.1920x1080.jpg?t=1794195312"
+    }
+  ],
+  "web": "http://www.runningwithscissors.com",
+  "sistemas": [
+    "Windows",
+    "Linux"
+  ],
+  "edad": 18,
+  "avisoContenido": "POSTAL 2 contains Blood and Gore, Intense Violence, Strong Language, Mature Humor, Sexual Themes, and Use of Drugs and Alcohol.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 3109,
+  "youtube": [
+    {
+      "id": "C6rqiv4U5mg",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "sWJOXuqVcAc",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-06T09:31:28.913Z"
+}
