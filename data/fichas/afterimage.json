@@ -1,7 +1,382 @@
 {
   "clave": "afterimage",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "Microsoft Store",
+    "IGDB"
+  ],
+  "itad": "018d937f-6395-7034-be0f-298e2a073874",
+  "appid": "1701520",
+  "lanzamiento": "2023-04-24",
+  "desarrolladores": [
+    "Aurogon Shanghai"
+  ],
+  "editores": [
+    "Modus Games",
+    "Maximum Entertainment Ireland limited",
+    "Maximum Entertainment",
+    "Plug In Digital",
+    "Aurogon Shanghai"
+  ],
+  "etiquetas": [
+    "Metroidvania",
+    "Female Protagonist",
+    "2D Platformer",
+    "Anime",
+    "Side Scroller"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 79,
+      "cantidad": 7116,
+      "url": "https://store.steampowered.com/app/1701520/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 79,
+      "cantidad": 13,
+      "url": "https://metacritic.com/game/afterimage/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 76,
+      "cantidad": 92,
+      "url": "https://metacritic.com/game/afterimage/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 77,
+      "cantidad": 39,
+      "url": "https://opencritic.com/game/14839/afterimage"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "607464",
+      "nombre": "Afterimage",
+      "apps": [
+        {
+          "appid": "1701520",
+          "nombre": "Afterimage"
+        }
+      ],
+      "usd": 24.99,
+      "antes": 24.99,
+      "descuento": 0
+    },
+    {
+      "packageid": "865091",
+      "nombre": "Afterimage Deluxe Edition",
+      "apps": [
+        {
+          "appid": "1701520",
+          "nombre": "Afterimage"
+        }
+      ],
+      "usd": 29.99,
+      "antes": 29.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1701520": {
+      "usd": 23.47,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "2389750",
+      "nombre": "Afterimage: Soundtrack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2389760",
+      "nombre": "Afterimage: Artbook",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Afterimage brinda aventuras, combates frenéticos, diversas configuraciones de personajes y niveles no lineales junto con una narrativa apasionante ambientada en las ruinas de un mundo de fantasía.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie"
+  ],
+  "lanzamientoTexto": "24 ABR 2023",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Afterimage",
+  "acerca": [
+    [
+      "h",
+      "HISTORIA"
+    ],
+    [
+      "p",
+      "Una gran deidad creó el mundo llamado Engardin, dejando cuatro goliats antes de su partida. Los goliats obedecieron sus distintas llamadas divinas y mantuvieron el orden y el flujo de este mundo. Por tanto, las vidas en Engardin se reencarnaron y multiplicaron."
+    ],
+    [
+      "p",
+      "Los humanos fueron la última creación, y sus ambiciones en constante expansión condujeron a una guerra prolongada contra los goliats. Engardin se vio envuelta en llamas, hasta que una enorme explosión conocida como \"\"The Razing\"\" devastó la Tierra Santa de la humanidad y puso fin rápidamente al conflicto. Pero el orden divino se rompió, y las vidas se marchitaron. La era de la humanidad llegó a su fin."
+    ],
+    [
+      "p",
+      "Los supervivientes del conflicto se dispersaron por Engardin. Separados del Pozo de la Humanidad e incapaces de reencarnarse, se agruparon para formar asentamientos. Han pasado años desde este gran cataclismo, y los asentamientos humanos que quedan han sido repentinamente asaltados por fuerzas místicas. Renee, una joven con amnesia y alumna de Aros, fue la única superviviente del ataque a su aldea. Decidida a recuperar sus recuerdos olvidados y localizar a su mentor perdido, se despide de su aldea destruida para embarcarse en un viaje que inexplicablemente desencadenará una serie de acontecimientos que determinarán el destino de este nuevo mundo."
+    ],
+    [
+      "h",
+      "JUEGO"
+    ],
+    [
+      "h",
+      "Sumérgete en un precioso mundo dibujado a mano"
+    ],
+    [
+      "p",
+      "Engardin no sólo está repleta de sublime belleza, sino también plagada por crisis. Las ruinas de Engardin albergan muchos tesoros y secretos, pero los Corruptos están esperando a su próxima presa y antiguas trampas mortales están listas para matar a los descuidados."
+    ],
+    [
+      "h",
+      "Lucha contra feroces enemigos"
+    ],
+    [
+      "p",
+      "Con la humanidad en retirada, la naturaleza y las criaturas que la habitan han reclamado Engardin como suya. Lucha contra más de 170 variedades de enemigos y 30 duros con jefes que se interponen entre tú y tu objetivo. A aquellos capaces de superar estas brutales pruebas de combate les aguardan abundantes recompensas."
+    ],
+    [
+      "h",
+      "Diversos tipos de personajes"
+    ],
+    [
+      "p",
+      "Aprovecha y canaliza el poder de los enemigos derrotados para desbloquear poderosas habilidades y mejorar un variado arsenal de armas. Domina tu propio estilo de lucha con más de 200 piezas de equipamiento diferentes para coleccionar y elegir, incluyendo 6 clases de armas principales, armas secundarias, armaduras y accesorios."
+    ],
+    [
+      "h",
+      "Características claves"
+    ],
+    [
+      "li",
+      "Explora un mundo no lineal. Desentierra los secretos enterrados en las profundidades de las ruinas del vasto mundo interconectado de Engardin. Interactúa con más de 50 PNJ diferentes, cada uno con su propia historia y propósito. ¡Descubre más sobre su papel en Engardin a través de misiones secundarias!"
+    ],
+    [
+      "li",
+      "Lucha contra más de 170 tipos de enemigos, incluyendo 30 duros encuentros con jefes."
+    ],
+    [
+      "li",
+      "Mecánicas RPG profundas que permiten diferentes configuraciones de personaje. Más de 200 piezas de equipo distintas que conseguir y elegir de entre 6 clases de cada arma principal, arma secundaria, armadura y accesorios. Invierte puntos de talento en diferentes mejoras de estadísticas y habilidades de arma únicas para cada clase de arma."
+    ],
+    [
+      "li",
+      "Determina el destino del mundo. Descubre múltiples finales alternativos dependiendo de las acciones de Renee que darán forma al futuro de Engardin."
+    ],
+    [
+      "li",
+      "Espectacular estilo 2D con animaciones dibujadas a mano fotograma a fotograma."
+    ],
+    [
+      "li",
+      "Descubre nuevas habilidades y nuevas Afterimages que otorgan beneficios únicos en tu exploración y combate. Usa estas habilidades para acceder a nuevas áreas, atajos, ¡y domina estas habilidades en combate para vencer a los enemigos más duros!"
+    ],
+    [
+      "li",
+      "Más de 40 temas de orquesta originales compuestos por el equipo Aurogon Sound Team y grabados por la filarmónica International master Philharmonic Orchestra y varios otros músicos."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7 (64bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core 2 Duo E4500 | AMD Athlon 64 X2 5600+"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Intel UHD Graphics 630"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 | AMD Ryzen 3"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 560 | Radeon HD 6870"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_c3787906297174e66a0f99d4cf52395005e303f7.600x338.jpg?t=1787333685",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_c3787906297174e66a0f99d4cf52395005e303f7.1920x1080.jpg?t=1787333685"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_5cb257f074cf9e450f9d82f8a6b6856369ee5b6c.600x338.jpg?t=1787333685",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_5cb257f074cf9e450f9d82f8a6b6856369ee5b6c.1920x1080.jpg?t=1787333685"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_44a8329c8f56d9929f2e05384c0ad1e2f5eca399.600x338.jpg?t=1787333685",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_44a8329c8f56d9929f2e05384c0ad1e2f5eca399.1920x1080.jpg?t=1787333685"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_cb7674c9ded518429555b2ec3c59df5faf16f353.600x338.jpg?t=1787333685",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_cb7674c9ded518429555b2ec3c59df5faf16f353.1920x1080.jpg?t=1787333685"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_057928b9d06df187b32e4fc32e38a105b50991ae.600x338.jpg?t=1787333685",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_057928b9d06df187b32e4fc32e38a105b50991ae.1920x1080.jpg?t=1787333685"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_d7e7c42cce784cf40fca89b8d08e0a130a6a4917.600x338.jpg?t=1787333685",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_d7e7c42cce784cf40fca89b8d08e0a130a6a4917.1920x1080.jpg?t=1787333685"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_22d2f29f9a482572de69a5cad870a8ad309e280a.600x338.jpg?t=1787333685",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_22d2f29f9a482572de69a5cad870a8ad309e280a.1920x1080.jpg?t=1787333685"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_a888ebff756eadfb7078c0af2357fd1407639eb7.600x338.jpg?t=1787333685",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_a888ebff756eadfb7078c0af2357fd1407639eb7.1920x1080.jpg?t=1787333685"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 4.6,
+    "cantidad": 995,
+    "escala": 5
+  },
+  "xbox": "9N26VC8F7MZT",
   "igdbIntentado": true,
+  "igdb": 185642,
+  "youtube": [
+    {
+      "id": "BMWS9_fQFkw",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "e1NvFXcVtJM",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "UKa3BdeBiPM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "_OqN31olgg8",
+      "nombre": "Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-12-03T09:51:51.733Z"
+  "consultado": "2026-12-07T01:46:14.669Z"
 }

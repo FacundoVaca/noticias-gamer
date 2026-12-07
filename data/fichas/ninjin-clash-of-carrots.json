@@ -1,0 +1,273 @@
+{
+  "clave": "ninjin clash of carrots",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "Microsoft Store",
+    "IGDB"
+  ],
+  "itad": "018d937f-282e-72df-b229-6367b9e708d8",
+  "appid": "809870",
+  "lanzamiento": "2018-09-03",
+  "desarrolladores": [
+    "Pocket Trap"
+  ],
+  "editores": [
+    "Maximum Games",
+    "Maximum Entertainment"
+  ],
+  "etiquetas": [
+    "Action",
+    "Adventure",
+    "Co-op",
+    "Multiplayer",
+    "Beat 'em up"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 92,
+      "cantidad": 321,
+      "url": "https://store.steampowered.com/app/809870/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 59,
+      "cantidad": 20,
+      "url": "https://metacritic.com/game/ninjin-clash-of-carrots/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 69,
+      "cantidad": 27,
+      "url": "https://opencritic.com/game/6540/ninjin-clash-of-carrots"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "247152",
+      "nombre": "Ninjin: Clash of Carrots",
+      "apps": [
+        {
+          "appid": "809870",
+          "nombre": "Ninjin: Clash of Carrots"
+        }
+      ],
+      "usd": 9.99,
+      "antes": 9.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "809870": {
+      "usd": 9.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "931960",
+      "nombre": "Ninjin: Clash of Carrots - Original Soundtrack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Ninjin: Clash of Carrots es un juego de lucha anime con enemigos variados y una personalización compleja. Juega como el conejo Ninjin o el zorro ninja Akai y recupera las zanahorias robadas por el Shogun Moe. ¡Luego cámbialas por armas o mejoras!",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie",
+    "Rol"
+  ],
+  "lanzamientoTexto": "4 SEP 2018",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Ninjin: Clash of Carrots",
+  "acerca": [
+    [
+      "p",
+      "Ninjin: Clash of Carrots es un juego de lucha de inspiración anime con enemigos variados, una personalización compleja... ¡y ninjas! Juega en mundos de desplazamiento lateral con múltiples fases y recoge las zanahorias robadas por el malvado Shogun Moe. Estas sirven de moneda y podrás cambiarlas en la tienda de Corgi por nuevo equipo o en la tienda de Shady por armas especiales, máscaras y otros objetos de personalización. Únete a un amigo en el modo online para 2 personas o el cooperativo local."
+    ],
+    [
+      "p",
+      "Con más de 150 armas, proyectiles, mejoras y más para modificar la experiencia de cada jugador, Ninjin: Clash of Carrots es un emocionante juego de acción con una historia única e inmersiva, elegantes escenarios y una frenética mecánica de juego. También incluye un modo de supervivencia único llamado “Show TV de Oni”, donde los jugadores lucharán con interminables oleadas de enemigos para conseguir recompensas excepcionales. Este modo también está disponible en modo local y cooperativo online."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ a pantalla (com)partida",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Cloud",
+    "Remote Play en TV",
+    "Remote Play Together"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows 7"
+      ],
+      [
+        "Procesador",
+        "Intel Core 2 Duo or equivalent"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Graphics Card with support for DirectX 10"
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Almacenamiento",
+        "200 MB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel 3rd-generation i5 or equivalent"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Graphics Card with support for DirectX 11"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "200 MB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_13836af8907aff6ed265ca5662884e36e13435bb.600x338.jpg?t=1707776607",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_13836af8907aff6ed265ca5662884e36e13435bb.1920x1080.jpg?t=1707776607"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_1b6609d59e5e364a5c373178aa4c48099c577a02.600x338.jpg?t=1707776607",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_1b6609d59e5e364a5c373178aa4c48099c577a02.1920x1080.jpg?t=1707776607"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_e9c5038be2a07d1abd138a2302f92cc87ab0c71f.600x338.jpg?t=1707776607",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_e9c5038be2a07d1abd138a2302f92cc87ab0c71f.1920x1080.jpg?t=1707776607"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_1b23291b8d2419aa759bb45aa79c54ca0328a2a6.600x338.jpg?t=1707776607",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_1b23291b8d2419aa759bb45aa79c54ca0328a2a6.1920x1080.jpg?t=1707776607"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_f83ab8bca1a6aa36508a4053e161cab9aca745dd.600x338.jpg?t=1707776607",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_f83ab8bca1a6aa36508a4053e161cab9aca745dd.1920x1080.jpg?t=1707776607"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_8891aac0fc2cc722daf881060c0d808a8c1b8db9.600x338.jpg?t=1707776607",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809870/ss_8891aac0fc2cc722daf881060c0d808a8c1b8db9.1920x1080.jpg?t=1707776607"
+    }
+  ],
+  "web": "http://www.ninjingame.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 4.6,
+    "cantidad": 239,
+    "escala": 5
+  },
+  "xbox": "BPN65MSHS43G",
+  "igdbIntentado": true,
+  "igdb": 60534,
+  "youtube": [
+    {
+      "id": "S0i6j6IKG7Q",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "i4cZEFrX0sg",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "wEtgzwaO-dQ",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-07T01:45:32.664Z"
+}
