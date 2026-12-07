@@ -1,0 +1,427 @@
+{
+  "clave": "marvels midnight suns",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-55b3-7250-9c70-2bcca9ac320f",
+  "appid": "368260",
+  "lanzamiento": "2022-12-01",
+  "desarrolladores": [
+    "Firaxis Games",
+    "Firaxis"
+  ],
+  "editores": [
+    "2K",
+    "TAKE-TWO INTERACTIVE",
+    "2K Games",
+    "Firaxis Games"
+  ],
+  "etiquetas": [
+    "Superhero",
+    "Turn-Based Tactics",
+    "Deckbuilding",
+    "Turn-Based Strategy",
+    "Tactical RPG"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 82,
+      "cantidad": 17311,
+      "url": "https://store.steampowered.com/app/368260/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 83,
+      "cantidad": 79,
+      "url": "https://metacritic.com/game/marvels-midnight-suns/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 72,
+      "cantidad": 481,
+      "url": "https://metacritic.com/game/marvels-midnight-suns/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 82,
+      "cantidad": 139,
+      "url": "https://opencritic.com/game/13373/marvels-midnight-suns"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "799855",
+      "nombre": "Marvel's Midnight Suns Digital+ Edition",
+      "apps": [
+        {
+          "appid": "368260",
+          "nombre": "Marvel's Midnight Suns"
+        }
+      ],
+      "usd": 15.99,
+      "antes": 79.99,
+      "descuento": 80
+    },
+    {
+      "packageid": "799856",
+      "nombre": "Marvel's Midnight Suns",
+      "apps": [
+        {
+          "appid": "368260",
+          "nombre": "Marvel's Midnight Suns"
+        }
+      ],
+      "usd": 59.99,
+      "antes": 59.99,
+      "descuento": 0
+    },
+    {
+      "packageid": "799854",
+      "nombre": "Marvel's Midnight Suns Legendary Edition",
+      "apps": [
+        {
+          "appid": "368260",
+          "nombre": "Marvel's Midnight Suns"
+        },
+        {
+          "appid": "1922631",
+          "nombre": "Marvel's Midnight Suns - El Bueno, el Malo y el No Muerto"
+        },
+        {
+          "appid": "1922633",
+          "nombre": "Marvel's Midnight Suns - Hambre voraz"
+        },
+        {
+          "appid": "1922634",
+          "nombre": "Marvel's Midnight Suns - Tormenta sangrienta"
+        },
+        {
+          "appid": "2074340",
+          "nombre": "Marvel's Midnight Suns Season Pass"
+        },
+        {
+          "appid": "1922632",
+          "nombre": "Midnight Sun de Marvel - Redemption"
+        },
+        {
+          "appid": "1712442",
+          "nombre": "Skin de los Defensores del Doctor Strange"
+        }
+      ],
+      "usd": 99.99,
+      "antes": 99.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "368260": {
+      "usd": 15.99,
+      "gratis": false
+    },
+    "1712442": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "1922631": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "1922632": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "1922633": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "1922634": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "2074340": {
+      "usd": 12.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 6,
+  "dlcLista": [
+    {
+      "appid": "1922634",
+      "nombre": "Marvel's Midnight Suns - Tormenta sangrienta",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 60
+    },
+    {
+      "appid": "1922633",
+      "nombre": "Marvel's Midnight Suns - Hambre voraz",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 60
+    },
+    {
+      "appid": "1922632",
+      "nombre": "Midnight Sun de Marvel - Redemption",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 60
+    },
+    {
+      "appid": "1922631",
+      "nombre": "Marvel's Midnight Suns - El Bueno, el Malo y el No Muerto",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 60
+    },
+    {
+      "appid": "2074340",
+      "nombre": "Marvel's Midnight Suns Season Pass",
+      "gratis": false,
+      "usd": 12.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1712442",
+      "nombre": "Skin de los Defensores del Doctor Strange",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "LUCHA Y CREA ESTRATEGIAS COMO UN SUPERHÉROE EN LOS RINCONES MÁS OSCUROS DEL UNIVERSO MARVEL. Juega como Hunter, un legendario cazador de demonios que debe liderar un grupo de Superhéroes y guerreros sobrenaturales que se enfrentan a amenazas apocalípticas.",
+  "generos": [
+    "Rol",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "1 DIC 2022",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Marvel's Midnight Suns",
+  "acerca": [
+    [
+      "p",
+      "Marvel’s Midnight Suns es el título que fusiona definitivamente la trama, las relaciones entre personajes, la personalización y el progreso de un RPG con la estrategia táctica y la mecánica de combate de un juego basado en cartas. Situado en el lado más oscuro del universo Marvel, forjarás lazos de amistad inquebrantables con los legendarios Superheróes de Marvel y los peligrosos guerreros sobrenaturales mientras os enfrentáis a la mayor amenaza mundial jamás vista... las demoníacas fuerzas de Lilith y el Dios Antiguo Chthon."
+    ],
+    [
+      "h",
+      "Tu aventura Marvel"
+    ],
+    [
+      "p",
+      "Eres Hunter, la primera heroína personalizable original del universo Marvel. Personaliza tu aspecto, elige cómo reaccionar a las situaciones y entabla amistad con leyendas de Marvel, como los Vengadores, X-Men y Runaways. Decide a quién te llevas en las misiones y a qué misiones te apuntas, entre muchas otras opciones que harán que tu experiencia sea única."
+    ],
+    [
+      "h",
+      "Lucha y piensa como un Superhéroe"
+    ],
+    [
+      "p",
+      "De los creadores de la aclamada serie táctica XCOM, llega un atractivo sistema de combate basado en cartas y altamente personalizable que premia el buen uso de la estrategia con un toque de Superhéroe. Despliega tu equipo de Superhéroes en misiones tácticas por turnos. Usa tu entorno, muévete por el campo de batalla y ejecuta el disparo o combo perfecto, y después lanza ataques devastadores con tus habilidades especiales para ganar ventaja en cada enfrentamiento épico. Disfruta de una experiencia única y emocionante con una combinación de elementos de los juegos tácticos y de los combates basados en cartas."
+    ],
+    [
+      "h",
+      "Vive entre auténticas leyendas"
+    ],
+    [
+      "p",
+      "Descubre la vida de los Superhéroes en su tiempo libre. Explora la abadía, tu propia base secreta, para descubrir poderosos elementos y secretos ocultos que te ayudarán contra Lilith y sus esbirros. Hazte amigo y conoce a fondo algunos de tus héroes Marvel mientras interactúas con ellos como nunca lo has hecho ni en los cómics ni en las películas."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compras dentro de la aplicación",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 3-2200G / Intel Core i5-4430"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "AMD RX 470 / GeForce GTX 960 - 4GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5-2600X / Intel Core i7-6700"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "AMD RX 5700 / GeForce GTX 1070"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_c0f0441356bbad5922c0f0c91ba0798762f3fc5d.600x338.jpg?t=1793747209",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_c0f0441356bbad5922c0f0c91ba0798762f3fc5d.1920x1080.jpg?t=1793747209"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_b51816bfef37944e1d0973c62ee4441dd43ed23f.600x338.jpg?t=1793747209",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_b51816bfef37944e1d0973c62ee4441dd43ed23f.1920x1080.jpg?t=1793747209"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_54800f81215b8494ea5eea0367e29394a628cecf.600x338.jpg?t=1793747209",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_54800f81215b8494ea5eea0367e29394a628cecf.1920x1080.jpg?t=1793747209"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_25d7501c1db6998ce4398aa9be4e0bf71f77d402.600x338.jpg?t=1793747209",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_25d7501c1db6998ce4398aa9be4e0bf71f77d402.1920x1080.jpg?t=1793747209"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_bb3b18ea8e960fea1d0b2ea1d13b1b6cb4cb3964.600x338.jpg?t=1793747209",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_bb3b18ea8e960fea1d0b2ea1d13b1b6cb4cb3964.1920x1080.jpg?t=1793747209"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_4799b23d473dffd58f1eb5771bf94a235c48261d.600x338.jpg?t=1793747209",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_4799b23d473dffd58f1eb5771bf94a235c48261d.1920x1080.jpg?t=1793747209"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_0221de76207668cc07a2e70fe41f669cf8cc7f3e.600x338.jpg?t=1793747209",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_0221de76207668cc07a2e70fe41f669cf8cc7f3e.1920x1080.jpg?t=1793747209"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_c2feea223d21daf2380f0d0589a3fd1d626d0ed7.600x338.jpg?t=1793747209",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_c2feea223d21daf2380f0d0589a3fd1d626d0ed7.1920x1080.jpg?t=1793747209"
+    }
+  ],
+  "web": "https://midnightsuns.2k.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 13,
+  "avisoContenido": "The violent actions you can take against the enemies include: Slashing with swords, attacking with kicks, claws, spikes, magical effects, and similar actions. Though the player can use various ways to attack, damage, and knock out enemies, the reaction of the enemies are the same regardless of the attack used. An enemy being hit with a sword would have the same reaction to being shot with a gun, for example. Some abilities with show minor blood effects, but not pooling on the ground. If killed, the vamypre and Hydra enemies will disappear from the battlefield. Their bodies cannot be interacted with after they have died.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 165347,
+  "youtube": [
+    {
+      "id": "Wz8Vw5tOf5M",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "8eeGFDDU3Hg",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "kl-ZulCCh9k",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "9NiuqaiYpWE",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-07T09:47:35.359Z"
+}
