@@ -1,0 +1,273 @@
+{
+  "clave": "dredge the pale reach",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-75fb-7336-a619-01152ff812e0",
+  "appid": "2561440",
+  "lanzamiento": "2023-11-16",
+  "desarrolladores": [
+    "Black Salt Games"
+  ],
+  "editores": [
+    "Team17 Digital Ltd.",
+    "Team17 Digital",
+    "Team17"
+  ],
+  "etiquetas": [
+    "Adventure",
+    "RPG",
+    "Lovecraftian",
+    "Fishing"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 70,
+      "cantidad": 1113,
+      "url": "https://store.steampowered.com/app/2561440/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 83,
+      "cantidad": 6,
+      "url": "https://metacritic.com/game/dredge-the-pale-reach/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 68,
+      "cantidad": 31,
+      "url": "https://metacritic.com/game/dredge-the-pale-reach/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 81,
+      "cantidad": 26,
+      "url": "https://opencritic.com/game/15862/dredge-the-pale-reach"
+    }
+  ],
+  "tipo": "dlc",
+  "juegoBase": {
+    "appid": "1562430",
+    "nombre": "DREDGE"
+  },
+  "ediciones": [
+    {
+      "packageid": "919959",
+      "nombre": "DREDGE - The Pale Reach",
+      "apps": [
+        {
+          "appid": "2561440",
+          "nombre": "DREDGE - The Pale Reach"
+        }
+      ],
+      "usd": 1.79,
+      "antes": 3.59,
+      "descuento": 50
+    },
+    {
+      "packageid": "1093759",
+      "nombre": "DREDGE - Complete Edition",
+      "apps": [
+        {
+          "appid": "1562430",
+          "nombre": "DREDGE"
+        },
+        {
+          "appid": "2104240",
+          "nombre": "DREDGE - Blackstone Key"
+        },
+        {
+          "appid": "2561450",
+          "nombre": "DREDGE - The Iron Rig"
+        },
+        {
+          "appid": "2561440",
+          "nombre": "DREDGE - The Pale Reach"
+        }
+      ],
+      "usd": 23.99,
+      "antes": 23.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1562430": {
+      "usd": 4.99,
+      "gratis": false
+    },
+    "2104240": {
+      "usd": 1.49,
+      "gratis": false
+    },
+    "2561440": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "2561450": {
+      "usd": 4.88,
+      "gratis": false
+    }
+  },
+  "descripcion": "\"The Pale Reach\" lleva tu aventura de DREDGE a territorio desconocido. Explora las gélidas aguas que ocultan más que pescado, vende tus descubrimientos, mejora tu barco y desentraña una amarga traición mientras descubres misterios largo tiempo enterrados en el terreno helado.",
+  "generos": [
+    "Aventura",
+    "Rol"
+  ],
+  "lanzamientoTexto": "16 NOV 2023",
+  "metacritic": null,
+  "nombreSteam": "DREDGE - The Pale Reach",
+  "acerca": [
+    [
+      "p",
+      "The Pale Reach es la primera expansión oficial de DREDGE; una aventura de pesca y terror cósmico con un trasfondo siniestro. Este contenido incorpora un bioma temático de hielo totalmente nuevo que puedes experimentar en cualquier etapa de tu partida."
+    ],
+    [
+      "p",
+      "En The Pale Reach, recorrerás traicioneros campos de hielo para descubrir un misterio congelado bajo sus capas. Sigue los pasos de la última tripulación que te precedió y desentierra una historia de amarga traición. Encontrarás algunas caras familiares y desarrollarás equipamiento nuevo para desplazarte por la zona y beneficiarte de sus pobladores."
+    ],
+    [
+      "p",
+      "Características principales"
+    ],
+    [
+      "li",
+      "1-3 horas de contenido jugable en cualquier momento de tu partida."
+    ],
+    [
+      "li",
+      "Descubre una historia secundaria totalmente nueva."
+    ],
+    [
+      "li",
+      "Descubre 4 nuevos componentes de equipamiento para atrapar 11 especies nuevas de peces y cangrejos."
+    ],
+    [
+      "li",
+      "Fabrica un accesorio nuevo para el barco que te permita atravesar el hielo."
+    ],
+    [
+      "li",
+      "Compra bloques de hielo para ampliar el tiempo de conservación de tus capturas más valiosas."
+    ],
+    [
+      "li",
+      "8 nuevos logros."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Contenido descargable",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_e1bf30b34e9d84c2310b68d6a193cdaafbed5054.600x338.jpg?t=1734685330",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_e1bf30b34e9d84c2310b68d6a193cdaafbed5054.1920x1080.jpg?t=1734685330"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_a30e444e914c87144976badd409f4365651a348b.600x338.jpg?t=1734685330",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_a30e444e914c87144976badd409f4365651a348b.1920x1080.jpg?t=1734685330"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_ebe38c772727a603af85a8d3941672d805406e99.600x338.jpg?t=1734685330",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_ebe38c772727a603af85a8d3941672d805406e99.1920x1080.jpg?t=1734685330"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_6f8be0e3fadec4cea241cf48d79f2a1c8971c17b.600x338.jpg?t=1734685330",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_6f8be0e3fadec4cea241cf48d79f2a1c8971c17b.1920x1080.jpg?t=1734685330"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_d7c571847d5fcdcad3b329e38fdc8cae2b161705.600x338.jpg?t=1734685330",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_d7c571847d5fcdcad3b329e38fdc8cae2b161705.1920x1080.jpg?t=1734685330"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_1cbd545c0dc635f51ac6afc55e625802531f702f.600x338.jpg?t=1734685330",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561440/ss_1cbd545c0dc635f51ac6afc55e625802531f702f.1920x1080.jpg?t=1734685330"
+    }
+  ],
+  "web": "https://www.blacksaltgames.com/",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 270502,
+  "youtube": [
+    {
+      "id": "ZKMH54eFP7E",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-07T23:22:19.462Z"
+}
