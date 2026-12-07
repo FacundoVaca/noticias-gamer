@@ -1,0 +1,297 @@
+{
+  "clave": "solasta ii",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "0193bd7c-b839-7023-adbf-2aed7f19b807",
+  "appid": "2975950",
+  "lanzamiento": "2026-03-12",
+  "desarrolladores": [
+    "Tactical Adventures"
+  ],
+  "editores": [
+    "Kepler Interactive",
+    "Tactical Adventures",
+    "Tactical Adventures / Kepler Interactive",
+    "Tactical Adventures, Kepler Interactive",
+    "Team 17"
+  ],
+  "etiquetas": [
+    "CRPG",
+    "Singleplayer",
+    "Multiplayer",
+    "Online Co-Op",
+    "Party-Based RPG"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 75,
+      "cantidad": 3311,
+      "url": "https://store.steampowered.com/app/2975950/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1059194",
+      "nombre": "Solasta II",
+      "apps": [
+        {
+          "appid": "2975950",
+          "nombre": "Solasta II"
+        }
+      ],
+      "usd": 15.99,
+      "antes": 19.99,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "2975950": {
+      "usd": 15.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "4045820",
+      "nombre": "Solasta II - Supporter Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "En una tierra imbuida de maná, una fuerza oscura liderada por la enigmática Shadwyn amenaza Neokos. Guía a tu grupo de aventureros a través de dominios peligrosos en este juego de rol táctico por turnos basado en las reglas del SRD 5.2. Tú tomas las decisiones, pero los dados eligen tu destino.",
+  "generos": [
+    "Aventura",
+    "Indie",
+    "Rol",
+    "Estrategia",
+    "Acceso anticipado"
+  ],
+  "lanzamientoTexto": "12 MAR 2026",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Solasta II",
+  "acerca": [
+    [
+      "p",
+      "De la mano de los creadores de Solasta: Crown of the Magister, llega otro apasionante juego de rol táctico, fiel a las reglas del juego de rol más popular del mundo."
+    ],
+    [
+      "p",
+      "Crea y dirige a tu grupo, formado por 4 aventureros, mientras recorren el continente remoto de Neokos en una misión motivada por el legado de su familia. ¿Qué decisiones tomarás para hacer retroceder la inminente ola de corrupción ante la amenaza de Shadwyn, un ser misterioso y ancestral?"
+    ],
+    [
+      "p",
+      "Solasta II es una excelente continuación de Solasta: Crown of the Magister, un juego de rol táctico que se ganó la popularidad por su fidelidad a la experiencia de los juegos de mesa. Décadas después de acabar con la amenaza sorak, un nuevo grupo de héroes en ciernes viaja a tierras lejanas en busca de redención."
+    ],
+    [
+      "p",
+      "Solasta II aún mantiene su promesa de ofrecer una jugabilidad basada en el juego de rol más popular del mundo. Prepara tus conjuros, acierta ataques furtivos, castiga a un monstruo... Goza de la familiaridad del juego de mesa."
+    ],
+    [
+      "p",
+      "No obstante, Solasta II ofrece mucho más que eso. Esta nueva obra también te permitirá recorrer libremente las tierras de Neokos, así como explorar y descubrir el mapa a voluntad. Sigue los caminos que conoces o adéntrate en la naturaleza... La decisión es tuya. Eso sí, ten cuidado, pues ya sabes lo que dicen...:"
+    ],
+    [
+      "p",
+      "Tú tomas las decisiones, pero los dados eligen tu destino."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Compat. total con mando",
+    "Comodidad de la cámara",
+    "Alternativas de color",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "#category_playable_at_your_own_pace",
+    "Jugable sin restricciones de tiempo",
+    "Guardar en cualquier momento",
+    "Sonido estéreo",
+    "Opciones de subtítulos"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-8700K / AMD Ryzen 5 2600X"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1070 8 GB / AMD Radeon 5700 8 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "40 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD required"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-13700K / AMD Ryzen 9 7900X"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce 2070 10 GB / AMD Radeon 5700 16 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "40 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD required"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/4c3d1ab1aaefdb902d63f613f38265bd4d60fcab/ss_4c3d1ab1aaefdb902d63f613f38265bd4d60fcab.600x338.jpg?t=1796141794",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/4c3d1ab1aaefdb902d63f613f38265bd4d60fcab/ss_4c3d1ab1aaefdb902d63f613f38265bd4d60fcab.1920x1080.jpg?t=1796141794"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/67b78f360ad19198df507febf8c7107e1fae314a/ss_67b78f360ad19198df507febf8c7107e1fae314a.600x338.jpg?t=1796141794",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/67b78f360ad19198df507febf8c7107e1fae314a/ss_67b78f360ad19198df507febf8c7107e1fae314a.1920x1080.jpg?t=1796141794"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/54f8c6bf5e168d13253c555bcee80a7afb6dcae4/ss_54f8c6bf5e168d13253c555bcee80a7afb6dcae4.600x338.jpg?t=1796141794",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/54f8c6bf5e168d13253c555bcee80a7afb6dcae4/ss_54f8c6bf5e168d13253c555bcee80a7afb6dcae4.1920x1080.jpg?t=1796141794"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/0f799f2d8c7f246b986b9eecda23b07da92d3f26/ss_0f799f2d8c7f246b986b9eecda23b07da92d3f26.600x338.jpg?t=1796141794",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/0f799f2d8c7f246b986b9eecda23b07da92d3f26/ss_0f799f2d8c7f246b986b9eecda23b07da92d3f26.1920x1080.jpg?t=1796141794"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/17211684353da7d7aa70cd83390504978192bb17/ss_17211684353da7d7aa70cd83390504978192bb17.600x338.jpg?t=1796141794",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/17211684353da7d7aa70cd83390504978192bb17/ss_17211684353da7d7aa70cd83390504978192bb17.1920x1080.jpg?t=1796141794"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/dd7d6fabd2a95d2e7eb14fa10fb120143a6ed6db/ss_dd7d6fabd2a95d2e7eb14fa10fb120143a6ed6db.600x338.jpg?t=1796141794",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/dd7d6fabd2a95d2e7eb14fa10fb120143a6ed6db/ss_dd7d6fabd2a95d2e7eb14fa10fb120143a6ed6db.1920x1080.jpg?t=1796141794"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/8d220d8287c8494f329320c90811b5e7c6108de3/ss_8d220d8287c8494f329320c90811b5e7c6108de3.600x338.jpg?t=1796141794",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/8d220d8287c8494f329320c90811b5e7c6108de3/ss_8d220d8287c8494f329320c90811b5e7c6108de3.1920x1080.jpg?t=1796141794"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/8fc8a244ea55a5d6542901c70b04e633e7ea8beb/ss_8fc8a244ea55a5d6542901c70b04e633e7ea8beb.600x338.jpg?t=1796141794",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/8fc8a244ea55a5d6542901c70b04e633e7ea8beb/ss_8fc8a244ea55a5d6542901c70b04e633e7ea8beb.1920x1080.jpg?t=1796141794"
+    }
+  ],
+  "web": "https://www.solasta-game.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Use of Alcohol Blood Suggestive Themes Violence Language",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 325589,
+  "youtube": [
+    {
+      "id": "0Duk0BZMN2Y",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "t9J03VNqDN0",
+      "nombre": "Release Date Trailer"
+    },
+    {
+      "id": "nxTzvkheFzE",
+      "nombre": "Release Date Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-07T21:48:12.537Z"
+}

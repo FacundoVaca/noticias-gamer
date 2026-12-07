@@ -1,0 +1,269 @@
+{
+  "clave": "before your eyes",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-4e9f-720d-9d18-0d38dfb93728",
+  "appid": "1082430",
+  "lanzamiento": "2021-04-08",
+  "desarrolladores": [
+    "GoodbyeWorld Games",
+    "Nice Dream"
+  ],
+  "editores": [
+    "Skybound Games",
+    "GoodbyeWorld Games",
+    "Skybound",
+    "Skybound Game Studios"
+  ],
+  "etiquetas": [
+    "Emotional",
+    "Narrative",
+    "Story Rich",
+    "Indie",
+    "First-Person"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 97,
+      "cantidad": 21709,
+      "url": "https://store.steampowered.com/app/1082430/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 77,
+      "cantidad": 25,
+      "url": "https://metacritic.com/game/before-your-eyes/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 84,
+      "cantidad": 261,
+      "url": "https://metacritic.com/game/before-your-eyes/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 83,
+      "cantidad": 42,
+      "url": "https://opencritic.com/game/11176/before-your-eyes"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "363561",
+      "nombre": "Before Your Eyes",
+      "apps": [
+        {
+          "appid": "1082430",
+          "nombre": "Before Your Eyes"
+        }
+      ],
+      "usd": 0.57,
+      "antes": 5.79,
+      "descuento": 90
+    }
+  ],
+  "sueltos": {
+    "1082430": {
+      "usd": 0.57,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "1762140",
+      "nombre": "Before Your Eyes - Soundtrack and Artbook",
+      "gratis": false,
+      "usd": 0.44,
+      "descuento": 90
+    }
+  ],
+  "descripcion": "Embárcate en una conmovedora aventura narrativa en primera persona, en la que dirigirás la historia —y alterarás su curso— con parpadeos. Esta innovadora técnica te permitirá sumergirte de lleno en un mundo repleto de recuerdos, entrañables y dolorosos, mientras ves la vida pasar ante tus ojos.",
+  "generos": [
+    "Aventura",
+    "Indie"
+  ],
+  "lanzamientoTexto": "8 ABR 2021",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Before Your Eyes",
+  "acerca": [
+    [
+      "p",
+      "Before Your Eyes es una aventura narrativa en primera persona que relata el viaje de un ánima hacia el más allá, a través de un nuevo e innovador método de interacción: tus propios parpadeos."
+    ],
+    [
+      "p",
+      "Todo da comienzo tras tu muerte, a bordo del bote de un mítico barquero cuyo cometido es acompañar a las almas al más allá. Pero, para ayudarte a llegar al otro lado, primero debe conocer tu historia. Por ello, decide hacerte revivir los momentos más importantes de tu vida."
+    ],
+    [
+      "p",
+      "El juego utiliza tu webcam para sumergirte en esta historia de un modo que nunca antes has experimentado. Aprenderás a controlar el curso de la narración recorriendo, con tus propios parpadeos, preciados recuerdos con la familia, el primer amor y el comienzo de una trayectoria como artista. Pero el barquero no tarda en sospechar que le estás ocultando algo y te hará adentrarte en los oscuros recovecos de tus recuerdos más reprimidos, para finalmente revelar una verdad desgarradora."
+    ],
+    [
+      "p",
+      "Al combinar esta innovadora mecánica de interacción mediante parpadeos con un mundo entrañable y una historia totalmente doblada, Before Your Eyes cuenta un viaje tremendamente emotivo con el que es fácil identificarse: una experiencia sobre las inalcanzables expectativas que nos imponemos y los remordimientos que nos acompañan."
+    ],
+    [
+      "p",
+      "Una versión anterior del juego, titulada Close Your , recibió el premio Game Developers Choice en la Indiecade y el Student Award en los Independent Game Awards (IGF), antes de conseguir financiación a través de una campaña de Kickstarter."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7 64-bit and above"
+      ],
+      [
+        "Procesador",
+        "AMD Athlon X4 880K 4Ghz or Intel Pentium G4500 3.5Ghz"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Intel HD Graphics 520 or AMD Radeon Vega Integrated Graphics"
+      ],
+      [
+        "Almacenamiento",
+        "5 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 1500X 3.5Ghz or equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "AMD RX 480, NVIDIA GTX 970, 4 GB of Video Memory and above"
+      ],
+      [
+        "Almacenamiento",
+        "5 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_dc3b2599ae808c75b47b895fef59ddd6aab50807.600x338.jpg?t=1791145610",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_dc3b2599ae808c75b47b895fef59ddd6aab50807.1920x1080.jpg?t=1791145610"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_19fa08135c1fee19c09541b6ebc5755cae762129.600x338.jpg?t=1791145610",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_19fa08135c1fee19c09541b6ebc5755cae762129.1920x1080.jpg?t=1791145610"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_f010815c1de9ca282600b04a46283afac56d9f6f.600x338.jpg?t=1791145610",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_f010815c1de9ca282600b04a46283afac56d9f6f.1920x1080.jpg?t=1791145610"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_69a0f2af67f14a0d3dc66ad87c343a99226e0a5a.600x338.jpg?t=1791145610",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_69a0f2af67f14a0d3dc66ad87c343a99226e0a5a.1920x1080.jpg?t=1791145610"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_c6823d56d20d93128bc03e4dfc0daaeee7aa2373.600x338.jpg?t=1791145610",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_c6823d56d20d93128bc03e4dfc0daaeee7aa2373.1920x1080.jpg?t=1791145610"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_d3abca3a6e7c8f68773b7430aaa454fa313cf103.600x338.jpg?t=1791145610",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_d3abca3a6e7c8f68773b7430aaa454fa313cf103.1920x1080.jpg?t=1791145610"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_7d72ae3ca10af558a86a8f8fd9681721b1a90bfc.600x338.jpg?t=1791145610",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_7d72ae3ca10af558a86a8f8fd9681721b1a90bfc.1920x1080.jpg?t=1791145610"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_75e0b786735d04bd11b53c2092a6cefa6e9d3f29.600x338.jpg?t=1791145610",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/ss_75e0b786735d04bd11b53c2092a6cefa6e9d3f29.1920x1080.jpg?t=1791145610"
+    }
+  ],
+  "web": "https://www.beforeyoureyesgame.com",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "avisoContenido": "Before Your Eyes deals with themes of death, illness and grief.",
+  "igdbIntentado": true,
+  "igdb": 91477,
+  "youtube": [
+    {
+      "id": "CP_aKLHxIgI",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-07T21:51:00.487Z"
+}
