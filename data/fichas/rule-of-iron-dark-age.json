@@ -1,0 +1,314 @@
+{
+  "clave": "rule of iron dark age",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam"
+  ],
+  "itad": "01993502-97c5-7079-b279-166f114aaeaf",
+  "appid": "4010050",
+  "lanzamiento": "2026-12-08",
+  "desarrolladores": [
+    "Eisengeist Studio"
+  ],
+  "editores": [
+    "Eisengeist Studio"
+  ],
+  "etiquetas": [
+    "Turn-Based Strategy",
+    "Real Time Tactics",
+    "Medieval",
+    "Strategy",
+    "RTS"
+  ],
+  "resenas": [],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1407098",
+      "nombre": "Rule of Iron: Dark Age",
+      "apps": [
+        {
+          "appid": "4010050",
+          "nombre": "Rule of Iron: Dark Age"
+        }
+      ],
+      "usd": 15.29,
+      "antes": 17.99,
+      "descuento": 15
+    }
+  ],
+  "sueltos": {
+    "4010050": {
+      "usd": 15.29,
+      "gratis": false
+    }
+  },
+  "descripcion": "A medieval strategy game in two layers: a turn-based campaign where you run cities, populations and armies, and real-time battles where you command tens of thousands of individually simulated soldiers. Wherever possible, outcomes come from simulation instead of stats.",
+  "generos": [
+    "Acción",
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "8 DIC 2026",
+  "metacritic": null,
+  "nombreSteam": "Rule of Iron: Dark Age",
+  "acerca": [
+    [
+      "h",
+      "Battle"
+    ],
+    [
+      "p",
+      "Huge units with up to 500 soldiers and battles reaching tens of thousands of soldiers. A custom Vulkan engine simulates each of them on the GPU."
+    ],
+    [
+      "p",
+      "A sophisticated physics system to simulate a shifting battle line and to make formation depth and tightness emergently matter. You can aim a charge at a specific point in the line."
+    ],
+    [
+      "p",
+      "A per soldier line of fire system paired with a per missile collision system where trees, walls and other objects phyiscally block missiles. Arrows visibly get stuck in the actual shields. Simulated wind displaces arrows in flight."
+    ],
+    [
+      "p",
+      "Archers and other units range depends on their relative altitude to the target. Launch speed and gravity decide this rather than a range stat making this an emergent property. You can target the ground instead of just a unit and toggle between volley and continuous fire."
+    ],
+    [
+      "p",
+      "Castle walls can be collapsed and kill the men they fall onto. Artillery stones keep bouncing/rolling after they land."
+    ],
+    [
+      "p",
+      "Deep combat mechanics including soft and hard attack to emphasize the importance of armour and the length of the weapon determining the bonus against cavalry. The position and rotation of the soldiers at the time of the strike matter."
+    ],
+    [
+      "p",
+      "Morale, fatigue, high ground and flanking matter more than brute force. A skilled general can defeat an on paper superior army with tactics."
+    ],
+    [
+      "p",
+      "The battle terrain reflects the campaign map."
+    ],
+    [
+      "p",
+      "Control-groups from one unit to multiple."
+    ],
+    [
+      "h",
+      "Campaign"
+    ],
+    [
+      "p",
+      "Unlimited army sizes. Instead a supply system as a soft limit."
+    ],
+    [
+      "p",
+      "A real population system with different classes (Nobles, Townsfolk, Peasants). Recruiting subtracts from the population class and disbanding adds to it. The AI knows about this and has the same restrictions."
+    ],
+    [
+      "p",
+      "Administration costs increase for larger empires to prevent snowballing while conquering a city stays rewarding."
+    ],
+    [
+      "p",
+      "Ressources give unique bonuses making some territories strategically more important than others."
+    ],
+    [
+      "p",
+      "UI designed to reduce late-game micromanagement, for example quickly recruit on the label of the city on the map."
+    ],
+    [
+      "p",
+      "Advanced campaign AI developed similar to how chess engines are. It also does not gang up on the player."
+    ],
+    [
+      "p",
+      "Build freely without limitations to the amount of building slots."
+    ],
+    [
+      "p",
+      "Every town can grow freely into a metropolis."
+    ],
+    [
+      "p",
+      "Split your armies and move them freely on the map. They do not need a general."
+    ],
+    [
+      "p",
+      "Recruit fleets to move your armies across the sea."
+    ],
+    [
+      "p",
+      "Character traits are gained organically based on the buildings in your cities and events in the game."
+    ],
+    [
+      "p",
+      "Road and farm upgrades are visible on the map. Visible trade carts and ships reflect your trade income."
+    ],
+    [
+      "h",
+      "Modding support"
+    ],
+    [
+      "p",
+      "Create entirely new campaigns including the map. The code will generate features like rivers or castles for you where you tell it to."
+    ],
+    [
+      "p",
+      "Create new units."
+    ],
+    [
+      "p",
+      "Restyle or replace any UI screen in CSS/RML."
+    ],
+    [
+      "p",
+      "Tune the AI."
+    ],
+    [
+      "p",
+      "Data driven modding allows changing single values instead of replacing whole files reducing the risk of updates breaking them."
+    ],
+    [
+      "p",
+      "Mod scripts are sandboxed for safety."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Comodidad de la cámara",
+    "Alternativas de color",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "#category_playable_at_your_own_pace",
+    "Jugable sin restricciones de tiempo",
+    "Sonido estéreo",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 or 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3 / AMD Ryzen 3"
+      ],
+      [
+        "Memoria",
+        "6 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GTX 1050 Ti 4 GB / RX 570 4 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "7 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 or 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 / AMD Ryzen 5"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GTX 1060 6 GB / RX 580 8 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "7 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/77421323077ab2feae663d9ae043dadf813c6e9c/ss_77421323077ab2feae663d9ae043dadf813c6e9c.600x338.jpg?t=1796749205",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/77421323077ab2feae663d9ae043dadf813c6e9c/ss_77421323077ab2feae663d9ae043dadf813c6e9c.1920x1080.jpg?t=1796749205"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/da4a5ac124f88f3ffd29f47db1f80bf4d2b58cc4/ss_da4a5ac124f88f3ffd29f47db1f80bf4d2b58cc4.600x338.jpg?t=1796749205",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/da4a5ac124f88f3ffd29f47db1f80bf4d2b58cc4/ss_da4a5ac124f88f3ffd29f47db1f80bf4d2b58cc4.1920x1080.jpg?t=1796749205"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/a443071fbafbbfcdd0989b8714a212a876240f5b/ss_a443071fbafbbfcdd0989b8714a212a876240f5b.600x338.jpg?t=1796749205",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/a443071fbafbbfcdd0989b8714a212a876240f5b/ss_a443071fbafbbfcdd0989b8714a212a876240f5b.1920x1080.jpg?t=1796749205"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/8c63d10bfeaa9e128d37558f6ca4374272764cf5/ss_8c63d10bfeaa9e128d37558f6ca4374272764cf5.600x338.jpg?t=1796749205",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/8c63d10bfeaa9e128d37558f6ca4374272764cf5/ss_8c63d10bfeaa9e128d37558f6ca4374272764cf5.1920x1080.jpg?t=1796749205"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/bec766d4d05c8e1e61bc498a302a82fd2c399d28/ss_bec766d4d05c8e1e61bc498a302a82fd2c399d28.600x338.jpg?t=1796749205",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/bec766d4d05c8e1e61bc498a302a82fd2c399d28/ss_bec766d4d05c8e1e61bc498a302a82fd2c399d28.1920x1080.jpg?t=1796749205"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/f044aff4865ae36eda344a26cd15fbf527893228/ss_f044aff4865ae36eda344a26cd15fbf527893228.600x338.jpg?t=1796749205",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/f044aff4865ae36eda344a26cd15fbf527893228/ss_f044aff4865ae36eda344a26cd15fbf527893228.1920x1080.jpg?t=1796749205"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/af97e7e1d926225fd3967555ee30ffe16f6240da/ss_af97e7e1d926225fd3967555ee30ffe16f6240da.600x338.jpg?t=1796749205",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/af97e7e1d926225fd3967555ee30ffe16f6240da/ss_af97e7e1d926225fd3967555ee30ffe16f6240da.1920x1080.jpg?t=1796749205"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/e6c8b1f78973f25d60842d037faf1484192a8ad6/ss_e6c8b1f78973f25d60842d037faf1484192a8ad6.600x338.jpg?t=1796749205",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/e6c8b1f78973f25d60842d037faf1484192a8ad6/ss_e6c8b1f78973f25d60842d037faf1484192a8ad6.1920x1080.jpg?t=1796749205"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Portrays violence within a historical setting.",
+  "igdbIntentado": true,
+  "v": 7,
+  "consultado": "2026-12-08T17:12:03.351Z"
+}
