@@ -1,0 +1,315 @@
+{
+  "clave": "dont fret",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "Microsoft Store",
+    "IGDB"
+  ],
+  "itad": "018e09c4-51e4-736c-b221-dc5f307805c1",
+  "appid": "2716830",
+  "lanzamiento": "2026-12-08",
+  "desarrolladores": [
+    "Scary Kid Studios"
+  ],
+  "editores": [
+    "Digital Pajamas LLC",
+    "Behaviour Interactive Inc.",
+    "Digital Pajamas"
+  ],
+  "etiquetas": [
+    "Horror",
+    "Psychological Horror",
+    "Survival Horror",
+    "Puzzle",
+    "Stealth"
+  ],
+  "resenas": [],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "972483",
+      "nombre": "Don't Fret",
+      "apps": [
+        {
+          "appid": "2716830",
+          "nombre": "Don't Fret"
+        }
+      ],
+      "usd": 10.39,
+      "antes": 12.99,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "2716830": {
+      "usd": 10.39,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "5663660",
+      "nombre": "Don't Fret Official Nerdcore Album",
+      "gratis": false,
+      "usd": 5.69,
+      "descuento": 0
+    },
+    {
+      "appid": "5640720",
+      "nombre": "Don't Fret Official Soundtrack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Encarna a una guitarra consciente atrapada en una escuela de música pesadillesca. Escóndete, distrae y sobrevive al encuentro con criaturas horripilantes mientras te abres paso resolviendo puzles musicales y conectas recuerdos fragmentados para descubrir la verdad.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie",
+    "Estrategia",
+    "Free to Play"
+  ],
+  "lanzamientoTexto": "8 DIC 2026",
+  "metacritic": null,
+  "nombreSteam": "Don't Fret",
+  "acerca": [
+    [
+      "p",
+      "Te despiertas en el cuerpo de Fret, una guitarra consciente atrapada en Harmonic Heights, una prestigiosa escuela de música que guarda un oscuro secreto. Evita a los enemigos que te persiguen, usa la música para resolver puzles y descubre recuerdos ocultos que explican cómo has acabado aquí."
+    ],
+    [
+      "p",
+      "Usa el sigilo, la lógica y un afinador de guitarra capaz de evolucionar para sobrevivir el tiempo suficiente para reconstruir tu pasado y escapar de la escuela."
+    ],
+    [
+      "h",
+      "Mecánicas principales"
+    ],
+    [
+      "p",
+      "El sigilo es vital: Rompe la línea de visión, muévete en silencio y evita que te detecten: si te ven, suele acabar mal."
+    ],
+    [
+      "p",
+      "El sonido es tu arma: ¡Los enemigos reaccionan al ruido! Usa objetos y sonidos del entorno como señuelos para engañarlos."
+    ],
+    [
+      "p",
+      "Evadir para sobrevivir: Si te acorralan, tendrás que esquivar, aturdir y ser más astuta que tus atacantes para escapar con vida."
+    ],
+    [
+      "h",
+      "Un mundo dominado por la música"
+    ],
+    [
+      "p",
+      "Puzles musicales: Resuelve puzles de piano, guitarra, batería y otros instrumentos para avanzar en tu aventura y descubrir secretos."
+    ],
+    [
+      "p",
+      "Dispositivos de recuerdos: Reúne y reproduce recuerdos para descubrir la historia que se oculta en Harmonic Heights."
+    ],
+    [
+      "p",
+      "Puzles llenos de tensión: ¿Podrás soportar la presión de resolver rompecabezas mientras el peligro se acerca?"
+    ],
+    [
+      "p",
+      "Lo que hace único a Don't Fret es que la música en sí es la mecánica central. El sonido da forma al mundo, a los puzles y a la historia de una forma que podrás tanto sentir como ver."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 x64"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-6700K | AMD Ryzen 5 3600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Geforce GTX 1060 8GB or Radeon RX 580 8GB or Arc A380."
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Windows Compatible Audio Device"
+      ],
+      [
+        "Notas adicionales",
+        "Meeting the minimum requirements will allow the game to run at Low to Medium settings in Full HD (1080p) with a stable 30 FPS. For an optimal experience, we recommend using an SSD for faster load times and smoother gameplay. Please note that during certain cutscenes, performance may be impacted if the CPU usage is high, which could result in rendering issues."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 x64"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-8700K | AMD Ryzen 5 3600X"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® 2080RTX or AMD Radeon™ 6800XT"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Windows Compatible Audio Device"
+      ],
+      [
+        "Notas adicionales",
+        "With the recommended requirements, the game is expected to run at Medium settings or High settings in Full HD (1080p) with a smooth 60 FPS. For the best experience, we recommend using an SSD to ensure faster load times and optimal performance."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/4d68f315e7089f236a772f4a0f46bc9f87fabc81/ss_4d68f315e7089f236a772f4a0f46bc9f87fabc81.600x338.jpg?t=1796753503",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/4d68f315e7089f236a772f4a0f46bc9f87fabc81/ss_4d68f315e7089f236a772f4a0f46bc9f87fabc81.1920x1080.jpg?t=1796753503"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/120d1212405cfefa66138fcb6a34834cf9c5b15a/ss_120d1212405cfefa66138fcb6a34834cf9c5b15a.600x338.jpg?t=1796753503",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/120d1212405cfefa66138fcb6a34834cf9c5b15a/ss_120d1212405cfefa66138fcb6a34834cf9c5b15a.1920x1080.jpg?t=1796753503"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/a54c2a477e544df38abbc5ab625c121ed1432052/ss_a54c2a477e544df38abbc5ab625c121ed1432052.600x338.jpg?t=1796753503",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/a54c2a477e544df38abbc5ab625c121ed1432052/ss_a54c2a477e544df38abbc5ab625c121ed1432052.1920x1080.jpg?t=1796753503"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/a82c001f71a25de820ace0ef30fee358377db95f/ss_a82c001f71a25de820ace0ef30fee358377db95f.600x338.jpg?t=1796753503",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/a82c001f71a25de820ace0ef30fee358377db95f/ss_a82c001f71a25de820ace0ef30fee358377db95f.1920x1080.jpg?t=1796753503"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/f2f3760ec437239f2cdb26633357665646e8518f/ss_f2f3760ec437239f2cdb26633357665646e8518f.600x338.jpg?t=1796753503",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/f2f3760ec437239f2cdb26633357665646e8518f/ss_f2f3760ec437239f2cdb26633357665646e8518f.1920x1080.jpg?t=1796753503"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/419315de439bc9f0fa5ec9016c47e07a38f1744a/ss_419315de439bc9f0fa5ec9016c47e07a38f1744a.600x338.jpg?t=1796753503",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/419315de439bc9f0fa5ec9016c47e07a38f1744a/ss_419315de439bc9f0fa5ec9016c47e07a38f1744a.1920x1080.jpg?t=1796753503"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/c70273894a42afff6f11ffee9f2c4a341ca966fc/ss_c70273894a42afff6f11ffee9f2c4a341ca966fc.600x338.jpg?t=1796753503",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/c70273894a42afff6f11ffee9f2c4a341ca966fc/ss_c70273894a42afff6f11ffee9f2c4a341ca966fc.1920x1080.jpg?t=1796753503"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/6cd0ca2b80cf841b666a72bc573edb6b57beb75e/ss_6cd0ca2b80cf841b666a72bc573edb6b57beb75e.600x338.jpg?t=1796753503",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/6cd0ca2b80cf841b666a72bc573edb6b57beb75e/ss_6cd0ca2b80cf841b666a72bc573edb6b57beb75e.1920x1080.jpg?t=1796753503"
+    }
+  ],
+  "web": "https://digitalpajamas.com/newsletter/dont-fret/",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Don’t Fret contains stylized violence involving non-human characters, including encounters with monstrous creatures. The game also features frightening imagery, some blood, references to domestic violence, and abstract depictions of disturbing events.",
+  "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "xbox": "9N6H2HHKDVNK",
+  "igdbIntentado": true,
+  "igdb": 289433,
+  "youtube": [
+    {
+      "id": "KJ1zRWHP78A",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "YEHcO3rpyT4",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "bodsFo5y-Ao",
+      "nombre": "Release Date Trailer"
+    },
+    {
+      "id": "NiZYLa4pl0E",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-08T21:39:16.027Z"
+}

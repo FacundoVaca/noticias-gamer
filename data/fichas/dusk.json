@@ -1,0 +1,347 @@
+{
+  "clave": "dusk",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-1968-71ca-a2dd-4f9fef3ce3cd",
+  "appid": "519860",
+  "lanzamiento": "2018-12-10",
+  "desarrolladores": [
+    "David Szymanski"
+  ],
+  "editores": [
+    "New Blood Interactive"
+  ],
+  "etiquetas": [
+    "Boomer Shooter",
+    "FPS",
+    "Retro",
+    "Shooter",
+    "Fast-Paced"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 97,
+      "cantidad": 22244,
+      "url": "https://store.steampowered.com/app/519860/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 88,
+      "cantidad": 19,
+      "url": "https://metacritic.com/game/dusk/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 83,
+      "cantidad": 370,
+      "url": "https://metacritic.com/game/dusk/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 89,
+      "cantidad": 44,
+      "url": "https://opencritic.com/game/4927/dusk"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "329111",
+      "nombre": "DUSK",
+      "apps": [
+        {
+          "appid": "519860",
+          "nombre": "DUSK"
+        }
+      ],
+      "usd": 2.96,
+      "antes": 8.99,
+      "descuento": 67
+    }
+  ],
+  "sueltos": {
+    "519860": {
+      "usd": 2.96,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 3,
+  "dlcLista": [
+    {
+      "appid": "2717300",
+      "nombre": "DUSK HD",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "994820",
+      "nombre": "DUSK - Official Soundtrack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1846130",
+      "nombre": "DUSK - The Goodies",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Battle through an onslaught of mystical backwater cultists, possessed militants & even darker forces as you attempt to discover just what lurks beneath the Earth in this retro FPS inspired by the '90s legends.",
+  "generos": [
+    "Acción",
+    "Indie"
+  ],
+  "lanzamientoTexto": "10 DIC 2018",
+  "metacritic": {
+    "puntaje": 88,
+    "url": "https://www.metacritic.com/game/pc/dusk?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "DUSK",
+  "acerca": [
+    [
+      "p",
+      "DUSK reintroduces you to a world where butchery and bloodshed must be mastered... if you're to survive 'til dawn. Inspired by Doom, Quake, Blood, Heretic, Hexen, Half-Life, Redneck Rampage and all your '90s favorites, while featuring a soundtrack by metal music mastermind Andrew Hulshult."
+    ],
+    [
+      "p",
+      "In three distinct campaign episodes hand-crafted from straight outta the '90s, players will battle through an onslaught of mystical backwater cultists, possessed militants and even darker forces and attempt to discover just what lurks beneath the Earth. Featuring a vast arsenal of badass weaponry including sickles, swords, crossbows, rifles, dual-wielded and double barreled shotguns and incredibly necessary grenade and rocket launchers , DUSK brings unapologetic retro action from start to finish."
+    ],
+    [
+      "p",
+      "In addition to the main campaign, DUSK features an Endless Survival Mode , putting you front and center against wave after wave of merciless enemies."
+    ],
+    [
+      "p",
+      "And for those looking for an extra challenge, DUSK also offers the chance to go head to head online to battle your friends in DUSKWorld arena multiplayer , where darkness hosts the worst of humanity in surprising new ways..."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ en LAN",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Workshop",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows 7 Or Later"
+      ],
+      [
+        "Procesador",
+        "2.4GHZ Dual Core Processor Or Higher"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce 9800GT Or Equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 9.0"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "64-bit Recommended, 32-bit Supported"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "2.4 GHZ Quad Core Processor Or Higher"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Geforce GTX 460 Or Equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 9.0"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Don't go in the ruins."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_1ed571301ad0b5f952fc4e793d7357084405c467.600x338.jpg?t=1767216306",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_1ed571301ad0b5f952fc4e793d7357084405c467.1920x1080.jpg?t=1767216306"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_e2f865387e9e82dbb80be51a58ab7473d825be6f.600x338.jpg?t=1767216306",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_e2f865387e9e82dbb80be51a58ab7473d825be6f.1920x1080.jpg?t=1767216306"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_b2668c79d271be9b62a988682e30683ac8e5f410.600x338.jpg?t=1767216306",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_b2668c79d271be9b62a988682e30683ac8e5f410.1920x1080.jpg?t=1767216306"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_c06144635326bc14ee7ee3ab07c2f5b00248d499.600x338.jpg?t=1767216306",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_c06144635326bc14ee7ee3ab07c2f5b00248d499.1920x1080.jpg?t=1767216306"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_042aeeb45c1ac9988e0df38af58755d099ba9bfb.600x338.jpg?t=1767216306",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_042aeeb45c1ac9988e0df38af58755d099ba9bfb.1920x1080.jpg?t=1767216306"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_9aee1812cc88cd8e9b2ca66b32029049dddad665.600x338.jpg?t=1767216306",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_9aee1812cc88cd8e9b2ca66b32029049dddad665.1920x1080.jpg?t=1767216306"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_c8c61a6569a988783c8550f1d5334931e829cbce.600x338.jpg?t=1767216306",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_c8c61a6569a988783c8550f1d5334931e829cbce.1920x1080.jpg?t=1767216306"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_6e7639936bd155d084aaa167386961e003c5fb04.600x338.jpg?t=1767216306",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_6e7639936bd155d084aaa167386961e003c5fb04.1920x1080.jpg?t=1767216306"
+    }
+  ],
+  "web": "http://www.NewBlood.games",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "avisoContenido": "Game features pixelated blood and gore. Enemies will bleed when shot and can explode into gibs if enough damage is done.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 25260,
+  "youtube": [
+    {
+      "id": "LbqNRDPd5_k",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "tsu9uDMlIMM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "VN1N05WmiqU",
+      "nombre": "Reveal Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-08T21:41:19.542Z"
+}
