@@ -1,0 +1,397 @@
+{
+  "clave": "teardown",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-399b-70c0-ad47-0d9a89523190",
+  "appid": "1167630",
+  "lanzamiento": "2022-04-21",
+  "desarrolladores": [
+    "Tuxedo Labs"
+  ],
+  "editores": [
+    "Tuxedo Labs, Saber Interactive",
+    "Aspyr Media Inc",
+    "Tuxedo Labs",
+    "Aspyr Media, Inc.",
+    "Saber Interactive, Tuxedo Labs",
+    "Saber Interactive"
+  ],
+  "etiquetas": [
+    "Destruction",
+    "Physics",
+    "Sandbox",
+    "Voxel",
+    "Multiplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 95,
+      "cantidad": 129789,
+      "url": "https://store.steampowered.com/app/1167630/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 80,
+      "cantidad": 19,
+      "url": "https://metacritic.com/game/teardown/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 80,
+      "cantidad": 252,
+      "url": "https://metacritic.com/game/teardown/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 80,
+      "cantidad": 35,
+      "url": "https://opencritic.com/game/13035/teardown"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "398965",
+      "nombre": "Teardown",
+      "apps": [
+        {
+          "appid": "1167630",
+          "nombre": "Teardown"
+        }
+      ],
+      "usd": 7.49,
+      "antes": 14.99,
+      "descuento": 50
+    }
+  ],
+  "sueltos": {
+    "1167630": {
+      "usd": 7.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 4,
+  "dlcLista": [
+    {
+      "appid": "2657100",
+      "nombre": "Teardown: The Greenwash Gambit",
+      "gratis": false,
+      "usd": 3.36,
+      "descuento": 25
+    },
+    {
+      "appid": "2657090",
+      "nombre": "Teardown: Relics of Barkuna",
+      "gratis": false,
+      "usd": 3.59,
+      "descuento": 20
+    },
+    {
+      "appid": "2657060",
+      "nombre": "Teardown: Folkrace",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 25
+    },
+    {
+      "appid": "2657050",
+      "nombre": "Teardown: Time Campers",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 25
+    }
+  ],
+  "descripcion": "Prepárate para el atraco perfecto en un mundo de voxels simulado y destruible. Destruye muros con vehículos y usa explosivos para crear tus propios atajos. Moldea el entorno para aprovecharlo de la manera más creativa que puedas imaginar. Juega en solitario o con hasta 12 jugadores en multijugador.",
+  "generos": [
+    "Acción",
+    "Indie",
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "21 ABR 2022",
+  "metacritic": {
+    "puntaje": 80,
+    "url": "https://www.metacritic.com/game/pc/teardown?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Teardown",
+  "acerca": [
+    [
+      "p",
+      "Planea y ejecuta el atraco perfecto en un mundo completamente destruible. En Teardown puedes romper y mover todo para crear atajos. Tómate tu tiempo y resuelve problemas de manera creativa, mediante la fuerza bruta o con lo que te rodea para crear una manera efectiva de atravesar el nivel."
+    ],
+    [
+      "p",
+      "Corre, salta, conduce, lanza. Haz lo que sea necesario para conseguir objetivos, evitar robots o robar lo que te pidan los clientes. Hazlo en solitario o junto a tus amigos en multijugador. Y hagas lo que hagas..., ¡que no te pillen!"
+    ],
+    [
+      "p",
+      "Características"
+    ],
+    [
+      "p",
+      "Entornos de \"voxel\" totalmente destruibles"
+    ],
+    [
+      "p",
+      "Físicas realistas de fuego, humo, agua, escombros y vehículos"
+    ],
+    [
+      "p",
+      "Caos en multijugador: hasta 12 personas"
+    ],
+    [
+      "p",
+      "Un arsenal enorme de herramientas y explosivos"
+    ],
+    [
+      "p",
+      "Una campaña de historia con 40 misiones, diversión en el modo de un jugador, un jolgorio en multijugador."
+    ],
+    [
+      "p",
+      "El modo Sandbox te dará recursos y destrucción ilimitados, en solitario o con amigos."
+    ],
+    [
+      "p",
+      "¡Podrás disfrutar de miles de mods creados por la comunidad!"
+    ],
+    [
+      "h",
+      "Campaña"
+    ],
+    [
+      "p",
+      "Tras aceptar una oferta sospechosa con la esperanza de salvar tu negocio de demolición, acabas cayendo en una sopa turbia de venganza, traición y fraude de póliza de seguros. Pronto acabarás robando coches, demoliendo edificios, reventando cajas fuertes, evitando robots y mucho más."
+    ],
+    [
+      "p",
+      "Amplía y mejora tu arsenal de herramientas buscando objetos valiosos dispersos por todo el entorno."
+    ],
+    [
+      "h",
+      "Mods"
+    ],
+    [
+      "p",
+      "Usa el mismo editor que los desarrolladores para crear mapas personalizados, herramientas, vehículos y modos de juego. Incluye un soporte para mods integrado, programación en Lua e integración de Steam Workshop. Teardown incluye mods de ejemplo muy detallados para que aprendas de ellos y los mejores. Ideal para gente que quiere empezar a hacer mods. O adéntrate y disfruta de la gran cantidad de mods creados por la comunidad."
+    ],
+    [
+      "h",
+      "Multijugador"
+    ],
+    [
+      "p",
+      "Hasta 12 personas pueden jugar juntos en una sesión de multijugador online. Prepara una sesión privada para ti y tus amigos, o únete a una sala pública. Puedes jugar la campaña, divertirte en el modo Sandbox o jugar con mods creados por la comunidad."
+    ],
+    [
+      "h",
+      "Sandbox"
+    ],
+    [
+      "p",
+      "Desata el caos en el modo Sandbox con recursos y libertad ilimitados. Experimenta, destruye, genera objetos y juega siguiendo tus reglas."
+    ],
+    [
+      "h",
+      "Rally"
+    ],
+    [
+      "p",
+      "Rally es un modo multijugador con ocho circuitos, coches de rally, monster trucks y competiciones en formato de torneo. Compite de forma individual o por equipos. Prueba distintos formatos de carrera que dejan mucho margen para el sabotaje y las sorpresas. Los circuitos están diseñados para Rally, pero también funcionan bien en otros modos multijugador."
+    ],
+    [
+      "h",
+      "Art Vandals"
+    ],
+    [
+      "p",
+      "Una nueva expansión para Teardown con una minicampaña que ofrece cinco misiones de atraco nuevas en la tranquila aldea de Tilläggaryd. Presentamos herramientas nuevas como el arma de reparteperiódicos y el martillo neumático. Art Vandals se creó como mod, pero también sirve como una introducción a los potentes sistemas de modificación de Teardown."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Workshop",
+    "Steam Cloud",
+    "Incluye editor de niveles",
+    "Remote Play en tableta",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Quad Core CPU"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1060 or similar. 4 Gb VRAM."
+      ],
+      [
+        "Almacenamiento",
+        "12 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Integrated graphics cards not supported."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7 or better"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1080 or similar. 4 Gb VRAM."
+      ],
+      [
+        "Almacenamiento",
+        "12 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/ss_b140eeaf8e489dfa4451411ae23c28a0ecb26729.600x338.jpg?t=1796734511",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/ss_b140eeaf8e489dfa4451411ae23c28a0ecb26729.1920x1080.jpg?t=1796734511"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/f266c2457a6b183a89abce8659bac7419fdfc5f0/ss_f266c2457a6b183a89abce8659bac7419fdfc5f0.600x338.jpg?t=1796734511",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/f266c2457a6b183a89abce8659bac7419fdfc5f0/ss_f266c2457a6b183a89abce8659bac7419fdfc5f0.1920x1080.jpg?t=1796734511"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/560d42a1125ebee850a1740f92f31da84c4c88e5/ss_560d42a1125ebee850a1740f92f31da84c4c88e5.600x338.jpg?t=1796734511",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/560d42a1125ebee850a1740f92f31da84c4c88e5/ss_560d42a1125ebee850a1740f92f31da84c4c88e5.1920x1080.jpg?t=1796734511"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/3936d4c9c480284547ccd99129879dde6613ef54/ss_3936d4c9c480284547ccd99129879dde6613ef54.600x338.jpg?t=1796734511",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/3936d4c9c480284547ccd99129879dde6613ef54/ss_3936d4c9c480284547ccd99129879dde6613ef54.1920x1080.jpg?t=1796734511"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/ss_9a48b92d7144b7f4a27c0b5bc7dac1e687698f5b.600x338.jpg?t=1796734511",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/ss_9a48b92d7144b7f4a27c0b5bc7dac1e687698f5b.1920x1080.jpg?t=1796734511"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/ss_9fd3e8de605efc42e29ba98f72432cb78a15d7ac.600x338.jpg?t=1796734511",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/ss_9fd3e8de605efc42e29ba98f72432cb78a15d7ac.1920x1080.jpg?t=1796734511"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/123496e2e880b88162a8b79f5e620fd85beb744a/ss_123496e2e880b88162a8b79f5e620fd85beb744a.600x338.jpg?t=1796734511",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/123496e2e880b88162a8b79f5e620fd85beb744a/ss_123496e2e880b88162a8b79f5e620fd85beb744a.1920x1080.jpg?t=1796734511"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/e4bad8b6fe5945aaf43aaf9212f8f1dbd4db23cf/ss_e4bad8b6fe5945aaf43aaf9212f8f1dbd4db23cf.600x338.jpg?t=1796734511",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/e4bad8b6fe5945aaf43aaf9212f8f1dbd4db23cf/ss_e4bad8b6fe5945aaf43aaf9212f8f1dbd4db23cf.1920x1080.jpg?t=1796734511"
+    }
+  ],
+  "web": "http://teardowngame.com",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 122666,
+  "youtube": [
+    {
+      "id": "GCuCQSyqeXM",
+      "nombre": "Gameplay video"
+    },
+    {
+      "id": "Wc_QC25RM44",
+      "nombre": "Gameplay video"
+    },
+    {
+      "id": "TWfeWtv7Iww",
+      "nombre": "Gamescom 2020 Gameplay Trailer"
+    },
+    {
+      "id": "r8kHBwgid5o",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-08T13:46:13.349Z"
+}

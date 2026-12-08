@@ -1,0 +1,274 @@
+{
+  "clave": "aircraft carrier survival",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "Microsoft Store",
+    "IGDB"
+  ],
+  "itad": "018d937f-19bd-7309-9c84-ab14510c16ec",
+  "appid": "1021100",
+  "lanzamiento": "2022-04-20",
+  "desarrolladores": [
+    "Creative Storm Entertainment",
+    "Gambit Games Studio"
+  ],
+  "editores": [
+    "RockGame S.A. / CreativeForge Games",
+    "CreativeForge Games",
+    "PlayWay S.A."
+  ],
+  "etiquetas": [
+    "Naval Combat",
+    "Strategy",
+    "Action",
+    "World War II",
+    "Realistic"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 59,
+      "cantidad": 1191,
+      "url": "https://store.steampowered.com/app/1021100/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 34,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/aircraft-carrier-survival/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "338726",
+      "nombre": "Aircraft Carrier Survival",
+      "apps": [
+        {
+          "appid": "1021100",
+          "nombre": "Aircraft Carrier Survival"
+        }
+      ],
+      "usd": 19.99,
+      "antes": 19.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1021100": {
+      "usd": 19.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "2288450",
+      "nombre": "Aircraft Carrier Survival: End of Harmony (Mission 1)",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2288451",
+      "nombre": "Aircraft Carrier Survival: End of Harmony (Mission 2)",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "When the harshness of the sea meets the cruelties of war, a challenge for perseverance makes itself known. Welcome to Aircraft Carrier Survival, a strategy game set in the Pacific Theater of World War II, where your prowess as a commander decides the fate of a naval behemoth.",
+  "generos": [
+    "Acción",
+    "Indie",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "20 ABR 2022",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "Aircraft Carrier Survival",
+  "acerca": [
+    [
+      "p",
+      "Take control of the aircraft carrier, its crew, officers and planes during WW2. Give an example of military prowess by choosing the right equipment, crew, and escort for the mission. Remember that your success will depend greatly on your flexibility in managing the available fleet resources."
+    ],
+    [
+      "p",
+      "Assign a crew and choose what your officers should focus on. Your ship has many stations to man, and proper management will be the key to executing your plan, whether by taking on an enemy directly, sneaking past them, or taking an alternative route to completely avoid contact."
+    ],
+    [
+      "p",
+      "Your damage control teams can handle fire outbreaks, torpedo strikes, hull flooding, enemy bombardment, airstrikes, and suicide attacks from enemy planes, but not all of them at once. Assess which threats need to be dealt with first in order to survive."
+    ],
+    [
+      "p",
+      "Use maneuvers, aircraft, anti-aircraft turrets, and whatever else you can to survive the enemy attack. Make sure that any enemy who dares to attack you will end up in the depths of the Pacific."
+    ],
+    [
+      "p",
+      "Will you risk all lives on the vessel to save the one in need? Do you have what it takes to make a decision on the spot? No matter what, some sacrifices will be necessary and the only source of redemption is victory."
+    ],
+    [
+      "p",
+      "Use intel collected during recon missions to prepare pilots and aircraft for large operations. Target enemy land bases and even their entire fleets. Identify opponents before choosing attack directions and deciding the sequence of targets and maneuvers."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "windows 7,8 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-2100 / AMD Phenom II X4 965"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 550 Ti / Intel HD 620"
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-4670K / AMD FX-8320 or equivalent"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 960 / Radeon R9 290X"
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021100/ss_e5d1f4d508863ed169b7802bf9c0f4a960bd8989.600x338.jpg?t=1786628153",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021100/ss_e5d1f4d508863ed169b7802bf9c0f4a960bd8989.1920x1080.jpg?t=1786628153"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021100/ss_ce5c7d3db519f1cfc5eaa8bace9a643c9c62cf97.600x338.jpg?t=1786628153",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021100/ss_ce5c7d3db519f1cfc5eaa8bace9a643c9c62cf97.1920x1080.jpg?t=1786628153"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021100/ss_0399280b293e4a868ba5a8172a99ba59d715d62d.600x338.jpg?t=1786628153",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021100/ss_0399280b293e4a868ba5a8172a99ba59d715d62d.1920x1080.jpg?t=1786628153"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021100/ss_5f63725086d5d36b52d7eedd8c8758fb20342425.600x338.jpg?t=1786628153",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021100/ss_5f63725086d5d36b52d7eedd8c8758fb20342425.1920x1080.jpg?t=1786628153"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021100/ss_e3dbcb72bd14ecea822f57655ea879f7bea9e9b5.600x338.jpg?t=1786628153",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021100/ss_e3dbcb72bd14ecea822f57655ea879f7bea9e9b5.1920x1080.jpg?t=1786628153"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 3.2,
+    "cantidad": 104,
+    "escala": 5
+  },
+  "xbox": "9MXDG1M57MTM",
+  "igdbIntentado": true,
+  "igdb": 139380,
+  "youtube": [
+    {
+      "id": "cXFzEJFlv7U",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "jVDY-hQa2zw",
+      "nombre": "Gameplay Video"
+    },
+    {
+      "id": "SZmb2N7E7sM",
+      "nombre": "Gameplay Video"
+    },
+    {
+      "id": "SMA7rBCULrU",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-08T13:45:16.014Z"
+}
