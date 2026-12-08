@@ -1,0 +1,289 @@
+{
+  "clave": "zookeeper",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "Microsoft Store",
+    "IGDB"
+  ],
+  "itad": "018d937f-1f19-72b8-81f3-8815b27f1e8c",
+  "appid": "1027810",
+  "lanzamiento": "2022-08-18",
+  "desarrolladores": [
+    "Pyramid Games",
+    "▲ Pyramid Games"
+  ],
+  "editores": [
+    "Gaming Factory",
+    "Ultimate Games S.A."
+  ],
+  "etiquetas": [
+    "Simulation",
+    "Strategy",
+    "Management",
+    "Building",
+    "Singleplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 65,
+      "cantidad": 41,
+      "url": "https://store.steampowered.com/app/1027810/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "341631",
+      "nombre": "ZooKeeper",
+      "apps": [
+        {
+          "appid": "1027810",
+          "nombre": "ZooKeeper"
+        }
+      ],
+      "usd": 5.79,
+      "antes": 5.79,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1027810": {
+      "usd": 5.79,
+      "gratis": false
+    }
+  },
+  "descripcion": "Conviértete en un cuidador de zoo, gestiona y construye el zoo de tus sueños de infancia. Cuida de los animales y crea condiciones ideales para ellos. Haz crecer tu zoo, añade especies extraordinarias y prepara increíbles atracciones para los visitantes.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Casual",
+    "Indie",
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "18 AGO 2022",
+  "metacritic": null,
+  "nombreSteam": "ZooKeeper",
+  "acerca": [
+    [
+      "p",
+      "ZooKeeper es un juego low poly en el que el jugador asume el papel de dueño de un zoo. ¡Su principal tarea es gestionar el zoo para que sea lo más popular posible!"
+    ],
+    [
+      "li",
+      "Conviértete en el mejor propietario de un zoo y construye el mayor zoo de todos los tiempos!"
+    ],
+    [
+      "p",
+      "Mientras creas el zoo de tus sueños, puedes construir estructuras y objetos como recintos adaptados a una determinada especie de animales, atracciones adicionales para los visitantes, callejones y decoraciones."
+    ],
+    [
+      "li",
+      "Crea biomas para los animales"
+    ],
+    [
+      "p",
+      "Reúne los fondos necesarios, compra corrales para los animales y organízalos para abrir el mejor zoo de la región. Elige nuevos objetos para los distintos biomas. Crea biomas que se ajusten al clima para los animales raros."
+    ],
+    [
+      "li",
+      "Cuida de los animales"
+    ],
+    [
+      "p",
+      "Mantener a tus animales en buen estado de salud es muy importante y de ello depende el éxito de tu zoo. No olvides que cada animal requiere una alimentación regular y la limpieza del recinto, y si se pone enfermo, debes tratarlo. No olvides limpiar el corral de los animales y cuidar su buen humor mediante la diversión."
+    ],
+    [
+      "li",
+      "Construye un gran equipo de empleados"
+    ],
+    [
+      "p",
+      "Como líder, debes ser consciente de que tus empleados no sólo son una gran ayuda para ti, sino también una gran responsabilidad. Tendrás que aprender a gestionar a tu equipo en todas las situaciones y acordarte de pagarles el sueldo a tiempo..."
+    ],
+    [
+      "li",
+      "Devuelve a la vida especies de reptiles extinguidas hace mucho tiempo y colócalas en tu Zoo"
+    ],
+    [
+      "p",
+      "Cuando te conviertas en un exitoso propietario de un zoo, nada te impedirá conseguir aún más. Nadie olvidará nunca un zoo en el que pueda ver especies animales prehistóricas, y tú puedes convertirte en el primero en ofrecer a los visitantes una oportunidad tan increíble."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Steam Cloud",
+    "Estadísticas",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 3570, AMD FX-6350"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GTX 660 2GB, AMD Radeon 7850 2GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible Sound card"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-4790, AMD FX-8350"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GTX 1060 3GB, AMD RX 480 4GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible Sound card"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_26e6803f8fb1bcc9ac9b6a15bc35fa7dd96f51be.600x338.jpg?t=1769613050",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_26e6803f8fb1bcc9ac9b6a15bc35fa7dd96f51be.1920x1080.jpg?t=1769613050"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_ed3e8787ff2d2afc47cce3f85b2e359c2f78fdcd.600x338.jpg?t=1769613050",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_ed3e8787ff2d2afc47cce3f85b2e359c2f78fdcd.1920x1080.jpg?t=1769613050"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_5f752ec8f237169fc8c12a92cbc5430c7a9c03ce.600x338.jpg?t=1769613050",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_5f752ec8f237169fc8c12a92cbc5430c7a9c03ce.1920x1080.jpg?t=1769613050"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_d6e5aaa1695c2de30d4a415f61b367aaac8b71da.600x338.jpg?t=1769613050",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_d6e5aaa1695c2de30d4a415f61b367aaac8b71da.1920x1080.jpg?t=1769613050"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_eb6a39dd914fd8a5a6bb1106b7f1c61d723b2fec.600x338.jpg?t=1769613050",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_eb6a39dd914fd8a5a6bb1106b7f1c61d723b2fec.1920x1080.jpg?t=1769613050"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_9f611d63f361773d4bf77f3ab287fb8eba0d5eb2.600x338.jpg?t=1769613050",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_9f611d63f361773d4bf77f3ab287fb8eba0d5eb2.1920x1080.jpg?t=1769613050"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_a78d2ff1393fe6a96d9ff99caa509dc4fd5d8320.600x338.jpg?t=1769613050",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_a78d2ff1393fe6a96d9ff99caa509dc4fd5d8320.1920x1080.jpg?t=1769613050"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_7c530038813c0bacc2f233b888717ffb8c91365a.600x338.jpg?t=1769613050",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027810/ss_7c530038813c0bacc2f233b888717ffb8c91365a.1920x1080.jpg?t=1769613050"
+    }
+  ],
+  "web": "http://zookeeper.pyramid.games/",
+  "sistemas": [
+    "Windows"
+  ],
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 1.8,
+    "cantidad": 12,
+    "escala": 5
+  },
+  "xbox": "9PDDT56XFZ0K",
+  "igdbIntentado": true,
+  "igdb": 116476,
+  "youtube": [
+    {
+      "id": "dCD1BEnClbg",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-08T01:45:45.176Z"
+}

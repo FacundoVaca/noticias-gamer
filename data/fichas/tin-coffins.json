@@ -1,0 +1,385 @@
+{
+  "clave": "tin coffins",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "01a1198f-f515-7263-a4fc-da452759fa9d",
+  "appid": "4943260",
+  "lanzamiento": "2026-12-07",
+  "desarrolladores": [
+    "Hexmonger"
+  ],
+  "editores": [
+    "Hexmonger"
+  ],
+  "etiquetas": [
+    "Action Roguelike",
+    "Third-Person Shooter",
+    "Roguelite",
+    "Mechs",
+    "Robots"
+  ],
+  "resenas": [],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1715605",
+      "nombre": "Tin Coffins",
+      "apps": [
+        {
+          "appid": "4943260",
+          "nombre": "Tin Coffins"
+        }
+      ],
+      "usd": 7.28,
+      "antes": 8.09,
+      "descuento": 10
+    }
+  ],
+  "sueltos": {
+    "4943260": {
+      "usd": 7.28,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "5380780",
+      "nombre": "Tin Coffins Demo",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Eres Talon-22, clon recién impreso. 21 anteriores no volvieron. Shooter roguelite de mechas con cel-shading: combates de escuadrones breves y letales en ciudades devastadas y generadas proceduralmente. Los enemigos flanquean, suprimen y mantienen la línea. Si mueres, se despliega tu siguiente clon",
+  "generos": [
+    "Acción",
+    "Indie"
+  ],
+  "lanzamientoTexto": "7 DIC 2026",
+  "metacritic": null,
+  "nombreSteam": "Tin Coffins",
+  "acerca": [
+    [
+      "p",
+      "PROTOCOLO DE DESPERTAR — LÍNEA TALON, ITERACIÓN 22."
+    ],
+    [
+      "p",
+      "Eres un clon de combate. Tu cuerpo se ha impreso durante este turno. El número de tu blindaje no es un indicativo de radio. Es un número de versión."
+    ],
+    [
+      "p",
+      "Tin Coffins es un roguelite de mechas en tercera persona con gráficos cel-shading. Pilotas un mecha blindado de cuatro metros de altura, un simple soldado de infantería en una guerra ajena, a través de misiones cortas y letales en ciudades devastadas por la guerra y generadas de forma procedimental, con tres compañeros de escuadrón a tu lado. Cuando mueres, la guerra no retrocede. El frente conserva tus victorias y derrotas, tu nombre pasa a la lista de bajas y tu siguiente iteración despierta para seguir luchando."
+    ],
+    [
+      "h",
+      "Un soldado con armadura, no un dios"
+    ],
+    [
+      "p",
+      "Las coberturas, las líneas de visión y los momentos de recarga deciden los enfrentamientos. Asómate, dispara y cambia de posición. Los mechas caen en segundos bajo fuego sostenido. Tú también."
+    ],
+    [
+      "p",
+      "Movimiento con los pies en el suelo: caminar, esprintar, agacharse, inclinarse y ejecutar una voltereta evasiva que no puedes interrumpir. Todo consume una única barra de resistencia. Sin propulsores ni vuelo."
+    ],
+    [
+      "p",
+      "Daño localizado por extremidad. Pierde un brazo o la cabeza de tu mecha y sigue luchando; pierde el torso o las piernas y caerás."
+    ],
+    [
+      "p",
+      "El fuego amigo existe. Tus compañeros comprueban su línea de tiro antes de disparar. Haz lo mismo."
+    ],
+    [
+      "h",
+      "Enemigos que combaten en escuadrones"
+    ],
+    [
+      "p",
+      "Cada escuadrón enemigo tiene un comandante que asigna funciones (mantener la posición, flanquear, suprimir, vigilar o retirarse) a pilotos que deciden por sí mismos cuándo asomarse, avanzar, recargar y retroceder."
+    ],
+    [
+      "p",
+      "Solo te disparan cuando pueden verte. Despliega humo y te perderán de vista; rompe la línea de visión y buscarán en tu última posición conocida."
+    ],
+    [
+      "p",
+      "Los reclutas pierden los nervios bajo fuego enemigo y dejan de responder por radio. Los veteranos mantienen las órdenes."
+    ],
+    [
+      "p",
+      "Después de cada misión, abre la repetición táctica: recorre el combate y compara lo que cada piloto enemigo sabía sobre tu ubicación con tu posición real, además de las órdenes que recibió de su comandante."
+    ],
+    [
+      "h",
+      "Dirige un escuadrón"
+    ],
+    [
+      "p",
+      "Tres compañeros te acompañan en cada despliegue. Marca un objetivo o una posición, o abre el menú radial de comunicaciones para señalar enemigos, ordenar un flanqueo por la izquierda o la derecha, establecer vigilancia, pedir que te sigan u ordenar la retirada. Te responden por radio y se ponen en marcha."
+    ],
+    [
+      "h",
+      "Una guerra en constante movimiento"
+    ],
+    [
+      "p",
+      "Misiones de eliminación, sabotaje, extracción, captura y defensa, además de operaciones de varias fases que las combinan. Incluyen despliegues desde naves de transporte, llegada de refuerzos y un tanque al que hay que atacar por detrás."
+    ],
+    [
+      "p",
+      "Cada operación se desarrolla en una ciudad generada de forma procedimental: manzanas densamente construidas, grandes avenidas y ruinas, de día, al atardecer, de noche o bajo una neblina tóxica. La IA interpreta las coberturas a partir de la misma geometría del entorno que tú."
+    ],
+    [
+      "p",
+      "Una campaña de tres actos con un frente que avanza o retrocede según tus misiones, una operación final por acto y una última resistencia cuando la línea defensiva se derrumba."
+    ],
+    [
+      "p",
+      "Partidas roguelite: cuatro misiones, una vida y sin reapariciones. Los materiales recuperados y almacenados permiten comprar armas que perduran después de tu muerte. Hay nueve en total, desde cañones automáticos y un fusil de tirador designado hasta misiles guiados, cohetes de asedio y cortinas de humo, equipadas en un anclaje principal y dos soportes de hombro."
+    ],
+    [
+      "p",
+      "Once condecoraciones que puedes conseguir si combates tan bien que el Alto Mando toma nota de tus logros."
+    ],
+    [
+      "h",
+      "Escúchate a ti mismo"
+    ],
+    [
+      "p",
+      "Tus iteraciones anteriores aprendieron a dejar cosas en el mundo, lejos de las rutas habituales, donde los equipos de limpieza no pueden alcanzarlas: escondites secretos donde cayeron otros clones y transmisiones por un canal que el Alto Mando no registra. Los mensajes de tu diario vienen de ti mismo. Síguelos si quieres saber por qué sigues despertando."
+    ],
+    [
+      "h",
+      "El estilo visual"
+    ],
+    [
+      "p",
+      "Gráficos cel-shading de contornos marcados sobre equipamiento militar desgastado: mechas humanoides a escala de infantería en una cruda guerra de un futuro cercano."
+    ],
+    [
+      "p",
+      "Compatibilidad total con mando o teclado y ratón."
+    ],
+    [
+      "p",
+      "Inglés y japonés."
+    ],
+    [
+      "p",
+      "Modos para personas con daltonismo, subtítulos de radio e interfaz de tamaño ajustable."
+    ],
+    [
+      "p",
+      "Se puede jugar completamente sin conexión."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Cooperativo en LAN",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Tamaño del texto ajustable",
+    "Comodidad de la cámara",
+    "Alternativas de color",
+    "Controles de volumen personalizados",
+    "Compatible con DualShock",
+    "Compatible con DualShock"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "4-core x86-64"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Vulkan 1.2, 4 GB VRAM (GTX 1060 / RX 580 class)"
+      ],
+      [
+        "Almacenamiento",
+        "1 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Requires Vulkan-capable graphics drivers. Plays fully offline."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11 64-bit"
+      ],
+      [
+        "Procesador",
+        "6-core x86-64"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "RTX 2060 / RX 6600 class"
+      ],
+      [
+        "Almacenamiento",
+        "1 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Requires Vulkan-capable graphics drivers. Plays fully offline."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/ecd5a5ab3da275041338a306c08f16b6eb096ac9/ss_ecd5a5ab3da275041338a306c08f16b6eb096ac9.600x338.jpg?t=1796662689",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/ecd5a5ab3da275041338a306c08f16b6eb096ac9/ss_ecd5a5ab3da275041338a306c08f16b6eb096ac9.1920x1080.jpg?t=1796662689"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/f0387a0d53d2da8b8c9bbb0dfd4abb79feb96d25/ss_f0387a0d53d2da8b8c9bbb0dfd4abb79feb96d25.600x338.jpg?t=1796662689",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/f0387a0d53d2da8b8c9bbb0dfd4abb79feb96d25/ss_f0387a0d53d2da8b8c9bbb0dfd4abb79feb96d25.1920x1080.jpg?t=1796662689"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/aef9637cd1dde1e342d934bcbb2b025232242267/ss_aef9637cd1dde1e342d934bcbb2b025232242267.600x338.jpg?t=1796662689",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/aef9637cd1dde1e342d934bcbb2b025232242267/ss_aef9637cd1dde1e342d934bcbb2b025232242267.1920x1080.jpg?t=1796662689"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/c7ddc2e2648241ac5d52851b400db57f589f3a45/ss_c7ddc2e2648241ac5d52851b400db57f589f3a45.600x338.jpg?t=1796662689",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/c7ddc2e2648241ac5d52851b400db57f589f3a45/ss_c7ddc2e2648241ac5d52851b400db57f589f3a45.1920x1080.jpg?t=1796662689"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/6ce65a476e32086b9d2c42b0e7384dd712599315/ss_6ce65a476e32086b9d2c42b0e7384dd712599315.600x338.jpg?t=1796662689",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/6ce65a476e32086b9d2c42b0e7384dd712599315/ss_6ce65a476e32086b9d2c42b0e7384dd712599315.1920x1080.jpg?t=1796662689"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/0e2d4ff8743359c5b7007cd98d1b87607bf8e1c9/ss_0e2d4ff8743359c5b7007cd98d1b87607bf8e1c9.600x338.jpg?t=1796662689",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/0e2d4ff8743359c5b7007cd98d1b87607bf8e1c9/ss_0e2d4ff8743359c5b7007cd98d1b87607bf8e1c9.1920x1080.jpg?t=1796662689"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/0b851f6e221fc64e926301f3eeeebe3f8406d187/ss_0b851f6e221fc64e926301f3eeeebe3f8406d187.600x338.jpg?t=1796662689",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943260/0b851f6e221fc64e926301f3eeeebe3f8406d187/ss_0b851f6e221fc64e926301f3eeeebe3f8406d187.1920x1080.jpg?t=1796662689"
+    }
+  ],
+  "web": "https://hexmonger.com/tin-coffins/",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 422683,
+  "youtube": [
+    {
+      "id": "kxatGBQbW44",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-08T01:47:34.670Z"
+}
