@@ -1,0 +1,273 @@
+{
+  "clave": "pesca todos los peces",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "01a0558b-d100-7369-8e1a-e84f3e8dd7e8",
+  "appid": "5004930",
+  "lanzamiento": "2026-12-08",
+  "desarrolladores": [
+    "ピース"
+  ],
+  "editores": [
+    "Funyamora Games"
+  ],
+  "etiquetas": [
+    "incremental",
+    "Fishing",
+    "Arcade",
+    "Pixel Graphics",
+    "Short"
+  ],
+  "resenas": [],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1735985",
+      "nombre": "Fish Them All!",
+      "apps": [
+        {
+          "appid": "5004930",
+          "nombre": "Pesca todos los peces"
+        }
+      ],
+      "usd": 2.95,
+      "antes": 3.69,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "5004930": {
+      "usd": 2.95,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "5293900",
+      "nombre": "Fish Them All! Demo",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Ve a por 100 millones de peces! Pesca, gana dinero y aprende habilidades para pescar cada vez más y más rápido. Recluta buzos, drones y ovnis en este breve juego de pesca incremental con pixel art, y captura hasta el último pez en 5–6 horas.",
+  "generos": [
+    "Acción",
+    "Casual",
+    "Indie"
+  ],
+  "lanzamientoTexto": "7 DIC 2026",
+  "metacritic": null,
+  "nombreSteam": "Pesca todos los peces",
+  "acerca": [
+    [
+      "h",
+      "100 millones de peces en el mar. Péscalos todos."
+    ],
+    [
+      "p",
+      "Pesca, gana dinero, aprende habilidades y pesca todavía más. Pesca todos los peces es un juego de pesca incremental en el que tus capturas y tu velocidad de pesca no paran de crecer ."
+    ],
+    [
+      "p",
+      "Tu objetivo: 100 millones de peces en total . Al principio parece inalcanzable, pero cada captura y cada mejora te acercan un poco más."
+    ],
+    [
+      "h",
+      "Pesca y gana dinero → Mejora tus habilidades → ¡Pesca todavía más!"
+    ],
+    [
+      "p",
+      "Mueve el barco a izquierda y derecha, baja el anzuelo donde quieras y saca varios peces de una vez. Repite partidas de pesca de unos 60 segundos para atrapar a los peces que nadan bajo el barco."
+    ],
+    [
+      "p",
+      "Aumenta tu velocidad de movimiento, el número de peces que puedes sacar de una vez y el tamaño del anzuelo para pescar todavía más en la siguiente partida. Cada habilidad nueva te hace querer la siguiente. Sigue mejorando y lleva tus capturas a otra escala."
+    ],
+    [
+      "h",
+      "Buzos, drones y hasta ovnis."
+    ],
+    [
+      "p",
+      "Aprende habilidades para desbloquear compañeros que reúnen peces por ti. Buzos, drones y ovnis te echarán una mano en la pesca."
+    ],
+    [
+      "p",
+      "Encadena combos y atrapa bancos enteros de peces con explosiones. Con la ayuda de tus compañeros, sigue sacando los peces que llenan el mar."
+    ],
+    [
+      "h",
+      "De 5 a 6 horas, hasta el último pez."
+    ],
+    [
+      "p",
+      "Erizos de mar que se teletransportan, calamares que aceleran de golpe y tiburones gigantes. Un mar de píxeles lleno de peces peculiares te espera. Recoge tesoros del fondo marino mientras avanzas hacia el último pez."
+    ],
+    [
+      "p",
+      "La duración estimada es de 5 a 6 horas . Disfruta de la satisfacción de acumular mejoras y ver cómo tus capturas se disparan en una aventura breve que te lleva hasta el final."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Se recomienda usar un mando",
+    "Opción solo teclado",
+    "Jugable sin restricciones de tiempo",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false
+    },
+    {
+      "nombre": "Indonesio",
+      "voces": false
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false
+    },
+    {
+      "nombre": "Turco",
+      "voces": false
+    },
+    {
+      "nombre": "Vietnamita",
+      "voces": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Dual-core 2.0 GHz or better"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "OpenGL 3.3 compatible GPU (Intel HD Graphics 4000 or better)"
+      ],
+      [
+        "Almacenamiento",
+        "500 MB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Gamepad recommended"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/fb417133f4b7910b5e0c14316a954371d2748af6/ss_fb417133f4b7910b5e0c14316a954371d2748af6.600x338.jpg?t=1796688403",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/fb417133f4b7910b5e0c14316a954371d2748af6/ss_fb417133f4b7910b5e0c14316a954371d2748af6.1920x1080.jpg?t=1796688403"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/9a5082333b70ab0aa7b74a6ace83eaf894750249/ss_9a5082333b70ab0aa7b74a6ace83eaf894750249.600x338.jpg?t=1796688403",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/9a5082333b70ab0aa7b74a6ace83eaf894750249/ss_9a5082333b70ab0aa7b74a6ace83eaf894750249.1920x1080.jpg?t=1796688403"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/5cd49338e83758dc51dc6359eb0ac3898675c49f/ss_5cd49338e83758dc51dc6359eb0ac3898675c49f.600x338.jpg?t=1796688403",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/5cd49338e83758dc51dc6359eb0ac3898675c49f/ss_5cd49338e83758dc51dc6359eb0ac3898675c49f.1920x1080.jpg?t=1796688403"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/08211c3fd7b77fb140d77ab9ac559bca851b1b28/ss_08211c3fd7b77fb140d77ab9ac559bca851b1b28.600x338.jpg?t=1796688403",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/08211c3fd7b77fb140d77ab9ac559bca851b1b28/ss_08211c3fd7b77fb140d77ab9ac559bca851b1b28.1920x1080.jpg?t=1796688403"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/8ff47eaad51a7116eb2ef0faeaf8f6cd99f2ffeb/ss_8ff47eaad51a7116eb2ef0faeaf8f6cd99f2ffeb.600x338.jpg?t=1796688403",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/8ff47eaad51a7116eb2ef0faeaf8f6cd99f2ffeb/ss_8ff47eaad51a7116eb2ef0faeaf8f6cd99f2ffeb.1920x1080.jpg?t=1796688403"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/a3fcffef451d885ea89ce33e54dd72da4c19d344/ss_a3fcffef451d885ea89ce33e54dd72da4c19d344.600x338.jpg?t=1796688403",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/a3fcffef451d885ea89ce33e54dd72da4c19d344/ss_a3fcffef451d885ea89ce33e54dd72da4c19d344.1920x1080.jpg?t=1796688403"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/13c66dc05f69f33bb0ff05ace72329f6634caa5f/ss_13c66dc05f69f33bb0ff05ace72329f6634caa5f.600x338.jpg?t=1796688403",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/13c66dc05f69f33bb0ff05ace72329f6634caa5f/ss_13c66dc05f69f33bb0ff05ace72329f6634caa5f.1920x1080.jpg?t=1796688403"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/2b21999681c70821a3d9575c5fa22e0b28e69f90/ss_2b21999681c70821a3d9575c5fa22e0b28e69f90.600x338.jpg?t=1796688403",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/2b21999681c70821a3d9575c5fa22e0b28e69f90/ss_2b21999681c70821a3d9575c5fa22e0b28e69f90.1920x1080.jpg?t=1796688403"
+    }
+  ],
+  "web": "https://zentsuru.com/",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 415988,
+  "youtube": [
+    {
+      "id": "bvj0wLgW9js",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-08T09:47:46.858Z"
+}
