@@ -1,0 +1,295 @@
+{
+  "clave": "routine",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-1ee4-71f5-8aa8-d51ae4cfaaaf",
+  "appid": "606160",
+  "lanzamiento": "2025-12-04",
+  "desarrolladores": [
+    "Lunar Software"
+  ],
+  "editores": [
+    "Raw Fury",
+    "Lunar Software"
+  ],
+  "etiquetas": [
+    "Sci-fi",
+    "Singleplayer",
+    "Psychological Horror",
+    "Atmospheric",
+    "Cinematic"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 91,
+      "cantidad": 8389,
+      "url": "https://store.steampowered.com/app/606160/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 79,
+      "cantidad": 30,
+      "url": "https://metacritic.com/game/routine/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 78,
+      "cantidad": 144,
+      "url": "https://metacritic.com/game/routine/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 79,
+      "cantidad": 54,
+      "url": "https://opencritic.com/game/19658/routine"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "159995",
+      "nombre": "Routine",
+      "apps": [
+        {
+          "appid": "606160",
+          "nombre": "ROUTINE"
+        }
+      ],
+      "usd": 7.49,
+      "antes": 12.49,
+      "descuento": 40
+    }
+  ],
+  "sueltos": {
+    "606160": {
+      "usd": 7.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "4576410",
+      "nombre": "ROUTINE Official Soundtrack",
+      "gratis": false,
+      "usd": 3.76,
+      "descuento": 35
+    }
+  ],
+  "descripcion": "ROUTINE es un juego de ciencia ficción y terror en primera persona ambientado en una base lunar abandonada cuyo diseño se inspira en la visión del futuro que había en los años 80. Explora sus alrededores mientras sobrevives a amenazas desconocidas.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie"
+  ],
+  "lanzamientoTexto": "4 DIC 2025",
+  "metacritic": {
+    "puntaje": 79,
+    "url": "https://www.metacritic.com/game/pc/routine?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "ROUTINE",
+  "acerca": [
+    [
+      "p",
+      "█ ROUTINE es un juego de ciencia ficción y terror en primera persona ambientado en una base lunar abandonada cuyo diseño se inspira en la visión del futuro que había en los años 80."
+    ],
+    [
+      "p",
+      "Cuando una base lunar se sume en el más absoluto silencio, la curiosidad de explorar da paso a la necesidad de sobrevivir. La búsqueda de respuestas te llevará a enfrentarte a un enemigo convencido de que tú eres la verdadera amenaza, y cada nuevo descubrimiento te abrirá las puertas a insondables incógnitas. Al final, el único camino posible es seguir hacia delante. ▌"
+    ],
+    [
+      "p",
+      "Aviso: En ROUTINE no hay ningún sistema de guiado: encontrar el camino por tus propios medios forma parte de la experiencia. Tómatelo con calma, observa el entorno, explora con atención y revisa los datos para decidir tu destino."
+    ],
+    [
+      "p",
+      "█ EXPLORA:Recorre los distintos sectores de la estación lunar, que van desde galerías abandonadas hasta dormitorios deteriorados, pasando por antiguas estaciones de tranvía. ▌"
+    ],
+    [
+      "p",
+      "█ OBSERVA: Investiga tus alrededores para obtener información vital; solo así conseguirás progresar y comprender los sucesos previos a tu llegada. ▌"
+    ],
+    [
+      "p",
+      "█ SUMÉRGETE: Plena consciencia corporal, sonido diegético y una interfaz muy minimalista para que tu experiencia, además de fascinante, sea lo más envolvente posible. ▌"
+    ],
+    [
+      "p",
+      "█ MANEJA: La Herramienta de Ayuda a Cosmonautas (HAC) es un elemento esencial. Utilízala para moverte por el entorno, identificar pruebas y acceder a terminales críticas. ▌"
+    ],
+    [
+      "p",
+      "█ SOBREVIVE: Corre, escóndete o intenta defenderte empleando la HAC como último recurso. ▌"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-8600 / Ryzen 5 3600"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GTX 1060 / AMD Radeon RX 570"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-13600K / AMD Ryzen 5 7600X"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce RTX 2060 / Radeon RX 5700"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/ffb9d3685274c1ffd8b612573d4d6b14598d2956/ss_ffb9d3685274c1ffd8b612573d4d6b14598d2956.600x338.jpg?t=1785827823",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/ffb9d3685274c1ffd8b612573d4d6b14598d2956/ss_ffb9d3685274c1ffd8b612573d4d6b14598d2956.1920x1080.jpg?t=1785827823"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/296ce8bb07a2ce169bfffd9c85c3466d4289687e/ss_296ce8bb07a2ce169bfffd9c85c3466d4289687e.600x338.jpg?t=1785827823",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/296ce8bb07a2ce169bfffd9c85c3466d4289687e/ss_296ce8bb07a2ce169bfffd9c85c3466d4289687e.1920x1080.jpg?t=1785827823"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/51c8ab7e264d83b6becdf44cd6e72efe9b3996a8/ss_51c8ab7e264d83b6becdf44cd6e72efe9b3996a8.600x338.jpg?t=1785827823",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/51c8ab7e264d83b6becdf44cd6e72efe9b3996a8/ss_51c8ab7e264d83b6becdf44cd6e72efe9b3996a8.1920x1080.jpg?t=1785827823"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/84ba4a51caf5323ec9925767a2e78ab6775897ce/ss_84ba4a51caf5323ec9925767a2e78ab6775897ce.600x338.jpg?t=1785827823",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/84ba4a51caf5323ec9925767a2e78ab6775897ce/ss_84ba4a51caf5323ec9925767a2e78ab6775897ce.1920x1080.jpg?t=1785827823"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/a127ad2a86a0972058f7345f8e9107543e814ac8/ss_a127ad2a86a0972058f7345f8e9107543e814ac8.600x338.jpg?t=1785827823",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/a127ad2a86a0972058f7345f8e9107543e814ac8/ss_a127ad2a86a0972058f7345f8e9107543e814ac8.1920x1080.jpg?t=1785827823"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/41ad9c1dbbd030a661a2aaaf8aad5b4b35716eaf/ss_41ad9c1dbbd030a661a2aaaf8aad5b4b35716eaf.600x338.jpg?t=1785827823",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/41ad9c1dbbd030a661a2aaaf8aad5b4b35716eaf/ss_41ad9c1dbbd030a661a2aaaf8aad5b4b35716eaf.1920x1080.jpg?t=1785827823"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/cc691ecd5cbf41458e874c60cf8ac5a60238a04f/ss_cc691ecd5cbf41458e874c60cf8ac5a60238a04f.600x338.jpg?t=1785827823",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/cc691ecd5cbf41458e874c60cf8ac5a60238a04f/ss_cc691ecd5cbf41458e874c60cf8ac5a60238a04f.1920x1080.jpg?t=1785827823"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/14ac8868ba50f5078f5cf3e7ba8df2fc0067e49d/ss_14ac8868ba50f5078f5cf3e7ba8df2fc0067e49d.600x338.jpg?t=1785827823",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/14ac8868ba50f5078f5cf3e7ba8df2fc0067e49d/ss_14ac8868ba50f5078f5cf3e7ba8df2fc0067e49d.1920x1080.jpg?t=1785827823"
+    }
+  ],
+  "web": "http://routinegame.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 8948,
+  "youtube": [
+    {
+      "id": "-XRCYwQw8ss",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "iAcAd1fUiy8",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "qbIMGOfliiM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "hH5ZYM3nCP0",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-09T21:47:50.199Z"
+}
