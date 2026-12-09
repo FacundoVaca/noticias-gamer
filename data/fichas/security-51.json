@@ -1,0 +1,255 @@
+{
+  "clave": "security 51",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "019bd4c9-7ddc-72d7-88b2-479cfd21825f",
+  "appid": "4246860",
+  "lanzamiento": "2026-08-12",
+  "desarrolladores": [
+    "Alawar"
+  ],
+  "editores": [
+    "Alawar Entertainment Inc",
+    "Alawar",
+    "Alawar Entertainment"
+  ],
+  "etiquetas": [
+    "Simulation",
+    "Point & Click",
+    "Choices Matter",
+    "Puzzle",
+    "Horror"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 73,
+      "cantidad": 592,
+      "url": "https://store.steampowered.com/app/4246860/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1486601",
+      "nombre": "Security 51",
+      "apps": [
+        {
+          "appid": "4246860",
+          "nombre": "Security 51"
+        }
+      ],
+      "usd": 4.08,
+      "antes": 6.29,
+      "descuento": 35
+    }
+  ],
+  "sueltos": {
+    "4246860": {
+      "usd": 4.08,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "4932880",
+      "nombre": "Security 51 Soundtrack",
+      "gratis": false,
+      "usd": 1.53,
+      "descuento": 30
+    }
+  ],
+  "descripcion": "Eres un agente de seguridad en el Área 51. Examina a los trabajadores, verifica las autorizaciones y decide quién puede entrar en el ascensor y quién, bajo ninguna circunstancia, no puede salir. Cuanto más tiempo pase, más paranoia te entrará.",
+  "generos": [
+    "Aventura",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "12 AGO 2026",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Security 51",
+  "acerca": [
+    [
+      "h",
+      "UN TRABAJO... ¿SIMPLE?"
+    ],
+    [
+      "p",
+      "Security 51 es un juego de simulación atmosférica de seguridad, contención y protección inspirado en Papers, Please y Paranoia. Te toca trabajar en el búnker subterráneo del Área 51, donde lo más peligroso siempre está al otro lado del ascensor, que desciende cientos de metros a zonas desconocidas. ¿Hay alienígenas, laboratorios, anomalías o experimentos inhumanos?... Tu trabajo no es saberlo, tu trabajo es dejar entrar a los que tienen acceso y parar a los que no..., aunque a primera vista te parezcan de este mundo."
+    ],
+    [
+      "h",
+      "SEGURIDAD, CONTENCIÓN Y PROTECCIÓN"
+    ],
+    [
+      "p",
+      "Toda persona con la que te cruzas lleva papeles y pases. Te toca comprobar nombres, puestos de trabajo, niveles de autorización y el tiempo. Préstale atención al número de gente que entra y asegúrate que sale la misma, y no pases por alto todo lo que te parezca extraño. Conforme pase el tiempo, dudarás de todo y pondrás tu fe en los protocolos, pero también podrían estar mal..."
+    ],
+    [
+      "h",
+      "CONTROL TOTAL"
+    ],
+    [
+      "p",
+      "La experiencia también trae mejoras, como poder analizar muestras de sangre para comprobar la identidad. ¿De verdad el conserje abrió la puerta que no era o es un espía de un gobierno enemigo? ¿Sabes con certeza que es humano? Si tienes dudas, ponlo en cuarentena. A veces, cometerás errores y meterás a un empleado normal, y otras... te encontrarás con la jaula de titanio reventada desde dentro. Ciertas decisiones tendrán consecuencias inmediatas y otras se verán con el tiempo."
+    ],
+    [
+      "h",
+      "NEUTRALIZA LA AMENAZA"
+    ],
+    [
+      "p",
+      "Las consecuencias de un error no solo impactarán tu salario, sino también el mundo exterior. Si sale la persona equivocada, la infección acabará con la ciudad. Aisla a los empleados que no te den buena espina, investiga las anomalías y da luz verde a las operaciones que ayuden a neutralizar la amenaza antes de que sea demasiado tarde."
+    ],
+    [
+      "p",
+      "Recuerda: Esto no va de a quién dejas entrar, sino de a quién, o qué, dejas salir..."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10 64 bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-6400 or analog"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "AMD Radeon RX 550 or NVIDIA GeForce GTX 960"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Stay Hydrated"
+      ]
+    ],
+    "recomendado": null
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/341b6dfc47fbaa1a01148e5a5ee6132ba7fae059/ss_341b6dfc47fbaa1a01148e5a5ee6132ba7fae059.600x338.jpg?t=1787844039",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/341b6dfc47fbaa1a01148e5a5ee6132ba7fae059/ss_341b6dfc47fbaa1a01148e5a5ee6132ba7fae059.1920x1080.jpg?t=1787844039"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/2c732a47cad9df9361ef813c8d2194214c6b7acf/ss_2c732a47cad9df9361ef813c8d2194214c6b7acf.600x338.jpg?t=1787844039",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/2c732a47cad9df9361ef813c8d2194214c6b7acf/ss_2c732a47cad9df9361ef813c8d2194214c6b7acf.1920x1080.jpg?t=1787844039"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/35d3202992078acbcaedc243d2cd912f7292847a/ss_35d3202992078acbcaedc243d2cd912f7292847a.600x338.jpg?t=1787844039",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/35d3202992078acbcaedc243d2cd912f7292847a/ss_35d3202992078acbcaedc243d2cd912f7292847a.1920x1080.jpg?t=1787844039"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/120749f4714cf613aa22849179dd934a0295032e/ss_120749f4714cf613aa22849179dd934a0295032e.600x338.jpg?t=1787844039",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/120749f4714cf613aa22849179dd934a0295032e/ss_120749f4714cf613aa22849179dd934a0295032e.1920x1080.jpg?t=1787844039"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/7acaedada1c24bb2337cfaefdfc5732264588d62/ss_7acaedada1c24bb2337cfaefdfc5732264588d62.600x338.jpg?t=1787844039",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/7acaedada1c24bb2337cfaefdfc5732264588d62/ss_7acaedada1c24bb2337cfaefdfc5732264588d62.1920x1080.jpg?t=1787844039"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/11bd9fd2d6b899d125e4f201ecee49691d068b4d/ss_11bd9fd2d6b899d125e4f201ecee49691d068b4d.600x338.jpg?t=1787844039",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/11bd9fd2d6b899d125e4f201ecee49691d068b4d/ss_11bd9fd2d6b899d125e4f201ecee49691d068b4d.1920x1080.jpg?t=1787844039"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/5add3046b2f7b8fab8f30b7b1ea4ded13a1604ed/ss_5add3046b2f7b8fab8f30b7b1ea4ded13a1604ed.600x338.jpg?t=1787844039",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/5add3046b2f7b8fab8f30b7b1ea4ded13a1604ed/ss_5add3046b2f7b8fab8f30b7b1ea4ded13a1604ed.1920x1080.jpg?t=1787844039"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/ac7dcbae4cb50aea7276c6f97039d4b08650f2d7/ss_ac7dcbae4cb50aea7276c6f97039d4b08650f2d7.600x338.jpg?t=1787844039",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/ac7dcbae4cb50aea7276c6f97039d4b08650f2d7/ss_ac7dcbae4cb50aea7276c6f97039d4b08650f2d7.1920x1080.jpg?t=1787844039"
+    }
+  ],
+  "web": "https://alawar.com/games/security-51",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "avisoContenido": "The player takes the role of a security officer working in a high-security research facility. As part of the inspection process, employees and scientists must be examined for anomalies and physical inconsistencies. Some inspections involve using a body scanner that can reveal partial nudity beneath clothing. These scenes are presented solely as part of the gameplay mechanics and are not intended to be sexual or erotic in nature.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 386228,
+  "youtube": [
+    {
+      "id": "eXgMshF4k3g",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-09T01:45:55.818Z"
+}
