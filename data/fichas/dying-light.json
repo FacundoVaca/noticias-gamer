@@ -1,0 +1,968 @@
+{
+  "clave": "dying light",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937e-f022-7110-a507-755f61a998cc",
+  "appid": "239140",
+  "lanzamiento": "2015-01-27",
+  "desarrolladores": [
+    "Techland"
+  ],
+  "editores": [
+    "Techland"
+  ],
+  "etiquetas": [
+    "Zombies",
+    "Survival Horror",
+    "Horror",
+    "Online Co-Op",
+    "Open World"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 95,
+      "cantidad": 378732,
+      "url": "https://store.steampowered.com/app/239140/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 75,
+      "cantidad": 40,
+      "url": "https://metacritic.com/game/dying-light/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 80,
+      "cantidad": 3199,
+      "url": "https://metacritic.com/game/dying-light/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 74,
+      "cantidad": 119,
+      "url": "https://opencritic.com/game/123/dying-light"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1345940",
+      "nombre": "Dying Light Essentials Edition",
+      "apps": [
+        {
+          "appid": "239140",
+          "nombre": "Dying Light"
+        },
+        {
+          "appid": "3454290",
+          "nombre": "Dying Light - 10th Anniversary Bundle"
+        },
+        {
+          "appid": "1241570",
+          "nombre": "Dying Light - 5th Anniversary Bundle"
+        },
+        {
+          "appid": "302101",
+          "nombre": "Dying Light - Cuisine & Cargo"
+        },
+        {
+          "appid": "436081",
+          "nombre": "Dying Light - Gun Psycho Bundle"
+        },
+        {
+          "appid": "436080",
+          "nombre": "Dying Light - Harran Ranger Bundle"
+        },
+        {
+          "appid": "1177880",
+          "nombre": "Dying Light - Retrowave Bundle"
+        },
+        {
+          "appid": "1184350",
+          "nombre": "Dying Light - Shu Warrior Bundle"
+        },
+        {
+          "appid": "325723",
+          "nombre": "Dying Light - The Bozak Horde"
+        },
+        {
+          "appid": "347090",
+          "nombre": "Dying Light - Ultimate Survivor Bundle"
+        },
+        {
+          "appid": "436082",
+          "nombre": "Dying Light - Volatile Hunter Bundle"
+        }
+      ],
+      "usd": 1.8,
+      "antes": 18,
+      "descuento": 90
+    },
+    {
+      "packageid": "1265945",
+      "nombre": "Dying Light: Definitive 10th Anniversary Edition",
+      "apps": [
+        {
+          "appid": "239140",
+          "nombre": "Dying Light"
+        },
+        {
+          "appid": "3454290",
+          "nombre": "Dying Light - 10th Anniversary Bundle"
+        },
+        {
+          "appid": "1241570",
+          "nombre": "Dying Light - 5th Anniversary Bundle"
+        },
+        {
+          "appid": "1702060",
+          "nombre": "Dying Light - Astronaut Bundle"
+        },
+        {
+          "appid": "1468290",
+          "nombre": "Dying Light - Classified Operation Bundle"
+        },
+        {
+          "appid": "435111",
+          "nombre": "Dying Light - Crash Test Skin Bundle"
+        },
+        {
+          "appid": "302101",
+          "nombre": "Dying Light - Cuisine & Cargo"
+        },
+        {
+          "appid": "1935540",
+          "nombre": "Dying Light - Dieselpunk Bundle"
+        },
+        {
+          "appid": "1112521",
+          "nombre": "Dying Light - Godfather Bundle"
+        },
+        {
+          "appid": "436081",
+          "nombre": "Dying Light - Gun Psycho Bundle"
+        },
+        {
+          "appid": "1174580",
+          "nombre": "Dying Light - Harran Inmate Bundle"
+        },
+        {
+          "appid": "436080",
+          "nombre": "Dying Light - Harran Ranger Bundle"
+        },
+        {
+          "appid": "1543420",
+          "nombre": "Dying Light - Harran Tactical Unit Bundle"
+        },
+        {
+          "appid": "1300710",
+          "nombre": "Dying Light - Hellraid"
+        },
+        {
+          "appid": "1112520",
+          "nombre": "Dying Light - Rais Elite Bundle"
+        },
+        {
+          "appid": "1177880",
+          "nombre": "Dying Light - Retrowave Bundle"
+        },
+        {
+          "appid": "1647900",
+          "nombre": "Dying Light - Savvy Gamer Bundle"
+        },
+        {
+          "appid": "1184350",
+          "nombre": "Dying Light - Shu Warrior Bundle"
+        },
+        {
+          "appid": "1822810",
+          "nombre": "Dying Light - Snow Ops Bundle"
+        },
+        {
+          "appid": "325723",
+          "nombre": "Dying Light - The Bozak Horde"
+        },
+        {
+          "appid": "347090",
+          "nombre": "Dying Light - Ultimate Survivor Bundle"
+        },
+        {
+          "appid": "1762700",
+          "nombre": "Dying Light - Van Crane Bundle"
+        },
+        {
+          "appid": "1498210",
+          "nombre": "Dying Light - Viking: Raiders of Harran Bundle"
+        },
+        {
+          "appid": "748341",
+          "nombre": "Dying Light - Vintage Gunslinger Bundle"
+        },
+        {
+          "appid": "436082",
+          "nombre": "Dying Light - Volatile Hunter Bundle"
+        },
+        {
+          "appid": "1354960",
+          "nombre": "Dying Light - Volkan Combat Armor Bundle"
+        },
+        {
+          "appid": "748340",
+          "nombre": "Dying Light - White Death Bundle"
+        },
+        {
+          "appid": "325724",
+          "nombre": "Dying Light: The Following"
+        }
+      ],
+      "usd": 6.49,
+      "antes": 32.49,
+      "descuento": 80
+    }
+  ],
+  "sueltos": {
+    "239140": {
+      "usd": 1.8,
+      "gratis": false
+    },
+    "302101": {
+      "usd": 1.8,
+      "gratis": false
+    },
+    "325723": {
+      "usd": 1.8,
+      "gratis": false
+    },
+    "325724": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "347090": {
+      "usd": 1.8,
+      "gratis": false
+    },
+    "435111": {
+      "usd": 6.49,
+      "gratis": false
+    },
+    "436080": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "436081": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "436082": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "748340": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "748341": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1112520": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1112521": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1174580": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1177880": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1184350": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1241570": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1300710": {
+      "usd": 1.94,
+      "gratis": false
+    },
+    "1354960": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1468290": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1498210": {
+      "usd": 0.62,
+      "gratis": false
+    },
+    "1543420": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1647900": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1702060": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1762700": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "1822810": {
+      "usd": 0.44,
+      "gratis": false
+    },
+    "1935540": {
+      "usd": 0.49,
+      "gratis": false
+    },
+    "3454290": {
+      "usd": 0.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 41,
+  "dlcLista": [
+    {
+      "appid": "325724",
+      "nombre": "Dying Light: The Following",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "2971380",
+      "nombre": "Dying Light - Standard To Definitive Upgrade",
+      "gratis": false,
+      "usd": 3.89,
+      "descuento": 80
+    },
+    {
+      "appid": "3454290",
+      "nombre": "Dying Light - 10th Anniversary Bundle",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1300710",
+      "nombre": "Dying Light - Hellraid",
+      "gratis": false,
+      "usd": 1.94,
+      "descuento": 70
+    },
+    {
+      "appid": "748340",
+      "nombre": "Dying Light - White Death Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "748341",
+      "nombre": "Dying Light - Vintage Gunslinger Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "798540",
+      "nombre": "Dying Light Original Soundtrack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "798541",
+      "nombre": "Dying Light 3D Printer Models",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "798543",
+      "nombre": "Dying Light Wallpaper Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1034630",
+      "nombre": "Dying Light Book",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "325724",
+      "nombre": "Dying Light: The Following",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "335810",
+      "nombre": "Dying Light: Season Pass",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "302101",
+      "nombre": "Dying Light - Cuisine & Cargo",
+      "gratis": false,
+      "usd": 1.8,
+      "descuento": 90
+    },
+    {
+      "appid": "435111",
+      "nombre": "Dying Light - Crash Test Skin Bundle",
+      "gratis": false,
+      "usd": 6.49,
+      "descuento": 80
+    },
+    {
+      "appid": "325723",
+      "nombre": "Dying Light - The Bozak Horde",
+      "gratis": false,
+      "usd": 1.8,
+      "descuento": 90
+    },
+    {
+      "appid": "347090",
+      "nombre": "Dying Light - Ultimate Survivor Bundle",
+      "gratis": false,
+      "usd": 1.8,
+      "descuento": 90
+    },
+    {
+      "appid": "798542",
+      "nombre": "Dying Light Collector’s Artbook",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "436080",
+      "nombre": "Dying Light - Harran Ranger Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "436081",
+      "nombre": "Dying Light - Gun Psycho Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "436082",
+      "nombre": "Dying Light - Volatile Hunter Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1112521",
+      "nombre": "Dying Light - Godfather Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1272090",
+      "nombre": "Dying Light - Unturned Weapon Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1272090",
+      "nombre": "Dying Light - Unturned Weapon Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1272090",
+      "nombre": "Dying Light - Unturned Weapon Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1354960",
+      "nombre": "Dying Light - Volkan Combat Armor Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1184350",
+      "nombre": "Dying Light - Shu Warrior Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1174580",
+      "nombre": "Dying Light - Harran Inmate Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1184351",
+      "nombre": "Dying Light - Chivalry Weapon Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1454750",
+      "nombre": "Dying Light – L4D2 Bill and Gnome Chompski Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1468290",
+      "nombre": "Dying Light - Classified Operation Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1498210",
+      "nombre": "Dying Light - Viking: Raiders of Harran Bundle",
+      "gratis": false,
+      "usd": 0.62,
+      "descuento": 75
+    },
+    {
+      "appid": "1524890",
+      "nombre": "Dying Light - Ox Warrior Bundle",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1543420",
+      "nombre": "Dying Light - Harran Tactical Unit Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1599030",
+      "nombre": "Dying Light - Rust Weapon Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1647900",
+      "nombre": "Dying Light - Savvy Gamer Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1697640",
+      "nombre": "Dying Light Standard Edition",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1702060",
+      "nombre": "Dying Light - Astronaut Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1762700",
+      "nombre": "Dying Light - Van Crane Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1822810",
+      "nombre": "Dying Light - Snow Ops Bundle",
+      "gratis": false,
+      "usd": 0.44,
+      "descuento": 70
+    },
+    {
+      "appid": "1935540",
+      "nombre": "Dying Light - Dieselpunk Bundle",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    }
+  ],
+  "descripcion": "Juego de supervivencia ambientado en un mundo abierto postapocalíptico cubierto de zombis hambrientos. Explora una ciudad arrasada por una misteriosa epidemia vírica. Busca suministros, fabrica armas y enfréntate a hordas de muertos.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Rol"
+  ],
+  "lanzamientoTexto": "26 ENE 2015",
+  "metacritic": {
+    "puntaje": 87,
+    "url": "https://www.metacritic.com/game/pc/dying-light-the-following---enhanced-edition?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Dying Light",
+  "acerca": [
+    [
+      "p",
+      "IMPORTANTE: disfruta de un aspecto mejorado, de la banda sonora remasterizada y de mejoras en gráficos con Retouched Update, disponible para quienes ya hubieran adquirido todas las ediciones de Dying Light."
+    ],
+    [
+      "p",
+      "La edición Essentials de Dying Light contiene:"
+    ],
+    [
+      "p",
+      "Dying Light (el juego base)."
+    ],
+    [
+      "p",
+      "El DLC The Bozak Horde."
+    ],
+    [
+      "p",
+      "El DLC Cuisine & Cargo."
+    ],
+    [
+      "p",
+      "Lote Ultimate Survivor."
+    ],
+    [
+      "p",
+      "Lote 5th Anniversary."
+    ],
+    [
+      "p",
+      "Lote 10th Anniversary."
+    ],
+    [
+      "p",
+      "Lote Harran Ranger."
+    ],
+    [
+      "p",
+      "Lote Gun Psycho."
+    ],
+    [
+      "p",
+      "Lote Volatile Hunter."
+    ],
+    [
+      "p",
+      "Lote Retrowave."
+    ],
+    [
+      "p",
+      "Lote Shu Warrior."
+    ],
+    [
+      "p",
+      "De los creadores de grandes éxitos como Dead Island y Call of Juarez. El juego que ha obtenido más de 50 premios y nominaciones y que cuya jugabilidad ha creado un nuevo estándar para los juegos de zombis en primera persona. Gracias a su legado y a un soporte de siete años tras su lanzamiento, hoy en día es considerado como uno de los mejores títulos de zombis de la industria del videojuego."
+    ],
+    [
+      "p",
+      "¡Sobrevive en una ciudad devastada por un virus zombi! Descubre las difíciles decisiones que deberás tomar en tu misión secreta. ¿Prevalecerá tu lealtad a tus superiores o decidirás salvar a los supervivientes? En tus manos queda."
+    ],
+    [
+      "p",
+      "UN ENORME MUNDO ABIERTO"
+    ],
+    [
+      "p",
+      "Explora la ciudad con más libertad que nunca y disfruta de su atmósfera única. Usa el parkour para escalar edificios y llegar a zonas alejadas."
+    ],
+    [
+      "p",
+      "COMBATE CREATIVO"
+    ],
+    [
+      "p",
+      "Participa en combates brutales y descubre opciones prácticamente ilimitadas para luchar contra tus enemigos. Combina el entorno con distintos tipos de armas y habilidades para lograr ventaja."
+    ],
+    [
+      "p",
+      "CICLO DE DÍA Y NOCHE"
+    ],
+    [
+      "p",
+      "El mundo cambia de la noche a la mañana, ya que al caer la noche te conviertes en presa. Haz frente al peligro o corre sin mirar atrás."
+    ],
+    [
+      "p",
+      "COOPERATIVO PARA 4 JUGADORES"
+    ],
+    [
+      "p",
+      "Une fuerzas con otros jugadores para aumentar vuestras posibilidades de supervivencia en un emocionante modo cooperativo. Completad la historia principal y comprobad hasta dónde llegáis como equipo."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Workshop",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "OS *",
+        "Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit"
+      ],
+      [
+        "Processor",
+        "Intel® Core™ i5-2500 @3.3 GHz / AMD FX-8320 @3.5 GHz"
+      ],
+      [
+        "Memory",
+        "4 GB RAM DDR3"
+      ],
+      [
+        "Hard Drive",
+        "40 GB free space"
+      ],
+      [
+        "Graphics",
+        "NVIDIA® GeForce® GTX 560 / AMD Radeon™ HD 6870 (1GB VRAM)"
+      ],
+      [
+        "DirectX®",
+        "Version 11"
+      ],
+      [
+        "Sound",
+        "DirectX® compatible"
+      ],
+      [
+        "Additional Notes",
+        "Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+      ]
+    ],
+    "recomendado": [
+      [
+        "OS *",
+        "Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit"
+      ],
+      [
+        "Processor",
+        "Intel® Core™ i5-4670K @3.4 GHz / AMD FX-8350 @4.0 GHz"
+      ],
+      [
+        "Memory",
+        "8 GB RAM DDR3"
+      ],
+      [
+        "Hard Drive",
+        "40 GB free space"
+      ],
+      [
+        "Graphics",
+        "NVIDIA® GeForce® GTX 780 / AMD Radeon™ R9 290 (2GB VRAM)"
+      ],
+      [
+        "DirectX®",
+        "Version 11"
+      ],
+      [
+        "Sound",
+        "DirectX® compatible"
+      ],
+      [
+        "Additional Notes",
+        "Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_1f0dc94f46fa1a953827188188887f6a12911ec2.600x338.jpg?t=1793627304",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_1f0dc94f46fa1a953827188188887f6a12911ec2.1920x1080.jpg?t=1793627304"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_e31d8536ca5c947c8cbf6486473f50c3c27ee255.600x338.jpg?t=1793627304",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_e31d8536ca5c947c8cbf6486473f50c3c27ee255.1920x1080.jpg?t=1793627304"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_37f8192f3bf85359ddee0b5c2e9a58eaaf6c4026.600x338.jpg?t=1793627304",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_37f8192f3bf85359ddee0b5c2e9a58eaaf6c4026.1920x1080.jpg?t=1793627304"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_488226f013287012e0feaed2fb7799dbe038fd00.600x338.jpg?t=1793627304",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_488226f013287012e0feaed2fb7799dbe038fd00.1920x1080.jpg?t=1793627304"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_ac414827362042b5f4a95ab90df508adc822ddc1.600x338.jpg?t=1793627304",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_ac414827362042b5f4a95ab90df508adc822ddc1.1920x1080.jpg?t=1793627304"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_8bf1e0e5333f5899b413f90d67a3cfe8b8b8f8e1.600x338.jpg?t=1793627304",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_8bf1e0e5333f5899b413f90d67a3cfe8b8b8f8e1.1920x1080.jpg?t=1793627304"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_3b41c96ae1a6f31c597187672221b8db9b78419b.600x338.jpg?t=1793627304",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_3b41c96ae1a6f31c597187672221b8db9b78419b.1920x1080.jpg?t=1793627304"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_a3771358b8eb4ea4c8f99c5850711f55b87804de.600x338.jpg?t=1793627304",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_a3771358b8eb4ea4c8f99c5850711f55b87804de.1920x1080.jpg?t=1793627304"
+    }
+  ],
+  "web": "https://dyinglightgame.com/?utm_source=Steam&amp;utm_medium=Link&amp;utm_campaign=Dying_Light",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "edad": 17,
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 3042,
+  "youtube": [
+    {
+      "id": "dY8RYRwZ4oM",
+      "nombre": "Humanity Trailer"
+    },
+    {
+      "id": "g8-5EiCGFHo",
+      "nombre": "Demo Gameplay Video"
+    },
+    {
+      "id": "l-dfZ044lr8",
+      "nombre": "Gamescom Trailer"
+    },
+    {
+      "id": "98CkrjY9Hxo",
+      "nombre": "Gameplay video"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-09T19:27:33.719Z"
+}
