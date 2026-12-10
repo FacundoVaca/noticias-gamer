@@ -1,0 +1,293 @@
+{
+  "clave": "paperworks",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "01a15b02-218d-734a-878b-76a6e9994af9",
+  "appid": "5353570",
+  "lanzamiento": "2026-12-10",
+  "desarrolladores": [
+    "SODA GAME STUDIO",
+    "Archy"
+  ],
+  "editores": [
+    "SODA GAME STUDIO"
+  ],
+  "etiquetas": [
+    "incremental",
+    "Simulation",
+    "Physics",
+    "Atmospheric",
+    "First-Person"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 0,
+      "cantidad": 1,
+      "url": "https://store.steampowered.com/app/5353570/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1849412",
+      "nombre": "PAPERWORKS",
+      "apps": [
+        {
+          "appid": "5353570",
+          "nombre": "PAPERWORKS"
+        }
+      ],
+      "usd": 5.03,
+      "antes": 6.29,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "5353570": {
+      "usd": 5.03,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "5364250",
+      "nombre": "PAPERWORKS Demo",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Escanea libros, tritura originales y quema el saber humano por dinero en este incremental en primera persona. Mejora máquinas y automatiza tu trabajo. ¿Por qué está vacía la oficina? ¿Quién da órdenes por las terminales? Revela la conspiración antes de que arda la humanidad.",
+  "generos": [
+    "Acción",
+    "Casual",
+    "Simuladores",
+    "Acceso anticipado"
+  ],
+  "lanzamientoTexto": "10 DIC 2026",
+  "metacritic": null,
+  "nombreSteam": "PAPERWORKS",
+  "acerca": [
+    [
+      "h",
+      "Una oficina llena de historia. Un horno que paga."
+    ],
+    [
+      "p",
+      "PAPERWORKS es un juego incremental en primera persona ambientado en una oficina anclada en 1987. Saca libros de pilas enormes, escanea su contenido, tritura los originales y quema los restos para ganar dinero. Las cintas y los discos aportan otros soportes y máquinas."
+    ],
+    [
+      "h",
+      "Hazlo con tus propias manos"
+    ],
+    [
+      "p",
+      "Carga varios libros, lánzalos al escáner y recoge lo que sale. Usa cestas, una escoba y un imán para mantener los materiales en movimiento. Los objetos pueden rebotar, amontonarse y bloquear tus planes."
+    ],
+    [
+      "h",
+      "Monta la línea"
+    ],
+    [
+      "p",
+      "Compra mejoras en el terminal. Coloca y eleva cintas transportadoras, conecta los puestos con el horno y automatiza poco a poco la rutina."
+    ],
+    [
+      "h",
+      "Lee entre líneas"
+    ],
+    [
+      "p",
+      "Algunos archivos merecen abrirse antes de desaparecer. Al reducirse las pilas, aparece una puerta oculta. Los documentos sugieren que tus instrucciones no cuentan toda la verdad."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Húngaro",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Vietnamita",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-8400 / AMD Ryzen 5 2600"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 580 8 GB"
+      ],
+      [
+        "Almacenamiento",
+        "4 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/e16476efc939a35988aa01c26b3dc1d1454d4d5e/ss_e16476efc939a35988aa01c26b3dc1d1454d4d5e.600x338.jpg?t=1796896797",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/e16476efc939a35988aa01c26b3dc1d1454d4d5e/ss_e16476efc939a35988aa01c26b3dc1d1454d4d5e.1920x1080.jpg?t=1796896797"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/225579dc2864b1ff7a9636ed5a744fe77b010858/ss_225579dc2864b1ff7a9636ed5a744fe77b010858.600x338.jpg?t=1796896797",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/225579dc2864b1ff7a9636ed5a744fe77b010858/ss_225579dc2864b1ff7a9636ed5a744fe77b010858.1920x1080.jpg?t=1796896797"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/973136b8e9db056e85935a6d3fd968a595b18d10/ss_973136b8e9db056e85935a6d3fd968a595b18d10.600x338.jpg?t=1796896797",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/973136b8e9db056e85935a6d3fd968a595b18d10/ss_973136b8e9db056e85935a6d3fd968a595b18d10.1920x1080.jpg?t=1796896797"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/e8911e9921342e88508a8d7f006152cf8ac58f6f/ss_e8911e9921342e88508a8d7f006152cf8ac58f6f.600x338.jpg?t=1796896797",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/e8911e9921342e88508a8d7f006152cf8ac58f6f/ss_e8911e9921342e88508a8d7f006152cf8ac58f6f.1920x1080.jpg?t=1796896797"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/c1734f960314896da3ae76370f6be3dea22c2faf/ss_c1734f960314896da3ae76370f6be3dea22c2faf.600x338.jpg?t=1796896797",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/c1734f960314896da3ae76370f6be3dea22c2faf/ss_c1734f960314896da3ae76370f6be3dea22c2faf.1920x1080.jpg?t=1796896797"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/1f92139824e61b24f1775791fb380322c75e09d9/ss_1f92139824e61b24f1775791fb380322c75e09d9.600x338.jpg?t=1796896797",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/1f92139824e61b24f1775791fb380322c75e09d9/ss_1f92139824e61b24f1775791fb380322c75e09d9.1920x1080.jpg?t=1796896797"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/f8f0cd308e332bb81869cd3fff6e1249dc78a213/ss_f8f0cd308e332bb81869cd3fff6e1249dc78a213.600x338.jpg?t=1796896797",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/f8f0cd308e332bb81869cd3fff6e1249dc78a213/ss_f8f0cd308e332bb81869cd3fff6e1249dc78a213.1920x1080.jpg?t=1796896797"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/90527dc98400cd937539946c139a5ed6f4bbf882/ss_90527dc98400cd937539946c139a5ed6f4bbf882.600x338.jpg?t=1796896797",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/90527dc98400cd937539946c139a5ed6f4bbf882/ss_90527dc98400cd937539946c139a5ed6f4bbf882.1920x1080.jpg?t=1796896797"
+    }
+  ],
+  "web": "https://soda-game.com",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "igdbIntentado": true,
+  "igdb": 425069,
+  "v": 7,
+  "consultado": "2026-12-10T13:45:24.563Z"
+}
