@@ -1,0 +1,520 @@
+{
+  "clave": "rust",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-060f-705e-b364-8c5bba4d62f6",
+  "appid": "252490",
+  "lanzamiento": "2018-02-08",
+  "desarrolladores": [
+    "Facepunch Studios",
+    "Facepunch Studios Limited"
+  ],
+  "editores": [
+    "Facepunch Studios",
+    "Facepunch Studios Limited"
+  ],
+  "etiquetas": [
+    "Survival",
+    "Crafting",
+    "Multiplayer",
+    "Open World",
+    "Open World Survival Craft"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 86,
+      "cantidad": 1188508,
+      "url": "https://store.steampowered.com/app/252490/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 69,
+      "cantidad": 11,
+      "url": "https://metacritic.com/game/rust/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 66,
+      "cantidad": 978,
+      "url": "https://metacritic.com/game/rust/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 67,
+      "cantidad": 29,
+      "url": "https://opencritic.com/game/5452/rust"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "244390",
+      "nombre": "Rust",
+      "apps": [
+        {
+          "appid": "252490",
+          "nombre": "Rust"
+        }
+      ],
+      "usd": 9.49,
+      "antes": 18.99,
+      "descuento": 50
+    }
+  ],
+  "sueltos": {
+    "252490": {
+      "usd": 9.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 5,
+  "dlcLista": [
+    {
+      "appid": "3891560",
+      "nombre": "Rust - Warhammer 40,000 Pack",
+      "gratis": false,
+      "usd": 5.83,
+      "descuento": 20
+    },
+    {
+      "appid": "1174370",
+      "nombre": "Rust - Instruments Pack",
+      "gratis": false,
+      "usd": 2.89,
+      "descuento": 50
+    },
+    {
+      "appid": "1353060",
+      "nombre": "Rust - Sunburn Pack",
+      "gratis": false,
+      "usd": 2.89,
+      "descuento": 50
+    },
+    {
+      "appid": "1670430",
+      "nombre": "Rust - Voice Props Pack",
+      "gratis": false,
+      "usd": 3.64,
+      "descuento": 50
+    },
+    {
+      "appid": "1701720",
+      "nombre": "Rust Soundtrack",
+      "gratis": false,
+      "usd": 2.89,
+      "descuento": 50
+    }
+  ],
+  "descripcion": "En Rust, el único propósito es sobrevivir. Todo lo que te rodea quiere liquidarte: la fauna de la isla, los demás habitantes, el entorno y otros supervivientes. Haz lo que sea para ver la luz de un nuevo día.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie",
+    "Multijugador masivo",
+    "Rol"
+  ],
+  "lanzamientoTexto": "8 FEB 2018",
+  "metacritic": {
+    "puntaje": 69,
+    "url": "https://www.metacritic.com/game/pc/rust?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "No compatible",
+  "nombreSteam": "Rust",
+  "acerca": [
+    [
+      "p",
+      "En Rust, el único propósito es sobrevivir. Todo lo que te rodea quiere liquidarte: la fauna de la isla, los demás habitantes, el entorno y otros supervivientes. Haz lo que sea para ver la luz de un nuevo día."
+    ],
+    [
+      "h",
+      "ACERCA DE ESTE JUEGO"
+    ],
+    [
+      "p",
+      "En Rust, el único propósito es sobrevivir. Todo lo que te rodea quiere liquidarte: la fauna de la isla, los demás habitantes, el entorno y otros supervivientes. Haz lo que sea para ver la luz de un nuevo día."
+    ],
+    [
+      "p",
+      "Rust comienza su 13.º año de expansión y ya cuenta con 395 actualizaciones de contenido, con un nuevo parche cada mes. En ellos se incluyen modificaciones para equilibrar el título y optimizaciones de la IA o los gráficos, además de actualizaciones en los entornos y la incorporación constante de contenido, como nuevos mapas, más armas, vehículos y un sinfín de elementos útiles. No te pierdas los eventos de temporada, ya que en la isla no paran de pasar cosas interesantes o peligrosas (o ambas)."
+    ],
+    [
+      "p",
+      "Las actualizaciones incluyen:"
+    ],
+    [
+      "p",
+      "Mundos creados mediante generación por procedimientos con editor de mapas para la comunidad."
+    ],
+    [
+      "p",
+      "Crea tus propios servidores con mods seleccionados."
+    ],
+    [
+      "p",
+      "Transporte con caballos, coches modulares, globos aerostáticos, helicópteros, bicicletas, trenes, barcos y mucho más."
+    ],
+    [
+      "p",
+      "Construcción de bases e incursiones."
+    ],
+    [
+      "p",
+      "Nuevas facciones, enemigos y fauna."
+    ],
+    [
+      "p",
+      "Zonas subacuáticas avanzadas por descubrir."
+    ],
+    [
+      "p",
+      "Sistemas de electricidad, agricultura y automatización desarrollados."
+    ],
+    [
+      "p",
+      "Nuevos monumentos, terrenos y zonas para explorar."
+    ],
+    [
+      "p",
+      "Extensas redes ferroviarias en la superficie y subterráneas."
+    ],
+    [
+      "p",
+      "Instrumentos musicales y la posibilidad de actuar para los demás."
+    ],
+    [
+      "p",
+      "Una actualización reciente de los gráficos y una renovación completa del entorno."
+    ],
+    [
+      "p",
+      "Modo primitivo, armas de asedio y vehículos nuevos."
+    ],
+    [
+      "p",
+      "Un nuevo bioma selvático con más animales salvajes, misiones y monumentos."
+    ],
+    [
+      "p",
+      "Novedades de 2026: Barcos modulares, profundidades oceánicas, islas tropicales, ciudades flotantes y mucho más."
+    ],
+    [
+      "p",
+      "Y este año vendrá cargado de muchas más cosas , como una actualización del personaje del jugador, un monumento de complejo de apartamentos, más animales y mejoras para las cuevas y los túneles."
+    ],
+    [
+      "h",
+      "EXPLORA"
+    ],
+    [
+      "p",
+      "Te despiertas desnudo en una isla misteriosa con los únicos recursos que tienes a mano, una roca y una antorcha. Tendrás que enfrentarte al entorno y a varias deficiencias (como el calor, el frío, la sed o el hambre), construir un refugio, comer —si no quieres que te coman— y buscar materiales. Explora la isla y todos los asentamientos abandonados, los monumentos misteriosos y las facciones que los ocupan."
+    ],
+    [
+      "p",
+      "Pero, sobre todo, ten mucho cuidado con los demás supervivientes..."
+    ],
+    [
+      "h",
+      "CONSTRUYE"
+    ],
+    [
+      "p",
+      "Diseña y construye bases en las que almacenar botín, defiende tu territorio y controla los recursos de la isla. Desarrolla el árbol tecnológico, construye ranchos, controla la electricidad y requisa varios tipos de transporte para recorrer la isla. Lo que sea para tomar la delantera."
+    ],
+    [
+      "h",
+      "SOBREVIVE"
+    ],
+    [
+      "p",
+      "Las únicas normas que hay en Rust son las que te autoimpones. Fabrica herramientas, armadura y armas para defenderte. Coopera con otras personas, crea alianzas y construye un asentamiento en equipo. Explora la isla y descubre lo que está pasando, comercia con otras personas o conviértelas en tus presas asaltando sus bases y confiscando la mercancía que tanto les ha costado conseguir."
+    ]
+  ],
+  "caracteristicas": [
+    "Multijugador",
+    "Multijugador masivo",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Steam Workshop",
+    "Compras dentro de la aplicación",
+    "Tamaño del texto ajustable",
+    "Comodidad de la cámara",
+    "Alternativas de color"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Danés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Finés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Griego",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Noruego",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Sueco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Vietnamita",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11 64bit"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 1400 or Intel Core i5-6600"
+      ],
+      [
+        "Memoria",
+        "12 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "AMD Radeon RX 470, NVIDIA GeForce GTX 1060, Intel® Arc™ A580"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "45 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD is highly recommended or expect longer than average load times."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11 64bit"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 7 3700X or Intel® Core i7-6700K"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "AMD Radeon RX 6600XT, NVIDIA GeForce RTX 3060, Intel Arc B580"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "45 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD Required"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.600x338.jpg?t=1781536981",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.1920x1080.jpg?t=1781536981"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_e825b087b95e51c3534383cfd75ad6e8038147c3.600x338.jpg?t=1781536981",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_e825b087b95e51c3534383cfd75ad6e8038147c3.1920x1080.jpg?t=1781536981"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_0e646f1a70e5cb8eed00efef8adb9579d40d5b2e.600x338.jpg?t=1781536981",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_0e646f1a70e5cb8eed00efef8adb9579d40d5b2e.1920x1080.jpg?t=1781536981"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/69dc23d53163b755e809a562a377bd276154c70e/ss_69dc23d53163b755e809a562a377bd276154c70e.600x338.jpg?t=1781536981",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/69dc23d53163b755e809a562a377bd276154c70e/ss_69dc23d53163b755e809a562a377bd276154c70e.1920x1080.jpg?t=1781536981"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_1c2d0d1eefee54f0c67626c74eb21699bbb0ef52.600x338.jpg?t=1781536981",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_1c2d0d1eefee54f0c67626c74eb21699bbb0ef52.1920x1080.jpg?t=1781536981"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_d0fdacaeef5a28a7cee525fd73376adfe083c964.600x338.jpg?t=1781536981",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_d0fdacaeef5a28a7cee525fd73376adfe083c964.1920x1080.jpg?t=1781536981"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_bbf6c96e490326ec877ae548cb148e53516b5f83.600x338.jpg?t=1781536981",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_bbf6c96e490326ec877ae548cb148e53516b5f83.1920x1080.jpg?t=1781536981"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_2a8518810024a5fbf9c714e697a43a1201b5d53e.600x338.jpg?t=1781536981",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_2a8518810024a5fbf9c714e697a43a1201b5d53e.1920x1080.jpg?t=1781536981"
+    }
+  ],
+  "web": "http://rust.facepunch.com/",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "avisoContenido": "Contains violence and caveman themed nudity. In-game nudity, blood, player-made signs, voice chat and text chat can be disabled from the in-game options menu.",
+  "igdbIntentado": true,
+  "igdb": 3277,
+  "youtube": [
+    {
+      "id": "bH4UOSzaJeI",
+      "nombre": "Gameplay video"
+    },
+    {
+      "id": "5SbKrynpliw",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "LGcECozNXEw",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "UeEPpYuj4Vg",
+      "nombre": "Teaser"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-10T21:48:19.921Z"
+}

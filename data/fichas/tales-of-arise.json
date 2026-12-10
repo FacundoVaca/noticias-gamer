@@ -1,0 +1,555 @@
+{
+  "clave": "tales of arise",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-7513-7235-8db4-e6b96ab7e7a8",
+  "appid": "740130",
+  "lanzamiento": "2023-11-08",
+  "desarrolladores": [
+    "BANDAI NAMCO Studios",
+    "BANDAI NAMCO Studios Inc."
+  ],
+  "editores": [
+    "BANDAI NAMCO Entertainment",
+    "Bandai Namco Entertainment America Inc.",
+    "Bandai Namco Entertainment Inc.",
+    "Bandai Namco US",
+    "BANDAI NAMCO Studios Inc.",
+    "BANDAI NAMCO Entertainment Europe"
+  ],
+  "etiquetas": [
+    "Anime",
+    "JRPG",
+    "RPG",
+    "Action RPG",
+    "Open World"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 86,
+      "cantidad": 27802,
+      "url": "https://store.steampowered.com/app/740130/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "954140",
+      "nombre": "Tales of ARISE - Beyond the Dawn Edition",
+      "apps": [
+        {
+          "appid": "740130",
+          "nombre": "Tales of ARISE"
+        }
+      ],
+      "usd": 11.19,
+      "antes": 39.99,
+      "descuento": 72
+    },
+    {
+      "packageid": "1506655",
+      "nombre": "Tales of ARISE - Beyond the Dawn Premium Edition",
+      "apps": [
+        {
+          "appid": "740130",
+          "nombre": "Tales of ARISE"
+        }
+      ],
+      "usd": 31.91,
+      "antes": 55.99,
+      "descuento": 43
+    }
+  ],
+  "sueltos": {
+    "740130": {
+      "usd": 11.19,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 32,
+  "dlcLista": [
+    {
+      "appid": "4284710",
+      "nombre": "Tales of ARISE - Paquete de mejora premium",
+      "gratis": false,
+      "usd": 19.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2391960",
+      "nombre": "Expansión Tales of ARISE - Beyond the Dawn",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202052",
+      "nombre": "Tales of ARISE - Growth Boost Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202050",
+      "nombre": "Tales of ARISE - Starter Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202030",
+      "nombre": "Tales of ARISE - Premium Item Pack",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202061",
+      "nombre": "Tales of ARISE - SAO Collaboration Pack",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2474002",
+      "nombre": "Paquete de anexos de Tales of ARISE - Beyond the Dawn",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1202060",
+      "nombre": "Tales of ARISE - Hootle Attachment Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202031",
+      "nombre": "Tales of ARISE - Premium Costume Pack",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 50
+    },
+    {
+      "appid": "2474000",
+      "nombre": "Tales of ARISE - Paquete de atuendo elegante",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2391961",
+      "nombre": "Tales of ARISE - Paquete de atuendos de personajes clásicos y música de fondo con arreglos",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1109050",
+      "nombre": "Tales of ARISE - Pre-Order Bonus Pack",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 40
+    },
+    {
+      "appid": "1202053",
+      "nombre": "Tales of ARISE - Premium Travel Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202040",
+      "nombre": "Tales of ARISE - Beach Time Triple Pack (Male)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202041",
+      "nombre": "Tales of ARISE - Beach Time Triple Pack (Female)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202042",
+      "nombre": "Tales of ARISE - School Life Triple Pack (Male)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202043",
+      "nombre": "Tales of ARISE - School Life Triple Pack (Female)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202044",
+      "nombre": "Tales of ARISE - Warring States Outfits Triple Pack (Male)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202045",
+      "nombre": "Tales of ARISE - Warring States Outfits Triple Pack (Female)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202062",
+      "nombre": "Tales of ARISE - Collaboration Costume Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202051",
+      "nombre": "Tales of ARISE - Relief Support Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1202055",
+      "nombre": "Tales of ARISE - Tales of Series Battle BGM Pack",
+      "gratis": false,
+      "usd": 22.39,
+      "descuento": 0
+    },
+    {
+      "appid": "1202032",
+      "nombre": "Tales of ARISE - +5 Level Up 1",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 0
+    },
+    {
+      "appid": "1202033",
+      "nombre": "Tales of ARISE - +5 Level Up 2",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 0
+    },
+    {
+      "appid": "1202034",
+      "nombre": "Tales of ARISE - +5 Level Up 3",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 0
+    },
+    {
+      "appid": "1202035",
+      "nombre": "Tales of ARISE - +5 Level Up 4",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 0
+    },
+    {
+      "appid": "1202036",
+      "nombre": "Tales of ARISE - +10 Level Up 1",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 0
+    },
+    {
+      "appid": "1202037",
+      "nombre": "Tales of ARISE - +10 Level Up 2",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 0
+    },
+    {
+      "appid": "1202063",
+      "nombre": "Tales of ARISE - 100,000 Gald 1",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 0
+    },
+    {
+      "appid": "1202064",
+      "nombre": "Tales of ARISE - 100,000 Gald 2",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 0
+    },
+    {
+      "appid": "1202065",
+      "nombre": "Tales of ARISE - 100,000 Gald 3",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 0
+    },
+    {
+      "appid": "1310370",
+      "nombre": "Tales of ARISE - 100,000 Gald 4",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "300 años de tiranía. Una misteriosa máscara. Ni recuerdos ni dolor. Empuña la Espada Llameante y únete a una misteriosa joven intocable en su rebelión. ¡Vive una apasionante historia de liberación, con personajes inolvidables y gráficos increíbles!",
+  "generos": [
+    "Acción",
+    "Rol"
+  ],
+  "lanzamientoTexto": "8 NOV 2023",
+  "metacritic": {
+    "puntaje": 84,
+    "url": "https://www.metacritic.com/game/pc/tales-of-arise?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Tales of ARISE",
+  "acerca": [
+    [
+      "p",
+      "Un mundo natural dibujado con el \"Atmospheric Shader\""
+    ],
+    [
+      "p",
+      "Hemos utilizado un nuevo tipo de shader, inspirado en la estética anime y las ilustraciones a acuarela. Disfruta del cautivador diseño de los personajes mientras recorren escenarios repletos de preciosos elementos visuales."
+    ],
+    [
+      "p",
+      "Explora un universo lleno de vida"
+    ],
+    [
+      "p",
+      "Explora el planeta Dahna, cuya mezcla de entornos naturales y únicos cambia según el momento del día. Escala terrenos rocosos, atraviesa ríos a nado, siéntate junto a la hoguera, cocina, pon rumbo a la siguiente aldea, derrota a la entidad suprema que controla un planeta... ¡y libera a tu pueblo!"
+    ],
+    [
+      "p",
+      "Acción y combates refinados"
+    ],
+    [
+      "p",
+      "Con los «golpes potenciados», una nueva mecánica de combate, podrás encadenar combos y realizar un poderoso ataque uniendo fuerzas con un integrante del grupo. ¡Enlazad artes, ataques y golpes potenciados, y acabad juntos con el enemigo!"
+    ],
+    [
+      "p",
+      "Vive la historia de dos pueblos enfrentados"
+    ],
+    [
+      "p",
+      "Alphen y Shionne son los dos jóvenes que determinarán el destino de dos mundos muy distintos, Dahna y Rena. Junto a un excepcional plantel de personajes, harán frente a la adversidad en su lucha por la liberación. En ciertos momentos clave, podrás disfrutar de las increíbles escenas animadas por ufotable, que aportan más color a la aventura de nuestros protagonistas."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Compatible con Steam Input",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64-bit Only)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-2300 or AMD Ryzen 3 1200"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 760 or Radeon HD 7950"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "45 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible soundcard or onboard chipset"
+      ],
+      [
+        "Notas adicionales",
+        "Estimated performance: 1080p/60fps with graphics settings at \"Low\". Framerate might drop in graphics-intensive scenes. - 64-bit processor and operating system are required."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64-bit Only)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-4590 or AMD FX-8350"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 970 or Radeon R9 390"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "45 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible soundcard or onboard chipset"
+      ],
+      [
+        "Notas adicionales",
+        "Estimated performance: 1080p/60fps with graphics settings at \"High\". Framerate might drop in graphics-intensive scenes. - 64-bit processor and operating system are required. - Windows 10 (Version 1809 or later) and a 4GB VRAM GPU (graphics board or video card) are required for DirectX 12 API."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_ff3e713e134572734fdc55adcb6043e2652f0506.600x338.jpg?t=1783413316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_ff3e713e134572734fdc55adcb6043e2652f0506.1920x1080.jpg?t=1783413316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_3ca8447106ddb23b14e4e30db0b24cbb359e2a5f.600x338.jpg?t=1783413316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_3ca8447106ddb23b14e4e30db0b24cbb359e2a5f.1920x1080.jpg?t=1783413316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_7f7362042aff89d16cdf36c58b8c5674deb71d63.600x338.jpg?t=1783413316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_7f7362042aff89d16cdf36c58b8c5674deb71d63.1920x1080.jpg?t=1783413316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_f14d3e50d12061fee9afa2f46718bc0e0538d286.600x338.jpg?t=1783413316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_f14d3e50d12061fee9afa2f46718bc0e0538d286.1920x1080.jpg?t=1783413316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_d3f44bb87db552da6f17bb31ba4144639b24ed2f.600x338.jpg?t=1783413316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_d3f44bb87db552da6f17bb31ba4144639b24ed2f.1920x1080.jpg?t=1783413316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_094fd9b7124a4b0c825275285cd77d05efceb306.600x338.jpg?t=1783413316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_094fd9b7124a4b0c825275285cd77d05efceb306.1920x1080.jpg?t=1783413316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_a6d09916ccb77d803b52286e286ec1febd858c2c.600x338.jpg?t=1783413316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_a6d09916ccb77d803b52286e286ec1febd858c2c.1920x1080.jpg?t=1783413316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_174cddf17835d4ad476eb93d73170f34bed3b2c7.600x338.jpg?t=1783413316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/ss_174cddf17835d4ad476eb93d73170f34bed3b2c7.1920x1080.jpg?t=1783413316"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 119270,
+  "youtube": [
+    {
+      "id": "y6qvHWWr2R0",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "1C-zxf8BxQ0",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "ltVgvd-Me6A",
+      "nombre": "Announcement Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-10T21:53:52.681Z"
+}

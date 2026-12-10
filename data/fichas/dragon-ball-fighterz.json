@@ -1,0 +1,600 @@
+{
+  "clave": "dragon ball fighterz",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-08a9-708d-82a7-e763d3c936c4",
+  "appid": "678950",
+  "lanzamiento": "2018-01-25",
+  "desarrolladores": [
+    "ARC SYSTEM WORKS Co., Ltd.,TOYBOX Inc",
+    "Arc System Works"
+  ],
+  "editores": [
+    "BANDAI NAMCO Entertainment",
+    "Bandai Namco Entertainment Inc.",
+    "Bandai Namco US",
+    "Arc System Works",
+    "Bandai Namco Entertainment America Inc.",
+    "BANDAI NAMCO Entertainment Europe"
+  ],
+  "etiquetas": [
+    "Fighting",
+    "Anime",
+    "Action",
+    "2D Fighter",
+    "Multiplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 90,
+      "cantidad": 55433,
+      "url": "https://store.steampowered.com/app/678950/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 85,
+      "cantidad": 9,
+      "url": "https://metacritic.com/game/dragon-ball-fighterz/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 79,
+      "cantidad": 1158,
+      "url": "https://metacritic.com/game/dragon-ball-fighterz/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 86,
+      "cantidad": 143,
+      "url": "https://opencritic.com/game/5273/dragon-ball-fighterz"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "193778",
+      "nombre": "DRAGON BALL FighterZ",
+      "apps": [
+        {
+          "appid": "678950",
+          "nombre": "DRAGON BALL FighterZ"
+        }
+      ],
+      "usd": 7.67,
+      "antes": 47.99,
+      "descuento": 84
+    },
+    {
+      "packageid": "212600",
+      "nombre": "DRAGON BALL FighterZ - FighterZ Edition",
+      "apps": [
+        {
+          "appid": "678950",
+          "nombre": "DRAGON BALL FighterZ"
+        }
+      ],
+      "usd": 11.51,
+      "antes": 71.99,
+      "descuento": 84
+    },
+    {
+      "packageid": "1010332",
+      "nombre": "DRAGON BALL FighterZ - Legendary Edition",
+      "apps": [
+        {
+          "appid": "678950",
+          "nombre": "DRAGON BALL FighterZ"
+        }
+      ],
+      "usd": 21.99,
+      "antes": 87.99,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "678950": {
+      "usd": 7.67,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 30,
+  "dlcLista": [
+    {
+      "appid": "4179010",
+      "nombre": "DRAGON BALL FighterZ - Paquete DAIMA",
+      "gratis": false,
+      "usd": 4.79,
+      "descuento": 25
+    },
+    {
+      "appid": "1248434",
+      "nombre": "DRAGON BALL FighterZ - FighterZ Pass 3",
+      "gratis": false,
+      "usd": 6.39,
+      "descuento": 60
+    },
+    {
+      "appid": "1248432",
+      "nombre": "DRAGON BALL FighterZ - Gogeta (SS4)",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "1248433",
+      "nombre": "DRAGON BALL FIGHTERZ - Súper Baby 2",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "1248431",
+      "nombre": "DRAGON BALL FIGHTERZ - Maestro Roshi",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "1248430",
+      "nombre": "DRAGON BALL FighterZ - Goku (Ultra Instinct)",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "1209880",
+      "nombre": "DRAGON BALL FighterZ - Kefla",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "992176",
+      "nombre": "DRAGON BALL FighterZ - FighterZ Pass 2",
+      "gratis": false,
+      "usd": 7.99,
+      "descuento": 60
+    },
+    {
+      "appid": "992175",
+      "nombre": "DRAGON BALL FighterZ - Broly (DBS)",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "992174",
+      "nombre": "DRAGON BALL FighterZ - Gogeta (SSGSS)",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "992173",
+      "nombre": "DRAGON BALL FighterZ - Janemba",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "992172",
+      "nombre": "DRAGON BALL FighterZ - Goku (GT)",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "992170",
+      "nombre": "DRAGON BALL FighterZ - Jiren",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "992171",
+      "nombre": "DRAGON BALL FighterZ - Videl",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "729450",
+      "nombre": "DRAGON BALL FighterZ - FighterZ Pass",
+      "gratis": false,
+      "usd": 7.83,
+      "descuento": 72
+    },
+    {
+      "appid": "779932",
+      "nombre": "DRAGON BALL FighterZ - Bardock",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "779933",
+      "nombre": "DRAGON BALL FighterZ - Broly",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "779934",
+      "nombre": "DRAGON BALL FighterZ - Zamasu (Fused)",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "779935",
+      "nombre": "DRAGON BALL FighterZ - Vegito (SSGSS)",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "779939",
+      "nombre": "DRAGON BALL FighterZ - Cooler",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "779936",
+      "nombre": "DRAGON BALL FighterZ - Goku",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "779937",
+      "nombre": "DRAGON BALL FighterZ - Vegeta",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "779938",
+      "nombre": "DRAGON BALL FighterZ - Android 17",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    },
+    {
+      "appid": "758770",
+      "nombre": "DRAGON BALL FighterZ - SSGSS Goku and SSGSS Vegeta Unlock",
+      "gratis": false,
+      "usd": 1.19,
+      "descuento": 50
+    },
+    {
+      "appid": "758771",
+      "nombre": "DRAGON BALL FighterZ - SSGSS Lobby Avatars",
+      "gratis": false,
+      "usd": 0.79,
+      "descuento": 50
+    },
+    {
+      "appid": "758772",
+      "nombre": "DRAGON BALL FighterZ - Stamps: Girls Pack",
+      "gratis": false,
+      "usd": 0.79,
+      "descuento": 50
+    },
+    {
+      "appid": "779931",
+      "nombre": "DRAGON BALL FighterZ - Commentator Voice Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "779930",
+      "nombre": "DRAGON BALL FighterZ - Anime Music Pack",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 0
+    },
+    {
+      "appid": "952080",
+      "nombre": "DRAGON BALL FighterZ – Anime Music Pack 2",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1744780",
+      "nombre": "DRAGON BALL FIGHTERZ - Androide Nº21 (bata laboratorio)",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 60
+    }
+  ],
+  "descripcion": "DRAGON BALL FighterZ nace de lo que hace a la serie DRAGON BALL tan famosa: luchas espectaculares e interminables con luchadores superpoderosos.",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "26 ENE 2018",
+  "metacritic": {
+    "puntaje": 85,
+    "url": "https://www.metacritic.com/game/pc/dragon-ball-fighterz?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "No compatible",
+  "nombreSteam": "DRAGON BALL FighterZ",
+  "acerca": [
+    [
+      "p",
+      "DRAGON BALL FighterZ nace de lo que hace a DRAGON BALL tan famosa: luchas espectaculares e interminables con luchadores superpoderosos."
+    ],
+    [
+      "p",
+      "Con Arc System Works, DRAGON BALL FighterZ maximiza los gráficos de anime de alta calidad y ofrece un juego de lucha fácil de aprender pero difícil de dominar."
+    ],
+    [
+      "h",
+      "Gráficos de anime de alta calidad"
+    ],
+    [
+      "p",
+      "Con el poder del motor Unreal y el talentoso equipo de Arc System Works, DRAGON BALL FighterZ es toda una hazaña visual."
+    ],
+    [
+      "h",
+      "En equipo/soporte 3vs3"
+    ],
+    [
+      "p",
+      "Forma tu equipo soñado y domina rápidas combinaciones entre luchadores."
+    ],
+    [
+      "h",
+      "Emocionante juego en línea"
+    ],
+    [
+      "p",
+      "Partidas igualadas, salas interactivas, locas partidas de grupos de 6 jugadores... ¡Hay para todos los gustos!"
+    ],
+    [
+      "h",
+      "Modo historia exclusivo"
+    ],
+    [
+      "p",
+      "Descubre una aventura nunca vista con la Androide N°21, un nuevo personaje de creación supervisada por Akira Toriyama."
+    ],
+    [
+      "h",
+      "Luchas espectaculares"
+    ],
+    [
+      "p",
+      "¡Experimenta combos aéreos, escenarios destructibles y escenas famosas del anime de DRAGON BALL reproducidas en una resolución de 60FPS y 1080p!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Remote Play en móvil",
+    "Remote Play en tableta",
+    "Remote Play en TV",
+    "Remote Play Together"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7/8/10 (64-bit OS required)"
+      ],
+      [
+        "Procesador",
+        "AMD FX-4350, 4.2 GHz / Intel Core i5-3470, 3.20 GHz"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Radeon HD 6870, 1 GB / GeForce GTX 650 Ti, 1 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "6 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible soundcard or onboard chipset"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7/8/10 (64-bit OS required)"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 1400, 3.2 GHz / Intel Core i7-3770, 3.40 GHz"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Radeon HD 7870, 2 GB / GeForce GTX 660, 2 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "6 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible soundcard or onboard chipset"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_3d48baf2e7aaf087afbab1c4268637df528eb2c8.600x338.jpg?t=1776898545",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_3d48baf2e7aaf087afbab1c4268637df528eb2c8.1920x1080.jpg?t=1776898545"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_1702e9bc7ba4ce2dce2555c8d63612aafb5c757a.600x338.jpg?t=1776898545",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_1702e9bc7ba4ce2dce2555c8d63612aafb5c757a.1920x1080.jpg?t=1776898545"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_3f18dbe6561ea68c5acb055e3eaa97f480022c24.600x338.jpg?t=1776898545",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_3f18dbe6561ea68c5acb055e3eaa97f480022c24.1920x1080.jpg?t=1776898545"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_bcced8fb8be5b0ba2ec2495ae73c6827ccd611e8.600x338.jpg?t=1776898545",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_bcced8fb8be5b0ba2ec2495ae73c6827ccd611e8.1920x1080.jpg?t=1776898545"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_23da24c6bfb4ef8af767aee077d0cc146892153a.600x338.jpg?t=1776898545",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_23da24c6bfb4ef8af767aee077d0cc146892153a.1920x1080.jpg?t=1776898545"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_239163189583f7f94812f8bef9298e1b2e668160.600x338.jpg?t=1776898545",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_239163189583f7f94812f8bef9298e1b2e668160.1920x1080.jpg?t=1776898545"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_ce878729bacf2a48a180d294ee17686633d7e017.600x338.jpg?t=1776898545",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_ce878729bacf2a48a180d294ee17686633d7e017.1920x1080.jpg?t=1776898545"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_8cc0dee7b6d6a4ece1f00a1a8fdedfc8d12a3cb6.600x338.jpg?t=1776898545",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_8cc0dee7b6d6a4ece1f00a1a8fdedfc8d12a3cb6.1920x1080.jpg?t=1776898545"
+    }
+  ],
+  "web": "https://www.bandainamcoent.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 36911,
+  "youtube": [
+    {
+      "id": "pfHzZzREY4o",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "DTjRHkbuAqA",
+      "nombre": "Story Trailer"
+    },
+    {
+      "id": "7qF0xY2P7iA",
+      "nombre": "E3 2017 Trailer"
+    },
+    {
+      "id": "okQEgKhjN_8",
+      "nombre": "Trunks Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-10T21:54:47.405Z"
+}
