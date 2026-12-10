@@ -1,0 +1,280 @@
+{
+  "clave": "maquette",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-3e9c-71f6-bf73-9e9e9b1335bd",
+  "appid": "762840",
+  "lanzamiento": "2021-03-01",
+  "desarrolladores": [
+    "Graceful Decay"
+  ],
+  "editores": [
+    "Annapurna Interactive",
+    "Annapurna Games"
+  ],
+  "etiquetas": [
+    "Indie",
+    "Adventure",
+    "Puzzle",
+    "First-Person",
+    "Puzzle Platformer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 70,
+      "cantidad": 631,
+      "url": "https://store.steampowered.com/app/762840/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 70,
+      "cantidad": 17,
+      "url": "https://metacritic.com/game/maquette/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 62,
+      "cantidad": 121,
+      "url": "https://metacritic.com/game/maquette/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 70,
+      "cantidad": 55,
+      "url": "https://opencritic.com/game/11003/maquette"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "225413",
+      "nombre": "Maquette",
+      "apps": [
+        {
+          "appid": "762840",
+          "nombre": "Maquette"
+        }
+      ],
+      "usd": 9.49,
+      "antes": 9.49,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "762840": {
+      "usd": 9.49,
+      "gratis": false
+    }
+  },
+  "descripcion": "MAQUETTE es un juego de acertijos recursivo en primera persona que te llevará a un mundo donde cada edificio, planta y objeto son diminutos y asombrosamente enormes al mismo tiempo.",
+  "generos": [
+    "Aventura",
+    "Indie"
+  ],
+  "lanzamientoTexto": "2 MAR 2021",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Maquette",
+  "acerca": [
+    [
+      "p",
+      "MAQUETTE es un juego de acertijos recursivo en primera persona que te llevará a un mundo donde cada edificio, planta y objeto son diminutos y asombrosamente enormes al mismo tiempo. MAQUETTE lo hace posible transformando el mundo de forma recursiva al estilo M. C. Escher."
+    ],
+    [
+      "p",
+      "Ve al centro del mundo y te sentirás como un gigante mientras te elevas sobre edificios y paredes. Pero al adentrarte más lejos, comenzarás a sentirte pequeño a medida que todo se hace más y más grande, hasta el punto en que las grietas en el suelo se convertirán en abismos."
+    ],
+    [
+      "p",
+      "En Maquette explorarás las escalas de los problemas cotidianos en una historia de amor moderna, en la que a veces los problemas más pequeños pueden convertirse en obstáculos insuperables."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-650 | AMD Phenom II X4 965"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GTX 470, 1GB | AMD Radeon HD 6970, 2GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "5 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-3770 | AMD FX-8350"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GTX 1060, 3GB | AMD Radeon RX 570, 4GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "5 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762840/ss_910be761f3261907c5c83db343da37c6871e84c4.600x338.jpg?t=1729099556",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762840/ss_910be761f3261907c5c83db343da37c6871e84c4.1920x1080.jpg?t=1729099556"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762840/ss_0f634d99e2bbf4fca041bd2157b2508cade80bf8.600x338.jpg?t=1729099556",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762840/ss_0f634d99e2bbf4fca041bd2157b2508cade80bf8.1920x1080.jpg?t=1729099556"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762840/ss_bbe8cc7d070949cf488345d46564fdfd34696eb9.600x338.jpg?t=1729099556",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762840/ss_bbe8cc7d070949cf488345d46564fdfd34696eb9.1920x1080.jpg?t=1729099556"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762840/ss_761b78bb294ae396489e8c252fd8a27a287c428f.600x338.jpg?t=1729099556",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762840/ss_761b78bb294ae396489e8c252fd8a27a287c428f.1920x1080.jpg?t=1729099556"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762840/ss_f7df6c78b0e6064d73aac7ea556e0742c145a875.600x338.jpg?t=1729099556",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762840/ss_f7df6c78b0e6064d73aac7ea556e0742c145a875.1920x1080.jpg?t=1729099556"
+    }
+  ],
+  "web": "http://playmaquette.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 132038,
+  "youtube": [
+    {
+      "id": "H5mj4CP4_rI",
+      "nombre": "Announcement Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-10T17:53:20.405Z"
+}

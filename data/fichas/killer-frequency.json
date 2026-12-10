@@ -1,0 +1,333 @@
+{
+  "clave": "killer frequency",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6d3f-71c5-a9bc-96ebf719290b",
+  "appid": "1903620",
+  "lanzamiento": "2023-06-01",
+  "desarrolladores": [
+    "Team17 Digital",
+    "Team 17",
+    "Team17"
+  ],
+  "editores": [
+    "Team17 Digital Ltd",
+    "Team 17",
+    "Team17 Digital",
+    "Team 17 Digital Ltd",
+    "Team17"
+  ],
+  "etiquetas": [
+    "Horror",
+    "Adventure",
+    "Puzzle",
+    "Interactive Fiction",
+    "1980s"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 92,
+      "cantidad": 5318,
+      "url": "https://store.steampowered.com/app/1903620/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 82,
+      "cantidad": 7,
+      "url": "https://metacritic.com/game/killer-frequency/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 72,
+      "cantidad": 79,
+      "url": "https://metacritic.com/game/killer-frequency/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 78,
+      "cantidad": 30,
+      "url": "https://opencritic.com/game/15021/killer-frequency"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1097525",
+      "nombre": "Killer Frequency - Deluxe Edition",
+      "apps": [
+        {
+          "appid": "1903620",
+          "nombre": "Killer Frequency"
+        },
+        {
+          "appid": "3047650",
+          "nombre": "Killer Frequency - Original Soundtrack"
+        }
+      ],
+      "usd": 3.19,
+      "antes": 15.99,
+      "descuento": 80
+    },
+    {
+      "packageid": "685524",
+      "nombre": "Killer Frequency",
+      "apps": [
+        {
+          "appid": "1903620",
+          "nombre": "Killer Frequency"
+        }
+      ],
+      "usd": 12.49,
+      "antes": 12.49,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1903620": {
+      "usd": 3.19,
+      "gratis": false
+    },
+    "3047650": {
+      "usd": 3.19,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "3047650",
+      "nombre": "Killer Frequency - Original Soundtrack",
+      "gratis": false,
+      "usd": 3.19,
+      "descuento": 80
+    }
+  ],
+  "descripcion": "Killer Frequency es un juego de terror y puzles en primera persona ambientado en 1987 que te pone en la piel de Forrest Nash, un locutor de radio de un programa de debate nocturno de una pequeña ciudad estadounidense cuyos oyentes están siendo acosados por un misterioso asesino.",
+  "generos": [
+    "Aventura",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "1 JUN 2023",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Killer Frequency",
+  "acerca": [
+    [
+      "p",
+      "Es el año 1987 y, cuando el reloj marca la medianoche en la pequeña ciudad estadounidense de Gallows Creek, el locutor Forrest Nach, de Big City Radio, entra en directo en el aire en lo que se convertirá en el turno de noche de su vida."
+    ],
+    [
+      "p",
+      "En esta comedia de terror, debes resolver puzles para evitar que un misterioso asesino cace a los oyentes que llaman a la emisora. En una situación en la que cada llamada es cuestión de vida o muerte, ¿podrás salvar a los habitantes de Gallows Creek?"
+    ],
+    [
+      "h",
+      "Narrativa única en 1.ª persona:"
+    ],
+    [
+      "p",
+      "métete en la piel del locutor de un programa de radio de debate nocturno nuevo en la ciudad y caído en desgracia. El jefe de policía está muerto... así que la población recurre a ti para obtener ayuda, pues parece ser que tú, Forrest Nash, eres la única persona en el pueblo que puede manejar una línea telefónica."
+    ],
+    [
+      "h",
+      "Toma de decisiones en tiempo real y resuelve puzles:"
+    ],
+    [
+      "p",
+      "usa los diálogos ramificados para interactuar con la multitud de personajes excéntricos de la pequeña ciudad, entre los que se cuentan posibles víctimas y sospechosos. Explora tu entorno, reúne pistas, toma decisiones, resuelve acertijos satisfactorios e intenta ayudar a cada uno de los ciudadanos que llaman a sobrevivir a la noche."
+    ],
+    [
+      "h",
+      "Ambientación de juego de terror retro:"
+    ],
+    [
+      "p",
+      "viaja atrás en el tiempo hasta 1987 con este título de puzles inspirado en el cine de terror ochentero, explora un estudio de radio con todo lujo de fieles detalles e interactúa con docenas de objetos de física realista sacados directamente de otra época, como un radiocasete y un tocadiscos en perfecto funcionamiento. ¡Además, tiene un completo elenco de voces y una banda sonora original brutal de temas inspirados en los 80 que van desde clásicos del rock hasta la música electrónica!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-540 or AMD Phenom II X4 965"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GT 730, 2 GB or AMD Radeon HD 6670, 1 GB"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-2400 or AMD FX-6300"
+      ],
+      [
+        "Memoria",
+        "6 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 750 Ti, 2 GB or AMD Radeon HD 7850, 2 GB"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_6ef64f3bdcfd63b79340b7705fd7ece44975bb85.600x338.jpg?t=1785401715",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_6ef64f3bdcfd63b79340b7705fd7ece44975bb85.1920x1080.jpg?t=1785401715"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_c298f5788e99f14f0d1bb772536d1584c0d61913.600x338.jpg?t=1785401715",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_c298f5788e99f14f0d1bb772536d1584c0d61913.1920x1080.jpg?t=1785401715"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_fd979bb656db10fd1ad4b6e8520ec20df4af061d.600x338.jpg?t=1785401715",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_fd979bb656db10fd1ad4b6e8520ec20df4af061d.1920x1080.jpg?t=1785401715"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_8458d5273361aa78b599ab18fca0b894dc3ce659.600x338.jpg?t=1785401715",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_8458d5273361aa78b599ab18fca0b894dc3ce659.1920x1080.jpg?t=1785401715"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_4e65aef0cf3bcd011f202d0be3f87f58e3cc7e82.600x338.jpg?t=1785401715",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_4e65aef0cf3bcd011f202d0be3f87f58e3cc7e82.1920x1080.jpg?t=1785401715"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_5e7c06bd24a0b268927d89c730eac2a4e1b544c2.600x338.jpg?t=1785401715",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_5e7c06bd24a0b268927d89c730eac2a4e1b544c2.1920x1080.jpg?t=1785401715"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_eacaec6bfd7f50799dd0edba249afd019d7d10c6.600x338.jpg?t=1785401715",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_eacaec6bfd7f50799dd0edba249afd019d7d10c6.1920x1080.jpg?t=1785401715"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_0941e8f2c490b0fa03be6d12fdb1173b0f043095.600x338.jpg?t=1785401715",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_0941e8f2c490b0fa03be6d12fdb1173b0f043095.1920x1080.jpg?t=1785401715"
+    }
+  ],
+  "web": "https://www.killerfrequency.game",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Killer Frequency contains regular instances of audio where characters are injured or killed.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 124257,
+  "youtube": [
+    {
+      "id": "Ask5AdC9WwQ",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "BMBrBGXlXhQ",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "KbhEHe1uP_M",
+      "nombre": "Launch Trailer"
+    },
+    {
+      "id": "TtJloQE5wtk",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-10T17:46:52.557Z"
+}

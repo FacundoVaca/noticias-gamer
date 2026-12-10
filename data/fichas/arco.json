@@ -1,0 +1,303 @@
+{
+  "clave": "arco",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-293c-731b-a126-7e98cd1305c3",
+  "appid": "2366970",
+  "lanzamiento": "2024-08-15",
+  "desarrolladores": [
+    "Franek, Max Cahill, Bibiki and Fáyer.",
+    "Bibiki",
+    "Franek",
+    "Max Cahill",
+    "Fáyer"
+  ],
+  "editores": [
+    "Panic"
+  ],
+  "etiquetas": [
+    "RPG",
+    "Turn-Based Strategy",
+    "Pixel Graphics",
+    "Story Rich",
+    "Action-Adventure"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 95,
+      "cantidad": 2246,
+      "url": "https://store.steampowered.com/app/2366970/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 86,
+      "cantidad": 13,
+      "url": "https://metacritic.com/game/arco/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 82,
+      "cantidad": 42,
+      "url": "https://metacritic.com/game/arco/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 89,
+      "cantidad": 15,
+      "url": "https://opencritic.com/game/17136/arco"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "850689",
+      "nombre": "Arco",
+      "apps": [
+        {
+          "appid": "2366970",
+          "nombre": "Arco"
+        }
+      ],
+      "usd": 10.49,
+      "antes": 10.49,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "2366970": {
+      "usd": 10.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "3131390",
+      "nombre": "Arco - Original Soundtrack",
+      "gratis": false,
+      "usd": 4.72,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Adéntrate en el impresionante mundo de Arco, un juego único de acción táctica donde tus decisiones darán forma a la historia. Tres relatos forjados en sangre, impregnados de magia y unidos por la venganza.",
+  "generos": [
+    "Acción",
+    "Indie",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "15 AGO 2024",
+  "metacritic": {
+    "puntaje": 86,
+    "url": "https://www.metacritic.com/game/pc/arco?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Arco",
+  "acerca": [
+    [
+      "p",
+      "Adéntrate en el impresionante mundo de Arco, un juego único de acción táctica donde tus decisiones darán forma a la historia. Viaja a través de frondosos bosques, extensas llanuras y abrasadores desiertos mientras guías a cuatro singulares héroes en busca de su venganza contra la banda Red Company. Enfréntate a guerreros de diferentes naciones, defiéndete de colonizadores avariciosos, y aniquila monstruosas criaturas mientras viajas por esta tierra encantada. Cambia tu destino con cada paso que das."
+    ],
+    [
+      "h",
+      "Características:"
+    ],
+    [
+      "li",
+      "Planifica con astucia tu próximo movimiento en un sistema de combate único “por turnos simultáneos”."
+    ],
+    [
+      "li",
+      "Desbloquea nuevas habilidades únicas, recluta poderosos aliados, y encuentra recursos vitales para tu supervivencia mientras progresas."
+    ],
+    [
+      "li",
+      "Avanza a través de cada campaña con personajes únicos con su propio set de habilidades."
+    ],
+    [
+      "li",
+      "Sumérgete en un relato lleno de peligro y emoción, y observa cómo se desarrolla desde múltiples perspectivas."
+    ],
+    [
+      "li",
+      "Explora un mundo fantástico lleno de vida con su evocativo pixel art y su banda sonora inmersiva."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7"
+      ],
+      [
+        "Procesador",
+        "i3 2GHz"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "1GB"
+      ],
+      [
+        "Almacenamiento",
+        "1 GB de espacio disponible"
+      ],
+      [
+        "Compatibilidad con RV",
+        "no"
+      ],
+      [
+        "Notas adicionales",
+        "OpenGL 3.2"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "i5 3GHz"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "2GB"
+      ],
+      [
+        "Almacenamiento",
+        "1 GB de espacio disponible"
+      ],
+      [
+        "Compatibilidad con RV",
+        "no"
+      ],
+      [
+        "Notas adicionales",
+        "OpenGL 3.2"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_e8b3c413b3ce2f1085010ef0e9b3032ad3cef001.600x338.jpg?t=1776481494",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_e8b3c413b3ce2f1085010ef0e9b3032ad3cef001.1920x1080.jpg?t=1776481494"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_08dbd83808bc80f4d3a42f563fe6c0cc802495fb.600x338.jpg?t=1776481494",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_08dbd83808bc80f4d3a42f563fe6c0cc802495fb.1920x1080.jpg?t=1776481494"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_afbb365dd82bcbde39f03aea4234d717619235a2.600x338.jpg?t=1776481494",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_afbb365dd82bcbde39f03aea4234d717619235a2.1920x1080.jpg?t=1776481494"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_d59e140a188622c5725e4b85460c9c229f467498.600x338.jpg?t=1776481494",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_d59e140a188622c5725e4b85460c9c229f467498.1920x1080.jpg?t=1776481494"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_7ccbeac08d7edbc5cc4c88826ad27f8119a492de.600x338.jpg?t=1776481494",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_7ccbeac08d7edbc5cc4c88826ad27f8119a492de.1920x1080.jpg?t=1776481494"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_cba7f9fc9f6465f49bdfdcd911af3e8b48cd08c3.600x338.jpg?t=1776481494",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_cba7f9fc9f6465f49bdfdcd911af3e8b48cd08c3.1920x1080.jpg?t=1776481494"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_26327a322772c347680ffb016c1f819fe1f86843.600x338.jpg?t=1776481494",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_26327a322772c347680ffb016c1f819fe1f86843.1920x1080.jpg?t=1776481494"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_34d23bab73a36a277c8055d735ee6e2f732e0f31.600x338.jpg?t=1776481494",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366970/ss_34d23bab73a36a277c8055d735ee6e2f732e0f31.1920x1080.jpg?t=1776481494"
+    }
+  ],
+  "web": "https://arco.game/presskit/",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "avisoContenido": "The graphics of this game includes highly simplified/stylised cartoon depictions of blood, death and weapons. There is no close-up or detailed gore. Characters such as outlaws and smugglers are often depicted in a positive light. Text-based descriptions include crude language, killing and racism.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 263903,
+  "youtube": [
+    {
+      "id": "MIn_uPv0C1U",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "zDSuUj7t1Vk",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "08gbjLNx0xc",
+      "nombre": "Dev Diary"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-10T17:52:46.256Z"
+}

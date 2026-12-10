@@ -1,0 +1,313 @@
+{
+  "clave": "how to fish",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "0199325f-3ac8-734f-ab03-69fc6e72feaa",
+  "appid": "4001890",
+  "lanzamiento": "2026-08-20",
+  "desarrolladores": [
+    "Dazed Games"
+  ],
+  "editores": [
+    "Dazed Games"
+  ],
+  "etiquetas": [
+    "Multiplayer",
+    "Online Co-Op",
+    "Co-op",
+    "Indie",
+    "Fishing"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 95,
+      "cantidad": 102185,
+      "url": "https://store.steampowered.com/app/4001890/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 64,
+      "cantidad": 39,
+      "url": "https://metacritic.com/game/how-to-fish/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1404378",
+      "nombre": "How to Fish",
+      "apps": [
+        {
+          "appid": "4001890",
+          "nombre": "How to Fish"
+        }
+      ],
+      "usd": 2.47,
+      "antes": 3.99,
+      "descuento": 38
+    }
+  ],
+  "sueltos": {
+    "4001890": {
+      "usd": 2.47,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "5208130",
+      "nombre": "How to Fish Soundtrack",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "How To Fish es un simulador de pesca basado en la física para hasta 4 jugadores. Vas navegando y bebiendo cuando, de repente, te estrellas contra una islita. Tendrás que aprender a pescar para volver a casa.",
+  "generos": [
+    "Acción",
+    "Casual",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "20 AGO 2026",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "How to Fish",
+  "acerca": [
+    [
+      "p",
+      "How To Fish es un simulador de pesca basado en la física para hasta 4 jugadores. Vas navegando y bebiendo cuando, de repente, te estrellas contra una islita. Tendrás que aprender a pescar para volver a casa."
+    ],
+    [
+      "p",
+      "Aquí va un gif:"
+    ],
+    [
+      "p",
+      "Lo que puedes hacer en el juego:"
+    ],
+    [
+      "p",
+      "Pescar peces, matar peces y vender peces."
+    ],
+    [
+      "p",
+      "Ganar dinero para comprar equipamiento y armas, ya que empiezas sin nada."
+    ],
+    [
+      "p",
+      "Completar misiones y matar jefes para avanzar a islas nuevas, donde hay criaturas más peligrosas y mejor equipamiento."
+    ],
+    [
+      "p",
+      "Hacer trucos al disparar para conseguir más dinero."
+    ],
+    [
+      "p",
+      "Apostar para ganar incluso más dinero."
+    ],
+    [
+      "p",
+      "Otro gif:"
+    ],
+    [
+      "p",
+      "¿Y por qué no tres?"
+    ],
+    [
+      "p",
+      "Bueno, venga, cuatro:"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Controles de volumen personalizados",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Guardar en cualquier momento",
+    "Sonido estéreo",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Sueco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10+"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-5257U, AMD Ryzen 3 1200 or equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 1050, AMD RX 460 or equivalent"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "1 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/48f6817fe466a7c9666605527558bf1fac48d0d2/ss_48f6817fe466a7c9666605527558bf1fac48d0d2.600x338.jpg?t=1792508550",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/48f6817fe466a7c9666605527558bf1fac48d0d2/ss_48f6817fe466a7c9666605527558bf1fac48d0d2.1920x1080.jpg?t=1792508550"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/5f867d8c9b03c63867cc95b7bfaa4a3d2193ea48/ss_5f867d8c9b03c63867cc95b7bfaa4a3d2193ea48.600x338.jpg?t=1792508550",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/5f867d8c9b03c63867cc95b7bfaa4a3d2193ea48/ss_5f867d8c9b03c63867cc95b7bfaa4a3d2193ea48.1920x1080.jpg?t=1792508550"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/2a912cdbf746286400cece1ca607ac077c11a1dc/ss_2a912cdbf746286400cece1ca607ac077c11a1dc.600x338.jpg?t=1792508550",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/2a912cdbf746286400cece1ca607ac077c11a1dc/ss_2a912cdbf746286400cece1ca607ac077c11a1dc.1920x1080.jpg?t=1792508550"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/e15ab15c09cd3f6ec06d4ffacdf07f6c2b679db2/ss_e15ab15c09cd3f6ec06d4ffacdf07f6c2b679db2.600x338.jpg?t=1792508550",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/e15ab15c09cd3f6ec06d4ffacdf07f6c2b679db2/ss_e15ab15c09cd3f6ec06d4ffacdf07f6c2b679db2.1920x1080.jpg?t=1792508550"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/65be87272efaa4bac87e16dc764a9535165effd2/ss_65be87272efaa4bac87e16dc764a9535165effd2.600x338.jpg?t=1792508550",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/65be87272efaa4bac87e16dc764a9535165effd2/ss_65be87272efaa4bac87e16dc764a9535165effd2.1920x1080.jpg?t=1792508550"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/3c10ad99000bdcf9cd99509de59d2a1351496690/ss_3c10ad99000bdcf9cd99509de59d2a1351496690.600x338.jpg?t=1792508550",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/3c10ad99000bdcf9cd99509de59d2a1351496690/ss_3c10ad99000bdcf9cd99509de59d2a1351496690.1920x1080.jpg?t=1792508550"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/57f53b814c84511019f86aa89cedaed37148dcfa/ss_57f53b814c84511019f86aa89cedaed37148dcfa.600x338.jpg?t=1792508550",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/57f53b814c84511019f86aa89cedaed37148dcfa/ss_57f53b814c84511019f86aa89cedaed37148dcfa.1920x1080.jpg?t=1792508550"
+    }
+  ],
+  "web": "https://dazed.games/",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "This game includes cartoon violence towards fish and gambling with fish (no real money)",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 378170,
+  "youtube": [
+    {
+      "id": "0VdNc7uQM2Y",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "VvnH_r9PitM",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-10T17:49:59.636Z"
+}

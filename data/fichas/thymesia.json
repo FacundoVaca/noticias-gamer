@@ -1,0 +1,351 @@
+{
+  "clave": "thymesia",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-4d2d-7144-8fb4-b010a092e21e",
+  "appid": "1343240",
+  "lanzamiento": "2022-08-18",
+  "desarrolladores": [
+    "OverBorder Studio"
+  ],
+  "editores": [
+    "Team17 Digital Ltd",
+    "Team 17",
+    "Team17",
+    "OverBorder Studio",
+    "Team 17 Digital Ltd",
+    "Team17 Digital",
+    "Team17 Digital Ltd."
+  ],
+  "etiquetas": [
+    "Souls-like",
+    "Difficult",
+    "Singleplayer",
+    "Dark Fantasy",
+    "Hack and Slash"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 82,
+      "cantidad": 8488,
+      "url": "https://store.steampowered.com/app/1343240/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 69,
+      "cantidad": 43,
+      "url": "https://metacritic.com/game/thymesia/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 64,
+      "cantidad": 207,
+      "url": "https://metacritic.com/game/thymesia/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 69,
+      "cantidad": 99,
+      "url": "https://opencritic.com/game/13545/thymesia"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1536694",
+      "nombre": "Thymesia - Deluxe Edition",
+      "apps": [
+        {
+          "appid": "1343240",
+          "nombre": "Thymesia"
+        },
+        {
+          "appid": "2118360",
+          "nombre": "Thymesia - Artbook"
+        },
+        {
+          "appid": "2117330",
+          "nombre": "Thymesia Original Soundtrack"
+        }
+      ],
+      "usd": 4.12,
+      "antes": 16.49,
+      "descuento": 75
+    },
+    {
+      "packageid": "469671",
+      "nombre": "Thymesia",
+      "apps": [
+        {
+          "appid": "1343240",
+          "nombre": "Thymesia"
+        }
+      ],
+      "usd": 12.49,
+      "antes": 12.49,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1343240": {
+      "usd": 4.12,
+      "gratis": false
+    },
+    "2117330": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2118360": {
+      "usd": 2.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "2117330",
+      "nombre": "Thymesia Original Soundtrack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2118360",
+      "nombre": "Thymesia - Artbook",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Thymesia es un arduo RPG de acción con un combate rápido y un complejo sistema de plagas como armas. En un reino donde la muerte campa a sus anchas, jugarás con el misterioso personaje «Corvus». Da caza a tus enemigos, blande el poder de la enfermedad y encuentra la verdad en tus propios recuerdos.",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "18 AGO 2022",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Thymesia",
+  "acerca": [
+    [
+      "p",
+      "El reino de Hermes, antaño próspero, se ha sumido en una era de calamidades."
+    ],
+    [
+      "p",
+      "La alquimia, que pareció ser la respuesta a todas las aflicciones del reino, se empezó a utilizar en todas las tierras. Los habitantes la recibían con los brazos abiertos en sus hogares y la empleaban para mejorar y curar a placer. Cuando el precio de la alquimia se volvió demasiado alto, hubo intentos de detener su uso y cada uno fracasó de manera más miserable que el anterior. Las consecuencias catastróficas hicieron mella en todo el reino. En unos pocos días, este sucumbió al caos y los monstruos infectados se dedicaron a acechar las calles bañadas en sangre. Toda esperanza de encontrar una cura se había perdido."
+    ],
+    [
+      "p",
+      "Corvus es la última esperanza del reino: el destino de Hermes está en sus manos cubiertas de plumas. La verdad permanece enterrada en los recuerdos que Corvus esparció por todo el despiadado mundo. Solo podrá salvar el reino si recupera sus recuerdos perdidos, pero, cada vez que se sumerge de nuevo en ellos en un intento por reconstruir la verdad, solo halla más secretos."
+    ],
+    [
+      "h",
+      "Características clave"
+    ],
+    [
+      "li",
+      "Domina la plaga: blande como un arma letal las plagas de jefes horripilantes y enemigos formidables. Al darles a los enemigos de su propia medicina, podrás sobrevivir a los horrores que se ocultan entre las sombras del reino antaño próspero."
+    ],
+    [
+      "li",
+      "Sé uno con el cuervo: transfórmate en cuervo durante el combate, lanza plumas como si fueran dagas para interrumpir los ataques del enemigo y ejecútalos con la velocidad de un ave de presa."
+    ],
+    [
+      "li",
+      "Ábrete paso luchando: mejora y modifica los movimientos básicos y las plagas de Corvus. Crea tu propio estilo de juego y prepárate para los desafíos a tu manera."
+    ],
+    [
+      "li",
+      "Enemigos implacables: los enemigos, corrompidos por la plaga y transformados en monstruos, son retorcidos y muy hostiles, por lo que pondrán a prueba tus habilidades en todo momento."
+    ],
+    [
+      "li",
+      "Recuerdos perdidos: descubre el pasado de Corvus conforme te sumerjas en sus recuerdos e intenta descubrir la verdad que esconden."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64 Bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 or AMD Ryzen 5"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 950 or Radeon HD 7970"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "16 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64 Bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7 or AMD Ryzen 7"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1060 or AMD Radeon RX 580"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "16 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_799361600fa00f88bfd5b4b3e1909869db1b4a96.600x338.jpg?t=1778528381",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_799361600fa00f88bfd5b4b3e1909869db1b4a96.1920x1080.jpg?t=1778528381"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_8c5e1789547e5808e586296fd065c6840da173f5.600x338.jpg?t=1778528381",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_8c5e1789547e5808e586296fd065c6840da173f5.1920x1080.jpg?t=1778528381"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_9aa5a7e3818567986f657241ae6b0ff05e24fb4d.600x338.jpg?t=1778528381",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_9aa5a7e3818567986f657241ae6b0ff05e24fb4d.1920x1080.jpg?t=1778528381"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_fd04d9a2306745ca056f8d0264c19d26436976f7.600x338.jpg?t=1778528381",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_fd04d9a2306745ca056f8d0264c19d26436976f7.1920x1080.jpg?t=1778528381"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_1d30aa3651207ff3aca850df3c4bffcd075592e8.600x338.jpg?t=1778528381",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_1d30aa3651207ff3aca850df3c4bffcd075592e8.1920x1080.jpg?t=1778528381"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_f51285ebed2867ab753d0f56878b99903a1cca90.600x338.jpg?t=1778528381",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_f51285ebed2867ab753d0f56878b99903a1cca90.1920x1080.jpg?t=1778528381"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_50e0d97e14d8b64ffba17194b3898171ff570594.600x338.jpg?t=1778528381",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_50e0d97e14d8b64ffba17194b3898171ff570594.1920x1080.jpg?t=1778528381"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_9e30684182468d748be13139853496a0da8bf52e.600x338.jpg?t=1778528381",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343240/ss_9e30684182468d748be13139853496a0da8bf52e.1920x1080.jpg?t=1778528381"
+    }
+  ],
+  "web": "https://www.thymesia.info/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 145028,
+  "youtube": [
+    {
+      "id": "E2rQF8K5f3s",
+      "nombre": "Gameplay Video"
+    },
+    {
+      "id": "DgoVAkwlYu4",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "jvYSjvibfm4",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "sJbYQ40ML1Y",
+      "nombre": "Release Date Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-10T17:50:18.086Z"
+}
