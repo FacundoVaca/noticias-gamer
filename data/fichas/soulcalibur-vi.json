@@ -1,0 +1,474 @@
+{
+  "clave": "soulcalibur vi",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6109-73d2-9649-52e329307823",
+  "appid": "544750",
+  "lanzamiento": "2018-08-24",
+  "desarrolladores": [
+    "BANDAI NAMCO Studios",
+    "BANDAI NAMCO Studios Inc.",
+    "Dimps Corporation"
+  ],
+  "editores": [
+    "BANDAI NAMCO Entertainment",
+    "Bandai Namco Entertainment Inc.",
+    "Bandai Namco US",
+    "BANDAI NAMCO Studios Inc.",
+    "BANDAI NAMCO Entertainment Europe"
+  ],
+  "etiquetas": [
+    "Fighting",
+    "Action",
+    "Character Customization",
+    "Multiplayer",
+    "Fantasy"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 83,
+      "cantidad": 9855,
+      "url": "https://store.steampowered.com/app/544750/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 80,
+      "cantidad": 17,
+      "url": "https://metacritic.com/game/soulcalibur-vi/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 77,
+      "cantidad": 426,
+      "url": "https://metacritic.com/game/soulcalibur-vi/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 84,
+      "cantidad": 135,
+      "url": "https://opencritic.com/game/6694/soulcalibur-vi"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "134247",
+      "nombre": "SOULCALIBUR VI",
+      "apps": [
+        {
+          "appid": "544750",
+          "nombre": "SOULCALIBUR VI"
+        }
+      ],
+      "usd": 4.79,
+      "antes": 47.99,
+      "descuento": 90
+    },
+    {
+      "packageid": "276759",
+      "nombre": "SOULCALIBUR VI Deluxe Edition",
+      "apps": [
+        {
+          "appid": "544750",
+          "nombre": "SOULCALIBUR VI"
+        }
+      ],
+      "usd": 11.51,
+      "antes": 71.99,
+      "descuento": 84
+    }
+  ],
+  "sueltos": {
+    "544750": {
+      "usd": 4.79,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 16,
+  "dlcLista": [
+    {
+      "appid": "1162208",
+      "nombre": "SOULCALIBUR VI Season Pass 2",
+      "gratis": false,
+      "usd": 10.87,
+      "descuento": 60
+    },
+    {
+      "appid": "1162200",
+      "nombre": "SOULCALIBUR VI - DLC7: Hilde",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 50
+    },
+    {
+      "appid": "1162201",
+      "nombre": "SOULCALIBUR VI - DLC8: Character Creation Set C",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 50
+    },
+    {
+      "appid": "1162202",
+      "nombre": "SOULCALIBUR VI - DLC9: Haohmaru",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 50
+    },
+    {
+      "appid": "1162203",
+      "nombre": "SOULCALIBUR VI - DLC10: Character Creation Set D",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 50
+    },
+    {
+      "appid": "1162204",
+      "nombre": "SOULCALIBUR VI - DLC11: Setsuka",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 50
+    },
+    {
+      "appid": "1162205",
+      "nombre": "SOULCALIBUR VI - DLC12: Character Creation Set E",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 50
+    },
+    {
+      "appid": "1162206",
+      "nombre": "SOULCALIBUR VI - DLC13: Hwang",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 50
+    },
+    {
+      "appid": "1162207",
+      "nombre": "SOULCALIBUR VI - DLC14: Character Creation Set F",
+      "gratis": false,
+      "usd": 1.59,
+      "descuento": 50
+    },
+    {
+      "appid": "874360",
+      "nombre": "SOULCALIBUR VI Season Pass",
+      "gratis": false,
+      "usd": 7.19,
+      "descuento": 70
+    },
+    {
+      "appid": "874342",
+      "nombre": "SOULCALIBUR VI - DLC6: Cassandra",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 50
+    },
+    {
+      "appid": "874343",
+      "nombre": "SOULCALIBUR VI - DLC5: Character Creation Set B",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 50
+    },
+    {
+      "appid": "874340",
+      "nombre": "SOULCALIBUR VI - DLC4: Amy",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 50
+    },
+    {
+      "appid": "874341",
+      "nombre": "SOULCALIBUR VI - DLC3: Character Creation Set A",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 50
+    },
+    {
+      "appid": "874344",
+      "nombre": "SOULCALIBUR VI - DLC2: 2B",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 50
+    },
+    {
+      "appid": "874345",
+      "nombre": "SOULCALIBUR VI - DLC1: Tira",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 50
+    }
+  ],
+  "descripcion": "¡Lucha con algo más que los puños! Con mecánicas de combate y personajes nuevos, SOUL CALIBUR VI marca el inicio de una nueva era para esta franquicia. ¡Bienvenidos a esta etapa de la historia!",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "18 OCT 2018",
+  "metacritic": {
+    "puntaje": 80,
+    "url": "https://www.metacritic.com/game/pc/soulcalibur-vi?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "SOULCALIBUR VI",
+  "acerca": [
+    [
+      "p",
+      "¡Presentamos lo último de la serie SOUL CALIBUR!"
+    ],
+    [
+      "p",
+      "¡Disfruta de las nuevas mecánicas de juego y de los gráficos más espectaculares nunca vistos en un juego de lucha con armas!"
+    ],
+    [
+      "p",
+      "■¡Nuevas mecánicas de combate!"
+    ],
+    [
+      "p",
+      "Ataque de revés: ¡bloquea el ataque de tu rival y contraataca! Una fusión del ataque y la defensa."
+    ],
+    [
+      "p",
+      "Carga de alma: disfruta de una mejora temporal y cambia el curso del combate. ¡Aprovecha para ejecutar ataques adicionales en este estado!"
+    ],
+    [
+      "p",
+      "¡Asesta golpes letales para infligir un gran daño con los combos y derrotar así a los rivales más temibles!"
+    ],
+    [
+      "p",
+      "■¡Una amplia gama de modos de juego para un jugador!"
+    ],
+    [
+      "p",
+      "HISTORIA: revive los acontecimientos del primer SOUL CALIBUR, desarrollados en el siglo XVI, gracias al modo Crónica de almas."
+    ],
+    [
+      "p",
+      "■¡Una gran variedad de modos de juego!"
+    ],
+    [
+      "p",
+      "¡Enfréntate a jugadores de todo el mundo en el modo online!"
+    ],
+    [
+      "p",
+      "¡Crea personajes a tu gusto en el modo Creación!"
+    ],
+    [
+      "p",
+      "■Personaje invitado"
+    ],
+    [
+      "p",
+      "¡Geralt, de la serie The Witcher de CD Projekt Red, se une a la lucha!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Remote Play en móvil",
+    "Remote Play en tableta",
+    "Remote Play Together",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7, 8.1, 10 (64-bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-4160 @ 3.60GHz or equivalent"
+      ],
+      [
+        "Memoria",
+        "6 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1050"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "20 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible soundcard or onboard chipset"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7, 8.1, 10 (64-bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-4690 3.5 GHz or equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 1060 or equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "20 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX compatible soundcard or onboard chipset"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_38779cc03d7e37c2082d1c0e630107cf2ba61332.600x338.jpg?t=1718967845",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_38779cc03d7e37c2082d1c0e630107cf2ba61332.1920x1080.jpg?t=1718967845"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_0a759f4027ad366646fac37399a04599e09c2040.600x338.jpg?t=1718967845",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_0a759f4027ad366646fac37399a04599e09c2040.1920x1080.jpg?t=1718967845"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_d836fa92be989a5793793455d3723d025f860ff1.600x338.jpg?t=1718967845",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_d836fa92be989a5793793455d3723d025f860ff1.1920x1080.jpg?t=1718967845"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_cbc118ee08695b438a37303fb0753df522687f6a.600x338.jpg?t=1718967845",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_cbc118ee08695b438a37303fb0753df522687f6a.1920x1080.jpg?t=1718967845"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_48d90ad60e5e2e46f8990896e622e40c1df1ad0d.600x338.jpg?t=1718967845",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_48d90ad60e5e2e46f8990896e622e40c1df1ad0d.1920x1080.jpg?t=1718967845"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_7beaa34d62c37585b90a58a62919428673efb7ef.600x338.jpg?t=1718967845",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_7beaa34d62c37585b90a58a62919428673efb7ef.1920x1080.jpg?t=1718967845"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_7afa4001cf72e793c38da6e3b5894d7e4169802a.600x338.jpg?t=1718967845",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_7afa4001cf72e793c38da6e3b5894d7e4169802a.1920x1080.jpg?t=1718967845"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_2d52a52a3b8707159d51674f2449c614b7a48dcf.600x338.jpg?t=1718967845",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_2d52a52a3b8707159d51674f2449c614b7a48dcf.1920x1080.jpg?t=1718967845"
+    }
+  ],
+  "web": "https://www.bandainamcoent.com/games/soulcalibur-vi",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Game contains blood, mild language, partial nudity, and violence.",
+  "igdbIntentado": true,
+  "igdb": 76885,
+  "youtube": [
+    {
+      "id": "7CLxZQbttVA",
+      "nombre": "Zasalamel Chararcter Trailer"
+    },
+    {
+      "id": "iA6US0jfqNA",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "fc1o1b2t7nc",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "j67TS5bTPvo",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-11T01:49:55.977Z"
+}

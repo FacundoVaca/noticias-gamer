@@ -1,0 +1,480 @@
+{
+  "clave": "mandragora whispers of the witch tree",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "0194b788-7b67-738d-87fb-075d1656ceae",
+  "appid": "1721060",
+  "lanzamiento": "2025-04-17",
+  "desarrolladores": [
+    "Primal Game Studio"
+  ],
+  "editores": [
+    "Knights Peak",
+    "Primal Game Studio"
+  ],
+  "etiquetas": [
+    "Violent",
+    "Metroidvania",
+    "Souls-like",
+    "Action RPG",
+    "Dark Fantasy"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 75,
+      "cantidad": 3166,
+      "url": "https://store.steampowered.com/app/1721060/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 73,
+      "cantidad": 18,
+      "url": "https://metacritic.com/game/mandragora-whispers-of-the-witch-tree/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 72,
+      "cantidad": 132,
+      "url": "https://metacritic.com/game/mandragora-whispers-of-the-witch-tree/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 77,
+      "cantidad": 63,
+      "url": "https://opencritic.com/game/18412/mandragora-whispers-of-the-witch-tree"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "616447",
+      "nombre": "Mandragora: Whispers of the Witch Tree",
+      "apps": [
+        {
+          "appid": "1721060",
+          "nombre": "Mandragora: Whispers of the Witch Tree"
+        }
+      ],
+      "usd": 9.99,
+      "antes": 24.99,
+      "descuento": 60
+    },
+    {
+      "packageid": "1169460",
+      "nombre": "Mandragora: Whispers of the Witch Tree — Digital Deluxe",
+      "apps": [
+        {
+          "appid": "1721060",
+          "nombre": "Mandragora: Whispers of the Witch Tree"
+        },
+        {
+          "appid": "3352740",
+          "nombre": "Mandragora: Whispers of the Witch Tree - Banda sonora original"
+        },
+        {
+          "appid": "3352600",
+          "nombre": "Mandragora: Whispers of the Witch Tree - Conjunto de transfiguración Aureocimera"
+        },
+        {
+          "appid": "3352630",
+          "nombre": "Mandragora: Whispers of the Witch Tree - Conjunto de transfiguración Sombrallama"
+        },
+        {
+          "appid": "3352660",
+          "nombre": "Mandragora: Whispers of the Witch Tree - Libro de arte digital"
+        },
+        {
+          "appid": "3352620",
+          "nombre": "Mandragora: Whispers of the Witch Tree - Mascota seguidora Nutrilla curiosa"
+        },
+        {
+          "appid": "3352610",
+          "nombre": "Mandragora: Whispers of the Witch Tree - Misión Cerveza negra"
+        },
+        {
+          "appid": "3352590",
+          "nombre": "Mandragora: Whispers of the Witch Tree - Nimble Doeling (Pet Follower)"
+        }
+      ],
+      "usd": 11.99,
+      "antes": 29.99,
+      "descuento": 60
+    }
+  ],
+  "sueltos": {
+    "1721060": {
+      "usd": 9.99,
+      "gratis": false
+    },
+    "3352590": {
+      "usd": 11.99,
+      "gratis": false
+    },
+    "3352600": {
+      "usd": 11.99,
+      "gratis": false
+    },
+    "3352610": {
+      "usd": null,
+      "gratis": true
+    },
+    "3352620": {
+      "usd": 11.99,
+      "gratis": false
+    },
+    "3352630": {
+      "usd": 11.99,
+      "gratis": false
+    },
+    "3352660": {
+      "usd": 11.99,
+      "gratis": false
+    },
+    "3352740": {
+      "usd": 11.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 8,
+  "dlcLista": [
+    {
+      "appid": "3954740",
+      "nombre": "Mandragora: Whispers of the Witch Tree - Digital Deluxe Upgrade",
+      "gratis": false,
+      "usd": 3.24,
+      "descuento": 35
+    },
+    {
+      "appid": "3352610",
+      "nombre": "Mandragora: Whispers of the Witch Tree - Misión Cerveza negra",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3352590",
+      "nombre": "Mandragora: Whispers of the Witch Tree - Nimble Doeling (Pet Follower)",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 60
+    },
+    {
+      "appid": "3352600",
+      "nombre": "Mandragora: Whispers of the Witch Tree - Conjunto de transfiguración Aureocimera",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 60
+    },
+    {
+      "appid": "3352620",
+      "nombre": "Mandragora: Whispers of the Witch Tree - Mascota seguidora Nutrilla curiosa",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 60
+    },
+    {
+      "appid": "3352630",
+      "nombre": "Mandragora: Whispers of the Witch Tree - Conjunto de transfiguración Sombrallama",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 60
+    },
+    {
+      "appid": "3352660",
+      "nombre": "Mandragora: Whispers of the Witch Tree - Libro de arte digital",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 60
+    },
+    {
+      "appid": "3352740",
+      "nombre": "Mandragora: Whispers of the Witch Tree - Banda sonora original",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 60
+    }
+  ],
+  "descripcion": "Ábrete paso matando en Mandragora: Whispers of the Witch Tree, un épico RPG de acción ambientado en un mundo de fantasía oscura. Lucha contra monstruos, domina seis clases únicas, crea cientos de objetos útiles y explora los secretos de un mundo expansivo e interconectado.",
+  "generos": [
+    "Acción",
+    "Indie",
+    "Rol"
+  ],
+  "lanzamientoTexto": "17 ABR 2025",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Mandragora: Whispers of the Witch Tree",
+  "acerca": [
+    [
+      "p",
+      "Recorre un mundo en decadencia lleno de monstruos y secretos en Mandragora: Whispers of the Witch Tree, es un RPG de acción y fantasía oscura."
+    ],
+    [
+      "p",
+      "Crea a tu inquisidor a partir de una de las seis clases, empuña espadas y usa la magia para luchar contra criaturas de pesadilla. Fabrica cientos de armas y objetos, y aprende poderosos talentos para definir tu estilo de combate. Explora un gran mundo interconectado y descubre sus secretos en un viaje que llevará tus habilidades al límite."
+    ],
+    [
+      "h",
+      "DESAFÍA TU DESTINO"
+    ],
+    [
+      "p",
+      "Faelduum se tambalea al borde de la perdición. Fuerzas oscuras se filtran en su realidad a través de las grietas en el tejido de la existencia, liberando monstruos."
+    ],
+    [
+      "p",
+      "Eres un inquisidor. Tu trabajo consiste en erradicar a los herejes y hacer cumplir la voluntad del Rey Sacerdote. Tu devoción nunca ha flaqueado... hasta ahora. Un breve momento de rebeldía te lleva por un camino irreversible que conduce al corazón del destino de Faelduum que se está desentrañando."
+    ],
+    [
+      "p",
+      "Desde la imponente majestuosidad de Ciudad Carmesí a la putrefacta oscuridad y los horrores de la Entropía... ¿quién serás al final del viaje?"
+    ],
+    [
+      "h",
+      "RÍNDETE A UN OSCURO MUNDO DE FANTASÍA"
+    ],
+    [
+      "p",
+      "Déjate atrapar por este siniestro relato con varios finales urdido por Brian Mitsoda, ambientado en un mundo de fantasía oscura materializado en un sofisticado estilo pictórico. Su inquietante banda sonora es una composición original de Christos Antoniou (Septicflesh) y la FILMharmonic Orchestra de Praga."
+    ],
+    [
+      "p",
+      "60 misiones y 75 lugares únicos esperan a que los descubras, con nuevos secretos, tesoros ocultos y personajes intrigantes escondidos en la vasta extensión de Faelduum."
+    ],
+    [
+      "h",
+      "DOMINA EL COMBATE SOULSLIKE"
+    ],
+    [
+      "p",
+      "Elige entre una de las seis clases únicas, que incluyen Vanguardia, Tejellamas, Hechicero, Belladona, Guardián salvaje y Vindicador."
+    ],
+    [
+      "p",
+      "Ya sea con espada o con magia, domina tu arte en brutales batallas. El combate es fácil de entender, pero tiene muchos matices. Esquiva, para y golpea con una sincronización perfecta para evitar un horrible destino."
+    ],
+    [
+      "p",
+      "Sal en busca de lobos salvajes, vampiros y todo un bestiario repleto de criaturas implacables y jefes de pesadilla."
+    ],
+    [
+      "h",
+      "ÁBRETE PASO MATANDO"
+    ],
+    [
+      "p",
+      "El camino que tienes por delante está por allanar. Crea a tu inquisidor y haz que evolucione con seis árboles de talentos y cientos de habilidades y mejoras de combate disponibles. Fabrica poderosas armas y equipamiento para definir tu estilo de juego, morir menos y matar más rápido."
+    ],
+    [
+      "p",
+      "Si acabas de aterrizar en los RPG o soulslike, puedes adaptar la dificultad a tu nivel en los ajustes."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Remote Play en TV",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Húngaro",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 or Windows 11 (64-bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-6500 or AMD Ryzen 5 1400 or similar"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GTX 1060 6 GB or AMD RX 480 or similar"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "18 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 or Windows 11 (64-bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-7600k or AMD Ryzen 5 3600X or similar"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia Geforce RTX 2070 8 GB or RX 6600 XT or similar"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "18 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/ec1c5b12fd1904e237665701d3d97b105d5fd34e/ss_ec1c5b12fd1904e237665701d3d97b105d5fd34e.600x338.jpg?t=1786452629",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/ec1c5b12fd1904e237665701d3d97b105d5fd34e/ss_ec1c5b12fd1904e237665701d3d97b105d5fd34e.1920x1080.jpg?t=1786452629"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/ef025167b934a2c87c4e535e8086ec4c8738e1f9/ss_ef025167b934a2c87c4e535e8086ec4c8738e1f9.600x338.jpg?t=1786452629",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/ef025167b934a2c87c4e535e8086ec4c8738e1f9/ss_ef025167b934a2c87c4e535e8086ec4c8738e1f9.1920x1080.jpg?t=1786452629"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/b50532c8f2f3fb749eae0cb63b3a00cf1f46f182/ss_b50532c8f2f3fb749eae0cb63b3a00cf1f46f182.600x338.jpg?t=1786452629",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/b50532c8f2f3fb749eae0cb63b3a00cf1f46f182/ss_b50532c8f2f3fb749eae0cb63b3a00cf1f46f182.1920x1080.jpg?t=1786452629"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/223edea7b329c6f892192172e83a77aaec0f9106/ss_223edea7b329c6f892192172e83a77aaec0f9106.600x338.jpg?t=1786452629",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/223edea7b329c6f892192172e83a77aaec0f9106/ss_223edea7b329c6f892192172e83a77aaec0f9106.1920x1080.jpg?t=1786452629"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/9f08e55f1a2b357086630e9a6189fcfbc65a8ad0/ss_9f08e55f1a2b357086630e9a6189fcfbc65a8ad0.600x338.jpg?t=1786452629",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/9f08e55f1a2b357086630e9a6189fcfbc65a8ad0/ss_9f08e55f1a2b357086630e9a6189fcfbc65a8ad0.1920x1080.jpg?t=1786452629"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/e5d718b258ce4a85dc430579e5d025bcf70d42d5/ss_e5d718b258ce4a85dc430579e5d025bcf70d42d5.600x338.jpg?t=1786452629",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/e5d718b258ce4a85dc430579e5d025bcf70d42d5/ss_e5d718b258ce4a85dc430579e5d025bcf70d42d5.1920x1080.jpg?t=1786452629"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/279b3aa3f1e1dbca5fdacf65c459d0bee94553a6/ss_279b3aa3f1e1dbca5fdacf65c459d0bee94553a6.600x338.jpg?t=1786452629",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/279b3aa3f1e1dbca5fdacf65c459d0bee94553a6/ss_279b3aa3f1e1dbca5fdacf65c459d0bee94553a6.1920x1080.jpg?t=1786452629"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/6d5677b2c3f7f8775c799490633b437c1ae107b4/ss_6d5677b2c3f7f8775c799490633b437c1ae107b4.600x338.jpg?t=1786452629",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/6d5677b2c3f7f8775c799490633b437c1ae107b4/ss_6d5677b2c3f7f8775c799490633b437c1ae107b4.1920x1080.jpg?t=1786452629"
+    }
+  ],
+  "web": "https://mandragoragame.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "This Game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence, General Mature Content",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 191427,
+  "youtube": [
+    {
+      "id": "sF8Fs1R2ygM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "djMENBpPN7k",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "Y2_O2jIIbNM",
+      "nombre": "Release Date Trailer"
+    },
+    {
+      "id": "mpb3BvQazzI",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-11T01:50:02.201Z"
+}
