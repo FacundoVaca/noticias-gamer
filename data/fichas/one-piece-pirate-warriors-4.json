@@ -1,7 +1,468 @@
 {
   "clave": "one piece pirate warriors 4",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-3dcb-701c-ae02-dbf88b5a61e6",
+  "appid": "1089090",
+  "lanzamiento": "2020-03-27",
+  "desarrolladores": [
+    "Omega Force",
+    "Koei Tecmo"
+  ],
+  "editores": [
+    "BANDAI NAMCO Entertainment",
+    "Bandai Namco Entertainment Inc.",
+    "Bandai Namco US",
+    "KOEI TECMO GAMES CO., LTD.",
+    "Bandai Namco Entertainment America Inc."
+  ],
+  "etiquetas": [
+    "Anime",
+    "Hack and Slash",
+    "Beat 'em up",
+    "Pirates",
+    "Fighting"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 91,
+      "cantidad": 17488,
+      "url": "https://store.steampowered.com/app/1089090/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 75,
+      "cantidad": 4,
+      "url": "https://metacritic.com/game/one-piece-pirate-warriors-4/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 76,
+      "cantidad": 240,
+      "url": "https://metacritic.com/game/one-piece-pirate-warriors-4/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 75,
+      "cantidad": 84,
+      "url": "https://opencritic.com/game/9181/one-piece-pirate-warriors-4"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "423177",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4",
+      "apps": [
+        {
+          "appid": "1089090",
+          "nombre": "ONE PIECE: PIRATE WARRIORS 4"
+        }
+      ],
+      "usd": 6.39,
+      "antes": 31.99,
+      "descuento": 80
+    },
+    {
+      "packageid": "921267",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 Ultimate Edition",
+      "apps": [
+        {
+          "appid": "1089090",
+          "nombre": "ONE PIECE: PIRATE WARRIORS 4"
+        }
+      ],
+      "usd": 11.51,
+      "antes": 71.99,
+      "descuento": 84
+    },
+    {
+      "packageid": "1436364",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 Legendary Edition",
+      "apps": [
+        {
+          "appid": "1089090",
+          "nombre": "ONE PIECE: PIRATE WARRIORS 4"
+        }
+      ],
+      "usd": 21.99,
+      "antes": 87.99,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "1089090": {
+      "usd": 6.39,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 17,
+  "dlcLista": [
+    {
+      "appid": "3798490",
+      "nombre": "Pase de personajes 3 de ONE PIECE: PIRATE WARRIORS 4",
+      "gratis": false,
+      "usd": 16.79,
+      "descuento": 30
+    },
+    {
+      "appid": "3846090",
+      "nombre": "Paquete de personajes 8 de ONE PIECE: PIRATE WARRIORS 4 : Paquete de selección especial",
+      "gratis": false,
+      "usd": 8.39,
+      "descuento": 30
+    },
+    {
+      "appid": "3846080",
+      "nombre": "Paquete de personajes 7 de ONE PIECE: PIRATE WARRIORS 4, Egghead: La isla del futuro",
+      "gratis": false,
+      "usd": 10.07,
+      "descuento": 30
+    },
+    {
+      "appid": "2469230",
+      "nombre": "Paquete de episodios adicionales de ONE PIECE: PIRATE WARRIORS 4",
+      "gratis": false,
+      "usd": 3.91,
+      "descuento": 30
+    },
+    {
+      "appid": "2617330",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 El camino hacia el Rey de los Piratas y Mapa de almas 3",
+      "gratis": false,
+      "usd": 1.6,
+      "descuento": 33
+    },
+    {
+      "appid": "2617310",
+      "nombre": "OPPW 4 Crónicas de combate de Koby y Mapa de almas 2",
+      "gratis": false,
+      "usd": 1.6,
+      "descuento": 33
+    },
+    {
+      "appid": "2449250",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 Registro de la gran excursión de Yamato y Mapa de almas 1",
+      "gratis": false,
+      "usd": 1.6,
+      "descuento": 33
+    },
+    {
+      "appid": "2458610",
+      "nombre": "Pase de personaje 2 de ONE PIECE: PIRATE WARRIORS 4",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 50
+    },
+    {
+      "appid": "2449171",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 Paquete Amanecer legendario",
+      "gratis": false,
+      "usd": 4.79,
+      "descuento": 50
+    },
+    {
+      "appid": "2449170",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 paquete de One Piece Film: Red",
+      "gratis": false,
+      "usd": 4.79,
+      "descuento": 50
+    },
+    {
+      "appid": "2449140",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 Paquete de Asalto a Onigashima",
+      "gratis": false,
+      "usd": 4.79,
+      "descuento": 50
+    },
+    {
+      "appid": "1203045",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 Character Pass",
+      "gratis": false,
+      "usd": 7.91,
+      "descuento": 67
+    },
+    {
+      "appid": "1203041",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 Land of Wano Pack",
+      "gratis": false,
+      "usd": 3.83,
+      "descuento": 60
+    },
+    {
+      "appid": "1203040",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 The Worst Generation Pack",
+      "gratis": false,
+      "usd": 3.83,
+      "descuento": 60
+    },
+    {
+      "appid": "1130840",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 Whole Cake Island Pack",
+      "gratis": false,
+      "usd": 3.83,
+      "descuento": 60
+    },
+    {
+      "appid": "1203042",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 Anime Song Pack",
+      "gratis": false,
+      "usd": 16.99,
+      "descuento": 0
+    },
+    {
+      "appid": "1203043",
+      "nombre": "ONE PIECE: PIRATE WARRIORS 4 Month 1 Bundle",
+      "gratis": false,
+      "usd": 0.78,
+      "descuento": 67
+    }
+  ],
+  "descripcion": "¡Adéntrate en One Piece como nunca antes con Pirate Warriors 4! Provoca ataques devastadores contra enormes ejércitos y revive momentos del anime en una aventura explosiva y llena de acción. Vive la fantasía de One Piece con efectos increíbles, combates trepidantes y tus personajes favoritos.",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "14 SEP 2023",
+  "metacritic": {
+    "puntaje": 75,
+    "url": "https://www.metacritic.com/game/pc/one-piece-pirate-warriors-4?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "ONE PIECE: PIRATE WARRIORS 4",
+  "acerca": [
+    [
+      "p",
+      "El caos y la aventura te aguardan entre las olas en ONE PIECE: PIRATE WARRIORS 4; ¡sumérgete en este impactante musou de acción de la saga One Piece! Únete a Luffy y a la banda de los Piratas del Sombrero de Paja mientras se enfrentan a momentos emblemáticos del anime en batallas épicas y trepidantes que redefinen lo que significa ser un verdadero guerrero pirata."
+    ],
+    [
+      "p",
+      "El mar te está llamando. ¿Te unes a la aventura?"
+    ],
+    [
+      "p",
+      "¡Domina el campo de batalla con una acción épica y trepidante! Derrota a oleadas de enemigos con impresionantes combos y movimientos especiales. ¡Surca los cielos con las nuevas mecánicas de combate aéreo, que te permitirán hacer volar a tus enemigos y no darles un respiro antes de que toquen suelo!"
+    ],
+    [
+      "p",
+      "Sumérgete en la saga de One Piece y revive arcos legendarios como los de Arabasta, Enies Lobby, Marineford, Dressrosa e Isla Whole Cake, ¡que culminan en un giro totalmente nuevo en el arco del País de Wano, creado exclusivamente para este juego!"
+    ],
+    [
+      "p",
+      "Deja huella en el mundo de One Piece con campos de batalla totalmente destructibles. Derriba edificios, rompe barreras y remodela el terreno mientras tu poder sacude la tierra y agita los mares."
+    ],
+    [
+      "p",
+      "¡Alcanza nuevas cotas de poder en pleno combate con transformaciones espectaculares! ¡Comprueba cómo Luffy activa el Gear 5 y cambia el rumbo de la batalla! Combina hasta cuatro habilidades especiales por personaje y súbelas de nivel después para crear tu estilo de lucha definitivo."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Logros de Steam",
+    "Compras dentro de la aplicación",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Remote Play en móvil",
+    "Remote Play en tableta",
+    "Remote Play en TV",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10, 64bits"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 3450 / AMD Ryzen 3 1300X"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 660 (2GB) / AMD Radeon HD 7870 (2GB)"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "25 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Graphics settings: All 'Low' or 'OFF'; Expected Framerate: 30 FPS @ 1280x720"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10, 64bits"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7 3770 / AMD Ryzen 5 1400"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1060 (3GB) / AMD Radeon RX 580 (4GB)"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "25 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Graphics settings: All 'High' or 'ON'; 'Character display number' only set to 'Medium'; Expected Framerate: 60 FPS @ 1920x1080"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/9f690503a27d23cdb5f7ca52077c923110a3e364/ss_9f690503a27d23cdb5f7ca52077c923110a3e364.600x338.jpg?t=1795647697",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/9f690503a27d23cdb5f7ca52077c923110a3e364/ss_9f690503a27d23cdb5f7ca52077c923110a3e364.1920x1080.jpg?t=1795647697"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/bd76bcaa697c576f8684bb6304b1ef61e9efe243/ss_bd76bcaa697c576f8684bb6304b1ef61e9efe243.600x338.jpg?t=1795647697",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/bd76bcaa697c576f8684bb6304b1ef61e9efe243/ss_bd76bcaa697c576f8684bb6304b1ef61e9efe243.1920x1080.jpg?t=1795647697"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/95fa932656c6a890f795b3c2e54fa4c69dcbf8a7/ss_95fa932656c6a890f795b3c2e54fa4c69dcbf8a7.600x338.jpg?t=1795647697",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/95fa932656c6a890f795b3c2e54fa4c69dcbf8a7/ss_95fa932656c6a890f795b3c2e54fa4c69dcbf8a7.1920x1080.jpg?t=1795647697"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/d3a5f2feb45ae1d87ff7c483ef8bd88371b7a55b/ss_d3a5f2feb45ae1d87ff7c483ef8bd88371b7a55b.600x338.jpg?t=1795647697",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/d3a5f2feb45ae1d87ff7c483ef8bd88371b7a55b/ss_d3a5f2feb45ae1d87ff7c483ef8bd88371b7a55b.1920x1080.jpg?t=1795647697"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/73c8cc655fbcbc187371e0eac3e5447f739137f7/ss_73c8cc655fbcbc187371e0eac3e5447f739137f7.600x338.jpg?t=1795647697",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/73c8cc655fbcbc187371e0eac3e5447f739137f7/ss_73c8cc655fbcbc187371e0eac3e5447f739137f7.1920x1080.jpg?t=1795647697"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/eb99d7d76d99b7b7ecc70b39a1e408aa1810f655/ss_eb99d7d76d99b7b7ecc70b39a1e408aa1810f655.600x338.jpg?t=1795647697",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089090/eb99d7d76d99b7b7ecc70b39a1e408aa1810f655/ss_eb99d7d76d99b7b7ecc70b39a1e408aa1810f655.1920x1080.jpg?t=1795647697"
+    }
+  ],
+  "web": "https://www.bandainamcoent.com/",
+  "sistemas": [
+    "Windows"
+  ],
   "igdbIntentado": true,
+  "igdb": 120436,
+  "youtube": [
+    {
+      "id": "TWbfG0yRn_k",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "NoWQKfjluYo",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "B-S5ja-J3fg",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "GMKNpEASitY",
+      "nombre": "Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-12-10T16:00:49.814Z"
+  "consultado": "2026-12-13T17:45:46.781Z"
 }
