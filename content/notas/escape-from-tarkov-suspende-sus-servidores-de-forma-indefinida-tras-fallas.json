@@ -1,0 +1,110 @@
+{
+  "slug": "escape-from-tarkov-suspende-sus-servidores-de-forma-indefinida-tras-fallas",
+  "estado": "publicada",
+  "fecha": "2026-12-14T12:24:32.706Z",
+  "actualizada": "2026-12-14T12:24:32.706Z",
+  "titulo": "Escape from Tarkov suspende sus servidores de forma indefinida tras fallas imprevistas",
+  "bajada": "Battlestate Games extendió sin plazo estimado un mantenimiento de urgencia en el backend. La desarrolladora garantizó la seguridad del progreso y prometió compensaciones.",
+  "categoria": "pc",
+  "etiquetas": [
+    "Escape from Tarkov",
+    "Battlestate Games",
+    "PC",
+    "Steam",
+    "Shooter"
+  ],
+  "clave": [
+    "Los servidores de Escape from Tarkov fueron suspendidos de forma indefinida tras superar las doce horas de mantenimiento.",
+    "El corte interrumpió el evento comunitario Hold the Point y la distribución de Twitch Drops.",
+    "Battlestate Games confirmó que el progreso de las cuentas está a salvo y prometió compensaciones para los usuarios afectados."
+  ],
+  "cuerpo": [
+    {
+      "tipo": "p",
+      "texto": "Miles de jugadores de Escape from Tarkov se encontraron de golpe con la imposibilidad absoluta de desplegarse en combate o acceder a sus inventarios. La desconexión generalizada dejó las salas vacías y frenó en seco las actividades de la comunidad en pleno fin de semana, afectando incluso a quienes intentan iniciar los modos sin conexión, ya que el título exige una validación inicial con los servicios de red."
+    },
+    {
+      "tipo": "h2",
+      "texto": "Fallas imprevistas en el backend y extensión sin fecha de regreso"
+    },
+    {
+      "tipo": "p",
+      "texto": "El problema comenzó el domingo por la tarde, cuando Battlestate Games anunció una detención técnica de emergencia estimada originalmente en seis horas. Con el correr de la jornada, la compañía comunicó que las tareas debían prolongarse de forma indefinida para aplicar correcciones imprevistas en la infraestructura del backend y garantizar la estabilidad futura del shooter de extracción."
+    },
+    {
+      "tipo": "cita",
+      "texto": "Todo está bien y a salvo; sus perfiles están seguros, así que no se preocupen. Estamos encarando este mantenimiento para evitar inconvenientes en el futuro.",
+      "autor": "Nikita Buyanov, director de Escape from Tarkov"
+    },
+    {
+      "tipo": "p",
+      "texto": "El corte de servicio supera ya las doce horas continuas y desplomó la actividad simultánea en plataformas como Steam, donde apenas un millar de usuarios permanece en los menús de configuración. El incidente resulta especialmente inoportuno porque interrumpe la celebración de Hold the Point, un evento comunitario activo desde el 11 de diciembre que incluye recompensas de Twitch Drops junto a creadores de contenido."
+    },
+    {
+      "tipo": "h2",
+      "texto": "Cómo solucionarlo"
+    },
+    {
+      "tipo": "li",
+      "texto": "Aguardar el restablecimiento del backend: dado que la desconexión responde a tareas del lado del servidor ejecutadas por Battlestate Games, ninguna modificación local resolverá el error de inicio hasta que concluyan las labores."
+    },
+    {
+      "tipo": "li",
+      "texto": "Comprobar el estado del servicio: revisá la página oficial de soporte y las publicaciones del equipo en redes sociales para confirmar el momento en que se habilite el tráfico nuevamente."
+    },
+    {
+      "tipo": "li",
+      "texto": "Verificar la integridad de los archivos: una vez reanudada la actividad, utilizá la herramienta de comprobación desde el cliente de Steam o desde el lanzador de Battlestate para evitar datos dañados tras las descargas."
+    },
+    {
+      "tipo": "li",
+      "texto": "Actualizar el juego y los controladores: asegurate de instalar cualquier parche correctivo que se lance junto a la reapertura y verificá que los controladores de red en Windows se encuentren al día."
+    },
+    {
+      "tipo": "li",
+      "texto": "Reiniciar la conexión hogareña: apagá tu router o módem durante un minuto para renovar la asignación de IP y limpiar la memoria caché de DNS de tu proveedor antes de intentar reconectar."
+    },
+    {
+      "tipo": "li",
+      "texto": "Preservar los datos locales: evitá borrar archivos de configuración o reinstalar el juego desde cero de manera precipitada, dado que la desarrolladora garantizó que los perfiles y el progreso se encuentran resguardados."
+    },
+    {
+      "tipo": "p",
+      "texto": "En caso de que el acceso continúe denegado cuando los servidores ya figuren como operativos, lo más recomendable es ponerse en contacto con el soporte técnico oficial de Battlestate Games para reportar anomalías puntuales en la cuenta y aguardar la entrega de las compensaciones prometidas."
+    }
+  ],
+  "apertura": "impacto",
+  "tipo": "problema",
+  "formato": "guia",
+  "preguntas": [
+    {
+      "p": "¿Se pierde el equipo o el progreso conseguido antes de la caída?",
+      "r": "No. La dirección de Battlestate Games aclaró que los perfiles se encuentran totalmente resguardados en las bases de datos y que el mantenimiento no alterará los avances de los jugadores."
+    },
+    {
+      "p": "¿Se puede jugar en el modo offline mientras duren las tareas técnicas?",
+      "r": "No es posible. Aunque ofrece modalidades contra la inteligencia artificial, el juego exige conectarse a los servidores centrales para validar el inicio de sesión y cargar los menús."
+    }
+  ],
+  "imagen": {
+    "archivo": "escape-from-tarkov-suspende-sus-servidores-de-forma-indefinida-tras-fallas.webp",
+    "origen": "pixabay",
+    "credito": {
+      "texto": "Imagen de moses en Pixabay",
+      "url": "https://pixabay.com/photos/case-fan-processor-fan-fan-pc-edp-432100/"
+    }
+  },
+  "modelo": "gemini-3.8-flash",
+  "fuentes": [
+    {
+      "medio": "PC Gamer",
+      "titulo": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
+      "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/"
+    },
+    {
+      "medio": "Eurogamer",
+      "titulo": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
+      "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely"
+    }
+  ]
+}
