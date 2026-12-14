@@ -1,0 +1,111 @@
+{
+  "slug": "una-filtracion-de-datos-en-eve-online-expone-identidades-reales-de-jugadores-y",
+  "estado": "publicada",
+  "fecha": "2026-12-14T03:23:29.013Z",
+  "actualizada": "2026-12-14T03:23:29.013Z",
+  "titulo": "Una filtración de datos en Eve Online expone identidades reales de jugadores y redes de espías",
+  "bajada": "El incidente de seguridad en los sistemas de Fenris Creations compromete nombres y correos vinculados a personajes creados antes de 2019, desatando alerta en la comunidad.",
+  "categoria": "pc",
+  "etiquetas": [
+    "Eve Online",
+    "Fenris Creations",
+    "PC",
+    "Seguridad"
+  ],
+  "clave": [
+    "Un ataque informático recolectó correos, nombres de usuario y personajes de Eve Online y Eve Vanguard.",
+    "Las cuentas creadas antes de junio de 2019 sufrieron además la exposición de nombres completos y fechas de nacimiento.",
+    "No se vieron comprometidas contraseñas, datos de tarjetas ni activos virtuales de los jugadores.",
+    "La comunidad teme que la correlación de datos destruya identidades de espías infiltrados en corporaciones rivales."
+  ],
+  "cuerpo": [
+    {
+      "tipo": "p",
+      "texto": "Durante años, miles de pilotos espaciales navegaron las regiones más peligrosas de Nuevo Edén convencidos de que sus maniobras políticas, traiciones corporativas y operaciones encubiertas estaban resguardadas detrás del anonimato digital. Esa certeza se quebró luego de que un intruso vulnerara los servicios de inicio de sesión de Fenris Creations. La información sustraída expuso identidades civiles, correos electrónicos y la relación directa entre personajes alternativos y las personas de carne y hueso que los controlan."
+    },
+    {
+      "tipo": "h2",
+      "texto": "El alcance técnico del acceso no autorizado a los servidores"
+    },
+    {
+      "tipo": "p",
+      "texto": "Según comunicó oficialmente la empresa responsable del juego, anteriormente conocida como CCP Games, el incidente comenzó el sábado 5 de diciembre cuando un tercero obtuvo credenciales internas para su sistema de autenticación a través de una de sus páginas web. Con ese acceso, el atacante recopiló registros de usuarios a escala masiva. El equipo de seguridad detectó la anomalía el miércoles 9 de diciembre, fecha en la que corrigieron la vulnerabilidad y rotaron las claves comprometidas en toda su infraestructura."
+    },
+    {
+      "tipo": "cita",
+      "texto": "Porque esta información se tomó en conjunto, vincula a los personajes entre sí y con la cuenta y la dirección de correo a la que pertenecen. Para algunas cuentas, también los enlaza con el nombre real de la persona detrás de ellos.",
+      "autor": "Fenris Creations, comunicado oficial de seguridad"
+    },
+    {
+      "tipo": "p",
+      "texto": "El paquete de datos vulnerado afecta a la gran mayoría de los usuarios registrados en el título espacial y en Eve Vanguard, ya que ambos comparten la misma plataforma de acceso. En la generalidad de las cuentas se filtraron nombres de usuario, correos electrónicos y nombres de personajes asignados. En perfiles más antiguos, predominantemente creados antes de junio de 2019, el paquete incluye nombres completos reales y fechas de nacimiento. La compañía remarcó que las contraseñas, los datos financieros y las pertenencias dentro del juego no sufrieron modificaciones ni accesos indebidos."
+    },
+    {
+      "tipo": "h2",
+      "texto": "El impacto directo en el juego sucio y la diplomacia de las corporaciones"
+    },
+    {
+      "tipo": "p",
+      "texto": "A diferencia de otros videojuegos donde una fuga de credenciales representa un dolor de cabeza administrativo, en esta comunidad la exposición de datos adquiere consecuencias devastadoras para la dinámica interna. El ecosistema del título depende de complejas alianzas, guerras territoriales que duran meses y operaciones de inteligencia donde los participantes gestionan personajes secundarios encubiertos en flotas enemigas. La posibilidad de cruzar direcciones de correo permite desmantelar redes de espionaje construidas a lo largo de décadas en apenas unos minutos."
+    },
+    {
+      "tipo": "contexto",
+      "texto": "En Eve Online, el uso de personajes alternativos o 'alts' es una práctica habitual para infiltrarse en clanes rivales, desviar fondos corporativos o sabotear infraestructuras clave sin revelar la facción principal a la que responde el piloto."
+    },
+    {
+      "tipo": "p",
+      "texto": "El malestar se tradujo rápidamente en debates dentro de foros y redes sociales, donde veteranos manifestaron su inquietud ante eventuales campañas de acoso o doxxing fuera de los límites de la pantalla. Si bien el estudio confirmó que hasta la fecha no existe evidencia de que los archivos robados hayan sido publicados en la web profunda o foros clandestinos, el riesgo de que la información circule entre cúpulas de jugadores rivales mantiene en vilo a las alianzas más influyentes."
+    },
+    {
+      "tipo": "h2",
+      "texto": "Acciones del desarrollador y precauciones para los pilotos"
+    },
+    {
+      "tipo": "p",
+      "texto": "Ante la gravedad del hecho, Fenris Creations inició el protocolo formal de notificación ante la Autoridad de Protección de Datos de Islandia y bloqueó las direcciones de red asociadas al ataque. Asimismo, el estudio puso en marcha una auditoría integral sobre todas sus plataformas web para descartar brechas adicionales. Aquellos usuarios cuyas cuentas resultaron afectadas están recibiendo advertencias personalizadas vía correo electrónico para ponerlos al tanto del tipo exacto de datos que quedaron expuestos."
+    },
+    {
+      "tipo": "p",
+      "texto": "Las recomendaciones para los jugadores incluyen la activación inmediata de la autenticación de dos factores, tanto en el perfil del juego como en la casilla de correo vinculada. Además, los desarrolladores aconsejan modificar claves compartidas con otros servicios y mantenerse en guardia frente a posibles estafas de ingeniería social. El estudio advirtió expresamente que nadie debe confiar en mensajes sospechosos que utilicen nombres reales o de personajes para fingir legitimidad en nombre del soporte técnico."
+    }
+  ],
+  "apertura": "escena",
+  "tipo": "noticia",
+  "formato": "estandar",
+  "preguntas": [
+    {
+      "p": "¿Qué debo hacer si jugué a Eve Online antes de 2019?",
+      "r": "Revisá si recibiste la notificación de Fenris Creations en tu correo, activá la autenticación en dos pasos en tu cuenta y cambiá la contraseña si la usás en otros sitios web."
+    },
+    {
+      "p": "¿Están en peligro las naves o el dinero que tengo en el juego?",
+      "r": "No. La empresa desarrolladora confirmó que los atacantes no obtuvieron contraseñas ni acceso a los personajes o activos dentro del servidor."
+    }
+  ],
+  "imagen": {
+    "archivo": "una-filtracion-de-datos-en-eve-online-expone-identidades-reales-de-jugadores-y.webp",
+    "origen": "pixabay",
+    "credito": {
+      "texto": "Imagen de AndrzejRembowski en Pixabay",
+      "url": "https://pixabay.com/photos/amiga-c64-commodore-computer-retro-4321211/"
+    }
+  },
+  "modelo": "gemini-3.8-flash",
+  "fuentes": [
+    {
+      "medio": "Polygon",
+      "titulo": "Eve Online Data Breach Compromises Real Names Connected To Player Accounts",
+      "url": "https://www.polygon.com/eve-online-2026-data-breach/"
+    },
+    {
+      "medio": "Eurogamer",
+      "titulo": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+      "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names"
+    },
+    {
+      "medio": "PC Gamer",
+      "titulo": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+      "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
+    }
+  ]
+}
