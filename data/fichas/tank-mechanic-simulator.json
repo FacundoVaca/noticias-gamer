@@ -1,0 +1,537 @@
+{
+  "clave": "tank mechanic simulator",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-299a-70da-a88b-1914e822285e",
+  "appid": "407130",
+  "lanzamiento": "2020-02-20",
+  "desarrolladores": [
+    "DeGenerals S.A."
+  ],
+  "editores": [
+    "DeGenerals SA",
+    "PlayWay S.A."
+  ],
+  "etiquetas": [
+    "Tanks",
+    "Simulation",
+    "World War II",
+    "Realistic",
+    "Singleplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 87,
+      "cantidad": 8934,
+      "url": "https://store.steampowered.com/app/407130/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 57,
+      "cantidad": 4,
+      "url": "https://metacritic.com/game/tank-mechanic-simulator/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 57,
+      "cantidad": 9,
+      "url": "https://metacritic.com/game/tank-mechanic-simulator/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 62,
+      "cantidad": 8,
+      "url": "https://opencritic.com/game/10156/tank-mechanic-simulator"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "80305",
+      "nombre": "Tank Mechanic Simulator",
+      "apps": [
+        {
+          "appid": "407130",
+          "nombre": "Tank Mechanic Simulator"
+        }
+      ],
+      "usd": 1.04,
+      "antes": 10.49,
+      "descuento": 90
+    }
+  ],
+  "sueltos": {
+    "407130": {
+      "usd": 1.04,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 4,
+  "dlcLista": [
+    {
+      "appid": "5247110",
+      "nombre": "Tank Mechanic Simulator - Matilda Mk. II DLC",
+      "gratis": false,
+      "usd": 1.34,
+      "descuento": 10
+    },
+    {
+      "appid": "4185020",
+      "nombre": "Tank Mechanic Simulator - Cromwell Mk.IV DLC",
+      "gratis": false,
+      "usd": 0.96,
+      "descuento": 36
+    },
+    {
+      "appid": "1065400",
+      "nombre": "Tank Mechanic Simulator - Shermans DLC",
+      "gratis": false,
+      "usd": 0.94,
+      "descuento": 79
+    },
+    {
+      "appid": "1485420",
+      "nombre": "Tank Mechanic Simulator - First Supply DLC",
+      "gratis": false,
+      "usd": 0.76,
+      "descuento": 83
+    }
+  ],
+  "descripcion": "Renueva y construye tanques de la Segunda Guerra Mundial. Desmontar completamente los tanques usando diferentes herramientas. Transfórmalos de oxidados y arruinados a completamente operativos. Pruébalos en el campo de entrenamiento, véndelos o ponlos en tu propio museo.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Casual",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "20 FEB 2020",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Tank Mechanic Simulator",
+  "acerca": [
+    [
+      "p",
+      "Repara, construye y renueva tanques muy detallados y totalmente interactivos (alemanes, estadounidenses o soviéticos), coches blindados o cañones autopropulsados. Conviértete en un Mecánico de Tanques con este realista juego de simulación."
+    ],
+    [
+      "p",
+      "Encuentra tanques abandonados y destruidos en los campos de batalla de la Segunda Guerra Mundial. Usa herramientas especiales para encontrar cada tanque y extraerlos del suelo. Haz crecer tu negocio de servicios de reparación y comienza tu propio museo de tanques."
+    ],
+    [
+      "p",
+      "¡Enciende el motor de un tanque recién renovado, y siente su antiguo poder!"
+    ],
+    [
+      "h",
+      "Usar diferentes herramientas para trabajar en los tanques:"
+    ],
+    [
+      "li",
+      "Herramienta de Eliminación de Óxido"
+    ],
+    [
+      "li",
+      "Pulverizador de Arena"
+    ],
+    [
+      "li",
+      "Pistola de Pintura"
+    ],
+    [
+      "li",
+      "Martillo"
+    ],
+    [
+      "li",
+      "Amoladora - para cortar y amolar"
+    ],
+    [
+      "li",
+      "Pistola de llave inglesa - para desmontar rápidamente tornillos/pernos oxidados"
+    ],
+    [
+      "h",
+      "Experimenta todo el proceso de renovación:"
+    ],
+    [
+      "li",
+      "Limpia el lodo del tanque"
+    ],
+    [
+      "li",
+      "Retira el óxido del tanque"
+    ],
+    [
+      "li",
+      "Pulveriza el tanque con arena"
+    ],
+    [
+      "li",
+      "Aplica la imprimación al tanque"
+    ],
+    [
+      "li",
+      "Aplica la pintura final al tanque (pintura de fábrica)"
+    ],
+    [
+      "li",
+      "Añade pintura personalizada, camuflaje, color, calcomanía en la sala de pintura"
+    ],
+    [
+      "li",
+      "Vende el tanque o ponlo en tu museo para ganar dinero y reputación"
+    ],
+    [
+      "h",
+      "Desmonta el tanque"
+    ],
+    [
+      "p",
+      "Usa las herramientas y desmonta cada tanque. Puedes desmontar las partes exteriores del tanque, desde el fondo (ruedas y orugas) hasta la torreta (cañón, cuna del cañón, etc.). Además, el interior del tanque también puede renovarse, el espacio de la tripulación, el motor del tanque y el sistema de accionamiento del tanque."
+    ],
+    [
+      "p",
+      "Siéntate dentro del tanque, como cualquiera de su tripulación. Desde aquí puedes tener un mejor y más fácil acceso a las partes interiores del tanque. Repara las escotillas, visores, soportes de munición, componentes de control de la transmisión y piezas de la caja de cambios."
+    ],
+    [
+      "p",
+      "Para poder arrancar el tanque, hay que reparar el motor, la caja de cambios y el sistema de combustible. Saca el motor y trasládalo a un soporte de motor especial, para poder interactuar con él. Asegúrate de que los sistemas de combustible, refrigerante y aceite estén montados y los fluidos llenos, para poder probar el motor del tanque."
+    ],
+    [
+      "h",
+      "Gran atención a los detalles"
+    ],
+    [
+      "p",
+      "Nuestros tanques y vehículos se basan en documentos de construcción, opiniones de expertos y conocimientos de los principales museos de la Segunda Guerra Mundial. Nuestro objetivo es ofrecer una experiencia de simulación divertida y realista de construcción y reparación de estas legendarias máquinas."
+    ],
+    [
+      "p",
+      "Personaliza el tanque como quieras, usa diferentes camuflajes, colores de pintura, calcomanías, etc."
+    ],
+    [
+      "h",
+      "Encuentra y extrae tanques"
+    ],
+    [
+      "p",
+      "Una forma de obtener un tanque es durante una misión de extracción. Tras encontrar la localización del tanque, llama al equipo de excavación. Prepara el tanque para la extracción, bombeando el lodo del tanque y luego limpiando el tanque de lo que quede. Por último, ordena la elevación del tanque sobre el remolque del camión, para terminar la misión, y desplazar el tanque al taller."
+    ],
+    [
+      "h",
+      "Prueba tus tanques renovados"
+    ],
+    [
+      "p",
+      "Ve al campo de entrenamiento, comprueba cómo tu tanque supera los obstáculos especiales. Entra en el tanque, enciende el motor y conduce para ver si todo funciona correctamente."
+    ],
+    [
+      "p",
+      "También puedes llevar el tanque al campo de pruebas, donde podrás disparar el armamento del tanque en un campo de tiro especial. Puedes usar dos modos de cámara diferentes para un mejor control del tanque."
+    ],
+    [
+      "h",
+      "Características de Tank Mechanic Simulator:"
+    ],
+    [
+      "li",
+      "15 vehículos, entre ellos 12 tanques, 2 vehículos blindados y 1 cañón autopropulsado:"
+    ],
+    [
+      "p",
+      "PzKpfw VI Tiger Ausf. H1"
+    ],
+    [
+      "li",
+      "M4A3E8 Sherman"
+    ],
+    [
+      "li",
+      "PzKpfw III Ausf. M"
+    ],
+    [
+      "li",
+      "KV-1"
+    ],
+    [
+      "li",
+      "M26 Pershing"
+    ],
+    [
+      "li",
+      "KV-2"
+    ],
+    [
+      "li",
+      "T-34/85"
+    ],
+    [
+      "li",
+      "T-34/76"
+    ],
+    [
+      "li",
+      "PzKpfw III Ausf. J"
+    ],
+    [
+      "li",
+      "StuG 40 Ausf. G"
+    ],
+    [
+      "li",
+      "PzKpfw IV Ausf. G"
+    ],
+    [
+      "li",
+      "M10 GMC Wolverine"
+    ],
+    [
+      "li",
+      "PzKpfw V Panther Ausf. A"
+    ],
+    [
+      "li",
+      "SdKfz 251/1 Ausf. D"
+    ],
+    [
+      "li",
+      "M3 Halftrack"
+    ],
+    [
+      "li",
+      "Tanques alemanes, estadounidenses y soviéticos"
+    ],
+    [
+      "li",
+      "Cada tanque posee aproximadamente más de 200 piezas"
+    ],
+    [
+      "li",
+      "Ilimitadas opciones de personalización del tanque con pintura, camuflaje, color, calcomanías"
+    ],
+    [
+      "li",
+      "Posibilidad de compartir y descargar otros jugadores personalizables"
+    ],
+    [
+      "li",
+      "Usa distintas herramientas para renovar el tanque: martillo, herramienta para quitar el óxido, pulverizador de arena, pistola de pintura, amoladora, llave inglesa"
+    ],
+    [
+      "li",
+      "Realiza todo el proceso de renovación del tanque: Barro, Óxido, Suciedad, Lijado, Imprimación y Pintura Final."
+    ],
+    [
+      "li",
+      "Interactúa con el exterior e interior del tanque, el motor, el sistema de combustible y la caja de cambios, las orugas y las ruedas"
+    ],
+    [
+      "li",
+      "Somete el tanque a pruebas, llena los fluidos, enciende el motor, conduce con el tanque en el patio de pruebas."
+    ],
+    [
+      "li",
+      "Lleva el tanque al polígono de tiro, para divertirte con tu tanque completamente renovado y montado."
+    ],
+    [
+      "li",
+      "Extrae los tanques del suelo, usa herramientas especiales: Detector de Metales, Radar de Penetración en el Terreno, Dron, Pala. Encuentra el tanque, usa los detectores para marcar su posición, encarga su excavación, limpia el tanque, pon el tanque en el remolque del camión"
+    ],
+    [
+      "li",
+      "Vende tanques y vehículos renovados o abre tu propio museo."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Steam Workshop",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Húngaro",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7 (64-bit) or newer"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3 2100 / AMD Phenom II X4 955 BE"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 570 / Radeon HD 6970"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 8.1 (64-bit) or newer"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-8400 / AMD Ryzen 5 1600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "4 GB VRAM (GeForce GTX 980 / AMD Radeon R9 Fury) or better"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "12 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_b4c539aec173431a1cf0de3bac5bbac87b988ee1.600x338.jpg?t=1797264426",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_b4c539aec173431a1cf0de3bac5bbac87b988ee1.1920x1080.jpg?t=1797264426"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_2a9a6a169fe4fa51c4d01792186fc7c37e2e5b25.600x338.jpg?t=1797264426",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_2a9a6a169fe4fa51c4d01792186fc7c37e2e5b25.1920x1080.jpg?t=1797264426"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_aa9bff25fea68844611f6aededf97493ef4ae6a6.600x338.jpg?t=1797264426",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_aa9bff25fea68844611f6aededf97493ef4ae6a6.1920x1080.jpg?t=1797264426"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_8ae0c6a658890c1fe64718071ba49f0fcc868a70.600x338.jpg?t=1797264426",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_8ae0c6a658890c1fe64718071ba49f0fcc868a70.1920x1080.jpg?t=1797264426"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_03a873802ad70017bb2fc9ede33277bfb99d580e.600x338.jpg?t=1797264426",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_03a873802ad70017bb2fc9ede33277bfb99d580e.1920x1080.jpg?t=1797264426"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_d9959cf8d87fe96d9d10e6a189ac73fc32127950.600x338.jpg?t=1797264426",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_d9959cf8d87fe96d9d10e6a189ac73fc32127950.1920x1080.jpg?t=1797264426"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_a8fde20b9f1e7ed37ae7184599e43d037bb2925d.600x338.jpg?t=1797264426",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_a8fde20b9f1e7ed37ae7184599e43d037bb2925d.1920x1080.jpg?t=1797264426"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_85542cd4c106c4d948b302885ebfab748ee898f2.600x338.jpg?t=1797264426",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407130/ss_85542cd4c106c4d948b302885ebfab748ee898f2.1920x1080.jpg?t=1797264426"
+    }
+  ],
+  "web": "https://playway.com/en/",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "igdbIntentado": true,
+  "igdb": 43115,
+  "youtube": [
+    {
+      "id": "O1AvTcC4OCM",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-14T21:48:33.430Z"
+}

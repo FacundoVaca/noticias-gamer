@@ -1,0 +1,329 @@
+{
+  "clave": "poly bridge 3",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d97a7-a3a9-70f4-a448-336aa32797a2",
+  "appid": "1850160",
+  "lanzamiento": "2023-05-30",
+  "desarrolladores": [
+    "Dry Cactus"
+  ],
+  "editores": [
+    "Dry Cactus"
+  ],
+  "etiquetas": [
+    "Simulation",
+    "Puzzle",
+    "Building",
+    "Physics",
+    "3D"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 96,
+      "cantidad": 2160,
+      "url": "https://store.steampowered.com/app/1850160/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 82,
+      "cantidad": 9,
+      "url": "https://metacritic.com/game/poly-bridge-3/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "665703",
+      "nombre": "Poly Bridge 3",
+      "apps": [
+        {
+          "appid": "1850160",
+          "nombre": "Poly Bridge 3"
+        }
+      ],
+      "usd": 2.99,
+      "antes": 9.99,
+      "descuento": 70
+    }
+  ],
+  "sueltos": {
+    "1850160": {
+      "usd": 2.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "2454770",
+      "nombre": "Poly Bridge 3 Soundtrack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Lo mejor se vuelve aún mejor! Redescubre tu creatividad ingenieril en esta obra maestra de construcción de puentes y solución de acertijos.",
+  "generos": [
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "30 MAY 2023",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Poly Bridge 3",
+  "acerca": [
+    [
+      "p",
+      "Poly Bridge 3 es un juego de lógica en el que construir puentes es la clave. Pon a prueba tu destreza y tus habilidades de ingeniería para resolver problemas y hacer que los vehículos lleguen a sus destinos. ¡Puentes, puentes y más puentes! ¡Hay puentes de suspensión, puentes levadizos, puentes de varios pisos, puentes que casi no son puentes y mucho más!"
+    ],
+    [
+      "h",
+      "Campaña"
+    ],
+    [
+      "p",
+      "Explora la nueva campaña de mundo abierto, que incluye muchos mundos y más de 100 niveles nuevos. ¡Los saltos, los elementos hidráulicos y los puentes perfectamente “normales” te darán horas y horas de diversión! ¡Vuela por los aires en las Torres de salto o flexiona esos músculos hidráulicos en Doblez arcoíris!"
+    ],
+    [
+      "h",
+      "Construcción libre"
+    ],
+    [
+      "p",
+      "Tu creatividad ingenieril no conocerá límites en el modo de construcción libre, donde podrás llevar tus habilidades de construcción de puentes a otro nivel. Diseña niveles complejos y publícalos en línea para desafiar a tus amigos y que toda la comunidad pueda disfrutarlos."
+    ],
+    [
+      "h",
+      "Comunidad"
+    ],
+    [
+      "p",
+      "Explora una infinidad de contenido y desafíos diseñados por la comunidad en el Workshop de Steam. Descubre los diseños que inventan otros jugadores y presume los tuyos en la galería. Pon a prueba tus habilidades y desafía a los demás, compite por encabezar las tablas de clasificación y los histogramas."
+    ],
+    [
+      "h",
+      "Física personalizada"
+    ],
+    [
+      "p",
+      "Nuestro motor de física personalizada confiere un completo control, fiabilidad y exactitud a tus puentes. ¡No te preocupes! Tus puentes siempre funcionarán de la misma manera, nivel tras nivel."
+    ],
+    [
+      "h",
+      "Personalización"
+    ],
+    [
+      "li",
+      "Mods"
+    ],
+    [
+      "p",
+      "Los mods te permiten personalizar el juego para que lo disfrutes a tu gusto. ¡Modifica la configuración del juego, agrega nuevas opciones, cambia los vehículos y materiales predeterminados, traduce tu juego con los paquetes de idioma creados por los jugadores y mucho más!"
+    ],
+    [
+      "li",
+      "Decora"
+    ],
+    [
+      "p",
+      "Haz tu nivel más vistoso con una gran variedad de objetos decorativos. Además de los objetos genéricos (conos de tráfico, piedras, globos aerostáticos, etc.), cada bioma incluye un conjunto de objetos decorativos temáticos. Este es tu lienzo y tu creatividad artística no tiene límites."
+    ],
+    [
+      "li",
+      "Contenido generado por los usuarios"
+    ],
+    [
+      "p",
+      "Crea tus propios vehículos, barcos, aviones, decoraciones y figuras personalizadas con diferentes texturas y añádelos a los niveles del Workshop. ¡Deja volar tu imaginación! Compártelos con la comunidad y descarga contenido creado por otros jugadores"
+    ],
+    [
+      "h",
+      "Montones de características nuevas"
+    ],
+    [
+      "li",
+      "Zonas de construcción"
+    ],
+    [
+      "p",
+      "¡Las zonas son tu espacio de trabajo! Solo puedes construir dentro de sus límites, pero puedes hacer que elementos como barcos o aviones vayan en la dirección contraria. ¿Aceptas el desafío?"
+    ],
+    [
+      "li",
+      "Materiales preconstruidos"
+    ],
+    [
+      "p",
+      "Una imagen vale más que mil palabras. Los materiales preconstruidos te estarán esperando en el nivel y pueden ayudarte u ofrecerte un nuevo desafío que deberás superar. Adáptate a ellos o incorpóralos en tus diseños de puentes."
+    ],
+    [
+      "li",
+      "Material nuevo: bases"
+    ],
+    [
+      "p",
+      "¡Ayuda a sostener tus puentes largos con un par de bases firmes! Son costosas, pero reducen bastante la tensión si las colocas correctamente."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Workshop",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Tablas de clasificación de Steam",
+    "Incluye editor de niveles",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7 (SP1+), Windows 10 and Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel/AMD"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "DX10, DX11, or DX12 capable GPU"
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Almacenamiento",
+        "1000 MB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_fb052e505876079099f8e686741033ba1824ca1e.600x338.jpg?t=1793309670",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_fb052e505876079099f8e686741033ba1824ca1e.1920x1080.jpg?t=1793309670"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_fb17a2f482c7b479e1de9831a74e2d7615808b51.600x338.jpg?t=1793309670",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_fb17a2f482c7b479e1de9831a74e2d7615808b51.1920x1080.jpg?t=1793309670"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_110cd2cd884673c04bfc417c382fc593e1b069fe.600x338.jpg?t=1793309670",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_110cd2cd884673c04bfc417c382fc593e1b069fe.1920x1080.jpg?t=1793309670"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_beeb1af2ef34fdb6aaab3c7f274bae3ad91c16e8.600x338.jpg?t=1793309670",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_beeb1af2ef34fdb6aaab3c7f274bae3ad91c16e8.1920x1080.jpg?t=1793309670"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_904fe53bf5d60091f8057588e46ed6779351857d.600x338.jpg?t=1793309670",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_904fe53bf5d60091f8057588e46ed6779351857d.1920x1080.jpg?t=1793309670"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_6911e809c22298e1d6f1eb811d941c12ac2e5e33.600x338.jpg?t=1793309670",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850160/ss_6911e809c22298e1d6f1eb811d941c12ac2e5e33.1920x1080.jpg?t=1793309670"
+    }
+  ],
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 243400,
+  "youtube": [
+    {
+      "id": "Juzt7xq9jVc",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-14T21:48:05.854Z"
+}
