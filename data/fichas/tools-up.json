@@ -1,0 +1,305 @@
+{
+  "clave": "tools up",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937e-f556-7398-a0c7-8310db21a196",
+  "appid": "1004490",
+  "lanzamiento": "2019-12-03",
+  "desarrolladores": [
+    "The Knights of Unity"
+  ],
+  "editores": [
+    "All in! Games",
+    "Untold Tales",
+    "Gamersky Games",
+    "Untold TalesGamersky Games"
+  ],
+  "etiquetas": [
+    "Casual",
+    "Indie",
+    "Local Co-Op",
+    "Multiplayer",
+    "Simulation"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 78,
+      "cantidad": 840,
+      "url": "https://store.steampowered.com/app/1004490/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 75,
+      "cantidad": 19,
+      "url": "https://metacritic.com/game/tools-up/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 71,
+      "cantidad": 24,
+      "url": "https://opencritic.com/game/8716/tools-up-"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "332095",
+      "nombre": "Tools Up!",
+      "apps": [
+        {
+          "appid": "1004490",
+          "nombre": "Tools Up!"
+        }
+      ],
+      "usd": 2.79,
+      "antes": 13.99,
+      "descuento": 80
+    },
+    {
+      "packageid": "1239940",
+      "nombre": "Tools Up! - Commercial License",
+      "apps": [
+        {
+          "appid": "1004490",
+          "nombre": "Tools Up!"
+        }
+      ],
+      "usd": 12.9,
+      "antes": 12.9,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1004490": {
+      "usd": 2.79,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 4,
+  "dlcLista": [
+    {
+      "appid": "1408620",
+      "nombre": "Tools Up! Garden Party – Season Pass",
+      "gratis": false,
+      "usd": 2.79,
+      "descuento": 65
+    },
+    {
+      "appid": "1415430",
+      "nombre": "Tools Up! Garden Party - Episode 1: The Tree House",
+      "gratis": false,
+      "usd": 1.25,
+      "descuento": 65
+    },
+    {
+      "appid": "1415440",
+      "nombre": "Tools Up! Garden Party - Episode 2: Tunnel Vision",
+      "gratis": false,
+      "usd": 1.25,
+      "descuento": 65
+    },
+    {
+      "appid": "1415450",
+      "nombre": "Tools Up! Garden Party - Episode 3: Home Sweet Home",
+      "gratis": false,
+      "usd": 1.25,
+      "descuento": 65
+    }
+  ],
+  "descripcion": "Tools Up! is an exciting local co-op that tests your renovation and teamwork skills. Paint walls, tear off wallpaper, and move couches against the clock!",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Casual",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "3 DIC 2019",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Tools Up!",
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Remote Play en móvil",
+    "Remote Play en tableta",
+    "Remote Play en TV",
+    "Remote Play Together",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "WIN7-64 bit"
+      ],
+      [
+        "Procesador",
+        "Intel i3-2100 / AMD A8-5600k"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 630 / Radeon HD 6570"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Win10 -64 bit"
+      ],
+      [
+        "Procesador",
+        "Intel i5-650 / AMD A10-5800K"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GTX 650 / Radeon HD 7510"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_bb046c5b9cad504ff8af5366580970349052dfd6.600x338.jpg?t=1797078462",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_bb046c5b9cad504ff8af5366580970349052dfd6.1920x1080.jpg?t=1797078462"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_84f60dc37d930a73b1305a3cd8c0901526a78c95.600x338.jpg?t=1797078462",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_84f60dc37d930a73b1305a3cd8c0901526a78c95.1920x1080.jpg?t=1797078462"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_46be63f625eebde4b81c43c061505cdb6ae39d33.600x338.jpg?t=1797078462",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_46be63f625eebde4b81c43c061505cdb6ae39d33.1920x1080.jpg?t=1797078462"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_82fc4d661411185dd9e2daf061590df37f53c628.600x338.jpg?t=1797078462",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_82fc4d661411185dd9e2daf061590df37f53c628.1920x1080.jpg?t=1797078462"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_891b7aab2e30f893811c551923f32479ca301e6d.600x338.jpg?t=1797078462",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_891b7aab2e30f893811c551923f32479ca301e6d.1920x1080.jpg?t=1797078462"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_5b42e739cd0734959d5db5e6ab2e2af9817aa7aa.600x338.jpg?t=1797078462",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_5b42e739cd0734959d5db5e6ab2e2af9817aa7aa.1920x1080.jpg?t=1797078462"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_26ab1d22555b6d1fabb033f10634d2055b444703.600x338.jpg?t=1797078462",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_26ab1d22555b6d1fabb033f10634d2055b444703.1920x1080.jpg?t=1797078462"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_de5e76dbc9a3db732a9db7c516cd7c803ebed25e.600x338.jpg?t=1797078462",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/ss_de5e76dbc9a3db732a9db7c516cd7c803ebed25e.1920x1080.jpg?t=1797078462"
+    }
+  ],
+  "web": "https://toolsupgame.com",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 118357,
+  "youtube": [
+    {
+      "id": "5TEI77Q3-LU",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-15T09:51:53.343Z"
+}
