@@ -1,0 +1,407 @@
+{
+  "clave": "stationeers",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-2218-73f6-a968-c425d645b96d",
+  "appid": "544550",
+  "lanzamiento": "2017-12-12",
+  "desarrolladores": [
+    "RocketWerkz"
+  ],
+  "editores": [
+    "RocketWerkz"
+  ],
+  "etiquetas": [
+    "Base Building",
+    "Automation",
+    "Survival",
+    "Physics",
+    "Logic"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 88,
+      "cantidad": 8747,
+      "url": "https://store.steampowered.com/app/544550/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "134181",
+      "nombre": "Stationeers",
+      "apps": [
+        {
+          "appid": "544550",
+          "nombre": "Stationeers"
+        }
+      ],
+      "usd": 13.49,
+      "antes": 17.99,
+      "descuento": 25
+    }
+  ],
+  "sueltos": {
+    "544550": {
+      "usd": 13.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 8,
+  "dlcLista": [
+    {
+      "appid": "1038500",
+      "nombre": "Stationeers: H.E.M Droid Species Pack",
+      "gratis": false,
+      "usd": 5.03,
+      "descuento": 20
+    },
+    {
+      "appid": "2089290",
+      "nombre": "Stationeers: Human Cosmetics Pack",
+      "gratis": false,
+      "usd": 4.63,
+      "descuento": 20
+    },
+    {
+      "appid": "1038400",
+      "nombre": "Stationeers: Zrilian Species Pack",
+      "gratis": false,
+      "usd": 4.63,
+      "descuento": 20
+    },
+    {
+      "appid": "2542990",
+      "nombre": "Stationeers: International Uniforms Pack",
+      "gratis": false,
+      "usd": 4.63,
+      "descuento": 20
+    },
+    {
+      "appid": "3166330",
+      "nombre": "Stationeers: Supporters EVA Suit Bobblehead",
+      "gratis": false,
+      "usd": 7.29,
+      "descuento": 0
+    },
+    {
+      "appid": "3196210",
+      "nombre": "Stationeers: Supporters Hard Suit Bobblehead",
+      "gratis": false,
+      "usd": 7.29,
+      "descuento": 0
+    },
+    {
+      "appid": "3196220",
+      "nombre": "Stationeers: Supporters Marine Bobblehead",
+      "gratis": false,
+      "usd": 7.29,
+      "descuento": 0
+    },
+    {
+      "appid": "4842920",
+      "nombre": "Stationeers: Supporters Metallic Spray Paints",
+      "gratis": false,
+      "usd": 7.49,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Stationeers puts you in control of the construction and management of a space station to run by yourself or online with your friends. Complex atmospheric, electrical, manufacturing, agriculture, and gravitational systems require your thought and management at all times!",
+  "generos": [
+    "Acción",
+    "Indie",
+    "Simuladores",
+    "Acceso anticipado"
+  ],
+  "lanzamientoTexto": "12 DIC 2017",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "Stationeers",
+  "acerca": [
+    [
+      "p",
+      "Stationeers puts you in control of the construction and management of a space station to run by yourself in single player, or online multiplayer with your friends. Complex atmospheric, electrical, manufacturing, medical, agriculture, and gravitational systems require your thought and management at all times!"
+    ],
+    [
+      "p",
+      "Stationeers is designed for hardcore players who want a game that is systems oriented. Full utilization and optimization of these complex systems will only come from great knowledge and practice. The game presents a variety of science-based survival problems that you must address. Resource and time pressures will drive your initial designs, but the demands of a thriving station will guide you later."
+    ],
+    [
+      "h",
+      "Features"
+    ],
+    [
+      "p",
+      "Construction system rewards well-designed architectural, atmospheric, and electrical plans."
+    ],
+    [
+      "p",
+      "Atmospherics system for temperature, pressure, combustion, gas mixtures, water, and fire."
+    ],
+    [
+      "p",
+      "Physics on dynamic items in the world such as wall fatigue and explosive decompression."
+    ],
+    [
+      "p",
+      "Dangerous environments to explore & develop including exotic planets, and asteroid belts."
+    ],
+    [
+      "p",
+      "Deformable voxel terrain on worlds and asteroids that enhances mining and exploration."
+    ],
+    [
+      "p",
+      "Construct complex factories using machines, conveyors, and computers."
+    ],
+    [
+      "p",
+      "Ubiquitous logic system to automate every aspect of your base."
+    ],
+    [
+      "p",
+      "Write programs using Integrated circuits & assembly code to automate your systems."
+    ],
+    [
+      "p",
+      "Farm livestock and grow plants as a integral part of the station’s ecosystem."
+    ],
+    [
+      "p",
+      "Many aspects of the game offer full modding support via the Steam Workshop."
+    ],
+    [
+      "p",
+      "Designed from the ground up for multithreading to improve performance + scalability."
+    ],
+    [
+      "p",
+      "Space is empty and the planets are unforgiving to human life. You and your friends initially must decide how to meet your basic needs. Longer term, you will need to engineer solutions to power, heat, resource, and atmospheric problems. Build the most efficient systems you can by utilizing machines and programmable computers to develop automated systems."
+    ],
+    [
+      "p",
+      "Whether on a distant lonely planet, or deep inside an asteroid field, you control every aspect of building & running your station. Harvest nearby resources and use a wide range of tools to construct the ultimate station. Everything your station requires will be built and managed by you and your friends."
+    ],
+    [
+      "p",
+      "What do you do with all that ore you mine? Process it through machines and turn it into goods for more construction of course! There are lots of specialist machines to build and configure such as smelters, sorters, centrifuges, stackers, conveyors, fabricators and more."
+    ],
+    [
+      "p",
+      "Our robust, thriving community has been sharing their creations with us through the Stationeers Steam Workshop since 2017. Join us and build the future of tomorrow... today!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Cooperativo en LAN",
+    "Logros de Steam",
+    "Steam Workshop",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Estadísticas",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Danés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Finés",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7+ 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 2500K or AMD equivalent"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 660 2 GB or AMD equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "5 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7 4790K or AMD equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 970 or AMD equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "5 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/9281873dcfd3ad96684fa082fa788a4441575c80/ss_9281873dcfd3ad96684fa082fa788a4441575c80.600x338.jpg?t=1787270003",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/9281873dcfd3ad96684fa082fa788a4441575c80/ss_9281873dcfd3ad96684fa082fa788a4441575c80.1920x1080.jpg?t=1787270003"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/38e0bf38001b3b0ef414744c8c04981060998895/ss_38e0bf38001b3b0ef414744c8c04981060998895.600x338.jpg?t=1787270003",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/38e0bf38001b3b0ef414744c8c04981060998895/ss_38e0bf38001b3b0ef414744c8c04981060998895.1920x1080.jpg?t=1787270003"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/ss_bbb5426558352b250f896678554bf891c22b0065.600x338.jpg?t=1787270003",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/ss_bbb5426558352b250f896678554bf891c22b0065.1920x1080.jpg?t=1787270003"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/ss_e8d61bf5e558c9573ae9877bafd27bb730843ccb.600x338.jpg?t=1787270003",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/ss_e8d61bf5e558c9573ae9877bafd27bb730843ccb.1920x1080.jpg?t=1787270003"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/67c6f761aa8335bf3f5e1192f887deb7da59a817/ss_67c6f761aa8335bf3f5e1192f887deb7da59a817.600x338.jpg?t=1787270003",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/67c6f761aa8335bf3f5e1192f887deb7da59a817/ss_67c6f761aa8335bf3f5e1192f887deb7da59a817.1920x1080.jpg?t=1787270003"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/8350f81d9753102c5d31bf9e92497d781cf4ab39/ss_8350f81d9753102c5d31bf9e92497d781cf4ab39.600x338.jpg?t=1787270003",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/8350f81d9753102c5d31bf9e92497d781cf4ab39/ss_8350f81d9753102c5d31bf9e92497d781cf4ab39.1920x1080.jpg?t=1787270003"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/8450510bf4f4c48ba82e83d8f8becf7dc3a4795c/ss_8450510bf4f4c48ba82e83d8f8becf7dc3a4795c.600x338.jpg?t=1787270003",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/8450510bf4f4c48ba82e83d8f8becf7dc3a4795c/ss_8450510bf4f4c48ba82e83d8f8becf7dc3a4795c.1920x1080.jpg?t=1787270003"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/727edd339c0df84b953e5dced455dc7b7c887f30/ss_727edd339c0df84b953e5dced455dc7b7c887f30.600x338.jpg?t=1787270003",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/727edd339c0df84b953e5dced455dc7b7c887f30/ss_727edd339c0df84b953e5dced455dc7b7c887f30.1920x1080.jpg?t=1787270003"
+    }
+  ],
+  "web": "https://www.stationeers.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 28013,
+  "youtube": [
+    {
+      "id": "Z6EEEshHebc",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-15T01:46:20.852Z"
+}
