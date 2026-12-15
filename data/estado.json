@@ -1,157 +1,6 @@
 {
   "pool": [
     {
-      "id": "21fa282a0878b2c5",
-      "fuente": "PC Gamer",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
-      "link": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
-      "fecha": "2026-12-13T19:31:40.000Z",
-      "resumen": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
-      "contenido": "The following is an excerpt from chapter five of Knee-Deep in the '90s: The First-Person Shooter s That Defined a Decade by David L. Craddock, published here with permission from the author.\nThe book, which is available now from Amazon and Books 2 Read , covers the origin of the FPS genre through to the classics that came just before the turn of the millennium, including Half-Life, Quake 3, and Unreal Tournament, and is based on over 50 interviews conducted by the author over the past decade.\nAn excerpt from Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade Hype has surrounded Doom since before its release. Excited to build their next game, id Software's developers put out a press release in early 1993 that oozed hyperbole. \"Heralding another technical revolution in PC programming, Doom promises to push back the boundaries of what was thought possible on a 386sx or better computer,\" id declared in the first line of the now-infamous press release. \"You are one of four off-duty soldiers suddenly thrown into the middle of an interdimensional war! Wave after wave of demonic creatures spread through the research base where you're stationed. You must eradicate the enemy and find out where they're coming from. When you find out the truth, your sense of reality may be shattered!\"\nThe press release went on to rattle off groundbreaking features such as diminishing lighting; texture maps on every wall, floor, and ceiling (as opposed to Wolfenstein 3D's texture maps applied only to walls); \"incredible movie-like cinematic sequences\"; and a fully explorable, seamless world—1993 speak for open world design.\nEverything in the press release, including promises of a bold story and landmark multiplayer functionality, was astounding. But when id Software announced Doom to the world on January 1, 1993, they had one massive, glaring problem.\nYears later, John Romero reflected on broadcasting such lofty goals before writing so much as a single line of code. \"Incredibly, and perhaps a bit naively, we made a list of the technological wizardry we planned to create, and boldly stated in a press release in January 1993, that Doom would be a major source of productivity loss around the world. We truly believed it, and worked hard that year to make it happen. I don't recommend writing a press release at the start of your project, especially one like that.\"\nIn defense of id's boisterous and young developers, it was hard not to be excited for Doom. Their plans for the game had been in the works since late in 1992. Tom Hall was intent on delivering a storytelling experience that went beyond shooting everything that moved, and John Romero and John Carmack wanted to build a game engine that made environments feel three dimensional in a way their previous efforts had not.\nRomero and Carmack divided their workload. Carmack's primary focus was the game engine, while Romero concentrated on writing the tools necessary to get the most performance out of Carmack's tech. When he had an idea for a feature, he would either write it into the engine himself, or talk about it with Carmack, who would get it up and running.\nWhile the two Johns immersed themselves in all things technology, Tom Hall dreamed up a futuristic world of marines, monsters, and a desperate struggle to save the galaxy.\nOne of Romero's and Carmack's priorities was to determine what sort of view Doom would present. Yes, it would be first person, but the two Johns knew there were different \"flavors\" of first-person views. In September 2023, Romero hosted the first episode of his TikTok show, Archive Explorations, in which he dug into his treasure trove of materials to talk about their history. The premiere episode featured sketches of seven first-person viewpoints for Doom's engine to render; this let them consider the complexity and types of textures the engine would need to render.\nThis preliminary research was crucial. A baker doesn't bake a cake before rounding up ingredients. Similarly, deciding on a rendering method in advance would inform the engine's capabilities and how it should be written.\nThere was no question in Romero's and Carmack's minds that the engine would make a cutting-edge 3D game possible. In the decades since Doom's release, players, developers, and historians have debated whether the engine is 3D, or \"2.5D,\" meaning an engine that presents 3D actors (monsters, items, level geometry, and so on) derived from 2D data. Think of it as a balloon that starts deflated, but as it's \"rendered\"—as you inflate it—it takes on a three-dimensional appearance. Doom's engine would render that balloon in three dimensions, but its data still comes from a deflated, 2D state.\nThe debate over Doom being 3D or 2.5D boils down to technical details. For example, although the game has stairs and lifts, the rooms or platforms they connect are not directly above or below one another. One is plotted ahead of another. Similarly, you can't jump off a ledge if there's a monster below you, and even then, the monster is not technically below you. All of Doom's data is two-dimensional, no different than if it were drawn on a sheet of graph paper. That data breaks down to X and Y coordinates, and no two objects can occupy the same coordinates on a grid. Doom takes that data and inflates it to present every object in three dimensions.\nBut forget all of these technical details. Doom may not meet all the requirements of a true 3D game, but that boils down to semantics. If it looks and feels 3D, it might as well be 3D.\nKnee-Deep in the '90s: The First-Person Shooters That Defined a Decade is available now at Amazon and Books 2 Read .",
-      "categorias": [
-        "FPS",
-        "Games"
-      ]
-    },
-    {
-      "id": "922453ee7aa0e32f",
-      "fuente": "PC Gamer",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
-      "link": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
-      "fecha": "2026-12-13T18:41:21.000Z",
-      "resumen": "One of the best ideas they had for Deadly Shadows.",
-      "contenido": "I was raised on quest markers, but as I've matured, I've come to appreciate a game that just leaves you to figure stuff out on your own. The Thief series is peak figuring stuff out on your own, and I'm glad Nightdive's remaster doesn't change that.\nBut I'm always open to quality of life tweaks, particularly from modders, and I really dig the approach Athlon-x64 has taken with TDS HUD - Deadly Shadows Style Light Gem Compass . The whole thing is in the name: It adds an unobtrusive compass to the Thief remaster's HUD, anchored to the light gem and emulating the one in Thief 3: Deadly Shadows.\nThe two classic Thief games do already have an in-game compass that's been carried forward to the remaster. But it takes the form of an item in your inventory that you have to select, examine, then put away when you're done. I think I might still prefer this for my own gameplay⁠—I'm extremely vulnerable to \"friction is good\" arguments about crusty old games, and I like that this mechanic simulates actually pulling out a compass to look at it. I also just find myself too attached to Thief's hyper-minimalist UI to append something so significant to it.\nBut Thief is admittedly a game that already has a lot of friction in it, and it wasn't until I started really paying attention to the in-game compass that I really felt my mastery of Thief gameplay level up⁠—I could see this QoL tweak really helping someone get over the initial intimidation factor of Thief's massive levels, lack of objective markers, and gestural, deliberately unhelpful maps. I really appreciate that Athlon-x64 emulated the design language of Thief's remaster, rather than trying to copy Deadly Shadows' implementation wholesale.\nThief: Deadly Shadows has been more warmly reappraised in the years since it came out, much like Ion Storm stablemate Deus Ex: Invisible War. Its consolidation of the compass into the light gem has been regarded by fans as one of its strongest innovations on the Thief formula.\nYou can access Athlon-x64's mod via the Steam Workshop or the modder's GitHub page . At the time of writing, the Steam Workshop route does require two extra steps after subscribing: You have to copy the mod file from the workshop folder in your Steam directory and place it in the mods folder of your Thief Remastered installation. You then have to change a line in one of Thief Remastered's configuration files⁠—Athlon-x64 has the full instructions on the compass mod's Steam Workshop page.\nThankfully, fan mission support is already much smoother sailing in Thief Remastered: One click to subscribe, and they just show up in your in-game campaign list. If you're not playing the Steam version, or otherwise want to play FMs that haven't yet made it to the workshop, I put together a guide to installing FMs in Thief Remastered the old fashioned way⁠—even that is actually still easier than it was with the original game.\n2026 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
-      "categorias": [
-        "Sim",
-        "Games"
-      ]
-    },
-    {
-      "id": "1eeefb0cf56d0e97",
-      "fuente": "IGN",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Lee Majors, The Six Million Dollar Man Star, Dead at 87",
-      "link": "https://www.ign.com/articles/lee-majors-the-six-million-dollar-man-star-dead-at-87",
-      "fecha": "2026-12-13T18:31:48.000Z",
-      "resumen": "Lee Majors, the classic TV and movie star best known for The Six Million Dollar Man, has died at 87.",
-      "contenido": "Lee Majors, the classic TV and movie star best known for The Six Million Dollar Man , has died at 87.\nFaith, his wife, confirmed the news in a statement sent to People . She told the site that he was \"surrounded by love\" when he \"peacefully\" passed away Saturday, December 12, 2026.\n\"Lee and I shared nearly 32 years, and I will always be grateful for our time together and all that we shared. I will cherish those years forever,” she added. \"Lee's children join me in thanking everyone who loved him throughout his remarkable life, as well as the generations of fans who supported and admired him throughout his extraordinary career. Plans for a celebration of Lee’s life will be announced in the new year.\nFaith continued: \"Our family is deeply grateful for the outpouring of love, prayers, and support, and we kindly ask that our privacy be respected during this difficult time.\"\nMajors' career on screens big and small dates back to the 1960s, but he is no doubt most famous for earning the title of the Six Million Dollar Man in the '70s show of the same name. Running just shy of 100 episodes, the action sci-fi series followed astronaut Steve Austin, who is reassembled with bionic tech after a major injury, granting him extraordinary abilities.\nIn some ways, he was one of the earliest examples of a live-action superhero. Even if you've not seen a single episode of the trend-setting series, there's a good chance you've heard its iconic opening line: \"Gentlemen, we can rebuild him. We have the technology.\"\nBut Majors was more than just the Six Million Dollar Man. Amid the countless roles he picked up in the decades that followed that part, the action star picked up the role of Colt Seavers in '80s series The Fall Guy. The show followed a Hollywood stuntman who doubled as a bounty hunter, and it ran for more than 100 episodes. Ryan Gosling played a new version of the same character in 2024's movie remake, which carried the same The Fall Guy name and featured Majors in a brief cameo.\nRIP LEE MAJORS — who passed away yesterday at the age of 87.\nTHE SIX MILLION DOLLAR MAN (1973-78) https://t.co/OrUSVZ4Sqv\n— Michael Warburton (@For_Film_Fans) December 13, 2026\nHe also showed up in countless other movies and shows in the long list of projects listed on his resume. Highlights include Raven, Bionic Ever After?, Walker, Texas Ranger, Too Much Sun, Out Cold, Ash vs Evil Dead, Big Fat Liar, Weeds, and Steel. He can also be seen saving Santa's workshop in Billy Murray's Scrooged, but video game fans might recognize him as the voice of Big Mitch Baker in Grand Theft Auto: Vice City.\nMajors left a mark on TV and movie history. You can see how some are remembering him online with a few posts below.\n\"I’m having a hard time finding the words to say goodbye to Lee,\" The Bionic Woman actress Lindsay Wagner said in an Instagram post. \"Initially, Lee and I spent gruelling hours together filming The Six Million Dollar Man and The Bionic Woman. It wasn't until later, during the reunion movies when we had a more relaxed schedule, that our friendship really began to grow. Some of my fondest memories are from the years that followed, traveling and doing conventions together. I'd look over and see Lee smiling, chatting and enjoying his time with fans. Then he'd turn to me and ask, 'When's lunch?' That's the Lee I'll remember.\"\nSad to hear Lee Majors has passed away at 87.\nHe was a huge part of my childhood. I had The Six Million Dollar Man doll with the X-ray eye, probably a Bionic Man iron-on T-shirt, and I never missed an episode of The Fall Guy.\nHis cameo in Scrooged will hit harder this year. https://t.co/Fy2t8gZ2YL\n— The Sting (@TheStingisBack) December 13, 2026\nWe celebrate the life and career of Lee Majors, a #SagAftraMember since 1963. From ‘Big Valley’ to ‘Six Million Dollar Man’ and ‘Fall Guy,’ he inspired generations of viewers, and his legacy of work will continue to entertain audiences for years to come.\nhttps://t.co/eifUFPn60G\n— SAG-AFTRA (@sagaftra) December 13, 2026\nRest In Peace, Lee Majors! Any man of my age grew up with Mr. Lee Majors as his hero! SIX MILLION DOLLAR MAN was a massive hit for the 5 seasons it aired in the late 1970’s and I shared with Lee all the shenanigans I had to go through to see most episodes. The show aired on Sunday nights and my Dad, as a Baptist minister required us to attend Sunday night services. Often I would get home with only 15 minutes left of each episode and this was before VCR’S, video tape, etc. For the important episodes like Sasquatch, Fembots, I would heat up my thermometer and tell my folks I had a temperature, I was ill and I should stay home! This worked to great success and I saw many of my favorite episodes. It’s, 2019, I was entering an elevator in London and wasn’t paying attention, Lee & his wife Faith were alone in the elevator and upon seeing them, I panicked, “It’s Steve Austin” I said in my head! I stepped out of the elevator, almost in a panic, they were puzzled, the look on my face must have been revealing, it wasn’t subtle. I stepped back onto the elevator and stood in the back of the elevator, quiet. Did I mention that this was a gigantic service elevator?? I was quiet, but freaking out. The next day I stood in line to get my picture taken with Lee and then made my way over to his table and bought all his photographs, getting signatures on all of them. It took me a while to speak, When I tell you that this was the most nervous I had been in my adult life, I’m not exaggerating. I struggled to form words telling him what an influence he had on my work. One of my more popular characters, Cable, had a cybernetic eye and cybernetic arm, just as his character on Six Million Dollar Man. This dude had an impact. For others it was Fall Guy through the 80’s, Big Valley way before that, regardless, Lee owned a significant portion of considerable MACHO landscape in pop culture. Both Lee and his wife Faith were extremely patient with these stories! He wrote his numbe",
-      "categorias": []
-    },
-    {
-      "id": "f5586d2d0ab12802",
-      "fuente": "3DJuegos",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Ya no tienes excusa para no reclamar los juegos gratis de Steam y Epic Games Store. Hay una herramienta que lo hace automáticamente por ti",
-      "link": "https://www.3djuegos.com/pc/noticias/no-tienes-excusa-para-no-reclamar-juegos-gratis-steam-epic-games-store-hay-herramienta-que-hace-automaticamente-ti",
-      "fecha": "2026-12-13T20:02:00.000Z",
-      "resumen": "Si llevas unos cuantos años jugando en PC, es bastante probable que tengas decenas o incluso cientos de videojuegos en tu biblioteca de Epic Games Store que has conseguido gratis cada semana. Algo similar te puede haber ocurrido con Steam, GOG, Amazon Games y otros launchers de PC. No obstante, es muy posible que en más de una ocasión te hayas olvidado de reclamar algún título que te interesaba, especialmente durante la campaña navideña de regalos de Epic Games Store , cuando estas promociones solo duran 24 horas .\nFree Game Claimer es una extensión gratuita para navegadores que funciona en GOG, Amazon Luna, IndieGala y Epic Games Store. Haz click en la imagen para dirigirte a la página si quieres descargar la herramienta.\nAsí puedes reclamar juegos gratis de forma automática Esto mismo le ocurría a un desarrollador independiente conocido como spin311, que hace casi dos años decidió crear una herramienta con la que reclamar automáticamente los juegos gratis . Al principio era de uso personal, pero recientemente decidió compartir públicamente el código fuente del proyecto y lo ha convertido en una extensión para navegadores llamada Free Game Claimer , que está disponible tanto en Go",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "b962da92e29fafe7",
-      "fuente": "3DJuegos",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Los creadores de Atomic Heart quieren llevar la ciencia ficción a otro nivel. Su nuevo RPG multijugador presume de graficazos y combates espectaculares",
-      "link": "https://www.3djuegos.com/juegos/the-cube/noticias/creadores-atomic-heart-quieren-llevar-ciencia-ficcion-a-otro-nivel-su-nuevo-rpg-multijugador-presume-graficos-combates-espectaculares",
-      "fecha": "2026-12-13T18:47:00.000Z",
-      "resumen": "Cuando los creadores de un juego ‘singleplayer’ anuncian el estreno de un título multijugador, las reacciones no suelen ser las más amables. Sin embargo, es difícil estar enfadado después de lo que hemos visto sobre Atomic Heart: The Cube . Aunque es un claro desvío con respecto a lo que Mundfish había planteado en su obra debut, este shooter de ciencia ficción —que en realidad se define como un RPG de disparos— promete convertirse en uno de los grandes lanzamientos del género en los próximos años.\nEl ambicioso RPG multijugador de Atomic Heart Ha pasado algo más de un año desde que Atomic Heart: The CUBE se presentó por primera vez, pero en The Game Awards 2026 se estrenó su primer tráiler gameplay . Como puedes ver en el vídeo de arriba, lo que más llama la atención de este RPG de acción es que transcurre en un gigantesco cubo flotante capaz de alterar las leyes de la gravedad. Las distintas secciones que lo confirman giran como las de un cubo de Rubik, lo que significa que el escenario cambiará constantemente .\nCada rotación modificará la distribución de los biomas , los caminos que podemos recorrer e incluso los enemigos y jefes con los que combatiremos. Esto nos obligará a adap",
-      "contenido": "",
-      "categorias": []
-    },
-    {
-      "id": "6d1130a22b066f5b",
-      "fuente": "Gematsu",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "This Week’s Japanese Game Releases: Silver Palace, SUNSOFT is Back! Retro Game Selection 2, more",
-      "link": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-silver-palace-sunsoft-is-back-retro-game-selection-2-more",
-      "fecha": "2026-12-13T18:57:50.000Z",
-      "resumen": "Silver Palace for PlayStation 5, PC, iOS, and Android, and SUNSOFT is Back! Retro Game …",
-      "contenido": "Silver Palace for PlayStation 5, PC, iOS, and Android, and SUNSOFT is Back! Retro Game …\nSource",
-      "categorias": [
-        "PC",
-        "PS4",
-        "PS5",
-        "Switch",
-        "Switch 2",
-        "Xbox One",
-        "Xbox Series",
-        "Weekly Japanese Game Releases"
-      ]
-    },
-    {
-      "id": "2267c7ef14d5c1cf",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "28 Years Later, The X-Files’ Best Christmas Episode Is Still a Perfect Ghost Story",
-      "link": "https://www.polygon.com/x-files-how-the-ghosts-stole-christmas-special-28th-anniversary/",
-      "fecha": "2026-12-13T21:00:17.000Z",
-      "resumen": "Revisit The X-Files’ “How the Ghosts Stole Christmas,” a holiday ghost story starring Lily Tomlin and Ed Asner.",
-      "contenido": "The X-Files could do everything. While the series was primarily a sci-fi police procedural, the show’s take on the paranormal also encompassed metaphysics, mythology, and mysticism. It had a strong detective component , but there were also episodes that leaned heavily into the action genre. And, perhaps most surprisingly, The X-Files had a number of very successful comedic episodes. The show was so versatile that it could even pull off a good Christmas episode (or, perhaps, an X-Mas episode) .",
-      "categorias": [
-        "What to Watch",
-        "The X-Files",
-        "TV"
-      ]
-    },
-    {
-      "id": "4f8143fdd63966c9",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Fire Emblem: Fortune’s Weave Fans Need to Play This Epic RPG With a Massive Cast",
-      "link": "https://www.polygon.com/fire-emblem-fortunes-weave-suikoden-2/",
-      "fecha": "2026-12-13T20:00:17.000Z",
-      "resumen": "While you're waiting for story DLC, experience a cult-classic Konami RPG that has a lot in common with Fortune's Weave",
-      "contenido": "There's no way around it: Fire Emblem: Fortune's Weave got robbed of Best RPG honors at The Game Awards on Dec. 10, but there's still a lot to look forward to in the weeks ahead. Those who've purchased the Fortune's Weave expansion pass will be getting snazzy new outfits and several new playable characters on Dec. 16. But there's a longer wait in store for the expanded storylines of the other four Flame Lords. While you're waiting, now's a fantastic time to experience a cult-classic RPG that has a lot in common with Fortune's Weave — Konami's Suikoden 2.",
-      "categorias": [
-        "What to Play",
-        "Suikoden II"
-      ]
-    },
-    {
-      "id": "a9b4b0505f8290d0",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "27 Years Later, One of the Best Animated Sci-Fi Movies Ever Made Is Now on HBO Max",
-      "link": "https://www.polygon.com/the-iron-giant-streaming-hbo-max-december-2026/",
-      "fecha": "2026-12-13T19:00:17.000Z",
-      "resumen": "Brad Bird’s The Iron Giant is now on HBO Max. Revisit the animated sci-fi classic about a boy who befriends a giant robot during the Cold War.",
-      "contenido": "In 1968, writer Ted Hughes published The Iron Man , a modern fairy tale about the sudden arrival of a giant metal man of unknown origin. Despite his enormous size, the giant turns out to be a gentle presence after he befriends a young boy and defends Earth from an extraterrestrial dragon. Initially intended as a comforting sci-fi bedtime story for his children, the story gradually incorporated Cold War anxieties of radical empathy and unlikely friendship.",
-      "categorias": [
-        "What to Watch",
-        "The Iron Giant",
-        "Animation",
-        "Sci-Fi",
-        "New to Streaming"
-      ]
-    },
-    {
-      "id": "d7ecf9011f37c32c",
-      "fuente": "Polygon",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "CD Projekt Red Officially Reveals How The Witcher 4 Landed Lady Gaga",
-      "link": "https://www.polygon.com/the-witcher-4-lady-gaga-aurelia-interview-cdpr/",
-      "fecha": "2026-12-13T18:57:01.000Z",
-      "resumen": "Lady Gaga in The Witcher 4 is one of those inspired casting decisions that's too perfect. CDPR tells Polygon in a new interview how it came about.",
-      "contenido": "Lady Gaga in The Witcher 4 ? Of all the reveals at the Game Awards 2026 , it was arguably the biggest surprise. It is also, in hindsight, incredibly obvious — one of those perfect conjunctions of worlds that you see and realize just how much sense it makes.",
-      "categorias": [
-        "Interview",
-        "The Witcher 4"
-      ]
-    },
-    {
       "id": "f3e130ce11a1f9a6",
       "fuente": "PC Gamer",
       "idioma": "en",
@@ -195,18 +44,6 @@
       "categorias": []
     },
     {
-      "id": "66b28c6421edf9b2",
-      "fuente": "IGN",
-      "idioma": "en",
-      "oficial": false,
-      "titulo": "Kai Cenat Tells Entire Avengers: Doomsday Cast to 'Shut the F**k Up' During Chaotic Livestream",
-      "link": "https://www.ign.com/articles/kai-cenat-tells-entire-avengers-doomsday-cast-to-shut-the-fk-up-during-chaotic-livestream",
-      "fecha": "2026-12-13T19:39:57.000Z",
-      "resumen": "The cast of Avengers: Doomsday joined Kai Cenat for a chaotic livestream that included highlights like the actors being told to \"shut the f**k up\" and a moment that saw Robert Downey Jr. shut everything down by slamming his hands on the keyboard.",
-      "contenido": "The cast of Avengers: Doomsday joined Kai Cenat for a chaotic livestream that included highlights like the actors being told to \"shut the f**k up\" and a moment that saw Robert Downey Jr. shut everything down by slamming his hands on the keyboard.\nWith 22 million Twitch followers, 17 million YouTube subscribers, and a laundry list of previous celebrity collaborations, Cenat has established himself as one of the biggest streamers of the 2020s . His Marvel movie marathon , which saw him air 15 MCU movies for his massive audience, was hosted this past week before culminating in a giant group meeting between all of the Avengers themselves.\nVanessa Kirby, Pedro Pascal, Anthony Mackie, Chris Evans, Winston Duke, Wyatt Russell, Kelsey Grammer, Paul Rudd – you name it, and they were there. The lead-up to the event was filled with a number of ups as Cenat reacted to some of the biggest MCU reveals, but it was the loud, strange, and downright awkward moments that have the internet talking in the aftermath.\nDamn https://t.co/zNZheOuNrt\n— Kai Cenat (@KaiCenat) December 12, 2026\nKai Cenat Reacts to the OG Avengers Assemble https://t.co/7Cbb5SFpwC\n— HustlerRelic (@needlessrelic16) December 10, 2026\nLet's get one thing straight: Cenat is no stranger to chaotic – and often planned – livestream highlights. For many, the appeal is his ability to crank things up to 11 to create clip-able highlights that his viewers will talk about for months and, naturally, share on social media. An MCU movie marathon with one week before Avengers: Doomsday was par for the course, with the various Marvel-themed sets in his room only adding to the theatrics.\nOne moment that caused a stir online was when the streamer started making his case to be in a future superhero movie. Mackie, an MCU veteran and the Captain America leading the Avengers in this week's movie, wasn't impressed by Cenat's acting chops.\n\"[Marvel Studios boss Kevin Feige] told me to be in the movie!\" the streamer said.\n\"No, you're a bad actor,\" Mackie said with a smile. \"You're good, but you're a really bad actor.\"\nAnthony Mackie tells Kai Cenat he's \"a bad actor,\" so Kai auditions with \"To me, my X-Men!\" and the whole Marvel cast goes crazy 😭🔥 https://t.co/4FZGg21p6z\n— Mitch Clipzz (@mitch_clipzz) December 12, 2026\nMost of the clips making their way through X/Twitter came from the big cast meetup toward the end of the marathon. The next one we'll look at is the one that most are talking about.\nAfter the 20 movie stars settled in, Cenat started asking the group different questions. Some, such as \" What's your favorite Marvel movie? \" were simpler. When he tried to ask another but couldn't talk over mingling actors, he said, \"I don't want to be rude by telling everybody to be quiet.\" The group gave him permission to ask for everyone to lower the volume, but judging by their reactions, nobody really expected what came next.\n\"All right, everybody, shut the f**k up!\" he yelled. \"Shut the f**k up!\"\nHe then quickly followed the sudden demand with a smile and an \"I'm sorry.\" It's still quite a pretty jarring moment, with the internet analyzing how Sebastian Stan, Channing Tatum, and more reacted in the aftermath.\nNO WAY KAI CENAT REALLY JUST TOLD A ROOM FULL OF AVENGERS TO STFU 😭😭 https://t.co/2Z0rb4Zjet\n— AMP Archive (@ArchiveAMP) December 12, 2026\nThis was SO hard to watch. The cast really didn't deserve this weird ass meet with Kai Cenat.\n@KaiCenat wtf were you even doing??? https://t.co/izJHlHjowQ\n— ໊ (@zerowontmiss) December 13, 2026\nI’ve watched that Kai Cenat video about 10 different times and it’s Vanessa Kirby and Chris Evans who have the saddest reactions. Visible regret.\n— Gizmo 🏳️‍⚧️🇵🇸 (@basedgizmo) December 13, 2026\nThe last viral moment we'll look at is almost maybe the funniest. Just as the room quieted toward the end of the weeklong marathon, Cenat welcomed one finale guest into the streaming setup: Doctor Doom himself. Downey Jr. entered the room to cheers before taking a front-row seat with the streamer.\nHe greeted his fellow Marvel actors before Cenat then told him that there are almost \"half a million people watching\" the broadcast. The Iron Man star then does maybe the funniest thing imaginable: He shuts down the stream by pounding his fingers on the keyboard. Even if the moment was planned, it's generated millions of views online.\n\"Bro, what up with this whole set-up?\" Downey Jr. said before delicately placing his first finger on a key.\nRobert Downey Jr. has ended Kai Cenat’s stream. https://t.co/0DJDjyAL0j\n— Cosmic Marvel (@cosmic_marvel) December 12, 2026\nYOOOO HE ENDED MY STREAM BRUH\n— Kai Cenat (@KaiCenat) December 12, 2026\nMarvel has flooded the internet with clips , teasers , and other collaborations in the weeks leading up to Avengers: Doomsday's December 18 release, and as the days count down, it's probably only going to get worse. If you can't get enough, you can see all of the most important events that happened after Avengers: Endgame . You can also see how directors the Russo Brothers channeled MF DOOM for another recent teaser .\nPhoto shared by Kai Cenat on X/Twitter .",
-      "categorias": []
-    },
-    {
       "id": "477865c60ca373d7",
       "fuente": "3DJuegos",
       "idioma": "es",
@@ -229,20 +66,6 @@
       "resumen": "Update: \"First look\" scheduled for April.\n:\nFollowing rumours and stories, we've now got an official confirmation that The Simpsons Hit & Run will be getting a remaster in summer 2027 .\nRead the full article on nintendolife.com",
       "contenido": "",
       "categorias": []
-    },
-    {
-      "id": "bf3df988629f54f3",
-      "fuente": "Eurogamer España",
-      "idioma": "es",
-      "oficial": false,
-      "titulo": "Si en Let's Go elegiste a Pikachu o a Eevee, ahora los dos decoran ratón, teclado, cascos y alfombrilla",
-      "link": "https://www.eurogamer.es/si-en-lets-go-elegiste-a-pikachu-o-a-eevee-ahora-los-dos-decoran-raton-teclado-cascos-y-alfombrilla",
-      "fecha": "2026-12-13T19:00:00.000Z",
-      "resumen": "Pok&eacute;mon cumple 30 a&ntilde;os este a&ntilde;o y Razer lo est&aacute; celebrando con varias ediciones especiales de sus perif&eacute;ricos, como las de Charizard, Gengar o la pareja formada por Espeon y Umbreon. La nueva propuesta llega con los dos compa&ntilde;eros de Pok&eacute;mon Let's Go en la Razer Pikachu & Eevee Collection , un pack en tonos rosas que re&uacute;ne cuatro perif&eacute;ricos con su ilustraci&oacute;n, que son el rat&oacute;n Cobra, los auriculares Kraken V4 X, el teclado Ornata V3 Tenkeyless y la alfombrilla Gigantus V2 en tama&ntilde;o mediano.\nLeer más",
-      "contenido": "",
-      "categorias": [
-        "Tecnología"
-      ]
     },
     {
       "id": "681053f84a385b0e",
@@ -6485,13 +6308,458 @@
       "resumen": "Firefight and Theatre Mode coming December 15th.\nWho's ready for a Halo: Campaign Evolved update? The upcoming winter patch arrives on Tuesday, December 15, bringing the highly requested Firefight mode, Theatre Mode, new enemies and maps, alongside a handful of quality-of-life fixes.\nHalo Studios has revealed a whole bunch of details about Firefigh, the series' staple PvE wave-survival mode, giving us a look at this new iteration on Halo: Campaign Evolved. It's also mentioned here that Firefight Classic will be just one of nine Firefight mode variants.\nRead the full article on purexbox.com",
       "contenido": "",
       "categorias": []
+    },
+    {
+      "id": "f3c0466b75ca649a",
+      "fuente": "Rock Paper Shotgun",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "As s&box goes free-to-play, its creator Garry Newman is yet to figure out how to properly monetise it, but he's okay with that: \"I'm happy to just break even\"",
+      "link": "https://www.rockpapershotgun.com/as-sbox-goes-free-to-play-its-creator-garry-newman-is-yet-to-figure-out-how-to-properly-monetise-it-but-hes-okay-with-that-im-happy-to-just-break-even",
+      "fecha": "2026-12-15T20:22:30.000Z",
+      "resumen": "The follow-up to the ever-popular physics sandbox Garry's Mod , s&box , notoriously got off to a rough start when it launched earlier this year. From AI slop to those pretty ugly sausage characters, it just wasn't working for a lot of people. In October, as part of a remedy to this, developer Facepunch announced s&box would be going free-to-play , amongst a suite of other changes, and today is that day!\nRead more",
+      "contenido": "",
+      "categorias": [
+        "Auditory",
+        "Bird view / Isometric",
+        "First person",
+        "Multiplayer Competitive",
+        "Multiplayer Cooperative",
+        "PC",
+        "s&box",
+        "Sandbox"
+      ]
+    },
+    {
+      "id": "2d5f452fcbdde092",
+      "fuente": "3DJuegos",
+      "idioma": "es",
+      "oficial": false,
+      "titulo": "Si estás suscrito a Amazon Prime, puedes jugar gratis a uno de los nominados a GOTY en los Game Awards 2026",
+      "link": "https://www.3djuegos.com/juegos/007-first-light/noticias/estas-suscrito-a-amazon-prime-puedes-jugar-gratis-a-uno-nominados-a-goty-game-awards-2026",
+      "fecha": "2026-12-15T20:45:58.000Z",
+      "resumen": "Lo de las grandes compañías regalando juegos en época navideña ya se ha convertido casi en una costumbre anual. Y no decimos esto porque Epic Games vaya a empezar dentro de muy poco con su calendario de adviento, sino porque Amazon Prime acaba de sorprender a sus suscriptores con un regalo de primera categoría: 007 First Light . El juego está disponible para todos los usuarios del servicio sin ningún coste adicional.\nEl juego ya está disponible a través de Luna , el servicio en la nube gestionado por la gigante del ecommerce. Esto quiere decir que no necesitamos un equipo potente o una videoconsola y que podemos ejecutarlo a través de cualquier dispositivo capaz de conectarse a la plataforma , incluidos televisores inteligentes compatibles. Puede que para algunos esta sea una alternativa algo menos interesante, pero desde luego casa bien con un juego como 007 First Light que está basado en una saga tan importante en la cultura popular.\nLo cierto es que el catálogo de Luna se está volviendo bastante competitivo. El servicio ofrece versiones digitales de juegos de mesa, pero también títulos superventas de la talla de Alan Wake 2, Kingdom Come: Deliverance 2 o el mismo 007 First Light",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "352a63d9ca8e79bc",
+      "fuente": "3DJuegos",
+      "idioma": "es",
+      "oficial": false,
+      "titulo": "\"Teníamos 4 milisegundos para revisar cada enlace\". La guerra de LaLiga contra las VPN sigue adelante y Proton anuncia que apelará ante la justicia española",
+      "link": "https://www.3djuegos.com/tecnologia/noticias/teniamos-4-milisegundos-para-revisar-cada-enlace-guerra-laliga-vpn-sigue-adelante-proton-anuncia-que-apelara-justicia-espanola",
+      "fecha": "2026-12-15T20:01:53.000Z",
+      "resumen": "En más de una ocasión los esfuerzos de LaLiga por acabar con la piratería en el fútbol español han sido catalogados como desproporcionados. Si bien la organización tiene un objetivo legítimo, los bloqueos a páginas web que se llevan a cabo cada fin de semana han provocado numerosos daños colaterales con bloqueos a dominios que nada tenían que ver con la emisión no autorizada de partidos. No conformes con esto, la organización incluso inició una guerra contra los proveedores de VPN . Estos servicios permiten esquivar los bloqueos, algo con lo que no está de acuerdo la gestora de la categoría más alta del fútbol español.\nProton acusa a LaLiga de hacerlo todo tarde y mal Ahora la justicia española le ha dado la razón a LaLiga y ha ordenado a Proton a que cumpla con los bloqueos sugeridos por la organización. \"Un juzgado español ha ordenado a Proton a cumplir con las peticiones de LaLiga y bloquear todas las webs que solicite la organización. La justicia admite que 'estas listas pueden cometer errores', pero nos ordena a que bloqueemos las webs igualmente\", dice la empresa suiza de seguridad a través de sus redes sociales . El órdago llegó una frase después con un simple \" vamos a apel",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "737685d8537b8ec8",
+      "fuente": "3DJuegos",
+      "idioma": "es",
+      "oficial": false,
+      "titulo": "Llevo 15 años comprando juegos en esta tienda de PC y siempre que puedo la recomiendo. Hoy puedes conseguir más de 600 juegos de su catálogo por menos de 200 euros",
+      "link": "https://www.3djuegos.com/pc/noticias/llevo-15-anos-comprando-juegos-esta-tienda-pc-puedo-recomiendo-hoy-puedes-conseguir-600-juegos-su-catalogo-200-euros",
+      "fecha": "2026-12-15T19:16:03.000Z",
+      "resumen": "El 27 de noviembre de 2011 compraba por primera vez en GOG. En realidad, lo más apropiado sería decir que me llevé gratis algunos clásicos del rol como Ultima IV: Quest of the Avatar o aventuras del nivel de Beneath a Steel Sky . Y desde entonces no he faltado a mi cita con esta tienda digital que, en sus orígenes, se dedicaba a rescatar del olvido grandes juegos del pasado para hacerlos funcionar en equipos modernos, pero que ahora también distribuye y vende videojuegos actuales como una más. ¿Por qué te cuento todo esto? Básicamente porque acaban de empezar las rebajas de invierno en GOG , y con ellas, más de 9.000 juegos de PC están de oferta .\nHay juegos de todos los estilos y géneros; clásicos y más actuales, con el añadido de que GOG no tiene DRM, lo que significa que si compras el juego, es tuyo para siempre. Aquí podría recomendarte grandísimos CRPG como el genial Pathfinder: Wrath of the Righteous - GOTY que cuesta sólo 9,99 euros, curiosidades como Cold Fear , el juego de terror con el que Ubisoft desafió a Silent Hill , que puedes comprar por algo menos de 5 euros , o incluso juegos de acción tan potentes como Sleeping Dog Definitive Edition por sólo 2,99 euros .\nCold Fe",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "3bd519fa0759a872",
+      "fuente": "3DJuegos",
+      "idioma": "es",
+      "oficial": false,
+      "titulo": "Todo el mundo recuerda Hit & Run, pero la auténtica joya perdida fue el juego de un insecto que quería cambiar cómo se hacían Los Simpson",
+      "link": "https://www.3djuegos.com/juegos/the-simpsons-hit-run-2027/noticias/todo-mundo-recuerda-hit-run-autentica-joya-perdida-fue-juego-insecto-que-queria-cambiar-como-se-hacian-simpson",
+      "fecha": "2026-12-15T18:31:56.000Z",
+      "resumen": "Tres años antes de que The Simpsons: Hit & Run se convirtiese en todo un fenómeno por dejarnos pasear por Springfield con total libertad , hubo quienes quisieron llevar la idea mucho más allá. Justo cuando los gráficos 3D empezaban a permitirlo, querían ver todo aquello que Los Simpsons no enseñaban, desde qué veía Homer cuando se sentaba en el sofá hasta qué se escondía debajo de su nevera.\nAprovechando aquella historia de la Casa Árbol del Terror en la que Homer viajaba a un mundo en 3D, Red Lemon Studios decidió recrear en Dreamcast la casa al completo y que la recorriésemos como si fuese un Toy Story 2 , enfrentándonos a ella en miniatura. La idea era cojonuda, sí, pero se pasaron de frenada con su presentación.\nEl videojuego que quería cambiar cómo se hacían Los Simpson A aquella primera demo conceptual la llamaron The Simpsons: Bug Squad! y, cambiando por completo nuestra percepción de la casa, nos ponía a pasear por suelos y encimeras mientras veíamos cómo Homer se paseaba por la casa o Bart se ponía a ver un capítulo de Rasca y Pica. Su mayor problema fue que nosotros no éramos ninguno de aquellos personajes. Por alguna extraña razón, decidieron que seríamos una cucaracha .",
+      "contenido": "",
+      "categorias": []
+    },
+    {
+      "id": "d2c239d43ee0e7ec",
+      "fuente": "GameSpot",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "GTA 6 Gets A $10 Discount On PS5",
+      "link": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
+      "fecha": "2026-12-15T20:29:46.000Z",
+      "resumen": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5.\nAmazon's Woot is currently selling the PS5 edition for $70, which is $10 off its normal $80 price point. One key thing to know about this deal, however, is that it includes a digital code only--there is no game box.\nThe fine print on Woot's website states, \"The digital key to authorize and register your game will be delivered to you as the TRACKING NUMBER\" for your purchase.\" The tracking number will come by email from Woot within 1-2 days after purchase. If you're OK with all of that, you can save $10 versus buying the game digitally on the PlayStation Store for PS5.\nGet at Woot\nThe \"physical\" version of GTA 6 also doesn't include a disc, but you get a game box and a poster. For people buying the game from Woot for this deal, they can spend 99 cents to buy a double-sided Leonida poster directly from Rockstar .\n$10 might not sound like much of a deal, but the game hasn't been discounted before. The discount also brings the price down to the current going-rate for AAA games, at least for now until other publishers go up to $80 as well .\nF",
+      "contenido": "",
+      "categorias": [
+        "Gaming,News"
+      ]
+    },
+    {
+      "id": "d643919875e2280e",
+      "fuente": "GameSpot",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts",
+      "link": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/",
+      "fecha": "2026-12-15T19:49:55.000Z",
+      "resumen": "Microsoft will begin the process of spinning off Xbox in 2027, according to a prediction from Rhys Elliott of Alinea Analytics.\nHe said he believes 2027 will be the year that \"Microsoft stops pretending Xbox is a console business and starts treating it as what it already is: a publisher. And a damn good one at that.\"\nElliott went on to say that he agrees with Xbox co-founder Seamus Blackley's position that Xbox CEO Asha Sharma was hired to become a \"palliative care doctor\" whose job is to lay Xbox to rest.\n\"The deeper issue for Xbox is that its parent company is a tech giant, and a hits-driven entertainment business really isn’t compatible with that--amplified by the fact that the new CEO is chasing margins above all else, with [monthly active users] as a North Star,\" Elliott added.\nThe analyst added that Xbox is already operating like a multiplatform publisher because it releases its games with the most moneymaking potential on competing storefronts and platforms, and only makes \"lower-stakes\" games exclusive.\nElliott said if Xbox were to be spun out to become its own company, it would be free from trying to compete with Microsoft's more lucrative businesses like Azure or Windows.",
+      "contenido": "",
+      "categorias": [
+        "Gaming,News"
+      ]
+    },
+    {
+      "id": "53f35cc28faa948b",
+      "fuente": "PC Gamer",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+      "link": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+      "fecha": "2026-12-15T20:18:58.000Z",
+      "resumen": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
+      "contenido": "Epic Games chief operating officer Daniel Vogel stirred things up recently by saying the \"decomposable features\" of Grand Theft Auto 6 are not \"out of the reach of AI,\" and further, that the process of creating such an experience would be relatively simple and quick.\nVogel said on December 11 that the release of OpenAI's GPT-6.3 Astra \"marks a turning point in how 3D content is made.\"\n\"With models at this level, we’re watching a fundamental shift in artistic expression,\" Vogel wrote on X . \"We’re moving from hands on a mouse and keyboard to manually sculpt, push vertices, and texture, to a workflow where creativity is expressed first through sketches, quick paintings, or words (spoken or typed) and translated into assets by AI. Iteration then happens through paintovers, markups, or further conversation with the model.\"\nAfter claiming that \"traditional artists\" aren't speaking out in support of generative AI because of \"social pressure campaigns initiated by people not interest[ed] in an honest discussion on the merits,\" Vogel continued, \"Internally, a lot of artists are genuinely excited about working this way because the path from creative vision to seeing it on screen is shortened, and the ability to go deep on details is no longer limited by time, but by vision and creativity.\"\nIn response, one user pointed out that Grand Theft Auto 6 took roughly 10 years to build, and speculated that Astra 6.3 could do the job in two. Vogel, though, seemed to think AI could do it much more quickly: \"You’d probably want to start in February or March and then ship a few months later. Human validation of fun with a game of that size is probably the only thing that will require [a] meaningful number of people.\"\nNot everyone accepted Vogel's claims unquestioningly; in response to his second post, another user wrote, \"The fact that you legitimately believe AI has even a fraction of the ability it takes to create an incredible game like GTA6 just truly shows how out of touch and delusional you AI obsessed weirdos are.\"\n\"GTA is a masterpiece of decomposable features, but none of them are out of reach of AI,\" Vogel replied . \"On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe.\n\"I’m leaving a few months after to hone the fun and with a large enough fleet of agents and hardware, you should be able to iterate on the whole game holistically and very quickly.\"\nThe capabilities of generative AI have advanced in leaps and bounds in recent months and years, but I do think Vogel may be overestimating its capabilities: It reminds me a bit of Elon Musk's promise of a Grok-generated \"full-length movie of The Odyssey that is historically accurate and true to the art of Homer\" before the end of 2026, which—with 16 days left in the year—resolved into a seven-minute video that's most notable for the breathtaking void of artistic vision it represents.\nMore, though, I'm thinking of the words of Manni L. Perez, who won Best Performance at the 2026 Game Awards for her portrayal of Lucia in Grand Theft Auto 6:\n\"Seeing how great this cultural phenomenon, GTA, has become, I truly believe that it's a testament of what happens when actual artists, real people, real creatives, come together and collaborate on something. Not just systems, not just AI, but people.\"\nPerez isn't the only one who believes in the essential artistry of human creators: In an interview with The Game Business earlier this year, Take-Two Interactive chief Strauss Zelnick called the idea of an AI-generated Grand Theft Auto game \"a laughable notion.\"\nKwizly poll: How many games did you finish this year? Grand Theft Auto 6 GTA 6 guide : One-stop info shop\nGTA 6 map : The full Vice City tour\nGTA 6 cheats : A complete list\nGTA 6 radio : All the songs and stations\nGTA 6 romance : How to keep a strong bond",
+      "categorias": [
+        "AI",
+        "Software"
+      ]
+    },
+    {
+      "id": "b0b8b45c4764fc45",
+      "fuente": "PC Gamer",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+      "link": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+      "fecha": "2026-12-15T19:07:27.000Z",
+      "resumen": "\"Game development is a completely different world to how it was six months ago,\" says Facepunch Studios founder Garry Newman.",
+      "contenido": "Garry's Mod successor s&box had a rough launch back in April: riddled with bad reviews, lambasted by complaints about AI slop, and weighed down by the backlash to its odd-looking player characters, which resembled offputting sentient sausages.\nSince then, Facepunch Studios founder Garry Newman has been working to turn the ship around by addressing player complaints ( often at great length ), improving the platform's engine, deep-sixing the sausage people, and making s&box free to play much earlier than planned: today, in fact. You can get s&box for free on Steam as of this morning.\nVia email, Newman answered a few questions about player feedback to s&box's recent changes, what players can expect in the future, and the death of the platform's sausage mascots.\nI have lightly edited a few responses below, mostly for formatting purposes.\nPC Gamer: Have you seen positive results yet from all the changes you've been making to s&box?\nGarry Newman : I think the new menu is a lot less offputting. The player models are a lot less offputting. The engine is up to 10x faster. And the player count has gone from fuck all to two fuck alls.\nWhat have the community reactions been toward your changes?\nIt's all been very positive. It's weird. After the year we've had, now people are being nice to us and I don't really trust it. I keep reading the reviews to figure out if it's part of some elaborate troll.\nOur [recent] reviews have completely turned around. From totally negative to totally positive.\n\"People really hated the citizen player [sausage] model and really celebrated when we got rid of it. One review asked us to bring it back so we could kill it again.\" What other changes do you have planned?\nWe're just going to iterate at this point. There's never any real grand plan, just a bunch of avenues we want to explore.\nWe have a lot of vague desires about what to do with the engine. We're really grateful to Valve for letting us use the Source 2 engine. But we've kind of outgrown it. We've already replaced every major system with our own implementations. We'd like it to go fully independent at some point so we can lift the restrictions we currently have with Valve's licensing—so anyone can do anything with it.\nWhat is the community requesting most?\nGarry's Mod. They want it to be Garry's Mod 2.\nGarry Newman\nGarry's Mod. They want it to be Garry's Mod 2. I think we've done a pretty good job of providing that so far. There's always more work to do but I'm really kind of happy with how it's turned out.\nOne of the things about GMod that was so appealing was that making games felt very achievable for people: you could see a Prop Hunt game or Trouble in Terrorist Town and the feeling was, \"Oh, I could make something myself\". Do you feel like s&box is feeling that way to people? Are there any plans to make it more user-friendly if not?\n[s&box is] way more user friendly to make games in than GMod. I mean, that's the world we live in now. You don't need Garry's Mod or s&box or Unity or Unreal or Roblox to make a game now. You type \"Make me a game about grooming ponies\" in a box and eight minutes and $0.06 later you have got a game that you have \"made\". They don't need us for that anymore.\nGame development is a completely different world to how it was six months ago. We don't really know where it's going to land. We probably made an easy and fun to use game engine at the worst time in human history.\nYou semi-removed the sausage characters (players can still use them though). Have the new versions been well received?\nYeah the citizens are way more popular now they're dead. I don't think people like the new Human models as much as they hated the Citizen, really. I do get it now. When I was implementing the human model I spent a couple of days testing the animations in third person.\nAnd then I accidentally spawned a citizen and I was like: FUCK ME! I saw it with fresh eyes, I saw it how everyone else saw it. It was horrible.\nOnce I decided we'd get rid of it I saw a lot of upsides. Like guns could be the right size instead of twice the size, and they would fit in cars.\nWithout the sausages, what is the face of s&box? GMod had G-Man, do you need a new mascot or lead character?\nYeah, it does make me sad that we lost some of our identity. I don't feel like we're great as a company at creating identity and character like that, and we had a bit. But the identity was almost universally offputting so it had to go.\nI would love us to have more identity but last time I picked a mascot I picked the sausage, so I think we'll take it easy on that for now.\nIf you'd run into the same sort of negative reviews and playercounts when Garry's Mod's launched that you got when s&box launched, do you think you'd have continued developing it?\nYeah I think so. I'd have felt a duty to the people who had bought it and not refunded to keep developing. It can be soul crushing and demotivating, but I recognise that pattern in myself now. I get sad for a couple of days, despondent and I don't see anything positive. Then I wake up with a plan. Just out of nowhere.\nThis isn't really that new to us, we had the same thing with Rust where we took the hard decision to re-write the whole thing and everyone hated it at first.\nWith s&box going free to play, do you expect you'll sell any add-ons later, DLC, microtransactions, etc?\nWell, yeah, I guess from a business point of view we have to make money somehow. My assumption is that if we can build up the playerbase then it'll be a lot easier than trying to break even from just 1,000 players.\nI'm always kind of interested to find symbiotic relationships with the community for this stuff, so I feel less scummy about it. I like that we sell community cosmetics and they make a bunch of money from that. I love finding relationships like that.\nIt's always going to be about finding the balance with this stuff. I don't want to take the piss. I'm happy to just break even.",
+      "categorias": [
+        "Platforms",
+        "Software"
+      ]
+    },
+    {
+      "id": "9cec9b41b6aa721c",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "HBO's Harry Potter Reportedly Cost a Whopping $200 Million for Its First Season Alone",
+      "link": "https://www.ign.com/articles/hbos-harry-potter-reportedly-cost-a-whopping-200-million-for-its-first-season-alone",
+      "fecha": "2026-12-15T18:32:04.000Z",
+      "resumen": "The first season of HBO's Harry Potter TV series reportedly cost a whopping $200 million to produce.",
+      "contenido": "The first season of HBO's Harry Potter TV series reportedly cost a whopping $200 million to produce.\nAccording to Variety , HBO spent roughly $25 million per episode on the first season of the show, coming out to a total of $200 million for the whole season. HBO boss Casey Bloys wouldn't confirm or deny the figure to the outlet, but did say the budget was comparable to the third or fourth season of a show like Game of Thrones. However, they are keen to keep spending on future seasons, because they believe the creatives have delivered a worthwhile series.\n“It’s a little scary at this point to say, ‘All right, we’re going to bet on this,’” said Bloys. “But I have the benefit of having seen all the episodes. We’re already producing Season 2, so I’m very comfortable with our bet at this point. But not to say it’s not nerve-racking, because it’s a lot of money for sure.”\nBloys also went on to say that there were definitely places they could've saved some money when it came to building out the world of Potter, but it's not in HBO's interest to cut corners. This is a network known for producing blockbuster entertainment for the small screen, and Harry Potter already has an expectation for having a premium feel.\n“You can see the care and the detail on the screen — and obviously the money that requires,” he said. “Could you have saved some money? Sure. But we’ve worked at this scale in television for a long time, so I would say that we’ve got expertise at producing tentpole television.”\nVariety raised a reasonable concern, though. This season was greenlit and produced under previous Warner Bros. leadership. Now, Skydance owns everything, and is looking to cut costs wherever it can to pay back its massive debts. They've laid off numerous employees and restructured important divisions, such as DC Studios , in the name of saving some dough. If the Harry Potter team isn't being frugal, could it suffer some cuts or outright cancelation?\nBloys says no, because Skydance CEO David Ellison loves the show himself.\n“David has seen all the episodes and thinks it’s fantastic,” he says. “That’s not the place people are looking to cut costs. That wouldn’t make sense. So no, there’s been not even an idea of that.”\nHarry Potter will begin its run on HBO next week on Christmas Day. It will start with a two-episode premiere and then roll out weekly for six weeks. A second season based on the Chamber of Secrets book is already in production , but no release date has been given. HBO has stated that they don't expect the show to be released annually , so it's unclear what the exact cadence will be for Harry Potter going forward. Given this show is about a group of kids, there is some urgency to keep things moving, and the hope is that they'll finish the series within 10 years.",
+      "categorias": []
+    },
+    {
+      "id": "878a9642d9a7c9d5",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Exodus: Here’s What Comes in Each Edition",
+      "link": "https://www.ign.com/articles/exodus-game-where-to-buy",
+      "fecha": "2026-12-15T18:22:05.000Z",
+      "resumen": "",
+      "contenido": "Exodus is set to release on PS5, Xbox Series X|S, and PC on April 7 . Published by Wizards of the Coast, Exodus is a single-player action-RPG set in a new sci-fi universe. Basically, you run a crew of space-faring explorers and travel the galaxy, making allies and fighting enemies (you know, like Mass Effect). It’s available for preorder now in two editions ( see it at Amazon ) , with a preorder bonus and a demo for those who want them. Read on for the details.\nExodus - Standard Edition\nPS5\nGet it at Amazon - $69.99 Get it at Best Buy - $69.99 Get it at GameStop - $69.99 Get it at PS Store (digital) - $69.99 Xbox Series X|S\nGet it at Amazon - $69.99 Get it at Best Buy - $69.99 Get it at GameStop - $69.99 Get it at Xbox Store (digital) - $69.99 PC\nGet it at Steam - $69.99 Get it at Epic - $69.99 The standard edition comes with the game and the preorder bonus (see below). Physical copies come with an exclusive Secret Lair X Exodus promo card. If you buy from Amazon, you’ll also get the exclusive game cover pictured above.\nExodus - Digital Deluxe Edition Get it on PS5 - $79.99 Get it on Xbox - $79.99 Get it on PC: Steam | Epic - $79.99 The digital-only deluxe edition comes with the game, as well as the following digital extras:\nExodus Original Soundtrack Mini Digital Art Book Eight cosmetics - Lion’s Mane Wool Outfit, Salvager Nines Outfit, Deluxe AEGIS Suit, Salt Deluxe Companion Suit, Suliman Deluxe Companion Suit, Phaedra Deluxe Companion Suit, Tom Deluxe Compaion Suit, Elise Deluxe Companion Suit Exodus Preorder Bonus Preorder any version of Exodus, and you’ll receive the following in-game items:\nOnce and Future Traveler Aegis Suit Aslan Racing Jacket Exodus Demo Is Live Now Get it for PS5 Get it for Xbox Get it for PC: Steam | Epic Want to kick the tires on Exodus before you buy it? You can download and play the demo now for free. It’s a self-contained mission that offers a “slice of the full experience; some in-game features may differ from the final game. Saved data from this demo cannot be carried over into the full game.”\nThe demo mission description reads as follows: “The Kay need you. Suliman Tenjin seeks your help to free the Awakened frogs enslaved on Khonsu by your half-brother Gideon's forces. Fight alongside the deadly assassin to reclaim the orbital array shielding your homeworld and earn his alliance.”\nAmazon-Exclusive Cover Physical copies sold by Amazon come with an Amazon-exclusive cover. You can see both covers above, and buy elsewhere if you like the standard cover better.\nWhat Is Exodus? Exodus is a new single-player sci-fi action-RPG in the vein of Mass Effect. It’s developed by a new studio called Archetype Entertainment that’s led by people who worked for BioWare for many years. James Ohlen is the founding studio head, and he worked on games like Star Wars: Knights of the Old Republic, Dragon Age: Origins, and Mass Effect.\nIn Exodus, you play as Jun Aslan, a Salvager travels around the galaxy, exploring ancient ruins and alien ships to find weapons, tech, and artifacts. Along the way, you assemble a crew of companions, fight Celestial enemies and human enemies, collect Remnants to “reshape your civilization,” and make decisions that will affect the narrative.\nIt sounds a lot like Mass Effect, but it has plenty of differences in terms of setting, story, characters, and lore. It looks like its own thing. It looks pretty good.\nMore Preorder Guides",
+      "categorias": []
+    },
+    {
+      "id": "9b585937231a8cad",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "The Baseus 25,000mAh 140W Laptop Power Bank With Dual USB-C Cables Drops to $43.29",
+      "link": "https://www.ign.com/articles/baseus-25000mah-140w-power-bank-deal-december-2026",
+      "fecha": "2026-12-15T18:10:00.000Z",
+      "resumen": "Massive battery capacity and enough power output to fast charge the new MacBook Pro 16.",
+      "contenido": "Upgraded your portable gaming system or laptop during the Black Friday season and need a high-capacity, high-output power bank to keep it topped up? Check out this deal that just went live. Amazon is offering the Baseus Enerfill 25,000mAh 145W Laptop Power Bank for just $43.29 with free shipping after you apply coupon code \" GPZVTM4L \". This power bank offers some great quality of life features like dual USB cables that can be combined to form a lanyard, a discrete digital display, and simultaneous charging for up to four devices.\nBaseus 25,000mAh 145W Power Bank for $43.29 The Baseus Enerfill is a slim bar style power bank with a total of four outputs: two integrated USB-C cables that can clip together to form a lanyard, an additional USB-C port, and a USB-A port The USB-C port can output up to 140W if only one is used. That's enough power to charge the newest generation Apple Macbook Pro 16 as well as just about any handheld gaming PC including the new ASUS ROG Xbox Ally X20 . If you use two ports, one output can 100W and the other 45W.\nThe 25,000mAh capacity can fully recharge your gaming handhelds This Baseus Enerfill boasts a generous 25,000mAh, or 92.5Whr battery capacity. If you factor in 80% power efficiency, here are the approximate number of times you can fully recharge each gaming handheld or iPhone model:\nNintendo Switch 2 (18Whr) about 4.1 times Steam Deck (40-50Whr) about 1.5 times ROG Xbox Ally (60Whr) about 1.2 times ROG Xbox Ally X/X20 (80Whr) about 0.9 times Lenovo Legion Go 2 (74Whr) about 1 time Apple iPhone 18 (17Whr) about 4.3 times Apple iPhone 18 Pro Max (22Whr) about 3.3 times This power bank can be brought onto airplanes You don't need to worry about being stopped at airports. The 25,000mAh 92.5Whr capacity is below TSA's 27,000mAh/100Whr carry-on limit, so you are safely in the clear.\nHow to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage:\nSign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+      "categorias": []
+    },
+    {
+      "id": "642bc1cbed8ed8db",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Stranger Than Heaven’s Combat Unlocks Musical Sounds, and I Can’t Wait To Compose an Absolute Banger Based on My Latest Beatdown",
+      "link": "https://www.ign.com/articles/stranger-than-heavens-combat-unlocks-musical-sounds-and-i-cant-wait-to-compose-an-absolute-banger-based-on-my-latest-beatdown",
+      "fecha": "2026-12-15T18:00:00.000Z",
+      "resumen": "Stranger Than Heaven's music obsession is more than just stunt casting - I can't wait to compose bangers based on my most furious beatdowns in 2027.",
+      "contenido": "I have no doubt I’ll be humbled by Stranger Than Heaven’s combat , particularly by its parrying system (what can I say? I’ve got no sense of timing). What I did not anticipate was ever hearing Japanese songstress Ado and Snoop Dogg on the same track, but here we are for the Stranger Than Heaven theme. The full song isn’t even out yet, but that’s not stopped me warbling along to ‘I found a place where I’m not alone’ since the cast and story reveal trailer dropped.\nAs a recovering theatre kid, I’m excited about how RGG is leveraging musical ambition for this epic crime drama. Music is in the veins of Stranger Than Heaven both narratively and mechanically, flowing throughout the decade-spanning character arc of Makoto Daito as he searches for a place to belong while both halves of his Japanese-American identity mark him as an outcast from both communities. There’s a similar melody burbling through the cast list too, with Daito played by singer-actor Yu Shirota. Shirota has already spoken about how he feels certain aspects of Daito’s journey overlaps with his own , as he himself is Spanish-Japanese.\nIn-game, music won’t just help place you temporally across Stranger Than Heaven’s era-spanning adventure, it’s also the guiding thread throughout Daito’s search for his place in the world. Enter Daito’s best-friend-slash-rival, a British-Japanese orphan called Yu Shinjo. Played by the multi-talented Dean Fujioka, my fellow anime fans will most likely recognise him as the singer behind History Maker, the opening theme for 2016’s Yuri on Ice (though Fujioka has leant his multi-lingual, dulcet tones to much more besides).\nI’m excited to see how Daito’s story plays out, as a significant part of his journey is how he begins to suss out his own musical identity with the help of Snoop Dogg's Orpheus, a smuggler looking to make his own mark on Japan. Seeing that he isn’t ‘cut from the white man’s cloth,’ Orpheus eventually takes him under his wing. Greek mythology nerds will note this character’s namesake comes from the bard that attempted to reunite with his late wife, Eurydice, by descending into the underworld – a fitting guide for Daito’s foray into the criminal margins. I know 1915 Fukuoka may not be Hadestown, but this mythology connection smartly serves to highlight all of these characters as existing very much outside of Japan's every day. That’s already very in line with Like a Dragon, which of course Stranger Than Heaven acts as a sort-of prequel to, so I’m very interested to see how RGG’s trademark approach to characters plays out in this historical environment.\nAs RGG has already revealed, Orpheus is the first to suggest Daito’s musical ability could be used to make money, and encourages him to sing about his struggle to find a home in Japan. There are few opportunities for a Japanese-American youth in Fukuoka, so Daito joins up with local organised crime outfit Yashima. Though Stranger Than Heaven shares a universe with Yakuza, it’s already very clear that brawling is a different beast altogether, with triggers and bumpers controlling Daito's limbs independently to deliver a symphony of blows. Whacking baddies isn’t supposed to be just satisfying, but also inspiring; whether you’re busting heads or dodging blows, all this action conjures unique sounds that Daito can collect and later use in musical collaborations. Finding your rhythm will be key to both making these compositions and controlling the pace of a battle.\nDaito's musical identity is set to be intertwined with his criminal life, and hopefully this will make the Showbiz activity feel integral. It's not just beatdowns used to create beats – as you take in the sights across each new era and region of Japan, Daito can collect a whole suite of sounds, from the gentle white noise of a neighbour sweeping to the rumble of a steam train rolling by. He’ll eventually move on from singing in the streets of Fukuoka, stepping into the role of 'Showman' in 1940s Osaka around the middle of the game.\nDaito stepping behind the curtain as a live music producer isn’t the first time RGG Studio has tackled the entertainment industry – some of the Yakuza and Like a Dragon series’ most popular side activities revolve around managing a hostess club. But despite Majima memorably running rings around a poorly mannered guest in Yakuza 0, these management minigames have always taken a backseat as optional quests. In Stranger Than Heaven, Daito's musical identity is set to be intertwined with his criminal life, and hopefully this will make the Showbiz activity feel far less optional and much more integral.\nJust as Daito knows exactly where to apply pressure in a fight, he can also play a packed nightclub audience like a fiddle – though only from behind the scenes. His collection of sounds – and therefore his life experiences – form the basis of the set list, but Daito relies on other musicians to bring the work to life. A-list talent will bring more expertise to the stage and encourage an audience to loosen the purse strings, but will also cost more to hire. Similarly, stage effects like smoke and mood lighting will get the crowd going, but require a significant chunk of change.\nYou’ve always got to balance ambition against the reality of your budget – and Daito knows better than anyone that ‘reality’ has got hands. The entertainment industry was already cut throat, but when violence threatens Daito’s shows, it’ll be up to our man to prove he’s the best multi-talented manager to handle it.\nThe real world casting of the in-game musicians Daito works with looks to be similarly thoughtful. Daito's performers draw on real-life talent, with Tori Kelly as Suzy Day, and Ado as Keiko Shirai. Ado’s casting is particularly interesting as the singer famously never shows her face, even during live performances (though the recent music video for her single Vivarium offered an obscured view). So while both Ado and her in-game character Keiko Shirai share an obvious affinity ",
+      "categorias": []
+    },
+    {
+      "id": "825cafafcd12fb9e",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Best Buy Has the Legend of Zelda 40th Anniversary Edition Switch 2 Available via Invite",
+      "link": "https://www.ign.com/articles/best-buy-has-the-legend-of-zelda-40th-anniversary-edition-switch-2-available-via-invite",
+      "fecha": "2026-12-15T17:58:07.000Z",
+      "resumen": "The Legend of Zelda 40th Anniversary Edition Switch 2 is available by invitation at Best Buy. If you're hoping to buy it (for $519.99), be quick to put in your request.",
+      "contenido": "The incredibly popular Legend of Zelda 40th Anniversary Edition Nintendo Switch 2 is in stock at Best Buy, but only through invitation. If you've been hoping to grab this shiny new Zelda-themed hardware (which costs $519.99), you'll have to hit the 'Ask for an invite' button on the store page.\nThe retailer does note that there's limited supply of this 40th Anniversary Edition console, which means not everyone will get an invite that asks for one. However, it's still worth a shot to try, especially considering how it's out of stock everywhere else at the moment. If you are lucky enough to be selected to buy it, Best Buy will email you or you will get a notification through the app, if you have that.\nNintendo Switch 2 – The Legend of Zelda 40th Anniversary Edition This console only just launched a couple months ago at the end of October , just before the Ocarina of Time remake dropped, and looks like an absolute delight for Zelda fans to have. The dock is black and gold with mini triangle patterns across it and the Triforce splashed on the front, while the Joy-Con 2 controllers come in green and gold with triangle patterns across them (and a mini golden Triforce at the bottom of the left controller).\nWith such a great design it's no wonder it sold out so fast initially. If you missed out on it the first time around, this Best Buy invite request feels like a nice second chance to scoop it up ahead of the holidays.\nOutside of this console coming back in stock, there's actually quite a lot more to shop from Nintendo right now. Mainly, the company recently kicked off its Holiday Sale which features some great deals on games, gift cards, and even a Nintendo Switch 2 Switch Sports Resort Bundle. It's only running until December 19, though, so you only have a few days left to scoop up some of these great deals before Christmas.",
+      "categorias": []
+    },
+    {
+      "id": "674c2511f5a4cf6c",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Today’s Top Deals: $479 Switch 2 Sports Resort Bundle, SteelSeries Headset, and COD: Modern Warfare 4",
+      "link": "https://www.ign.com/articles/best-deals-for-december-15-2026",
+      "fecha": "2026-12-15T17:45:00.000Z",
+      "resumen": "Save on a Nintendo eShop Gift Card, a portable monitor, Switch 2 camera, and more, too.",
+      "contenido": "Black Friday feels like it lasts two months this year because the deals on video games, peripherals, and more keep getting better. You can even get the Nintendo Switch 2 Sports Resort Bundle for cheaper than just the console alone. Looking for more Switch 2 savings? The Hori Piranha Plant Camera is at a new low, and a $100 Nintendo eShop Gift Card is $15 off. Those are just a few of the many deals available today.\nTL;DR - The Best Deals for December 15\nCheck out today’s top discounts and find out more below:\nSwitch 2 Sports Resort Bundle Down to $479 Going in and out of stock\nNintendo’s Holiday Sale is here , bringing new discounts on games and hardware. If you still haven’t gotten a Switch 2, this might be your last chance to score some semblance of a discount. The Switch 2 Sports Resort bundle is down to $479, $50 off its list price. Amazon just dropped the price to that new low. It includes a digital copy of Nintendo Switch Sports Resort, which just came out in October, plus three months of individual Nintendo Switch Online membership. With the console alone now priced at $499 after a September price hike, you’re essentially getting the game and subscription completely free and then some.\nYou can also request an invite to purchase the 40th Anniversary Zelda Switch 2 console at Best Buy right now.\nSteelSeries Arctis Nova Pro Gaming Headset Drops to $183.99\nA brand-new SteelSeries Arctis Nova Pro Wireless Multi-System Gaming Headset is down to the lowest price I’ve seen on Woot. With the 20% off code “PCGAMING”, you can pick up a former mainstay on IGN’s top gaming headset guide for just $183.99. With incredible sound, ANC, a crystal-clear mic, and a comfortable fit, it offers everything you could want in a gaming headset. A unique hot-swappable battery system keeps you charged no matter what, while a base station lets you tweak settings to your liking. Learn even more about this 10/10-rated headset in IGN’s review.\nSave 20% on even more gaming peripherals with the code “PCGAMING” at Woot. Check out all the deals here .\n$20 Off Call of Duty: Modern Warfare 4\nCall of Duty: Modern Warfare 4 is down $20 for PS5, Xbox Series X, and Switch 2. The latest release is darker and grittier than others in the FPS series, and centers on a North Korean invasion of the Korean Peninsula as war erupts. In IGN’s COD: Modern Warfare 4 campaign review , Simon Cardy found, “A consistently strong set of missions manages to juggle a bloated cast successfully, saying goodbye to familiar faces while building impressive bonds with new ones. Its expansive behind-enemy-lines mission that borrows most of its ideas from the DMZ mode is a real highlight, as is whenever its blockbuster ambitions are fulfilled and full-throttle battles break out.”\n$15 Off a $100 Nintendo eShop Gift Card\nNeed a gift for that hard-to-buy-for person? A $100 Nintendo eShop Gift Card may be perfect, and you can get it $15 off at Newegg for a limited time with the code “DWFF88”. It arrives via email and can be used in the Nintendo eShop to purchase games, DLC, online memberships, in-game currency, and more. Beyond that, the gift card balance can also be applied to hardware purchases in the Nintendo Store, making it a great way to save on the Switch 2 console, controllers, or physical games.\nGet $400 Off the Asus ROG Flow Z13 Gaming Laptop\nAmazon is offering an Asus ROG Flow Z13 gaming laptop for just $1,699.99 . This versatile 13.4\" 2-in-1 convertible laptop with a 2560x1600 180Hz IPS display keeps things trim, weighing just 2.65 pounds, but it has a premium build and some serious power under the hood. There’s an AMD Ryzen AI Max 390 CPU with an AMD Radeon 8050S iGPU, 32GB of RAM, and a 1TB SSD. The Radeon 8050S even offers more performance prowess than the GPUs found in handheld gaming PCs. Read IGN’s Asus ROG Flow Z13 review to find out more.\n50% Off the Hori Piranha Plant Camera for Nintendo Switch 2\nThe Hori Piranha Plant Camera for Nintendo Switch 2 is $20 off for a limited time. It’s officially licensed by Nintendo and has a way cuter design than the basic-looking Official Nintendo Switch 2 Camera. The 640 x 480 resolution and 30fps are nothing to write home about, but it seamlessly connects to the Switch 2, and the flexible design is awesome. The camera can also easily be mounted on a TV when playing in docked mode.\nSave on Apple AirPods\nIf you’re looking to pick up new AirPods, the same incredible deals from last week are available again today, with discounts matching or beating Black Friday. The AirPods Pro 3, Apple’s highest-end offering, are down to $149. These earbuds deliver improved noise cancellation and sound quality along with longer battery life, better waterproofing, and a new heart rate sensing monitor over their predecessor. The AirPods 5 are also down to just $89 , the lowest price yet. Compared to the AirPods 4, the AirPods 5 feature improved active noise cancellation, live translations through Apple Intelligence, Siri AI, and adaptive EQ for better sound quality.\nAOC 15.6\" 1080p USB-C Portable Monitor for $49.99\nAfter some extra screen real estate for your laptop, handheld gaming PC, or Switch 2 that you can even take on trips? The AOC 15.6\" USB Portable Monitor (16T20) is down to $49.99 on Amazon and brings a 1080p resolution, 60Hz refresh rate, wide viewing angles, and built-in speakers. It does all of this while keeping it compact, weighing under 1.54 pounds and measuring just 0.38\" thick. Connectivity is simple too, with two USB-C ports and one mini HDMI port.\nWALL-E LEGO Drops to New Low Price\nOne of the best Pixar characters of all time, in my opinion, is WALL-E. Right now, you can pick up a LEGO set of the lovable robot and partner EVE for its lowest price yet. Any Disney and Pixar fan will love to unwrap this 811-piece set. Both figures are posable, so you can position them perfectly on a desk or shelf. WALL-E’s tracks even roll, and a little MO and absolutely adorable Hal are included.\nSee even more LEGO deal",
+      "categorias": []
+    },
+    {
+      "id": "e58a9da91f91003e",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Everything We Saw in the Total War: Warhammer 40,000 Aeldari Faction Reveal",
+      "link": "https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
+      "fecha": "2026-12-15T17:31:35.000Z",
+      "resumen": "Creative Assembly has shown the Aeldari in Total War: Warhammer 40,000 for the first time. Here's everythign we saw from Creative Aseembly's livestream.",
+      "contenido": "Creative Assembly has shown the Aeldari in Total War: Warhammer 40,000 for the first time.\nDuring a “Show & Tell” livestream to close out 2026, the Sega-owned developer showed pre-alpha footage of its upcoming sci-fi strategy game, including a first look at Warhammer 40,000’s famous space elves.\nHighlights include confirmation that Eldrad Ulthran, High Farseer of the Ulthwé craftworld and one of the most powerful psykers in the Warhammer 40,000 universe, is in the game. We also got to see the iconic Eldar unit the Avatar of Khaine, Dark Reapers, and the faction’s famous Webway Gates.\nCheck out screenshots showing the Aeldari in Total War: Warhammer 40,000 in the slideshow below:\nDuring the stream, Creative Assembly's Dave Petry said the Aeldari “have a bunch of tricks up their sleeve,\" and said their playstyle is \"very much about setting snares and traps.”\n“One way we describe them is that we want you to feel a little bit like you have the cheat codes on when you’re playing as them,\" Petry said. \"Like you kind of know what’s up. You can see ahead, and you can put yourself into a position where it’s very difficult to kill you.”\nA key Aeldari mechanic is their Fates. Their Farseers are masters of being prescient and being able to inform their warriors of risks on the battlefield. This lets them literally dodge and avoid damage where it would otherwise take place. Each individual unit has a supply of Fates, and during combat that will run out. So, if you manage to pin down Aeldari units and keep them under sustained fire, they will start to take hits when initially they will have dodged them.\nThe Aeldari have a powerful arsenal of strong units, but once they run out of their ability to \"see\" through problems then they start to struggle, Petry explained. At that point it’s best to pull things back to reserve, and the Aeldari have a number of abilities that help them reposition themselves.\nWebway Gates aren’t common on the battlefield, but where they are present, the Aeldari have the opportunity to reveal it and use it to bring in their units. The Aeldari have the power to see through the fog of war, see where their enemies are, make a decision where they want to position a Webway Gate or where they want to bring in their units (they can bring in units from more angles than other factions can — different parts of the map), and “deploy in very painful positions if you don’t pay attention to your map control.”\n“They can be really difficult to deal with,” Petry added.\nOnce they do engage, they have abilities like Phantasm to pull their units away or to position them somewhere more favorable (get off a flank or deal more damage).\nMeanwhile, Creative Assembly said it’s still working on tweaking the user interface in response to feedback from closed beta playtests. CA is aiming to maintain visibility of relevant game mechanics and systems without losing the grim dark atmosphere Warhammer 40,000 is known for. More closed beta tests are planned.\nTotal War: Warhammer 40,000 includes four factions at launch: Space Marines, Astra Militarum, Orks, and Aeldari. It's due out 2027 on PC and consoles.",
+      "categorias": []
+    },
+    {
+      "id": "dd7094b66547f191",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Vampire Crawlers Update 1.7.1 Out Now, Bringing Cross Save and More Achievements",
+      "link": "https://www.ign.com/articles/vampire-crawlers-update-171-out-now-bringing-cross-save-and-more-achievements",
+      "fecha": "2026-12-15T17:11:39.000Z",
+      "resumen": "Vampire Crawlers came out back in April, and while there is a big content update coming sometime early next year, developer Poncle has just released update 1.7.1, bringing some new quality-of-life features to the game.",
+      "contenido": "Vampire Crawlers came out back in April, and while there is a big content update coming sometime early next year, developer Poncle has just released update 1.7.1, bringing some new quality-of-life features to the game.\nVampire Crawlers 1.7.1 crucially adds cross saves to the game, provided you log in to a Poncle account, which will let you carry on your save across PC, Nintendo Switch, mobile, and Xbox Series consoles. If you noticed PS5 was conspicuously missing from that list, it's because it is; Poncle says that cross saves aren't supported on PS5 yet, but it has found a solution that it'll implement sometime in the future.\nBeyond cross saves, Vampire Crawlers 1.7.1 is adding some more achievements, though they're not tied to any new content. Instead, the achievements have been added to make it easier to track unlocks, some of which were 'silent' in the original game. According to the patch notes, \"Many previously silent unlocks now have their own names, descriptions and images, making them easier to track.\"\nThe rest of the patch is focused on cleaning up the interface and the village, and Poncle has changed some of the names and descriptions of the buildings, but their actual purpose hasn't changed. So, if you boot up the game and notice some of the wording on buildings has changed, don't worry, it still works in the same way.\nPoncle also took the opportunity to tease what's coming in the upcoming 'Bone Deep' content update by posting an ominous gif with a burned out building, with candles and skulls in front of it, all under a red, cloudy sky. The developer didn't really say much about the update beyond \"something wicked this way comes...\"\nVampire Crawlers 1.7.1 Patch Notes Poncle Account\n• You can now login and create a Poncle Account and share Vampire Crawler’s save files on all supported platforms.\n• Except Playstation 5\nAchievements & Unlocks\n• Many previously silent unlocks now have their own name, description and image to better track achievements and unlocks.\n• Silent unlocks and Death Parade achievements are also added to Steam / Xbox / Playstation.\n• Unlocks are now grouped by base game and extras.\nVillage\n• Redesigned building info panels, with new building names and descriptions.\n• Better arrow and controller navigation between buildings.\n• Improved swipe and touch controls\n• On Mobile and Nintendo Switch\nInterface\n• Updated the Main Menu layout and button order.\n• Removed the grid view from the Unlocks screen, the Jeweller shop and Options.\n• Arcana are now sorted differently in the Fortune Teller.\n• Crawlers are now sorted differently in the Inn.\nNew Trigger Type\n• Reshuffle\n• Triggered when the discard pile is shuffled back into the draw pile\nNew Gem\n• Mana Gem\n• This gem is unlocked from the start of the game.\n• Common - “Increases Mana gain on the equipped card”.\n• When equipped, the text “Gain 1 Mana” appears on the card.\nBug Fixing\n• Minor bug fixing and performance improvements were made to the game",
+      "categorias": []
+    },
+    {
+      "id": "3f263c353445f6af",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Are You Planning a 'Dunesday' Double Feature This Week?",
+      "link": "https://www.ign.com/articles/are-you-planning-a-dunesday-double-feature-this-week",
+      "fecha": "2026-12-15T17:08:42.000Z",
+      "resumen": "Two of the biggest movies of 2026 are hitting theaters on the same day this year. Both Avengers: Doomsday and Dune: Part Three will be in theaters starting this week with a December 18 theatrical release date.",
+      "contenido": "Two of the biggest movies of 2026 are hitting theaters on the same day this year. Both Avengers: Doomsday and Dune: Part Three will be in theaters starting this week with a December 18 theatrical release date.\nWhile the exact timing of these showings might vary by region, the fact that they're both happening at the same time is pretty notable. Denis Villeneuve had previously expressed his disappointment that Disney decided to release their Marvel movie at the same time as his, but later said he hopes this situation will be a 'celebration of Cinema' rather than a competition.\nWe'll have to wait for the box office numbers to roll in to see how things shake out, but in the meantime, let's do a quick poll to find out how many folks are planning on seeing both films in the same day.\nThese are two very different movies, but there's a lot of crossover here. Dune: Part Three is filled with some of the best actors in Hollywood right now and is a full-on, highbrow, sci-fi experience. Meanwhile, Marvel's latest Avengers movie is stacked with almost every actor from the MCU. Both films are sure to do well in the box office, but which one will come out on top?\nIGN has already reviewed Dune: Part Three ahead of the film's release and found that it was a very good, if not slightly disappointing end to Villeneuve's trilogy. Here's what Tom Jorgenson said in his review:\n\"Dune: Part 3 is a grand, challenging finale to Denis Villeneuve’s trilogy. With a complicated conspiracy plot at its heart which sometimes gets a bit too complex for its own good, Part 3 forces its characters to grow up and make difficult choices, with Timothée Chalamet, Zendaya, and Florence Pugh’s comfort with their characters being unfortunately undermined by the realities of having to age themselves past what they can convincingly pull off to do so. Even as the weight of the story becomes increasingly difficult to navigate, there’s no shortage of excellently rendered science fiction mythology and production design elements to enjoy, so like the shapeshifting antagonist slinking around in the shadows, Dune: Part 3’s got a way of morphing into something more appealing, even if things get a little out of balance now and then.\"\nAnd as for Avengers: Doomsday, IGN is waiting for the review embargo to lift to actually talk about it. Regardless of the score, though, both of these movies are huge undertakings that are sure to draw audiences to the box office this December.",
+      "categorias": []
+    },
+    {
+      "id": "63201de6a4cb42dd",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Until Dawn 2 Doesn't Have Graphics Options, Runs at 30fps on Base PS5 and PS5 Pro",
+      "link": "https://www.ign.com/articles/until-dawn-2-30fps-on-ps5-pro",
+      "fecha": "2026-12-15T16:23:52.000Z",
+      "resumen": "Until Dawn 2 is PS5 Pro Enhanced, but that doesn’t mean what you’d probably expect from a narrative-focused horror game. The upcoming game got an official page on the PlayStation website, and the FAQ confirmed that the game is targeting 30fps on all platforms.",
+      "contenido": "Until Dawn 2 is PS5 Pro Enhanced, but that doesn’t mean what you’d probably expect from a narrative-focused horror game. The upcoming game got an official page on the PlayStation website, and the FAQ confirmed that the game is targeting 30fps on all platforms.\n“There are no graphic mode options, but Until Dawn 2 features a number of enhancements for PlayStation 5 Pro consoles, including PlayStation Spectral Super Resolution (PSSR) and Advanced Ray Tracing,” the FAQ said . “The target frame rate for all PS5 consoles is 30 frames per second.”\nIt’s worth noting that “targeting” is different from “locked.” Like the original game on PS4, there will likely be some fluctuations in the busier scenes.\nAccording to the page, advanced ray tracing means better lightning and reflections compared to the base PS5 version. The other improvements appear in the form of sharper shadows and higher resolution textures.\nGTA 6 was the last game to come out with a 30fps target on both PS5 and PS5 Pro, but that game features a huge open world, advanced physics technology, and hundreds of varied NPC routines. Until Dawn 2 is prioritizing visual fidelity above smooth performance on both consoles, despite being a more linear story-based game.\nPresumably, this is so that developer Firesprite can push the visuals and get the experience as close as possible to playable cinema as possible. The original game hovered between 20-30fps, but it didn’t matter too much, as most of the action was slow-paced exploration and following on-screen button prompts. That will likely be the case here, too.\nUntil Dawn 2 introduces players to a new cast of horror movie victims that they’ll have to attempt to keep alive when it launches on January 28 , 2027, for PS5 consoles. Peter Stormare returns as Dr Hill, the Cryptkeeper-style narrator of nasty things overseeing the story, but the rest of the cast is made up of fresh faces. Here’s the full list:\nUntil Dawn 2 cast list: Peter Stormare as Dr Hill Dacre Montgomery as Owen Gavin Leatherwood as Luke Neil Newbon as Sebastian Janina Gavankar as Anna Sarah Catherine Hook as Izzy Camila Senna as Mina Gia Kim as Yoona Andie Ju as Reagan Hannah Kepple as Josie Spence Moore II as Nate Tanner Buchanan as Cameron Unlike the original game, Until Dawn 2 won’t feature multiplayer. Presumably you could pass the controller and get a similar experience, though. The story should at least be good. Until Dawn 2 was co-written by Dispatch developer AdHoc Studio , which already proved its worth with its superhero management sim.",
+      "categorias": []
+    },
+    {
+      "id": "bb9b8b5fe28682c0",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Huge Cyberpunk 2077 Mod Adds Capri From Edgerunners 2, With Her Own Story Arc and Skill Tree",
+      "link": "https://www.ign.com/articles/cyberpunk-2077-capri-mod-playable-story",
+      "fecha": "2026-12-15T16:12:33.000Z",
+      "resumen": "A Cyberpunk 2077 fan has dropped a huge mod, revolving around the erratic construct introduced in the new season of Edgerunners.",
+      "contenido": "Much like Cyberpunk 2077 , the new season of Cyberpunk: Edgerunners mostly revolved around an experimental AI stored on an engram, teaming up with a human host to wreak havoc around Night City.\nIn the game, our virtual buddy is Johnny Silverhand — or at least, a personality construct based on Silverhand. In Edgerunners, we're introduced to Capri, a personality construct based on several different human \"souls\". This makes Capri much more erratic, unpredictable, and powerful.\nNow, someone has given us a way to bring that chaos to Cyberpunk 2077. Capri 2077 by Nexus Mods user ethan7648 adds Capri to the game as a construct visible to V. It even has Capri go on a story arc of her own and help out in combat, just like in the show.\n\"Capri is a glitchy Arasaka construct who escapes a lab onto V's Relic and just kind of moves in,\" reads the mod's description. \"She pranks people, hacks your fights, drives your car and texts you way too much. She's got her own quests, skill tree, guns, nightmare BDs and even her own ending.\"\nUnlike other Capri mods on Nexus Mods, ethan7648 says they didn't use AI to create this. Some others use AI voice cloning, something that Capri's voice actor in Edgerunners wouldn't have agreed to.\nThis mod is unique among others of its kind. As ethan7648 explains, this is hardly a companion mod: \"She shows up when she feels like it, picks a pose that fits wherever she is, and leaves when she gets bored.\"\nFrom the sounds of it, she really shines in combat. Here, we're told that she can interrupt enemies who are trying to hack you, mess with enemy vehicles so they drive into a wall, trick enemies into dropping their weapons, and much, much more.\nOutside of combat, the mod tells its own story through 85 moments across the base game and Phantom Liberty expansion. Better yet, the mod even re-uses some of Johnny's lines so both he and V can react to Capri.\n\"She and Johnny do not get along,\" the description reads. \"At first she sulks and leaves whenever he shows up. As she gets closer to V, the three of you finally hash it out, and after that they can both hang around.\"\nOutside of that, we can also talk to Capri through text messsages, which will play an important role. \"How you answer her matters,\" we're told. \"Be nice and she settles in like a roommate, with inside jokes, a nickname for you, and keeping watch while you sleep. Be rude and she sulks.\"\nOn top of all of that, the mod adds four new BD sequences, which in-universe, are made by Capri, seemingly as a way to communicate with V.\nAll in all, this is a wildly ambitious mod, and one that's quickly taken off in the Cyberpunk modding scene. In just a couple of weeks, it's amassed almost 15,000 downloads. If you want to shake up your next run, this seems like the perfect way to keep it fresh.",
+      "categorias": []
+    },
+    {
+      "id": "81c9535a4901cc39",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Vampire Survivors' 'Final Update' Is Upcoming Terraria Collaboration Expansion Pack Due Early 2027",
+      "link": "https://www.ign.com/articles/vampire-survivors-final-update-is-upcoming-terraria-collaboration-expansion-pack-due-early-2027",
+      "fecha": "2026-12-15T16:02:11.000Z",
+      "resumen": "In the five years since Vampire Survivors came out, developer Poncle has released an almost constant flow of new content for it. And now, just ahead of the game's fifth anniversary, Poncle has announced a free update bringing mod support, along with a \"Final Update.\"",
+      "contenido": "In the five years since Vampire Survivors came out, developer Poncle has released an almost constant flow of new content for it. And now, just ahead of the game's fifth anniversary, Poncle has announced a free update bringing mod support, along with a \"Final Update.\"\nThe update adds a new map from the enormously popular Terraria, along with more than 30 new characters and 80 new weapons and evolutions. The Final Update expansion launches in February 2027, but it's not clear if this is actually the final update for Vampire Survivors, or just a reference to the countless Terraria updates where the developers claim it's the final update.\nFor years, Terraria developer Re-Logic has released several \"final updates,\" to the point where it's become a bit of an inside joke for the community. But, even after claiming that the 1.4 'Journey's End' update was going to be the final major update for the game way back in 2020, Terraria received a major update enabling crossplay last month after Re-Logic confirmed plans for future updates in May .\nBeyond that, Poncle also announced that mod support is finally coming to Vampire Survivors on PC today, with new characters on the Steam Workshop from over 40 partners. Mod support is part of Vampire Survivor's 5-year anniversary on December 17, and is accompanied by patch 1.17, titled Biggus Discus, which also brings a new stage, a new character and, of course, new weapons and items.\nIf you want to celebrate Vampire Survivors' 5-year anniversary in person, Poncle has something for you. Various game stores and coffee shops will be doing a little giveaway for Vampire Survivors-themed Briscola decks, along with some themed drinks. However, keep in mind that the locations, in the U.S. at least, are limited to Los Angeles, New York City, and Chicago.\nFor a game that's releasing a 'Final Update' five years after launch, Vampire Survivors seems like it still has a lot of life left in it. A comic book adaptation of the game came out back in September, and it seems like new collaborations and updates come out every few months. Poncle even suggested it might scrap a Fortnite crossover after Epic revealed the AI-filled Unreal Engine 6 back in June.",
+      "categorias": []
+    },
+    {
+      "id": "9aecf13a6b31f00a",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Tainted Grail: A King Foretold Announced for PC, PS5, and Xbox",
+      "link": "https://www.ign.com/articles/tainted-grail-a-king-foretold-announced-for-pc-ps5-and-xbox",
+      "fecha": "2026-12-15T16:00:00.000Z",
+      "resumen": "Tainted Grail: A King Foretold, the third and final game in the PC \"true RPG\" series that started back in 2020 with Tainted Grail: Conquest and was followed by the 1.0 release of Tainted Grail: Fall of Avalon in 2025, has been announced for PC. The games are based on the Tainted Grail board game. A King Foretold is due out in Spring 2027 for PC, PS5, and Xbox Series X|S.",
+      "contenido": "Tainted Grail: A King Foretold, the third and final game in the PC \"true RPG\" series that started back in 2020 with Tainted Grail: Conquest and was followed by the 1.0 release of Tainted Grail: Fall of Avalon in 2025, has been announced for PC. The games are based on the Tainted Grail board game. A King Foretold is due out in Spring 2027 for PC, PS5, and Xbox Series X|S.\nThe upcoming threequel promises \"20-25 hours of gameplay, a vast open world, and 50 dungeons to explore\" with \"no prior Tainted Grail experience needed.\" Open-world freedom – including vertical movement – is a big part of the experience, with climbing, grappling, and and gliding all key to your movement through the Wyrdness. Expect the usual multi-level dungeons along with cliffs to scale and floating islands to wander.\nMeanwhile, you'll be able to craft and customize your own spells, weapons and equipment. Developer Awaken Realms claims \"your decisions will have a real impact\" on the dark-fantasy story. And the \"true RPG\" bit? The team means that you can expect no hand-holding and no filler. We've poured everything we have into it,\" Awaken Realms says.\nWatch the announcement trailer at the top of this page and check out the first screenshots in the gallery above. And if you're interested, you can wishlist Tainted Grail: A King Foretold on Steam. And don't miss our review of the most recent game in the series, Tainted Grail: Fall of Avalon.",
+      "categorias": []
+    },
+    {
+      "id": "f7291ec53538ca29",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "007 First Light Is Now Available on Amazon Luna (It’s Free with Prime)",
+      "link": "https://www.ign.com/articles/007-first-light-is-now-available-on-amazon-luna-its-free-with-prime",
+      "fecha": "2026-12-15T15:33:32.000Z",
+      "resumen": "",
+      "contenido": "Amazon has just added 007 First Light to its game-streaming service Amazon Luna . The game has only been out for a few months, and it's an absolute Game of the Year contender. And now Amazon Prime members can play it for free . You don’t need a game console or a powerful gaming PC to do so. You can just play it in a browser on whatever device you're reading this on. Wild.\nI don't think it's controversial to say 007 First Light is the best James Bond video game of this millennium. Developed by IO Interactive (the makers of Hitman), it delivers the sandbox-style level design of Hitman, combined with cinematic set pieces worthy of the Bond name. We gave it a 9/10 in our review . It’s an amazing game. All of which got me thinking: is Amazon Luna awesome now?\nWhile game streaming services haven’t exactly fared well overall ( RIP Google Stadia ), Luna has been quietly chugging along, getting better and better for years now.\nAmazon has not been great about getting the word out, so you might not even know this, but Luna is a completely free benefit for Prime members. I’ve been a Prime member basically forever, and even I usually forget I have access to Luna.\nIs Amazon Luna awesome now? But every now and then, I go to the Luna website and see a slew of excellent games that are very much worth playing. For instance, right now, in addition to 007 First Light, Prime members can play the following full games at no additional cost whatsoever:\nWarhammer 40,000: Space Marine 2 Kingdom Come: Deliverance 2 LEGO Star Wars: The Skywalker Saga Indiana Jones and the Great Circle Dispatch Mouse: P.I. for Hire Madden NFL 27 Sonic x Shadow Generations Mixtape Star Wars: Galactic Racer Star Wars Outlaws Avatar: Frontiers of Pandora Hogwarts Legacy Alan Wake 2 Assassin’s Creed Mirage Assassin’s Creed Valhalla Marvel Guardians of the Galaxy Control Ultimate Edition These are big-name games! Many of them are top-tier titles you can spend dozens of hours in. They’re all available on Luna Standard, which every Prime member gets access to for free.\nThere’s also an upgraded tier called Luna Premium that costs extra and has a few additional games. But the vast majority of games on the platform are available in the Standard tier. You’re basically guaranteed to find loads of worthy games you haven’t played yet.\nThe only caveat, of course, is that you need a decent internet connection to have a good experience streaming games. But in my experience, Luna works fine, and I have a pretty middle-of-the-road connection.\nBasically, if you have a Prime membership, you’d do well to try Luna to see if it works for you. It can save you a ton of money. And in this economy, that’s no small thing.",
+      "categorias": []
+    },
+    {
+      "id": "fba28118ef12c3bf",
+      "fuente": "IGN",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Ex-Naughty Dog, Infinity Ward Director Says 'We Have Nothing to Lose' as His New Game Crossfire Aims to 'Reinvent the Third-Person Cover-Based Shooter'",
+      "link": "https://www.ign.com/articles/ex-naughty-dog-infinity-ward-director-says-we-have-nothing-to-lose-as-his-new-game-crossfire-aims-to-reinvent-the-third-person-cover-based-shooter",
+      "fecha": "2026-12-15T15:03:00.000Z",
+      "resumen": "Taylor Kurosaki has a pretty impressive career resume, having worked on the likes of Crash Bandicoot and Uncharted at Naughty Dog before more recently rebooting Call of Duty: Modern Warfare at Infinity Ward. He’s spent the past several years building his new studio, That’s No Moon, and its first game: the grounded-sci-fi, narrative-driven tactical action game Crossfire, which Kurosaki says aims to “reinvent the third-person cover-based shooter.”",
+      "contenido": "Taylor Kurosaki has a pretty impressive career resume, having worked on the likes of Crash Bandicoot and Uncharted at Naughty Dog before more recently rebooting Call of Duty: Modern Warfare at Infinity Ward. He’s spent the past several years building his new studio, That’s No Moon, and its first game: the grounded-sci-fi, narrative-driven tactical action game Crossfire, which Kurosaki says aims to “reinvent the third-person cover-based shooter.”\nCrossfire was first revealed at Summer Game Fest earlier this year, and at this year’s Game Awards, the studio showcased a new narrative trailer that introduces the single-player game’s primary threat: the Xenobots. But it’s the evolved cover mechanics on the gameplay side that CEO Kurosaki and That’s No Moon are betting on to be what separates Crossfire from everything else. “We're a brand new studio, Kurosaki said. “We have nothing to lose. We have to innovate to put ourselves on the map. And so that's why we took on this incredibly difficult task of, no joke, it sounds so pretentious to say it, but reinventing the third-person cover-based shooter. Our goal is nothing short of that.”\nHe likened it to the earlier days of his career when he worked on Crash Bandicoot. “Again, back to Crash Bandicoot, halfway through development and we were really excited about this game, [until] we saw Super Mario 64 and we kind of went, ‘Oh, shit’,\" he said. “But we were also happy because [legendary Nintendo designer Shigeru] Miyamoto was pushing the medium forward. We hope that our peers, in the perfect way, see our game and go, ‘Oh, shit.’ But [also] go, ‘That's really cool.’ And there's going to be the before times of Crossfire for these kinds of games and the after times.”\n\"There's going to be the before times of Crossfire for these kinds of games and the after times.\" Kurosaki had nothing but kind things to say about his time working on Call of Duty, but also lamented how its success can almost be restrictive to innovation. “We've been on the front lines of creating a bunch of vernacular [Editor’s Note: meaning, new genres and descriptors like how Uncharted, which he worked on, helped create the “narrative-driven single-player action-adventure”] and we want to again with Crossfire. We want to keep pushing the medium forward.\n“With Call of Duty, it's a multimodal game. And so we might have an idea for a certain mechanic or a certain innovation and we would get pushback. ‘Well, how does that port to multiplayer or to co-op or to war zone or whatever?’ And we'd say, ‘Okay, fair enough.’ So there wasn't a lot of room to innovate. When you make a single-player-only game, you don't have to worry about that kind of stuff. And when you work at a big established studio, like the places we've worked at in the past, there's no incentive to really innovate. If you are Coca-Cola, it's probably bad for you to change your formula.”\nThe reinvention comes from a dynamic cover-based system where “the whole environment is cover,” said That’s No Moon’s Senior Manager of Brand and Product Marketing Sebasteann Barradas. Unlike traditional cover-based third-person games, he continued, “You're never guaranteed safe.” Unreal Engine 5 renders Crossfire’s realistic landscapes such that it should feel pretty organic to try and find a place where the enemy can’t find you. Barradas likened it to playing hide-and-seek. You can have a good hiding spot, but you’re never completely safe from the seeker.\nThat’s No Moon calls it adaptive cover, and their AI system is built to work within that framework. You as protagonist Layla Qassem lead and your CPU-controlled companion Delroy Cross will take his cues from you based on what you’re doing. So if you’re aggressive, he’ll be as well. If you’re being sneaky, he will be too. And the enemies, meanwhile, will always seek you out, but they do so realistically. That means, Barradas said, that it won’t be the classic video game thing where once one enemy spots you, they all instantly know exactly where you are. In short, That’s No Moon wants to combine the cinematic storytelling Kurosaki has done in the past at Naughty Dog and Infinity Ward with a genre-reinventing cover and traversal system that rewards tactical thinking and experimentation. Crossfire aims to “use these sandboxes in ways that no other game can,” according to Barradas.\n“A lot of games ask you to shoot,” he said. “Not a lot of games ask you to move well. Movement is the skill that we want players to master.” Kurosaki elaborated, adding, “Our approach is far more of a real-world approach. If you were playing paintball, airsoft, laser tag, [or] hide and seek, the techniques you would use to win the match – that's exactly how you should play our game.”",
+      "categorias": []
+    },
+    {
+      "id": "dc051ef84aa3f2bb",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "One of Lego's Most Elusive Pieces Just Turned Up 29 Years Later",
+      "link": "https://www.polygon.com/lego-cargo-spill-octopus-rare-shipping-container-guernsey/",
+      "fecha": "2026-12-15T21:16:37.000Z",
+      "resumen": "This Lego piece with an unusual origin story is considered a ‘holy grail’ by fans",
+      "contenido": "Some Lego pieces are rare because they've been out of production for a long time, while others are scarce because they were only given out under specific circumstances, like working at the Lego company for a long time. This 1995 aquatic Lego piece has a much more unusual origin story: It is exceptional because it was lost at sea.",
+      "categorias": [
+        "News",
+        "LEGO"
+      ]
+    },
+    {
+      "id": "9280b7bdfbe00892",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "11 Years Later, Matt Damon’s Sci-Fi Survival Masterpiece Is Free to Watch on Tubi",
+      "link": "https://www.polygon.com/the-martian-book-vs-film-matt-damon-andy-weir-free-tubi-december-2026/",
+      "fecha": "2026-12-15T21:04:18.000Z",
+      "resumen": "Drew Goddard cut some of the tension and black humor from Andy Weir's bestselling novel The Martian for the film starring Matt Damon",
+      "contenido": "Andy Weir’s science fiction novel The Martian became an instant bestseller when it was published in 2014, but despite its popularity, it was an odd choice for a big-budget film adaptation. Originally self-published by Weir, the novel relies extensively on the internal monologue of astrobotanist and mechanical engineer Mark Watney as he painstakingly details how he survives after being stranded on the red planet by growing potatoes and pulling parts off old NASA vehicles . The book is light on dialogue and heavy on explanations of chemical reactions.",
+      "categorias": [
+        "What to Watch",
+        "The Martian",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "b762fa33fd7e5c9c",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+      "link": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
+      "fecha": "2026-12-15T21:03:57.000Z",
+      "resumen": "Professor Layton and the New World of Steam delivers reliably fun puzzles, but its confounding story is hard to ignore.",
+      "contenido": "Like a lot of the series’ trick questions, Layton’s latest journey, this time to a steam-powered city populated by humans and robot helpers alike, looks pretty straightforward at first glance. It’s another point-and-click mystery game that will have you solving micro puzzles while investigating a larger mystery. The aesthetic is warm, the music is whimsical, and the riddles are occasionally clever enough to warrant a genuine aha. Elementary, right? But unravel its story, one custom-made for an era of tech apologia, and you’ll find a faulty logic puzzle that falls apart under even the slightest bit of scrutiny.",
+      "categorias": [
+        "Reviews",
+        "Professor Layton And The New World Of Steam"
+      ]
+    },
+    {
+      "id": "7de1eee87fb09819",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "What Are Doctor Doom’s Powers in Avengers: Doomsday?",
+      "link": "https://www.polygon.com/doctor-doom-powers-marvel/",
+      "fecha": "2026-12-15T21:00:17.000Z",
+      "resumen": "Being the second best doesn't always mean you're the first loser",
+      "contenido": "Doctor Doom is the biggest villain in Marvel Comics. He’s also on the short list of candidates for consideration as the greatest antagonist in superhero media as a whole. While he's generally considered a Fantastic Four villain, Doom has fought every major Marvel character and, most crucially, wins more often than most villains get to do.",
+      "categorias": [
+        "Movies",
+        "Avengers: Doomsday",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "02d3fcf34569caa8",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Baldur’s Gate 3 Star Has a Clear Message for Fans Concerned About the Upcoming HBO Series",
+      "link": "https://www.polygon.com/neil-newbon-astarion-baldurs-gate-3-updates/",
+      "fecha": "2026-12-15T20:00:18.000Z",
+      "resumen": "There's more Baldur's Gate 3 storytelling than ever before, and that's OK with the actor",
+      "contenido": "Neil Newbon has spent a considerable amount of time living inside Astarion’s head. The actor brought the vampire spawn to life in Larian Studios’ August 2023 game Baldur’s Gate 3 , then recently returned to the character for the audiobook the T. Kingfisher’s novel Astarion , exploring part of the character’s past that even he had previously left to his imagination. Now he’s living the role yet again in Heroes of Baldur’s Gate , an official Dungeons & Dragons actual play series on D&D Beyond.",
+      "categorias": [
+        "Interview",
+        "Baldur's Gate 3",
+        "Dungeons & Dragons"
+      ]
+    },
+    {
+      "id": "3709dc173a3b8542",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Robert Downey Jr.’s 157-Minute Crime Thriller Deserves a Second Chance",
+      "link": "https://www.polygon.com/robert-downey-jr-zodiac-best-crime-thriller/",
+      "fecha": "2026-12-15T19:30:18.000Z",
+      "resumen": "'Avengers: Doomsday' is heading to theaters and fans are back on their Robert Downey Jr. beat! But one thriller deserves its time to shine again.",
+      "contenido": "Many of your favorite stars from the Marvel Cinematic Universe have had careers that span both before and after their time in the cape. For Robert Downey Jr., who kicked the MCU off in 2008 with the film Iron Man . But the once great Tony Stark didn't get discovered by the Marvel machine. Rather, he had a long career in the 80s and beyond that led to his famed comeback as Marvel's golden boy. That means that there are plenty of Downey movies that deserve the love and praise that fans tend to give only his MCU work. One being one of the best crime thrillers to date.",
+      "categorias": [
+        "FYI",
+        "Zodiac"
+      ]
+    },
+    {
+      "id": "5e40e124bdf9ade9",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Spider-Verse Officially Gets New Release Ahead of 2027 Film",
+      "link": "https://www.polygon.com/spider-verse-comic-series-2027-marvel/",
+      "fecha": "2026-12-15T19:26:41.000Z",
+      "resumen": "Marvel just announced Edge of Spider-Verse, a five-issue anthology comic set in the Spider-Verse continuity.",
+      "contenido": "After years of waiting for the next installment in the Spider-Verse animated saga, fans are understandably a bit restless. Thankfully, it looks like Spidey is getting a new release ahead of Spider-Man: Beyond the Spider-Verse ’s debut next June to tide fans over. The Edge of Spider-Verse comic series is getting a fresh volume this March. It will be a five-issue anthology series that has two stories per issue, with \"one presenting the latest adventure of a beloved Spider-Verse icon and the other introducing an all-new hero destined to leave their mark on the Spider-Verse.\"",
+      "categorias": [
+        "Marvel",
+        "Spider-Man Into the Spider-Verse",
+        "Spider-Man: Beyond the Spider-Verse",
+        "Spider-Man: Across the Spider-Verse",
+        "Spider-Man"
+      ]
+    },
+    {
+      "id": "f9d1f11fff007b66",
+      "fuente": "Polygon",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Director of Marvel’s Next Cosmic Adventure Teases an X-Men Connection",
+      "link": "https://www.polygon.com/marvel-nova-movie-potential-x-men-charcters/",
+      "fecha": "2026-12-15T18:25:44.000Z",
+      "resumen": "Nova director Michael Waldron gives an update on his MCU film, which is being developed alongside X-Men and other future Marvel movies.",
+      "contenido": "Loki writer and creator Michael Waldron was confirmed to be directing, in addition to writing, a new Marvel Studios movie based on Nova , the space-faring Marvel hero and member of the Nova Corps, which has already appeared in the cosmic side of the Marvel Cinematic Universe. Waldron is currently writing the sci-fi flick, and provided an interesting update on it at the Avengers: Doomsday premiere.",
+      "categorias": [
+        "News",
+        "Marvel",
+        "Movies",
+        "Nova"
+      ]
+    },
+    {
+      "id": "59e9d273e2e5ad2a",
+      "fuente": "Pure Xbox",
+      "idioma": "en",
+      "oficial": false,
+      "titulo": "Talking Point: Which Xbox Games Deserved More Love In 2026?",
+      "link": "https://www.purexbox.com/features/talking-point-which-xbox-games-deserved-more-love-in-2026",
+      "fecha": "2026-12-15T19:00:00.000Z",
+      "resumen": "Anything you fancy heaping praise upon?\nAs the awards ceremonies wrap up and the year winds down, we wanted to carve out a little bit of time to chat about some of the Xbox games that deserved a tad more love throughout 2026.\nWe did something similar last year, spotlighting games such as South of Midnight , Atomfall , and indie banger Blue Prince , and we'd like to do it again.\nRead the full article on purexbox.com",
+      "contenido": "",
+      "categorias": []
     }
   ],
   "usados": [
-    "d7ecf9011f37c32c",
     "681053f84a385b0e",
     "0370a51bb8ae4f45",
-    "66b28c6421edf9b2",
     "f3e130ce11a1f9a6",
     "f14b9e2e1cdf45c1",
     "e2fa127044bcce4e",
@@ -6558,7 +6826,14 @@
     "d127ea3be9031b22",
     "d11c5f72fbd85325",
     "4bf0ad57f3760f96",
-    "6ae14b250321b21f"
+    "6ae14b250321b21f",
+    "7de1eee87fb09819",
+    "213d309703005fcc",
+    "3eef15b4042d1f56",
+    "f8d60a14c95a632e",
+    "ee9514323032ef5f",
+    "22ea9a1f620a4451",
+    "58b0359866bea1b2"
   ],
   "publicadasPorDia": {
     "2026-12-05": 8,
