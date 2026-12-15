@@ -1,0 +1,305 @@
+{
+  "clave": "mega man 11",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-17d7-7081-9f63-85bf75b75d40",
+  "appid": "742300",
+  "lanzamiento": "2018-10-01",
+  "desarrolladores": [
+    "Capcom",
+    "Capcom Co., Ltd.",
+    "CAPCOM Co. Ltd."
+  ],
+  "editores": [
+    "Capcom Japan Inc.",
+    "Capcom Co., Ltd.",
+    "Capcom Ltd",
+    "CAPCOM CO. LTD",
+    "Capcom",
+    "Capcom (JP)"
+  ],
+  "etiquetas": [
+    "Action",
+    "Platformer",
+    "Side Scroller",
+    "Classic",
+    "Difficult"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 89,
+      "cantidad": 4402,
+      "url": "https://store.steampowered.com/app/742300/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 79,
+      "cantidad": 7,
+      "url": "https://metacritic.com/game/mega-man-11/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 78,
+      "cantidad": 290,
+      "url": "https://metacritic.com/game/mega-man-11/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 81,
+      "cantidad": 116,
+      "url": "https://opencritic.com/game/6208/mega-man-11"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "217483",
+      "nombre": "Mega Man 11 / ロックマン11 運命の歯車!!",
+      "apps": [
+        {
+          "appid": "742300",
+          "nombre": "Mega Man 11"
+        }
+      ],
+      "usd": 3.45,
+      "antes": 23,
+      "descuento": 85
+    }
+  ],
+  "sueltos": {
+    "742300": {
+      "usd": 3.45,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "1001110",
+      "nombre": "Mega Man 11 Original Soundtrack",
+      "gratis": false,
+      "usd": 17.99,
+      "descuento": 0
+    },
+    {
+      "appid": "861200",
+      "nombre": "Wily Numbers: Instrumental Stage Tracks",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Mega Man vuelve a la acción! La entrega más reciente de esta franquicia multimillonaria mezcla la desafiante acción de juego de plataformas 2D con un estilo visual renovado. El nuevo sistema de doble marcha da un nuevo giro a la gratificante mecánica de juego por la que es famosa la serie.",
+  "generos": [
+    "Acción"
+  ],
+  "lanzamientoTexto": "2 OCT 2018",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Mega Man 11",
+  "acerca": [
+    [
+      "p",
+      "¡Mega Man vuelve a la acción! La entrega más reciente de esta franquicia multimillonaria mezcla la desafiante acción de juego de plataformas 2D con un estilo visual renovado. El nuevo sistema de doble marcha te permite aumentar la velocidad y la potencia de Mega Man para dar un nuevo giro a la gratificante mecánica de juego por la que es famosa la serie. Con sus varios modos de dificultad, esta es la oportunidad perfecta de experimentar Mega Man por primera vez."
+    ],
+    [
+      "p",
+      "¡El juego cuenta con varios modos extras incluidos contrarrelojes y misiones, marcadores globales, una galería de diseños de concepto y mucho más!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Tablas de clasificación de Steam",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64-bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-3470 or AMD equivalent or better"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 650"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectSound"
+      ],
+      [
+        "Notas adicionales",
+        "・DirectX9.0c is also required ・Hardware specification target Resolution: 1080P/60FPS Display Mode: Windows Mode Anti-aliasing: OFF"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64-bit) / Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-4460 or AMD equivalent or better"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 760 / AMD Radeon RX 570"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectSound"
+      ],
+      [
+        "Notas adicionales",
+        "・DirectX9.0c is also required ・Hardware specification target Resolution: 1080P/60FPS Display Mode: Windows Mode Anti-aliasing: ON ※ If you are using Windows 11, please ensure that your system meets the Windows 11 system requirements."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_36af3473db96e5654f46487a6306525eabf0a658.600x338.jpg?t=1787717265",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_36af3473db96e5654f46487a6306525eabf0a658.1920x1080.jpg?t=1787717265"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_9fc86f652972ac18079ca160798c96879ebe3e18.600x338.jpg?t=1787717265",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_9fc86f652972ac18079ca160798c96879ebe3e18.1920x1080.jpg?t=1787717265"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_b1449d9556d073825ea685245a59204f7249c587.600x338.jpg?t=1787717265",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_b1449d9556d073825ea685245a59204f7249c587.1920x1080.jpg?t=1787717265"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_8f42025995c49e3211af4bdcb19492e808f78796.600x338.jpg?t=1787717265",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_8f42025995c49e3211af4bdcb19492e808f78796.1920x1080.jpg?t=1787717265"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_01f4b2782c6350428dc3c4550082c10943e4fda2.600x338.jpg?t=1787717265",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_01f4b2782c6350428dc3c4550082c10943e4fda2.1920x1080.jpg?t=1787717265"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_ce09758b8381260603831093d4dddc49aa9b48e5.600x338.jpg?t=1787717265",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/ss_ce09758b8381260603831093d4dddc49aa9b48e5.1920x1080.jpg?t=1787717265"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 76723,
+  "youtube": [
+    {
+      "id": "v2PAI5JNAT8",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "WFVs1JWZrEM",
+      "nombre": "Demo & Bounce Man Trailer"
+    },
+    {
+      "id": "dubtbXOvL_w",
+      "nombre": "Reveal Trailer"
+    },
+    {
+      "id": "HIBiu1UTgEw",
+      "nombre": "Launch Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-15T07:07:34.490Z"
+}
