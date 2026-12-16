@@ -1,0 +1,605 @@
+{
+  "clave": "il 2 sturmovik battle of stalingrad",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937e-f00d-728e-a813-957fe32f36ae",
+  "appid": "307960",
+  "lanzamiento": "2014-10-21",
+  "desarrolladores": [
+    "1C Game Studios",
+    "FOR-GAMES CR LTD"
+  ],
+  "editores": [
+    "FOR-GAMES CR LTD",
+    "Plug-in Digital",
+    "Plug In Digital",
+    "891",
+    "1C Game Studios"
+  ],
+  "etiquetas": [
+    "Flight",
+    "Simulation",
+    "Realistic",
+    "VR",
+    "World War II"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 79,
+      "cantidad": 8884,
+      "url": "https://store.steampowered.com/app/307960/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 74,
+      "cantidad": 7,
+      "url": "https://metacritic.com/game/il-2-sturmovik-battle-of-stalingrad/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 61,
+      "cantidad": 283,
+      "url": "https://metacritic.com/game/il-2-sturmovik-battle-of-stalingrad/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "46002",
+      "nombre": "IL-2 Sturmovik: Battle of Stalingrad",
+      "apps": [
+        {
+          "appid": "307960",
+          "nombre": "IL-2 Sturmovik: Battle of Stalingrad"
+        }
+      ],
+      "usd": 3.44,
+      "antes": 22.99,
+      "descuento": 85
+    }
+  ],
+  "sueltos": {
+    "307960": {
+      "usd": 3.44,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 58,
+  "dlcLista": [
+    {
+      "appid": "5803440",
+      "nombre": "IL-2 Sturmovik: Autumn of War Campaign",
+      "gratis": false,
+      "usd": 5.79,
+      "descuento": 0
+    },
+    {
+      "appid": "4513110",
+      "nombre": "IL-2 Sturmovik: Siege of Odessa Campaigns",
+      "gratis": false,
+      "usd": 4.39,
+      "descuento": 45
+    },
+    {
+      "appid": "4271990",
+      "nombre": "IL-2 Sturmovik: Odessa and Leningrad - Siege and Liberation",
+      "gratis": false,
+      "usd": 20.34,
+      "descuento": 45
+    },
+    {
+      "appid": "4272000",
+      "nombre": "IL-2 Sturmovik: Ram Squadron Campaign",
+      "gratis": false,
+      "usd": 0.86,
+      "descuento": 85
+    },
+    {
+      "appid": "4042760",
+      "nombre": "IL-2 Sturmovik: Hornet's Nest Campaign",
+      "gratis": false,
+      "usd": 1.09,
+      "descuento": 85
+    },
+    {
+      "appid": "3398320",
+      "nombre": "IL-2 Sturmovik: Iron Wind Campaign",
+      "gratis": false,
+      "usd": 0.86,
+      "descuento": 85
+    },
+    {
+      "appid": "3398310",
+      "nombre": "IL-2 Sturmovik: Gestapo Hunters Campaign",
+      "gratis": false,
+      "usd": 1.09,
+      "descuento": 85
+    },
+    {
+      "appid": "3212100",
+      "nombre": "IL-2 Sturmovik: Flying Circus - Volume IV",
+      "gratis": false,
+      "usd": 5.54,
+      "descuento": 85
+    },
+    {
+      "appid": "3021360",
+      "nombre": "IL-2 Sturmovik: Ta 152 H-1 Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "2118560",
+      "nombre": "IL-2 Sturmovik: Battle of Normandy",
+      "gratis": false,
+      "usd": 4.04,
+      "descuento": 85
+    },
+    {
+      "appid": "2405222",
+      "nombre": "IL-2 Sturmovik: I.A.R. 80-A and 80-B Collector Planes",
+      "gratis": false,
+      "usd": 1.87,
+      "descuento": 85
+    },
+    {
+      "appid": "2731430",
+      "nombre": "IL-2 Sturmovik: CG-4A Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "2731420",
+      "nombre": "IL-2 Sturmovik: Flying Circus - Volume III",
+      "gratis": false,
+      "usd": 5.54,
+      "descuento": 85
+    },
+    {
+      "appid": "2659090",
+      "nombre": "IL-2 Sturmovik: La-5F series 38 Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "2366320",
+      "nombre": "IL-2 Sturmovik: Flying Circus - Volume II",
+      "gratis": false,
+      "usd": 5.54,
+      "descuento": 85
+    },
+    {
+      "appid": "1198462",
+      "nombre": "IL-2 Sturmovik: P-38J-25 Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "1467121",
+      "nombre": "IL-2 Sturmovik: Hurricane Mk.II Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "2659100",
+      "nombre": "IL-2 Sturmovik: Overlord Campaign",
+      "gratis": false,
+      "usd": 0.86,
+      "descuento": 85
+    },
+    {
+      "appid": "3053230",
+      "nombre": "IL-2 Sturmovik: Havoc Over the Kuban Campaign",
+      "gratis": false,
+      "usd": 0.86,
+      "descuento": 85
+    },
+    {
+      "appid": "2731440",
+      "nombre": "IL-2 Sturmovik: Achtung Spitfire! Campaign",
+      "gratis": false,
+      "usd": 1.09,
+      "descuento": 85
+    },
+    {
+      "appid": "2405221",
+      "nombre": "IL-2 Sturmovik: Lisunov Li-2 Collector Plane",
+      "gratis": false,
+      "usd": 1.87,
+      "descuento": 85
+    },
+    {
+      "appid": "2601040",
+      "nombre": "IL-2 Sturmovik: Ten Days of Autumn Campaign",
+      "gratis": false,
+      "usd": 0.86,
+      "descuento": 85
+    },
+    {
+      "appid": "2601050",
+      "nombre": "IL-2 Sturmovik: Hell Hawks Over the Bulge Campaign",
+      "gratis": false,
+      "usd": 0.86,
+      "descuento": 85
+    },
+    {
+      "appid": "2488330",
+      "nombre": "IL-2 Sturmovik: Sky Nomads Campaign",
+      "gratis": false,
+      "usd": 0.86,
+      "descuento": 85
+    },
+    {
+      "appid": "2366322",
+      "nombre": "IL-2 Sturmovik: SSW D.IV Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "2405220",
+      "nombre": "IL-2 Sturmovik: Bf 109 G-6AS Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "2366321",
+      "nombre": "IL-2 Sturmovik: Spitfire Mk.XIVe with Teardrop Canopy",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "2255110",
+      "nombre": "IL-2 Sturmovik: Sopwith Snipe Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "2118561",
+      "nombre": "IL-2 Sturmovik: Arado Ar 234 B-2 Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "2118562",
+      "nombre": "IL-2 Sturmovik: Spitfire Mk.XIV Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "2220830",
+      "nombre": "IL-2 Sturmovik: Steel Birds Campaign",
+      "gratis": false,
+      "usd": 0.86,
+      "descuento": 85
+    },
+    {
+      "appid": "629700",
+      "nombre": "IL-2 Sturmovik: Battle of Kuban",
+      "gratis": false,
+      "usd": 3.44,
+      "descuento": 85
+    },
+    {
+      "appid": "894700",
+      "nombre": "IL-2 Sturmovik: Spitfire Mk.VB Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "894690",
+      "nombre": "IL-2 Sturmovik: Hs 129 B-2 Collector Plane",
+      "gratis": false,
+      "usd": 1.57,
+      "descuento": 85
+    },
+    {
+      "appid": "1467120",
+      "nombre": "IL-2 Sturmovik: Tank Crew - Clash at Prokhorovka",
+      "gratis": false,
+      "usd": 5.54,
+      "descuento": 85
+    },
+    {
+      "appid": "2220832",
+      "nombre": "IL-2 Sturmovik: C-47A Skytrain Collector Plane",
+      "gratis": false,
+      "usd": 1.87,
+      "descuento": 85
+    },
+    {
+      "appid": "2220831",
+      "nombre": "IL-2 Sturmovik: StuG III Ausf.G Collector Vehicle",
+      "gratis": false,
+      "usd": 1.87,
+      "descuento": 85
+    },
+    {
+      "appid": "2175470",
+      "nombre": "IL-2 Sturmovik: Churchill IV Collector Vehicle",
+      "gratis": false,
+      "usd": 1.87,
+      "descuento": 85
+    },
+    {
+      "appid": "1728910",
+      "nombre": "IL-2 Sturmovik: Sd.Kfz. 10/5 Flak 38 Anti-Aircraft Gun",
+      "gratis": false,
+      "usd": 1.87,
+      "descuento": 85
+    },
+    {
+      "appid": "1622750",
+      "nombre": "IL-2 Sturmovik: GAZ-MM 72-K Anti-Aircraft Gun",
+      "gratis": false,
+      "usd": 1.87,
+      "descuento": 85
+    }
+  ],
+  "descripcion": "IL-2 Sturmovik: Battle of Stalingrad is the continuation of the legendary IL-2 Sturmovik series that has set the standard for PC combat flight games for more than ten years. This new entry into the series will offer virtual pilots an even more accurate simulation of the most famous air battles.",
+  "generos": [
+    "Acción",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "22 OCT 2014",
+  "metacritic": {
+    "puntaje": 74,
+    "url": "https://www.metacritic.com/game/pc/il-2-sturmovik-battle-of-stalingrad?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "No compatible",
+  "nombreSteam": "IL-2 Sturmovik: Battle of Stalingrad",
+  "acerca": [
+    [
+      "p",
+      "IL-2 Sturmovik: Battle of Stalingrad is the continuation of the legendary IL-2 Sturmovik series that has set the standard for PC combat flight games for more than ten years. This new entry into the series will offer virtual pilots an even more accurate simulation of the most famous air battles of World War II. Better quality of content, bigger scale, new physics, more realistic aerodynamics and new game elements set this title apart from all which came before. We have only one goal - To give you a New Higher Level of Immersion!"
+    ],
+    [
+      "p",
+      "The new singleplayer Career mode takes a WWII combat pilot experience to the next level and works in any theatre of war you own - Battle of Stalingrad , Battle of Moscow and Battle of Kuban . If you have all three, you can play through all of them with the same character, starting in the cold winter of 1941 and finishing in 1943 on the warm shores of the Black Sea."
+    ],
+    [
+      "p",
+      "Key Features:"
+    ],
+    [
+      "p",
+      "PLAY:"
+    ],
+    [
+      "li",
+      "Historically accurate Single-Player Career mode that features a challenging AI system. Serve in a fighter, attack or bomber squadron and make your way from a new pilot to the squadron commander. Choose your pilot's biography, read squadron histories and check the newspaper for info about the progression of the war delivered weekly to your squadron."
+    ],
+    [
+      "li",
+      "Realistic graphics and unique visual effects: clouds, lightning, tracers, explosions and huge smoke plumes - all of them fully realized to recreate the aerial combat scenery of war."
+    ],
+    [
+      "li",
+      "Flexible Quick Mission mode that allows you to create your own custom combat scenario in just a couple of minutes."
+    ],
+    [
+      "li",
+      "Classic Multiplayer gameplay with dedicated player controlled servers with your favorite settings for team battles, dogfight duels and online Coop."
+    ],
+    [
+      "p",
+      "FLY:"
+    ],
+    [
+      "li",
+      "Realistic sounds and physics, detailed aircraft systems modeling, advanced aerodynamics and state-of-the-art flight modeling gives you a real sensation of flight."
+    ],
+    [
+      "li",
+      "Become an ace fighter pilot or try your hand at flying attack planes and bombers where you can destroy tanks, trucks, AAA batteries, artillery units and even armoured trains."
+    ],
+    [
+      "li",
+      "Control your plane with either joystick or mouse keeping the highest level of simulation fidelity and accuracy."
+    ],
+    [
+      "li",
+      "For those that won’t make it back to base, each plane comes equipped with a handy parachute!"
+    ],
+    [
+      "p",
+      "COMBAT:"
+    ],
+    [
+      "li",
+      "Hone your skills versus AI or join multiplayer where you can fight in the air or on the ground, manning T-34-76 or Pz III Ausf L tanks available to all owners of the game."
+    ],
+    [
+      "li",
+      "Control a plane or tank all by yourself or have your friend aim a tank gun or a bomber turret."
+    ],
+    [
+      "li",
+      "Unique and detailed damage model lets you use the pros and cons of various aircraft and tanks to your advantage."
+    ],
+    [
+      "li",
+      "Adjust the tank aiming sights for distance and view the tank interior just as a plane cockpit!"
+    ],
+    [
+      "p",
+      "LEARN:"
+    ],
+    [
+      "li",
+      "Action takes place on a 358 х 230 km map - The largest and most detailed recreation of the Battle of Stalingrad theatre ever modeled in a flight simulation with unique structures, buildings and landscapes."
+    ],
+    [
+      "li",
+      "Single-Player Career scenario follows the real chronology of the battle starting with Germans crossing the Don river and starting their advance to the Volga on August 23rd, 1942 and continues to the complete liberation of the city on February 2nd, 1943. Learn about the real events of the war from the newspaper delivered weekly to your squadron."
+    ],
+    [
+      "li",
+      "The legendary aircraft of the era have been thoroughly re-created using original drawings and blueprints from the Central Archive of the Russian Ministry of Defence."
+    ],
+    [
+      "li",
+      "Precise simulation of the flight model allows everyone to learn the special character and limits of each and every plane in the game. Use each of their special abilities and performance characteristics to complete your mission and survive the brutal fight."
+    ],
+    [
+      "li",
+      "Be promoted to higher ranks and receive historical medals and other awards."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Compatible con RV",
+    "Cromos de Steam",
+    "Comodidad de la cámara",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Jugable sin restricciones de tiempo",
+    "Sonido estéreo",
+    "Sonido envolvente"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "64-bit Windows® 10/11"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5/i7 3+ GHz"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "4GB VRAM or better"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "95 GB de espacio disponible"
+      ],
+      [
+        "Compatibilidad con RV",
+        "SteamVR. Keyboard and mouse required"
+      ],
+      [
+        "Notas adicionales",
+        "DirectX®-compatible flight stick recommended"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_17adaaf32573df6f0fa5f5c8033aa14fb2295411.600x338.jpg?t=1796806045",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_17adaaf32573df6f0fa5f5c8033aa14fb2295411.1920x1080.jpg?t=1796806045"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_a16ae32dcdc6381fc1a3b7063cef50b9338a1e87.600x338.jpg?t=1796806045",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_a16ae32dcdc6381fc1a3b7063cef50b9338a1e87.1920x1080.jpg?t=1796806045"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_fea6826de21607a0d46918f2e734b0aeedd06fca.600x338.jpg?t=1796806045",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_fea6826de21607a0d46918f2e734b0aeedd06fca.1920x1080.jpg?t=1796806045"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_0ae2ec209a42a5ab5155fda0130ae2245c24a2fe.600x338.jpg?t=1796806045",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_0ae2ec209a42a5ab5155fda0130ae2245c24a2fe.1920x1080.jpg?t=1796806045"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_f2e24c0e3680f823c2ef005f4f8617a620d1bfc6.600x338.jpg?t=1796806045",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_f2e24c0e3680f823c2ef005f4f8617a620d1bfc6.1920x1080.jpg?t=1796806045"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_706397c13316afd8864526f4bbb615ba849cf673.600x338.jpg?t=1796806045",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_706397c13316afd8864526f4bbb615ba849cf673.1920x1080.jpg?t=1796806045"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_50545bc2ca75c0ad5d2fa2a55d18310b114d0e1a.600x338.jpg?t=1796806045",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_50545bc2ca75c0ad5d2fa2a55d18310b114d0e1a.1920x1080.jpg?t=1796806045"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_2ba9a8330e1b3e3e63cf08804debe97c8c124033.600x338.jpg?t=1796806045",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/ss_2ba9a8330e1b3e3e63cf08804debe97c8c124033.1920x1080.jpg?t=1796806045"
+    }
+  ],
+  "web": "https://il2-series.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 17995,
+  "v": 7,
+  "consultado": "2026-12-16T19:42:21.382Z"
+}
