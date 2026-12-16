@@ -1,0 +1,297 @@
+{
+  "clave": "noctuary",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6ef0-711f-89fb-8d747b0fd7c0",
+  "appid": "2143680",
+  "lanzamiento": "2023-11-28",
+  "desarrolladores": [
+    "Gratesca"
+  ],
+  "editores": [
+    "Serenity Forge",
+    "Gratesca"
+  ],
+  "etiquetas": [
+    "Cute",
+    "Interactive Fiction",
+    "Anime",
+    "Visual Novel",
+    "Story Rich"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 93,
+      "cantidad": 2400,
+      "url": "https://store.steampowered.com/app/2143680/"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 80,
+      "cantidad": 16,
+      "url": "https://opencritic.com/game/16042/noctuary"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "766837",
+      "nombre": "Noctuary",
+      "apps": [
+        {
+          "appid": "2143680",
+          "nombre": "梦灯花 Noctuary"
+        }
+      ],
+      "usd": 8.99,
+      "antes": 14.99,
+      "descuento": 40
+    }
+  ],
+  "sueltos": {
+    "2143680": {
+      "usd": 8.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 4,
+  "dlcLista": [
+    {
+      "appid": "3879310",
+      "nombre": "梦灯花DLC：花海风云",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2875660",
+      "nombre": "THE ART STORY OF NOCTUARY",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2696340",
+      "nombre": "Noctuary Original Soundtrack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3915560",
+      "nombre": "梦灯花轻量版",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Responde a la llamada, protege la luz y conviértete en una Arboranger legendaria en esta emotiva novela visual de rol y acción.",
+  "generos": [
+    "Aventura",
+    "Casual",
+    "Indie",
+    "Rol"
+  ],
+  "lanzamientoTexto": "28 NOV 2023",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "梦灯花 Noctuary",
+  "acerca": [
+    [
+      "p",
+      "Responde a la llamada. Protege la luz. Conviértete en Arboranger."
+    ],
+    [
+      "p",
+      "Noctuary es una novela visual de rol que combina buena trama, acción trepidante y profunda progresión de personajes. Encarna dos papeles: Fancia Dream y Alina Nightsong. Estas jóvenes e inocentes iluminadoras se preparan para convertirse en legendarias Arborangers: guardianas de la luz en un mundo que se tambalea al borde de la sombra."
+    ],
+    [
+      "p",
+      "Acción y emoción"
+    ],
+    [
+      "p",
+      "Lucha contra la oscuridad en batallas en tiempo real repletas de explosivos ataques combinados, ágiles cambios de personaje y revolucionarias habilidades de sinergia. Domina estilos de combate únicos para Fancia y Alina, y personaliza tu estilo de juego con configuraciones de habilidades estratégicas."
+    ],
+    [
+      "p",
+      "Un mundo de maravillas y peligro"
+    ],
+    [
+      "p",
+      "Explora Inlixaland, un vibrante reino de cuento de hadas repleto de criaturas mágicas, secretos misteriosos y enemigos peligrosos conocidos como Darkritters. Lo que comienza como un viaje desenfadado se convierte rápidamente en una historia inquietante a medida que las chicas descubren la verdad tras una misteriosa muchacha caída del cielo."
+    ],
+    [
+      "p",
+      "Vínculos que te impulsan"
+    ],
+    [
+      "p",
+      "Forja amistades duraderas y lucha junto a un elenco de compañeros iluminadores. Tus relaciones importan, no solo para la historia, sino también para tu supervivencia. Equipa y combina Pétalos de Bendición, poderosas reliquias dotadas de habilidades de personaje, para aumentar tu potencial de combate y personalizar tu estrategia en cada lucha."
+    ],
+    [
+      "p",
+      "Tu aventura, a tu manera"
+    ],
+    [
+      "p",
+      "Con una historia principal de varias horas y más de 20 misiones secundarias y rutas de personaje ramificadas, Noctuary ofrece profundidad emocional y una gran rejugabilidad. Explora historias personales, descubre la historia oculta y forja tu camino como protectora de la luz."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 10,Windows 7"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3 2100 / AMD Athlon II X4 640"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 480 / AMD Radeon RX 550"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "9 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 10,Windows 7"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3 2100 / AMD Athlon II X4 640"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1650 / AMD Radeon RX 470D"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "9 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_151aa3ae2ef5d9f64879d9969e433652855a7c4f.600x338.jpg?t=1797079712",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_151aa3ae2ef5d9f64879d9969e433652855a7c4f.1920x1080.jpg?t=1797079712"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_cbe3ac7261666837cc2187f731bb66fed4774347.600x338.jpg?t=1797079712",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_cbe3ac7261666837cc2187f731bb66fed4774347.1920x1080.jpg?t=1797079712"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_b38843889c7e51e282959f983b0d6a7cbf01769d.600x338.jpg?t=1797079712",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_b38843889c7e51e282959f983b0d6a7cbf01769d.1920x1080.jpg?t=1797079712"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_b93d695ffb90e9163f36457e2a39283aa298a4f8.600x338.jpg?t=1797079712",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_b93d695ffb90e9163f36457e2a39283aa298a4f8.1920x1080.jpg?t=1797079712"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_c2caf1a8847dc5f8925dea986272eb3967427ab6.600x338.jpg?t=1797079712",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_c2caf1a8847dc5f8925dea986272eb3967427ab6.1920x1080.jpg?t=1797079712"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_c0be65eb580f9f25f81781c30eacf6cdffe266b1.600x338.jpg?t=1797079712",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_c0be65eb580f9f25f81781c30eacf6cdffe266b1.1920x1080.jpg?t=1797079712"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_bb14abed96949962b75b8aa4f87f7a058531e2c3.600x338.jpg?t=1797079712",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_bb14abed96949962b75b8aa4f87f7a058531e2c3.1920x1080.jpg?t=1797079712"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_26b3e4768e57f46fd40ab91f48ec6ee14f0c2fde.600x338.jpg?t=1797079712",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/ss_26b3e4768e57f46fd40ab91f48ec6ee14f0c2fde.1920x1080.jpg?t=1797079712"
+    }
+  ],
+  "web": "http://www.gratesca.com",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 221395,
+  "youtube": [
+    {
+      "id": "s-EcwUQcxmI",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "Dx1Z-ZiwrPI",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "dkv7Ei-B_tM",
+      "nombre": "Gameplay Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-16T04:33:40.156Z"
+}
