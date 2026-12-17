@@ -1,0 +1,533 @@
+{
+  "clave": "metaphor refantazio",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018df3b7-b699-72dd-9dda-f215f7f444e1",
+  "appid": "2679460",
+  "lanzamiento": "2024-10-11",
+  "desarrolladores": [
+    "ATLUS Games",
+    "ATLUS"
+  ],
+  "editores": [
+    "SEGA",
+    "ATLUS"
+  ],
+  "etiquetas": [
+    "RPG",
+    "Turn-Based Combat",
+    "JRPG",
+    "Anime",
+    "Story Rich"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 89,
+      "cantidad": 26118,
+      "url": "https://store.steampowered.com/app/2679460/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 92,
+      "cantidad": 38,
+      "url": "https://metacritic.com/game/metaphor-refantazio/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 84,
+      "cantidad": 3068,
+      "url": "https://metacritic.com/game/metaphor-refantazio/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 92,
+      "cantidad": 194,
+      "url": "https://opencritic.com/game/17289/metaphor-refantazio"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "959838",
+      "nombre": "Metaphor: ReFantazio",
+      "apps": [
+        {
+          "appid": "2679460",
+          "nombre": "Metaphor: ReFantazio"
+        }
+      ],
+      "usd": 25.59,
+      "antes": 31.99,
+      "descuento": 20
+    },
+    {
+      "packageid": "1464776",
+      "nombre": "Edición con guía del juego de Metaphor: ReFantazio",
+      "apps": [
+        {
+          "appid": "2679460",
+          "nombre": "Metaphor: ReFantazio"
+        },
+        {
+          "appid": "4128470",
+          "nombre": "Metaphor: ReFantazio - Guía estratégica esencial digital "
+        },
+        {
+          "appid": "2924450",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Jouin (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924400",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Shujin (7), música de fondo de combate y canción de combate "
+        }
+      ],
+      "usd": 31.99,
+      "antes": 39.99,
+      "descuento": 20
+    },
+    {
+      "packageid": "1041844",
+      "nombre": "Metaphor: ReFantazio - Atlus 35th Digital Anniversary Edition",
+      "apps": [
+        {
+          "appid": "2679460",
+          "nombre": "Metaphor: ReFantazio"
+        },
+        {
+          "appid": "2924420",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Gekkoukan (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924450",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Jouin (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924430",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Seven Sisters (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924400",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Shujin (7), música de fondo de combate y canción de combate "
+        },
+        {
+          "appid": "2924440",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto St. Hermelin (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924410",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Yasogami (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924470",
+          "nombre": "Metaphor: ReFantazio: Set de vestimenta (7), música de fondo de combate de Etrian Odyssey"
+        },
+        {
+          "appid": "2924460",
+          "nombre": "Metaphor: ReFantazio: Set de vestimenta de samurái (7), música de fondo de combate y canción de combate"
+        }
+      ],
+      "usd": 44.79,
+      "antes": 55.99,
+      "descuento": 20
+    },
+    {
+      "packageid": "1043199",
+      "nombre": "Metaphor: ReFantazio - Atlus 35th Digital Anniversary Edition Upgrade",
+      "apps": [
+        {
+          "appid": "2924420",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Gekkoukan (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924450",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Jouin (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924430",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Seven Sisters (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924400",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Shujin (7), música de fondo de combate y canción de combate "
+        },
+        {
+          "appid": "2924440",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto St. Hermelin (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924410",
+          "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Yasogami (7), música de fondo de combate y canción de combate"
+        },
+        {
+          "appid": "2924470",
+          "nombre": "Metaphor: ReFantazio: Set de vestimenta (7), música de fondo de combate de Etrian Odyssey"
+        },
+        {
+          "appid": "2924460",
+          "nombre": "Metaphor: ReFantazio: Set de vestimenta de samurái (7), música de fondo de combate y canción de combate"
+        }
+      ],
+      "usd": 19.2,
+      "antes": 24,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "2679460": {
+      "usd": 25.59,
+      "gratis": false
+    },
+    "2924400": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2924410": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2924420": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2924430": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2924440": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2924450": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2924460": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "2924470": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "4128470": {
+      "usd": 8,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 8,
+  "dlcLista": [
+    {
+      "appid": "2924400",
+      "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Shujin (7), música de fondo de combate y canción de combate ",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 25
+    },
+    {
+      "appid": "2924410",
+      "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Yasogami (7), música de fondo de combate y canción de combate",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 25
+    },
+    {
+      "appid": "2924420",
+      "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Gekkoukan (7), música de fondo de combate y canción de combate",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 25
+    },
+    {
+      "appid": "2924430",
+      "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Seven Sisters (7), música de fondo de combate y canción de combate",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 25
+    },
+    {
+      "appid": "2924440",
+      "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto St. Hermelin (7), música de fondo de combate y canción de combate",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 25
+    },
+    {
+      "appid": "2924450",
+      "nombre": "Metaphor: ReFantazio: Set de uniforme del Instituto Jouin (7), música de fondo de combate y canción de combate",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 25
+    },
+    {
+      "appid": "2924460",
+      "nombre": "Metaphor: ReFantazio: Set de vestimenta de samurái (7), música de fondo de combate y canción de combate",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 25
+    },
+    {
+      "appid": "2924470",
+      "nombre": "Metaphor: ReFantazio: Set de vestimenta (7), música de fondo de combate de Etrian Odyssey",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 25
+    }
+  ],
+  "descripcion": "Tras su asesinato y por voluntad del difunto rey, el próximo monarca ha de ser elegido por el pueblo. Forja vínculos y conquista un reino dividido en este galardonado juego de rol y fantasía con combates de acción y por turnos, personalización del grupo con arquetipos y horas de exploración.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Rol"
+  ],
+  "lanzamientoTexto": "10 OCT 2024",
+  "metacritic": {
+    "puntaje": 92,
+    "url": "https://www.metacritic.com/game/pc/metaphor-refantazio?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "Metaphor: ReFantazio",
+  "acerca": [
+    [
+      "p",
+      "De los creadores de Persona 3, 4 y 5 llega Metaphor: ReFantazio."
+    ],
+    [
+      "p",
+      "Prepárate para la próxima evolución de los juegos de rol y fantasía japoneses con Metaphor: ReFantazio, ya disponible. Ganador de más de 50 galardones y con una demo gratuita cuyo progreso puede transferirse a la versión completa del juego. Participa en el torneo por el trono para luchar por la corona y el futuro. Controla tu destino, afronta tus miedos y despierta los poderes mágicos del arquetipo que yace en tu interior. Forma equipo con un increíble reparto de personajes y embárcate en un viaje inmersivo que garantiza horas de exploración cautivadora, dinámicos combates por turnos a tiempo real y descubrimientos alucinantes."
+    ],
+    [
+      "p",
+      "Características:"
+    ],
+    [
+      "p",
+      "-El último juego de rol y fantasía japonés de ATLUS: Una historia misteriosa y emocionante que se desarrolla en un mundo en el que la gente ha de enfrentarse a su inquietud. Participa en el peligroso Torneo por el Trono y adéntrate en infinidad de rincones por explorar y descubrir."
+    ],
+    [
+      "p",
+      "-Dirección artística galardonada: Viaja en surcador acorazado a mazmorras y poblaciones dispersas por este vasto mundo. Descubre maravillosos paisajes mientras disfrutas de una banda sonora cautivadora, una IU inmersiva y animación."
+    ],
+    [
+      "p",
+      "-Sistema de combate innovador: Un emocionante sistema de combate por turnos mezclado con acción a tiempo real. La posibilidad de personalizar el grupo mediante arquetipos da libertad a la hora de diseñar la aventura."
+    ],
+    [
+      "p",
+      "-Sistema de gestión del tiempo: Afronta misiones, adéntrate en mazmorras y busca tesoros de día. Fortalece tus relaciones, forja vínculos y mejora tus virtudes reales de noche. El tiempo corre: elige bien cómo actuar para alcanzar tu objetivo."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Comodidad de la cámara",
+    "Dificultad ajustable",
+    "Opción solo teclado",
+    "Jugable sin restricciones de tiempo",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Compatible con Steam Input",
+    "Sonido estéreo"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-3470 or AMD FX-6300"
+      ],
+      [
+        "Memoria",
+        "6 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 750 Ti, 4GB or AMD Radeon R7 360, 4GB or Intel Arc A310, 4GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "93 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "720p @ 30 FPS. A CPU with AVX support is required. Microsoft no longer supports Windows 10 or older versions."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-7600 or Ryzen 5 2600"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 970, 4GB or AMD Radeon RX 480, 4GB or Intel Arc A380, 6GB"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "93 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "1080p @ 60 FPS. A CPU with AVX support is required. Microsoft no longer supports Windows 10 or older versions."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_9809b4bfb257dc3e4f39f3f54fad1768234c03ad.600x338.jpg?t=1764776325",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_9809b4bfb257dc3e4f39f3f54fad1768234c03ad.1920x1080.jpg?t=1764776325"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_ec0825cd3ecfa6c74e3041c5842bcb3453e7cb45.600x338.jpg?t=1764776325",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_ec0825cd3ecfa6c74e3041c5842bcb3453e7cb45.1920x1080.jpg?t=1764776325"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_292f6c637e0c0e81b225aa055c4a348f821cbd48.600x338.jpg?t=1764776325",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_292f6c637e0c0e81b225aa055c4a348f821cbd48.1920x1080.jpg?t=1764776325"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_de16693b88cfb65a20157ddd41925b3ce80e96f1.600x338.jpg?t=1764776325",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_de16693b88cfb65a20157ddd41925b3ce80e96f1.1920x1080.jpg?t=1764776325"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_dea9ff5f1572b5d4efb4d33b4d1d3decb1e8ce48.600x338.jpg?t=1764776325",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_dea9ff5f1572b5d4efb4d33b4d1d3decb1e8ce48.1920x1080.jpg?t=1764776325"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_dd1158073d02bf6afcbbac46dc8378bdf80f5fa4.600x338.jpg?t=1764776325",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_dd1158073d02bf6afcbbac46dc8378bdf80f5fa4.1920x1080.jpg?t=1764776325"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_edd0ac6a3973c14a6ea5f05c2db0756fdeb7adfd.600x338.jpg?t=1764776325",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_edd0ac6a3973c14a6ea5f05c2db0756fdeb7adfd.1920x1080.jpg?t=1764776325"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_bfa3b19d302ec11f4d6c50af7797ef91e4f3dc32.600x338.jpg?t=1764776325",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/ss_bfa3b19d302ec11f4d6c50af7797ef91e4f3dc32.1920x1080.jpg?t=1764776325"
+    }
+  ],
+  "web": "https://metaphor.atlus.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Game contains violence, blood & gore, partial nudity, and suggestive themes.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 26602,
+  "youtube": [
+    {
+      "id": "GfgkVGFhN8A",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "Qhvlbr4_iKw",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "7YM3eHtnoC0",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "JjXngOfw_YQ",
+      "nombre": "Launch Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-17T21:52:44.485Z"
+}

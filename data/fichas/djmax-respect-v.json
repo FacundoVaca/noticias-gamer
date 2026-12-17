@@ -1,0 +1,573 @@
+{
+  "clave": "djmax respect v",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-3c5e-724e-b30a-87b572ebb5cc",
+  "appid": "960170",
+  "lanzamiento": "2020-03-11",
+  "desarrolladores": [
+    "NEOWIZ"
+  ],
+  "editores": [
+    "NEOWIZ",
+    "H2 Interactive Co., Ltd.",
+    "H2 Interactive"
+  ],
+  "etiquetas": [
+    "Rhythm",
+    "Music",
+    "Casual",
+    "Anime",
+    "Action"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 89,
+      "cantidad": 30221,
+      "url": "https://store.steampowered.com/app/960170/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 74,
+      "cantidad": 24,
+      "url": "https://metacritic.com/game/djmax-respect-v/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "434761",
+      "nombre": "DJMAX RESPECT V",
+      "apps": [
+        {
+          "appid": "960170",
+          "nombre": "DJMAX RESPECT V"
+        }
+      ],
+      "usd": 4.99,
+      "antes": 49.99,
+      "descuento": 90
+    }
+  ],
+  "sueltos": {
+    "960170": {
+      "usd": 4.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 66,
+  "dlcLista": [
+    {
+      "appid": "1080550",
+      "nombre": "DJMAX RESPECT V - V EXTENSION PACK",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1214810",
+      "nombre": "DJMAX RESPECT V - UNLOCK SONG PACK",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1238760",
+      "nombre": "DJMAX RESPECT V - Emotional Sense PACK",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1238761",
+      "nombre": "DJMAX RESPECT V - V Original Soundtrack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1238762",
+      "nombre": "DJMAX RESPECT V - RESPECT Original Soundtrack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1271670",
+      "nombre": "DJMAX RESPECT V - TRILOGY PACK",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1271671",
+      "nombre": "DJMAX RESPECT V - GROOVE COASTER PACK",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1271680",
+      "nombre": "DJMAX RESPECT V - TRILOGY Original Soundtrack(REMASTERED)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1281330",
+      "nombre": "DJMAX RESPECT V - Welcome to the Space GEAR PACK",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1300210",
+      "nombre": "DJMAX RESPECT V - Clazziquai Edition PACK",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1300211",
+      "nombre": "DJMAX RESPECT V - BLACK SQUARE PACK",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1315140",
+      "nombre": "DJMAX RESPECT V - Clazziquai Edition Original Soundtrack(REMASTERED)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1315150",
+      "nombre": "DJMAX RESPECT V - BLACK SQUARE Original Soundtrack(REMASTERED)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1316550",
+      "nombre": "DJMAX RESPECT V - The Clear Blue Sky GEAR PACK",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1356220",
+      "nombre": "DJMAX RESPECT V - Deemo Pack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1356221",
+      "nombre": "DJMAX RESPECT V - Cytus Pack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1356222",
+      "nombre": "DJMAX RESPECT V - Lisrim Gear Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1386610",
+      "nombre": "DJMAX RESPECT V - TECHNIKA PACK",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1386611",
+      "nombre": "DJMAX RESPECT V - TECHNIKA 2 PACK",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1386612",
+      "nombre": "DJMAX RESPECT V - TECHNIKA 3 PACK",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1386613",
+      "nombre": "DJMAX RESPECT V - TECHNIKA Original Soundtrack(REMASTERED)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1386614",
+      "nombre": "DJMAX RESPECT V - TECHNIKA 2 Original Soundtrack(REMASTERED)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1386615",
+      "nombre": "DJMAX RESPECT V - TECHNIKA 3 Original Soundtrack(REMASTERED)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1386616",
+      "nombre": "DJMAX RESPECT V - So Happy Gear Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1472190",
+      "nombre": "DJMAX RESPECT V - CHUNITHM PACK",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1472191",
+      "nombre": "DJMAX RESPECT V - GIRLS' FRONTLINE PACK",
+      "gratis": false,
+      "usd": 0.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1472192",
+      "nombre": "DJMAX RESPECT V - Tok! Tok! Tok! Gear Pack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1568680",
+      "nombre": "DJMAX RESPECT V - Portable 3 PACK",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1568690",
+      "nombre": "DJMAX RESPECT V - Portable 3 Original Soundtrack(REMASTERED)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1664550",
+      "nombre": "DJMAX RESPECT V - ESTIMATE PACK",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1782170",
+      "nombre": "DJMAX RESPECT V - NEXON PACK",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1843010",
+      "nombre": "DJMAX RESPECT V - V EXTENSION II Original Soundtrack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1843020",
+      "nombre": "DJMAX RESPECT V - V EXTENSION II PACK",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1958170",
+      "nombre": "DJMAX RESPECT V - Muse Dash PACK",
+      "gratis": false,
+      "usd": 3.59,
+      "descuento": 80
+    },
+    {
+      "appid": "1958171",
+      "nombre": "DJMAX RESPECT V - TECHNIKA TUNE & Q Pack",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 80
+    },
+    {
+      "appid": "1958172",
+      "nombre": "DJMAX RESPECT V - TECHNIKA TUNE & Q Original Soundtrack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "2086480",
+      "nombre": "DJMAX RESPECT V - Portable Original Soundtrack(REMASTERED)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "2125650",
+      "nombre": "DJMAX RESPECT V - Portable 2 Original Soundtrack(REMASTERED)",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "2164530",
+      "nombre": "DJMAX RESPECT V - V EXTENSION III Original Soundtrack",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 80
+    },
+    {
+      "appid": "2164540",
+      "nombre": "DJMAX RESPECT V - V EXTENSION III PACK",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 80
+    }
+  ],
+  "descripcion": "DJMAX RESPECT V is the latest installment from the creators of the critically acclaimed rhythm game franchise ‘DJMAX.’ Experience tracks from popular artists such as Marshmello, Porter Robinson, and Yukika, exclusive Full HD Music Videos, online multiplayer, new game modes, and more!",
+  "generos": [
+    "Acción",
+    "Casual",
+    "Deportes"
+  ],
+  "lanzamientoTexto": "11 MAR 2020",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "DJMAX RESPECT V",
+  "acerca": [
+    [
+      "p",
+      "DJMAX RESPECT V delivers an unrivaled rhythm game experience, introducing new modes, new artists, more than 150 unique tracks, exclusive music videos, and for the first time in franchise history, competitive online-multiplayer!"
+    ],
+    [
+      "p",
+      "Experience new tracks and music videos from world renowned artists like Marshmello, Porter Robinson, and Yukika, as well as the return of friendly names including BEXTER, ND LEE, Paul Bazooka, and Makou, among others."
+    ],
+    [
+      "p",
+      "Whether you crave a casual freeplay session, or desire to crush your friend’s recent high score in real time, DJMAX RESPECT V has you covered. ‘AIR Mode’ will allow you to enjoy a continuous, random playlist, during which you can choose to play or simply listen, as well as leave comments for other players! But if bragging rights and glory are what you crave, new ‘Online Modes’ will put your skills to the test, pairing you against friends and rivals around the world."
+    ],
+    [
+      "p",
+      "Featuring both keyboard and full controller support (Coming Soon™), and an extensive tracklist spanning numerous genres, like Pop, Rock, Electronic, Ambient, Jazz and even Easy Listening, DJMAX RESPECT V will leave no rhythm gamer wanting!"
+    ],
+    [
+      "p",
+      "※ About Family Sharing"
+    ],
+    [
+      "h",
+      "Family sharing is only supported for the main game package. DLCs are not supported for family sharing. You must own the DJMAX RESPECT V package to use the DLCs."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Compras dentro de la aplicación",
+    "Compat. parcial con mando",
+    "Remote Play en móvil",
+    "Remote Play en tableta",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10, 11 (64 bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-3570 or AMD FX-6350"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Intel HD Graphics 530, Geforce GT 730, Radeon HD 5670"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "120 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10, 11 (64 bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-6600 or AMD Ryzen 5 1400"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Intel UHD Graphics 630, Geforce GTS 450, Radeon HD 5750"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "120 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_6c38b06842d14608819111755297a2b6fa146a38.600x338.jpg?t=1796274492",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_6c38b06842d14608819111755297a2b6fa146a38.1920x1080.jpg?t=1796274492"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_e8c3ced27ef60804ad2d925a709b5986ecde359f.600x338.jpg?t=1796274492",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_e8c3ced27ef60804ad2d925a709b5986ecde359f.1920x1080.jpg?t=1796274492"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_d112d694db0c6eeb60f2cd4ac65c326c1d5fc081.600x338.jpg?t=1796274492",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_d112d694db0c6eeb60f2cd4ac65c326c1d5fc081.1920x1080.jpg?t=1796274492"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_7307e41edabd2ee13a14fb37f51c4a910e725521.600x338.jpg?t=1796274492",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_7307e41edabd2ee13a14fb37f51c4a910e725521.1920x1080.jpg?t=1796274492"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_5aecdfdd341f2f79a46b0dfffd712ef6aa63535d.600x338.jpg?t=1796274492",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_5aecdfdd341f2f79a46b0dfffd712ef6aa63535d.1920x1080.jpg?t=1796274492"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_69253a2d11998e72f69c4ebbcf9044a40c3a982a.600x338.jpg?t=1796274492",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_69253a2d11998e72f69c4ebbcf9044a40c3a982a.1920x1080.jpg?t=1796274492"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_c2ce24e7dcb3fbf86514ed48e881d55f067970e6.600x338.jpg?t=1796274492",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_c2ce24e7dcb3fbf86514ed48e881d55f067970e6.1920x1080.jpg?t=1796274492"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_b79537c0e576df95893b51182be7bc2578eaea28.600x338.jpg?t=1796274492",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_b79537c0e576df95893b51182be7bc2578eaea28.1920x1080.jpg?t=1796274492"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Alternative (more formal, for rating or store-page descriptions): This game contains no adult content. Some themes and music videos may occasionally feature revealing outfits, such as swimsuits or bunny girl costumes.",
+  "igdbIntentado": true,
+  "igdb": 126179,
+  "youtube": [
+    {
+      "id": "icxKWxuirMc",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "LvRIC9Vx7BY",
+      "nombre": "Teaser"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-17T21:49:27.362Z"
+}

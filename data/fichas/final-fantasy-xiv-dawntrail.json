@@ -1,0 +1,309 @@
+{
+  "clave": "final fantasy xiv dawntrail",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-7675-7132-8ba9-b232756e9218",
+  "appid": "2649240",
+  "lanzamiento": "2024-07-02",
+  "desarrolladores": [
+    "Square Enix",
+    "Square Enix."
+  ],
+  "editores": [
+    "Square Enix"
+  ],
+  "etiquetas": [
+    "MMORPG",
+    "RPG",
+    "Massively Multiplayer",
+    "Fantasy",
+    "Character Customization"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 49,
+      "cantidad": 5237,
+      "url": "https://store.steampowered.com/app/2649240/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 79,
+      "cantidad": 33,
+      "url": "https://metacritic.com/game/final-fantasy-xiv-dawntrail/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 52,
+      "cantidad": 1178,
+      "url": "https://metacritic.com/game/final-fantasy-xiv-dawntrail/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 81,
+      "cantidad": 44,
+      "url": "https://opencritic.com/game/16958/final-fantasy-xiv-dawntrail"
+    }
+  ],
+  "tipo": "dlc",
+  "juegoBase": {
+    "appid": "39210",
+    "nombre": "FINAL FANTASY XIV Online"
+  },
+  "ediciones": [
+    {
+      "packageid": "952437",
+      "nombre": "FINAL FANTASY XIV: Dawntrail - Standard Edition",
+      "apps": [
+        {
+          "appid": "2649240",
+          "nombre": "FINAL FANTASY XIV: Dawntrail"
+        }
+      ],
+      "usd": 12.79,
+      "antes": 31.99,
+      "descuento": 60
+    },
+    {
+      "packageid": "952439",
+      "nombre": "FINAL FANTASY XIV: Dawntrail - Collector's Edition",
+      "apps": [
+        {
+          "appid": "2649240",
+          "nombre": "FINAL FANTASY XIV: Dawntrail"
+        }
+      ],
+      "usd": 17.99,
+      "antes": 44.99,
+      "descuento": 60
+    },
+    {
+      "packageid": "952444",
+      "nombre": "FINAL FANTASY XIV Online - Complete Edition",
+      "apps": [
+        {
+          "appid": "39210",
+          "nombre": "FINAL FANTASY XIV Online"
+        },
+        {
+          "appid": "2649240",
+          "nombre": "FINAL FANTASY XIV: Dawntrail"
+        }
+      ],
+      "usd": 17.99,
+      "antes": 44.99,
+      "descuento": 60
+    }
+  ],
+  "sueltos": {
+    "39210": {
+      "usd": 15.99,
+      "gratis": false
+    },
+    "2649240": {
+      "usd": 12.79,
+      "gratis": false
+    }
+  },
+  "descripcion": "El sol se alza sobre una nueva aventura. Parte en busca de nuevos horizontes en FINAL FANTASY XIV Online: Dawntrail.",
+  "generos": [
+    "Multijugador masivo",
+    "Rol"
+  ],
+  "lanzamientoTexto": "2 JUL 2024",
+  "metacritic": null,
+  "nombreSteam": "FINAL FANTASY XIV: Dawntrail",
+  "acerca": [
+    [
+      "p",
+      "Te esperan mares azules, cielos claros e infinitas posibilidades en tu viaje rumbo a Tural, en Occidente. Explora territorios desconocidos con caras familiares, descubre nuevas tribus, enfréntate a formidables enemigos y expande tus horizontes mientas la luz de la esperanza se alza una vez más."
+    ],
+    [
+      "p",
+      "IMPORTANTE:"
+    ],
+    [
+      "p",
+      "• Este producto es un pack de expansión de FINAL FANTASY XIV. Para poder jugar a Dawntrail necesitas o bien FINAL FANTASY XIV Online - Starter Edition o FINAL FANTASY XIV Online - Complete Edition."
+    ],
+    [
+      "p",
+      "• Todas las ediciones del juego requieren que el usuario se registre. Para seguir jugando con cualquier edición después de la prueba gratuita, es necesario comprar el juego y tener una suscripción recurrente."
+    ],
+    [
+      "p",
+      "• Se aplican restricciones por edad y otros términos y condiciones. Consulta el Acuerdo de usuario y los Términos de uso de la cuenta de Square Enix para conocer los término y condiciones del registro y el servicio. Visita el sitio web de FINAL FANTASY XIV Online para conocer más detalles."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Multijugador masivo",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Multijugador multiplataforma",
+    "Contenido descargable",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Compat. parcial con mando"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 64 bits, Windows® 11 64 bits"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™i7-7700 o superior"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 970 de NVIDIA o superior, Radeon RX 480 de AMD o superior"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "140 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "* Estos requisitos son aproximados y podrían cambiar en función del equilibrio final u otros factores."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 64 bits, Windows® 11 64 bits"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™i7-9700 o superior"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce RTX 2060 de NVIDIA o superior, Radeon RX 5600 XT de AMD o superior"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "140 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "* Estos requisitos son aproximados y podrían cambiar en función del equilibrio final u otros factores."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_0a0b88441d1613d691e7ec9c81d0fd9bfdaa0e67.600x338.jpg?t=1778157226",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_0a0b88441d1613d691e7ec9c81d0fd9bfdaa0e67.1920x1080.jpg?t=1778157226"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_ca21c28a0f703a19d2e2f48acf5db4c3ccf24c4f.600x338.jpg?t=1778157226",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_ca21c28a0f703a19d2e2f48acf5db4c3ccf24c4f.1920x1080.jpg?t=1778157226"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_ee80a0a81bd3d7d10a94b37f872d139f4fc48ed0.600x338.jpg?t=1778157226",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_ee80a0a81bd3d7d10a94b37f872d139f4fc48ed0.1920x1080.jpg?t=1778157226"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_ed111f06dfb1d9d351a7bb68e83eaeab26b86da2.600x338.jpg?t=1778157226",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_ed111f06dfb1d9d351a7bb68e83eaeab26b86da2.1920x1080.jpg?t=1778157226"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_1e395ba1bc866785f3f7957e7089323ec0f2563b.600x338.jpg?t=1778157226",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_1e395ba1bc866785f3f7957e7089323ec0f2563b.1920x1080.jpg?t=1778157226"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_a7ca2632b4912437e37edae3644f058d39197554.600x338.jpg?t=1778157226",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_a7ca2632b4912437e37edae3644f058d39197554.1920x1080.jpg?t=1778157226"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_bd6976568fb22ba60b339e06db86ea6426e966c5.600x338.jpg?t=1778157226",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_bd6976568fb22ba60b339e06db86ea6426e966c5.1920x1080.jpg?t=1778157226"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_dd76220e11ce4a396a967fc27372b0d111a9afc7.600x338.jpg?t=1778157226",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649240/ss_dd76220e11ce4a396a967fc27372b0d111a9afc7.1920x1080.jpg?t=1778157226"
+    }
+  ],
+  "web": "http://www.finalfantasyxiv.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 259338,
+  "youtube": [
+    {
+      "id": "295BgKlNcqM",
+      "nombre": "Gameplay Video"
+    },
+    {
+      "id": "6fa-HWiElN4",
+      "nombre": "Gameplay Video"
+    },
+    {
+      "id": "v5gEiLp9aeo",
+      "nombre": "Gameplay Video"
+    },
+    {
+      "id": "kgiuQwzB6aU",
+      "nombre": "Full Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-17T21:54:03.794Z"
+}

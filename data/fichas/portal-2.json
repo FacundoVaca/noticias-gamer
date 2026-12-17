@@ -1,0 +1,408 @@
+{
+  "clave": "portal 2",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-21e1-728e-86d7-9acb3c59f2bb",
+  "appid": "620",
+  "lanzamiento": "2011-04-19",
+  "desarrolladores": [
+    "Valve"
+  ],
+  "editores": [
+    "Valve"
+  ],
+  "etiquetas": [
+    "Singleplayer",
+    "Platformer",
+    "Puzzle",
+    "First-Person",
+    "Dark Humor"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 98,
+      "cantidad": 394119,
+      "url": "https://store.steampowered.com/app/620/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 95,
+      "cantidad": 52,
+      "url": "https://metacritic.com/game/portal-2/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 89,
+      "cantidad": 4468,
+      "url": "https://metacritic.com/game/portal-2/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "7877",
+      "nombre": "Portal 2",
+      "apps": [
+        {
+          "appid": "620",
+          "nombre": "Portal 2"
+        }
+      ],
+      "usd": 1.13,
+      "antes": 5.69,
+      "descuento": 80
+    },
+    {
+      "packageid": "204528",
+      "nombre": "Portal 2 - Commercial License",
+      "apps": [
+        {
+          "appid": "620",
+          "nombre": "Portal 2"
+        }
+      ],
+      "usd": 9.99,
+      "antes": 9.99,
+      "descuento": 0
+    },
+    {
+      "packageid": "8187",
+      "nombre": "Portal 2 - The Final Hours",
+      "apps": [
+        {
+          "appid": "104600",
+          "nombre": "Portal 2 - The Final Hours"
+        }
+      ],
+      "usd": 0.79,
+      "antes": 1.99,
+      "descuento": 60
+    }
+  ],
+  "sueltos": {
+    "620": {
+      "usd": 1.13,
+      "gratis": false
+    },
+    "104600": {
+      "usd": 0.79,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "323180",
+      "nombre": "Portal 2 Soundtrack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡La «Iniciativa de Prueba Perpetua» se ha ampliado, permitiéndote ahora diseñar puzles cooperativos para ti y tus amigos!",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "18 ABR 2011",
+  "metacritic": {
+    "puntaje": 95,
+    "url": "https://www.metacritic.com/game/pc/portal-2?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Portal 2",
+  "acerca": [
+    [
+      "p",
+      "Portal 2 continúa con esa fórmula ganadora consistente en una innovadora mecánica de juego, historia y música que condujeron al Portal original a ganar más de 70 galardones y lo convirtieron en un nuevo mito de la industria."
+    ],
+    [
+      "p",
+      "En el modo de un jugador de Portal 2 conoceremos a un nuevo elenco de personajes, gran cantidad de innovadores puzles y un número mucho mayor de enrevesadas salas de pruebas. Los jugadores podrán explorar zonas de Aperture Science Labs nunca vistas anteriormente y volverán a encontrarse a GLaDOS, ese compañero computerizado, y en ocasiones con tendencias asesinas, que los guio a lo largo del juego original."
+    ],
+    [
+      "p",
+      "El modo cooperativo para dos jugadores tiene su propia campaña totalmente independiente, con una historia única, salas de pruebas y dos nuevos personajes con los que podremos jugar. Este nuevo modo obliga a los jugadores a reconsiderar todo lo que creían saber acerca de los portales. Para tener éxito no solo deberán trabajar codo con codo, sino que también tendrán que pensar de forma cooperativa."
+    ],
+    [
+      "p",
+      "Características principales"
+    ],
+    [
+      "li",
+      "Amplio modo de un jugador: Con una mecánica de juego de nueva generación y una historia increíblemente fascinante."
+    ],
+    [
+      "li",
+      "Cooperativo para dos jugadores: El modo multijugador dispone de su propia historia, personajes y mecánica de juego."
+    ],
+    [
+      "li",
+      "Física avanzada: Permite la creación de nuevos e interesantes desafíos para disfrutar de un juego mucho más largo pero no más difícil."
+    ],
+    [
+      "li",
+      "Música original."
+    ],
+    [
+      "li",
+      "Una gran secuela: El Portal original fue elegido «Juego del Año 2007» por más de 30 publicaciones de todo el mundo."
+    ],
+    [
+      "li",
+      "Herramientas de edición: Se incluirán las herramientas de edición para Portal 2."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Subtítulos descriptivos disponibles",
+    "Steam Workshop",
+    "Steam Workshop",
+    "Comodidad de la cámara",
+    "Controles de volumen personalizados"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Danés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Finés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Húngaro",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Noruego",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Rumano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Sueco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Búlgaro",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Griego",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows 7 / Vista / XP"
+      ],
+      [
+        "Procesador",
+        "P4 a 3,0 GHz, doble núcleo a 2,0 GHz (o superior) o AMD64 X2 (o superior)"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "La tarjeta gráfica debe tener un tamaño de 128 MB como mínimo y ser compatible con Pixel Shader 2.0b (ATI Radeon X800 o superior / NVIDIA GeForce 7600 o superior / Gráficos HD Intel 2000 o superior)."
+      ],
+      [
+        "DirectX",
+        "Versión 9.0c"
+      ],
+      [
+        "Almacenamiento",
+        "8 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Compatible con DirectX 9.0c"
+      ]
+    ],
+    "recomendado": null
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_f3f6787d74739d3b2ec8a484b5c994b3d31ef325.600x338.jpg?t=1790187113",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_f3f6787d74739d3b2ec8a484b5c994b3d31ef325.1920x1080.jpg?t=1790187113"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_6a4f5afdaa98402de9cf0b59fed27bab3256a6f4.600x338.jpg?t=1790187113",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_6a4f5afdaa98402de9cf0b59fed27bab3256a6f4.1920x1080.jpg?t=1790187113"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_0cdd90fafc160b52d08b303d205f9fd4e83cf164.600x338.jpg?t=1790187113",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_0cdd90fafc160b52d08b303d205f9fd4e83cf164.1920x1080.jpg?t=1790187113"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_ec35a739b4b33270eb170d9e561c5b016cba50a6.600x338.jpg?t=1790187113",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_ec35a739b4b33270eb170d9e561c5b016cba50a6.1920x1080.jpg?t=1790187113"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_3d13161104a04603a0524536770c5f74626db4c0.600x338.jpg?t=1790187113",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_3d13161104a04603a0524536770c5f74626db4c0.1920x1080.jpg?t=1790187113"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_8a772608d29ffd56ac013d2ac7c4388b96e87a21.600x338.jpg?t=1790187113",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_8a772608d29ffd56ac013d2ac7c4388b96e87a21.1920x1080.jpg?t=1790187113"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_358127df30a766a1516ad139083c2bcec3fe0975.600x338.jpg?t=1790187113",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_358127df30a766a1516ad139083c2bcec3fe0975.1920x1080.jpg?t=1790187113"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_410c7955c3cc8ca4a5e3c81daa214f534c9aabc8.600x338.jpg?t=1790187113",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_410c7955c3cc8ca4a5e3c81daa214f534c9aabc8.1920x1080.jpg?t=1790187113"
+    }
+  ],
+  "web": "http://www.thinkwithportals.com/",
+  "sistemas": [
+    "Windows",
+    "Linux"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 72,
+  "youtube": [
+    {
+      "id": "mC_u9ZwlIUc",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "9r0rlRqpkOw",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "Qgl1otNanh0",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "SQb-e7p0KmQ",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-17T21:53:45.334Z"
+}

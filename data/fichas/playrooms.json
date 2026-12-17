@@ -1,0 +1,283 @@
+{
+  "clave": "playrooms",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "01a06d6b-288f-71fd-8418-397d2b58d203",
+  "appid": "5037510",
+  "lanzamiento": "2026-11-04",
+  "desarrolladores": [
+    "Two Pixels UG"
+  ],
+  "editores": [
+    "Two Pixels UG"
+  ],
+  "etiquetas": [
+    "Cleaning",
+    "incremental",
+    "Horror",
+    "Surreal",
+    "Psychological Horror"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 97,
+      "cantidad": 3517,
+      "url": "https://store.steampowered.com/app/5037510/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1746685",
+      "nombre": "Playrooms",
+      "apps": [
+        {
+          "appid": "5037510",
+          "nombre": "Playrooms"
+        }
+      ],
+      "usd": 3.75,
+      "antes": 4.69,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "5037510": {
+      "usd": 3.75,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "5246850",
+      "nombre": "Playrooms Demo",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "5318320",
+      "nombre": "Playrooms - Support DLC",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Miles de pelotas están esparcidas por las Playrooms. Alguien debería recogerlas y, aparte de ti, aquí no hay nadie. Casi nadie.",
+  "generos": [
+    "Casual",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "4 NOV 2026",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Playrooms",
+  "acerca": [
+    [
+      "p",
+      "Miles de pelotas están esparcidas por las Playrooms. Alguien debería devolverlas a su sitio y, aparte de ti, aquí no hay nadie. Casi nadie."
+    ],
+    [
+      "p",
+      "No sabes cuánto tiempo llevas trabajando aquí, pero sabes lo que tienes que hacer: más de 200.000 pelotas están repartidas por todas partes, y tú las devuelves a sus piscinas de pelotas. Nadie te ha dicho por qué."
+    ],
+    [
+      "h",
+      "Tu tarea"
+    ],
+    [
+      "p",
+      "Recoge las pelotas. Devuélvelas. Llena las piscinas de pelotas. Las piscinas llenas desbloquean nuevas habilidades, las pelotas recogidas son tu moneda y, tarde o temprano, tendrás suficientes para la llave de la siguiente zona. El trabajo sigue siendo el mismo, solo cambia la sala. Azulejos, agua, pasillos interminables, un pasillo con más puertas de las que debería tener."
+    ],
+    [
+      "h",
+      "Herramientas"
+    ],
+    [
+      "p",
+      "Cuantas más pelotas recojas, más equipo podrás permitirte. Una pala o una linterna. Todo lo que necesitas para seguir trabajando."
+    ],
+    [
+      "h",
+      "Respeta tu horario"
+    ],
+    [
+      "p",
+      "Cuando termina tu turno, las luces se van apagando una a una. Y entonces solo importa una cosa: ¡quédate en la luz! Porque lo que te espera en la oscuridad, no quieres conocerlo."
+    ],
+    [
+      "h",
+      "Modalidades de trabajo flexibles"
+    ],
+    [
+      "p",
+      "¿Sin miedo, tal como se pensó o sin segundas oportunidades? Tú decides lo peligroso que debe ser tu trabajo."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Comodidad de la cámara",
+    "Controles de volumen personalizados",
+    "Jugable sin restricciones de tiempo",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Sonido estéreo",
+    "Sonido envolvente",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-7600K or AMD Ryzen 5 1600"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GTX 1060 (6GB) or AMD RX 580"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Standard"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-10400 or AMD Ryzen 5 3600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA RTX 2060 (6 GB) or AMD RX 5700"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Standard"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/0aaaa7b63b4d87119df9bf81ddafb2f67de710d7/ss_0aaaa7b63b4d87119df9bf81ddafb2f67de710d7.600x338.jpg?t=1797293312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/0aaaa7b63b4d87119df9bf81ddafb2f67de710d7/ss_0aaaa7b63b4d87119df9bf81ddafb2f67de710d7.1920x1080.jpg?t=1797293312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/755e85828889fc743515f8e123000c535ea4f35e/ss_755e85828889fc743515f8e123000c535ea4f35e.600x338.jpg?t=1797293312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/755e85828889fc743515f8e123000c535ea4f35e/ss_755e85828889fc743515f8e123000c535ea4f35e.1920x1080.jpg?t=1797293312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/06340bb5837c478bd18c390b218205c05fbca0fd/ss_06340bb5837c478bd18c390b218205c05fbca0fd.600x338.jpg?t=1797293312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/06340bb5837c478bd18c390b218205c05fbca0fd/ss_06340bb5837c478bd18c390b218205c05fbca0fd.1920x1080.jpg?t=1797293312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/760a4878a639a249dec1a695a0e381a5e1627039/ss_760a4878a639a249dec1a695a0e381a5e1627039.600x338.jpg?t=1797293312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/760a4878a639a249dec1a695a0e381a5e1627039/ss_760a4878a639a249dec1a695a0e381a5e1627039.1920x1080.jpg?t=1797293312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/29c62041de62c5ef02986cfad634ea3a6366806e/ss_29c62041de62c5ef02986cfad634ea3a6366806e.600x338.jpg?t=1797293312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/29c62041de62c5ef02986cfad634ea3a6366806e/ss_29c62041de62c5ef02986cfad634ea3a6366806e.1920x1080.jpg?t=1797293312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/04e6b7964f0079d6b58fa3557aaafdf5cfa728bb/ss_04e6b7964f0079d6b58fa3557aaafdf5cfa728bb.600x338.jpg?t=1797293312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/04e6b7964f0079d6b58fa3557aaafdf5cfa728bb/ss_04e6b7964f0079d6b58fa3557aaafdf5cfa728bb.1920x1080.jpg?t=1797293312"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/3aed5ca1ea62fa041d3ae2d0e935792c6da9e7e5/ss_3aed5ca1ea62fa041d3ae2d0e935792c6da9e7e5.600x338.jpg?t=1797293312",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037510/3aed5ca1ea62fa041d3ae2d0e935792c6da9e7e5/ss_3aed5ca1ea62fa041d3ae2d0e935792c6da9e7e5.1920x1080.jpg?t=1797293312"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "A horror game set in liminal environments inspired by the Backrooms concept. Contains jumpscares with sudden loud sound effects and extended sequences in near-total darkness. No blood or graphic violence, no sexual content, no nudity, no depiction of drug or alcohol use.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 423125,
+  "youtube": [
+    {
+      "id": "QogKVmqq7ws",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-17T21:52:55.089Z"
+}

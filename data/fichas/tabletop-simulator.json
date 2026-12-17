@@ -1,0 +1,607 @@
+{
+  "clave": "tabletop simulator",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-1d10-738e-a02f-671858851453",
+  "appid": "286160",
+  "lanzamiento": "2015-06-05",
+  "desarrolladores": [
+    "Berserk Games"
+  ],
+  "editores": [
+    "Berserk Games"
+  ],
+  "etiquetas": [
+    "Tabletop",
+    "Board Game",
+    "Multiplayer",
+    "Simulation",
+    "Sandbox"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 89,
+      "cantidad": 50358,
+      "url": "https://store.steampowered.com/app/286160/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 78,
+      "cantidad": 88,
+      "url": "https://metacritic.com/game/tabletop-simulator/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "39685",
+      "nombre": "Tabletop Simulator",
+      "apps": [
+        {
+          "appid": "286160",
+          "nombre": "Tabletop Simulator"
+        }
+      ],
+      "usd": 5.24,
+      "antes": 10.49,
+      "descuento": 50
+    },
+    {
+      "packageid": "42325",
+      "nombre": "Tabletop Simulator 4-pack",
+      "apps": [
+        {
+          "appid": "286160",
+          "nombre": "Tabletop Simulator"
+        }
+      ],
+      "usd": 13.49,
+      "antes": 26.99,
+      "descuento": 50
+    },
+    {
+      "packageid": "485983",
+      "nombre": "Tabletop Simulator - Commercial License",
+      "apps": [
+        {
+          "appid": "286160",
+          "nombre": "Tabletop Simulator"
+        }
+      ],
+      "usd": 19.99,
+      "antes": 19.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "286160": {
+      "usd": 5.24,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 43,
+  "dlcLista": [
+    {
+      "appid": "468726",
+      "nombre": "Tabletop Simulator - Zombicide",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 50
+    },
+    {
+      "appid": "367330",
+      "nombre": "Tabletop Simulator - Superfight",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "405130",
+      "nombre": "Tabletop Simulator - Cosmic Encounter Connector",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 50
+    },
+    {
+      "appid": "610695",
+      "nombre": "Tabletop Simulator - Pillars of Eternity: Lords of the Eastern Reach",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "468737",
+      "nombre": "Tabletop Simulator - Xia: Legends of a Drift System",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "610705",
+      "nombre": "Tabletop Simulator - Dawn of the Zeds",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "610702",
+      "nombre": "Tabletop Simulator - Unearth",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 50
+    },
+    {
+      "appid": "468723",
+      "nombre": "Tabletop Simulator - Warfighter",
+      "gratis": false,
+      "usd": 7.49,
+      "descuento": 50
+    },
+    {
+      "appid": "433520",
+      "nombre": "Tabletop Simulator - Darkest Night",
+      "gratis": false,
+      "usd": 3.49,
+      "descuento": 50
+    },
+    {
+      "appid": "610704",
+      "nombre": "Tabletop Simulator - Dungeon Drop",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    },
+    {
+      "appid": "610692",
+      "nombre": "Tabletop Simulator - Three Kingdoms Redux",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "610693",
+      "nombre": "Tabletop Simulator - The Red Dragon Inn: Battle For Greyport",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "610700",
+      "nombre": "Tabletop Simulator - Blood Rage",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "610701",
+      "nombre": "Tabletop Simulator - Boss Monster",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 50
+    },
+    {
+      "appid": "610706",
+      "nombre": "Tabletop Simulator - Down in Flames: Locked-On",
+      "gratis": false,
+      "usd": 6.49,
+      "descuento": 50
+    },
+    {
+      "appid": "468730",
+      "nombre": "Tabletop Simulator - Wizard's Academy",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "610708",
+      "nombre": "Tabletop Simulator - One Night Ultimate Werewolf",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "610698",
+      "nombre": "Tabletop Simulator - Tiny Epic Quest",
+      "gratis": false,
+      "usd": 3.49,
+      "descuento": 50
+    },
+    {
+      "appid": "437590",
+      "nombre": "Tabletop Simulator - Tiny Epic Galaxies",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 50
+    },
+    {
+      "appid": "468736",
+      "nombre": "Tabletop Simulator - Tiny Epic Western",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 50
+    },
+    {
+      "appid": "468734",
+      "nombre": "Tabletop Simulator - Tiny Epic Defenders",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 50
+    },
+    {
+      "appid": "610697",
+      "nombre": "Tabletop Simulator - Tortuga 1667",
+      "gratis": false,
+      "usd": 3.49,
+      "descuento": 50
+    },
+    {
+      "appid": "610699",
+      "nombre": "Tabletop Simulator - Deck Quest",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "610694",
+      "nombre": "Tabletop Simulator - The Great Dinosaur Rush",
+      "gratis": false,
+      "usd": 3.49,
+      "descuento": 50
+    },
+    {
+      "appid": "468739",
+      "nombre": "Tabletop Simulator - Abraca...What?",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 50
+    },
+    {
+      "appid": "458910",
+      "nombre": "Tabletop Simulator - Tiny Epic Kingdoms + Heroes' Call",
+      "gratis": false,
+      "usd": 3.49,
+      "descuento": 50
+    },
+    {
+      "appid": "468720",
+      "nombre": "Tabletop Simulator - In the Name of Odin",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "468721",
+      "nombre": "Tabletop Simulator - Indonesia",
+      "gratis": false,
+      "usd": 3.49,
+      "descuento": 50
+    },
+    {
+      "appid": "610690",
+      "nombre": "Tabletop Simulator - Khronos Hunter",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 50
+    },
+    {
+      "appid": "468727",
+      "nombre": "Tabletop Simulator - Mr. Game!",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 50
+    },
+    {
+      "appid": "425960",
+      "nombre": "Tabletop Simulator - Mistfall",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "610691",
+      "nombre": "Tabletop Simulator - Cavern Tavern",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 50
+    },
+    {
+      "appid": "468729",
+      "nombre": "Tabletop Simulator - Simurgh",
+      "gratis": false,
+      "usd": 3.49,
+      "descuento": 50
+    },
+    {
+      "appid": "457180",
+      "nombre": "Tabletop Simulator - RARRR!!",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 50
+    },
+    {
+      "appid": "468735",
+      "nombre": "Tabletop Simulator - Darkrock Ventures",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 50
+    },
+    {
+      "appid": "438980",
+      "nombre": "Tabletop Simulator - Battle For Souls",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 50
+    },
+    {
+      "appid": "468724",
+      "nombre": "Tabletop Simulator - Spirits of the Rice Paddy",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 50
+    },
+    {
+      "appid": "468722",
+      "nombre": "Tabletop Simulator - Scuttle!",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 50
+    },
+    {
+      "appid": "468731",
+      "nombre": "Tabletop Simulator - Three Cheers For Master",
+      "gratis": false,
+      "usd": 2.49,
+      "descuento": 50
+    },
+    {
+      "appid": "610696",
+      "nombre": "Tabletop Simulator - Draco Magi",
+      "gratis": false,
+      "usd": 3.49,
+      "descuento": 50
+    }
+  ],
+  "descripcion": "Tabletop Simulator is the only simulator where you can let your aggression out by flipping the table! There are no rules to follow: just you, a physics sandbox, and your friends. Make your own online board games or play the thousands of community created mods. Unlimited gaming possibilities!",
+  "generos": [
+    "Casual",
+    "Indie",
+    "Rol",
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "5 JUN 2015",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "Tabletop Simulator",
+  "acerca": [
+    [
+      "p",
+      "Create your own original games, import custom assets, automate games with scripting , set up complete RPG dungeons , manipulat e the physics, create hinges & joints, and of course flip the table when you are losing the game. All with an easy to use system integrate d with Steam Workshop . You can do anything you want in Tabletop Simulator . The possibiliti es are endless !"
+    ],
+    [
+      "h",
+      "Endless Games"
+    ],
+    [
+      "p",
+      "Tabletop Simulato r has it all. The base game includes 15 classics like Chess, Poker, Jigsaw Puzzles, Dominoes , and Mahjong. Additionall y, there are thousand s of communit y created content on the Workshop . If you’re the tabletop gaming type, we include an RPG Kit which has tilesets & furniture , as well as animated figurine s that you can set up and battle with your friends, with even more options in the Chest. There’s even an option for Game Masters so they can control the table!"
+    ],
+    [
+      "h",
+      "Create Games"
+    ],
+    [
+      "p",
+      "If you’re into creativit y and prototyping , you can easily create your own games by importin g images onto custom boards & tables, create custom decks, import 3D models, create scripts, and much more. You can choose to upload your creation s on the Steam Workshop or share them privatel y with your friends ."
+    ],
+    [
+      "h",
+      "Fun For All Ages"
+    ],
+    [
+      "p",
+      "Everyone can play Tabletop Simulator ! Play a classic board game with grandma, have poker night with the guys, or start your epic RPG adventur e with your crew. Play almost any tabletop game you can think of! Being a multiplayer-focu sed game, up to 10 players can play at any given time."
+    ],
+    [
+      "h",
+      "DLCs"
+    ],
+    [
+      "p",
+      "Our downloadabl e content (DLCs) are differen t from other games, as we partner with developer s and publisher s to bring their games into Tabletop Simulator . Each DLC is custom created with high quality assets and special themes that match their games. And best of all, only the host needs to own the DLC for everyone at the table to play."
+    ],
+    [
+      "p",
+      "Key Features:"
+    ],
+    [
+      "p",
+      "Online sandbox with unlimite d games to play how you want."
+    ],
+    [
+      "p",
+      "Multiplaye r physics with objects that collide and interact just how you would expect."
+    ],
+    [
+      "p",
+      "Create your own mods easily with full Steam Workshop support and 3D model importing ."
+    ],
+    [
+      "p",
+      "Take games to the next level with Lua scriptin g support ."
+    ],
+    [
+      "p",
+      "Play just like you do in real life; pick up, rotate, shake, and throw any object ."
+    ],
+    [
+      "p",
+      "Up to 10 people can play together on the same table ."
+    ],
+    [
+      "p",
+      "Team system with voice and text chat."
+    ],
+    [
+      "p",
+      "Save & load individua l objects and complete games ."
+    ],
+    [
+      "p",
+      "Hotseat allows you to play locally on the same computer with your friends ."
+    ],
+    [
+      "p",
+      "Browse the internet , listen to music, and watch videos in multiplayer , in-game on a tablet."
+    ],
+    [
+      "p",
+      "Perfect for RPGs - build your very own roleplayin g dungeons with our modular tileset, RPG Kit, Multiple States and Tablet (useful for characte r sheets)."
+    ],
+    [
+      "p",
+      "Great admin tools to enable or disable player permission s and to eliminat e griefing in public games."
+    ],
+    [
+      "p",
+      "360° panorami c background s that change the lighting and atmosphere ."
+    ],
+    [
+      "p",
+      "Included games: Backgammon , Cards, Chess, Checkers , Chinese Checkers , Custom Board, Dice, Dominoes , Go, Jigsaw Puzzles, Mahjong, Pachisi, Piecepack , Poker, Reversi, RPG Kit, Sandbox, Solitaire , and Tablet ."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "JcJ a pantalla (com)partida",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Detección de mov. en mando",
+    "Compatible con RV"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit 21H1+."
+      ],
+      [
+        "Procesador",
+        "SSE2 instruction set support."
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Graphics card with DX10 (shader model 4.0) capabilities."
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ],
+      [
+        "Compatibilidad con RV",
+        "SteamVR"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/ss_203970c1dd0b8985f9f5c59767517bb7144fb6e9.600x338.jpg?t=1797292067",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/ss_203970c1dd0b8985f9f5c59767517bb7144fb6e9.1920x1080.jpg?t=1797292067"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/9278e403dbfc3674326ade50d1e2736bc93c947c/ss_9278e403dbfc3674326ade50d1e2736bc93c947c.600x338.jpg?t=1797292067",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/9278e403dbfc3674326ade50d1e2736bc93c947c/ss_9278e403dbfc3674326ade50d1e2736bc93c947c.1920x1080.jpg?t=1797292067"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/137eeab73cd9df43edb858b165efb78ff43b4d62/ss_137eeab73cd9df43edb858b165efb78ff43b4d62.600x338.jpg?t=1797292067",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/137eeab73cd9df43edb858b165efb78ff43b4d62/ss_137eeab73cd9df43edb858b165efb78ff43b4d62.1920x1080.jpg?t=1797292067"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/dc99100692352a237cc720b1c2be7d1a65fd6ccd/ss_dc99100692352a237cc720b1c2be7d1a65fd6ccd.600x338.jpg?t=1797292067",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/dc99100692352a237cc720b1c2be7d1a65fd6ccd/ss_dc99100692352a237cc720b1c2be7d1a65fd6ccd.1920x1080.jpg?t=1797292067"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/7b45a1921dcaa80981777efc4289dd02ef4b34e7/ss_7b45a1921dcaa80981777efc4289dd02ef4b34e7.600x338.jpg?t=1797292067",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/7b45a1921dcaa80981777efc4289dd02ef4b34e7/ss_7b45a1921dcaa80981777efc4289dd02ef4b34e7.1920x1080.jpg?t=1797292067"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/4e5bea2df346efabb2302a3b7bc0416bc20ff8a0/ss_4e5bea2df346efabb2302a3b7bc0416bc20ff8a0.600x338.jpg?t=1797292067",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/4e5bea2df346efabb2302a3b7bc0416bc20ff8a0/ss_4e5bea2df346efabb2302a3b7bc0416bc20ff8a0.1920x1080.jpg?t=1797292067"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/22affaafef4489c050cab346466efa9849fa8e62/ss_22affaafef4489c050cab346466efa9849fa8e62.600x338.jpg?t=1797292067",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/22affaafef4489c050cab346466efa9849fa8e62/ss_22affaafef4489c050cab346466efa9849fa8e62.1920x1080.jpg?t=1797292067"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/010a80cd2e31436888f1ff032373543b3f0ea59f/ss_010a80cd2e31436888f1ff032373543b3f0ea59f.600x338.jpg?t=1797292067",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/010a80cd2e31436888f1ff032373543b3f0ea59f/ss_010a80cd2e31436888f1ff032373543b3f0ea59f.1920x1080.jpg?t=1797292067"
+    }
+  ],
+  "web": "https://www.tabletopsimulator.com/",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 8351,
+  "youtube": [
+    {
+      "id": "lKZVGZEuCHo",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "JBqernEHjUc",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "KuUhWPUDpGo",
+      "nombre": "VR"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-17T21:52:18.935Z"
+}

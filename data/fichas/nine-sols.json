@@ -1,7 +1,371 @@
 {
   "clave": "nine sols",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6ee3-738a-b578-ddd7eb7b327d",
+  "appid": "1809540",
+  "lanzamiento": "2024-05-29",
+  "desarrolladores": [
+    "RedCandleGames"
+  ],
+  "editores": [
+    "RedCandleGames",
+    "Red Candle Games"
+  ],
+  "etiquetas": [
+    "Metroidvania",
+    "Souls-like",
+    "Difficult",
+    "2D",
+    "Platformer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 94,
+      "cantidad": 41841,
+      "url": "https://store.steampowered.com/app/1809540/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 84,
+      "cantidad": 18,
+      "url": "https://metacritic.com/game/nine-sols/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 83,
+      "cantidad": 782,
+      "url": "https://metacritic.com/game/nine-sols/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 86,
+      "cantidad": 54,
+      "url": "https://opencritic.com/game/16798/nine-sols"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "650654",
+      "nombre": "Nine Sols",
+      "apps": [
+        {
+          "appid": "1809540",
+          "nombre": "Nine Sols"
+        }
+      ],
+      "usd": 7.49,
+      "antes": 14.99,
+      "descuento": 50
+    }
+  ],
+  "sueltos": {
+    "1809540": {
+      "usd": 7.49,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "1913930",
+      "nombre": "Nine Sols Soundtrack",
+      "gratis": false,
+      "usd": 2.89,
+      "descuento": 50
+    },
+    {
+      "appid": "3362590",
+      "nombre": "Nine Sols Digital Art Book",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 50
+    }
+  ],
+  "descripcion": "Nine Sols is a lore rich, hand-drawn 2D action-platformer featuring Sekiro-inspired deflection focused combat. Embark on a journey of eastern fantasy, explore the land once home to an ancient alien race, and follow a vengeful hero’s quest to slay the 9 Sols, formidable rulers of this forsaken realm.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie"
+  ],
+  "lanzamientoTexto": "28 MAY 2024",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Nine Sols",
+  "acerca": [
+    [
+      "p",
+      "Nine Sols is a lore rich, hand-drawn 2D action-platformer featuring Sekiro-inspired deflection focused combat. Embark on a journey of Asian fantasy, explore the land once home to an ancient alien race, and follow a vengeful hero’s quest to slay the 9 Sols, formidable rulers of this forsaken realm."
+    ],
+    [
+      "h",
+      "Story"
+    ],
+    [
+      "p",
+      "In New Kunlun, hero Yi has awakened the 9 rulers of this forsaken realm. To defeat the 9 Sols in the deserted city."
+    ],
+    [
+      "p",
+      "“Becomes one with the way of Tao…”"
+    ],
+    [
+      "p",
+      "New Kunlun, the Solarian’s last sanctuary, has remained quiet for centuries. Inside this vast realm, the ancient gods left mortals with a promised land that is forever protected by the sacred rituals, yet the truth of this world remains unknown to most. Everything changes when Yi, a long forgotten hero from the past, is awoken by a human child."
+    ],
+    [
+      "p",
+      "Follow Yi on his vengeful quest against the 9 Sols, formidable rulers of this forsaken realm, and obliterate any obstacles blocking your way in Sekiro-lite style combat. Explore in unique “Taopunk” setting that blends cyberpunk elements with Taoism and far eastern mythology. Unravel the mysteries of an ancient alien race and learn about the fate of mankind."
+    ],
+    [
+      "h",
+      "Features"
+    ],
+    [
+      "p",
+      "2D Sekiro-lite Combat: Slash, deflect, charge into enemies and blow them up with the Taoist talisman! Each fight combines fast, brutal action sequences with classic platforming mechanics."
+    ],
+    [
+      "p",
+      "Intriguing Boss Fight: Ready yourself to fight the vicious ancient guardians and gruesome creatures. Be patient and utilize every move in your arsenal, mix up with Yi’s godly bow to defeat these larger than life figures."
+    ],
+    [
+      "p",
+      "Taopunk Setting: When cyberpunk clashes with Taoism, melding sci-fi elements with eastern mythology/fantasy, the experimental genre of Taopunk was born."
+    ],
+    [
+      "p",
+      "Exploration: Traverse in the interconnected regions of New Kunlun. Discover secrets, piece together the story behind Yi’s revenge."
+    ],
+    [
+      "p",
+      "Aids from inhabitants: Meet interesting NPCs of this world and interact with them to receive upgrades, gain new abilities, and discover useful technology."
+    ],
+    [
+      "p",
+      "Hand-drawn Environments/Animations and Manga: Nine Sols is filled with meticulous hand-crafted, anime style landscapes, sprite based hand-drawn animations, blending with Japanese manga inspired cutscenes."
+    ],
+    [
+      "h",
+      "Red Candle Games"
+    ],
+    [
+      "p",
+      "From the creators of award-winning psychological horror games Detention and Devotion, comes Red Candle Game’s latest title Nine Sols. The studio aims to deliver a stylized action platformer that’s cohesive and complementary to its lore-rich narrative. It’s an ongoing, most ambitious project from this indie studio."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Alternativas de color",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Se recomienda usar un mando",
+    "Opción solo teclado",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Sonido estéreo",
+    "Steam Cloud"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64bit"
+      ],
+      [
+        "Procesador",
+        "AMD Athlon X4 | Intel Core i5 4460"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GTX 950 | AMD R7 370"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "15 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64bit"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 3 | Intel i5 Skylake"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GTX 970 | AMD RX 570"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "15 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_514e766f27fcfccf375c85a842099d53e9542258.600x338.jpg?t=1782464830",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_514e766f27fcfccf375c85a842099d53e9542258.1920x1080.jpg?t=1782464830"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_a48f85ae073148d13332b1a7741a764a046f83be.600x338.jpg?t=1782464830",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_a48f85ae073148d13332b1a7741a764a046f83be.1920x1080.jpg?t=1782464830"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_75017574e6cac5233b32492509fe47825dc530bf.600x338.jpg?t=1782464830",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_75017574e6cac5233b32492509fe47825dc530bf.1920x1080.jpg?t=1782464830"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_bf5096e3682d7d2fb1d3fa7cccb5398fb934144a.600x338.jpg?t=1782464830",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_bf5096e3682d7d2fb1d3fa7cccb5398fb934144a.1920x1080.jpg?t=1782464830"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_4be552cc9f6b03f0918e55b17145d3f5cbd36065.600x338.jpg?t=1782464830",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_4be552cc9f6b03f0918e55b17145d3f5cbd36065.1920x1080.jpg?t=1782464830"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_628bc8052f48cd68ae42e4b54c3a9af97f560c06.600x338.jpg?t=1782464830",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_628bc8052f48cd68ae42e4b54c3a9af97f560c06.1920x1080.jpg?t=1782464830"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_82027cbc20c7c1ba76898fa07e2c9657870b8b13.600x338.jpg?t=1782464830",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_82027cbc20c7c1ba76898fa07e2c9657870b8b13.1920x1080.jpg?t=1782464830"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_78a1ceb8ca2f14d0c940d2de74c3702bcbf29d0f.600x338.jpg?t=1782464830",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_78a1ceb8ca2f14d0c940d2de74c3702bcbf29d0f.1920x1080.jpg?t=1782464830"
+    }
+  ],
+  "web": "https://redcandlegames.com/",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "avisoContenido": "Blood, Gore",
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
+  "igdb": 194821,
+  "youtube": [
+    {
+      "id": "luKV9hpDvw8",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "evsOg5A2DtQ",
+      "nombre": "Launch Trailer"
+    },
+    {
+      "id": "NYJLa2HOQhI",
+      "nombre": "Release Date Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-11-29T02:41:43.029Z"
+  "consultado": "2026-12-17T21:54:29.801Z"
 }
