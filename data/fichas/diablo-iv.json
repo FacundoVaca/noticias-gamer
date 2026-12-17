@@ -1,0 +1,424 @@
+{
+  "clave": "diablo iv",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-679d-712f-8751-a010d2edb5cf",
+  "appid": "2344520",
+  "lanzamiento": "2023-06-06",
+  "desarrolladores": [
+    "Blizzard Entertainment, Inc.",
+    "Blizzard"
+  ],
+  "editores": [
+    "Blizzard Entertainment, Inc.",
+    "Blizzard",
+    "Blizzard Entertainment",
+    "Microsoft",
+    "Xbox"
+  ],
+  "etiquetas": [
+    "Action RPG",
+    "Hack and Slash",
+    "Loot",
+    "Isometric",
+    "RPG"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 70,
+      "cantidad": 62678,
+      "url": "https://store.steampowered.com/app/2344520/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 86,
+      "cantidad": 90,
+      "url": "https://metacritic.com/game/diablo-iv/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 27,
+      "cantidad": 10865,
+      "url": "https://metacritic.com/game/diablo-iv/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 88,
+      "cantidad": 181,
+      "url": "https://opencritic.com/game/14353/diablo-iv"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1068249",
+      "nombre": "Diablo® IV - Standard Edition",
+      "apps": [
+        {
+          "appid": "2344520",
+          "nombre": "Diablo® IV"
+        }
+      ],
+      "usd": 29.99,
+      "antes": 49.99,
+      "descuento": 40
+    },
+    {
+      "packageid": "1390267",
+      "nombre": "Diablo® IV: Age of Hatred Collection",
+      "apps": [
+        {
+          "appid": "2344520",
+          "nombre": "Diablo® IV"
+        },
+        {
+          "appid": "3958690",
+          "nombre": "Diablo® IV: Lord of Hatred™"
+        },
+        {
+          "appid": "3043530",
+          "nombre": "Diablo® IV: Vessel of Hatred™"
+        }
+      ],
+      "usd": 69.99,
+      "antes": 69.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "2344520": {
+      "usd": 29.99,
+      "gratis": false
+    },
+    "3043530": {
+      "usd": 69.99,
+      "gratis": false
+    },
+    "3958690": {
+      "usd": 27.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 3,
+  "dlcLista": [
+    {
+      "appid": "3958690",
+      "nombre": "Diablo® IV: Lord of Hatred™",
+      "gratis": false,
+      "usd": 27.99,
+      "descuento": 30
+    },
+    {
+      "appid": "3043530",
+      "nombre": "Diablo® IV: Vessel of Hatred™",
+      "gratis": false,
+      "usd": 69.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2626040",
+      "nombre": "Diablo® IV - Banda Sonora",
+      "gratis": false,
+      "usd": 5.49,
+      "descuento": 50
+    }
+  ],
+  "descripcion": "Únete a la lucha por Santuario en Diablo® IV, la aventura de rol y acción definitiva. Vive la campaña alabada por la crítica y nuevo contenido de temporada.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Casual",
+    "Multijugador masivo",
+    "Rol"
+  ],
+  "lanzamientoTexto": "17 OCT 2023",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Diablo® IV",
+  "acerca": [
+    [
+      "p",
+      "Diablo® IV es el RPG de acción definitivo en el que tendrás que acabar con incontables males, dominar un sinfín de facultades, superar mazmorras de pesadilla y coleccionar botín legendario. Embárcate en la épica campaña por tu cuenta o con amigos, conoce personajes memorables en un mundo de siniestra belleza y una historia fascinante o explora el amplísimo contenido del final del juego: enfréntate a icónicos jefes para conseguir poderoso botín, frena las arremetidas del infierno en las Mareas Infernales, domina la forja para crear las armas perfectas y progresar con poderosos personajes, y disfruta del juego cruzado y la progresión cruzada en todas las plataformas."
+    ],
+    [
+      "h",
+      "El infierno te saluda"
+    ],
+    [
+      "p",
+      "Descubre la aclamada franquicia que ha definido el género RPG de acción. La contienda entre los Altos Cielos y los Infiernos Abrasadores arrecia, y el odio amenaza con devorar Santuario a medida que el mal avanza y surge una nueva ola de cultores y adoradores que reciben con regocijo la llegada de Lilith. Solo unos pocos tendrán el coraje para hacer frente a esta amenaza y llevar luz a la oscuridad total."
+    ],
+    [
+      "h",
+      "Extenso mundo abierto"
+    ],
+    [
+      "p",
+      "Forja tu propio camino en las tierras corruptas de Santuario, un mundo en constante crecimiento, completamente explorable y repleto de decisiones, búsquedas, enemigos y botín. Únete a otros aventureros, rescata y recupera pueblos sitiados, adéntrate en horripilantes mazmorras y descubre secretos perdidos en tu lucha contra el mal. Explora las diferentes zonas de Santuario con áreas rotativas de peligro extremo como los jefes del mundo y la Marea Infernal. El peligro acecha en cada rincón."
+    ],
+    [
+      "h",
+      "Desarrollo inmersivo de personajes"
+    ],
+    [
+      "p",
+      "Crea y personaliza tu personaje para enfrentarte a la oscuridad invasora. Elige entre cinco clases y crea un héroe con habilidades, facultades y cosméticos para transformarlo en un campeón único. Crece y fortalécete a medida que avanzas por los poderosos árboles de habilidades y desarrolla especializaciones de final del juego aún más exclusivas a través de los paneles de leyenda."
+    ],
+    [
+      "h",
+      "Equipo legendario y batallas épicas"
+    ],
+    [
+      "p",
+      "Descubre y experimenta con un gran arsenal de poderosas armas, armaduras y demás para hacer frente a los demonios que amenazan Santuario. Explora combinaciones únicas, crea tus propias mejoras y reúne montones de herramientas poderosas para luchar en combates inmersivos y repletos de acción contra mortíferos enemigos."
+    ],
+    [
+      "h",
+      "Temporadas y eventos"
+    ],
+    [
+      "p",
+      "La historia de Santuario no ha terminado. Crea personajes de Temporada y embárcate en nuevas aventuras. Domina nuevas mecánicas y enfréntate a las nuevas amenazas de cada nueva Temporada. Completa hazañas aterradoras en el diario de la Temporada y consigue nuevas recompensas del Pase de Batalla. Además, afila tu espada y sumérgete en el espíritu de las Temporadas cuando los eventos temporales arrasen Santuario."
+    ],
+    [
+      "h",
+      "Promesas para el final del juego"
+    ],
+    [
+      "p",
+      "Aún tendrás mucho más que explorar en Diablo® IV cuando alcances estadios superiores y niveles del mundo más aterradores. Afronta el mayor desafío hasta la fecha y enfréntate a los demonios más poderosos en el Foso, prepárate para acabar con los superjefes y consigue recompensas superúnicas, rechaza a los desbordantes ejércitos del infierno en las Mareas Infernales que emergen por todo Santuario, combate jefes del mundo descomunales y domina la forja para crear poderosísimas armas dignas de un héroe."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compras dentro de la aplicación",
+    "Tamaño del texto ajustable",
+    "Comodidad de la cámara",
+    "Alternativas de color",
+    "Dificultad ajustable"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 de 64 bits versión 1909 o posterior"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5-2500K o AMD™ FX-8350"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 660 o Intel® Arc™ A380 o AMD Radeon™ R9 280"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "90 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "*1080p como resolución nativa o 720p con resolución renderizada, con ajustes gráficos bajos, a 30 FPS y con SSD"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 de 64 bits versión 1909 o posterior"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5-4670K o AMD Ryzen™ 1300X"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 970 o Intel® Arc™ A750 o AMD Radeon™ RX 470"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "90 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "*1080p de resolución, con ajustes gráficos medios, a 60 FPS y con SSD"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/8512b560be0ddef49cb0da366b7d2ddf5df18cab/ss_8512b560be0ddef49cb0da366b7d2ddf5df18cab.600x338.jpg?t=1796148026",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/8512b560be0ddef49cb0da366b7d2ddf5df18cab/ss_8512b560be0ddef49cb0da366b7d2ddf5df18cab.1920x1080.jpg?t=1796148026"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/24952fc1c8779c9a7a555c01489c76f9814f70a7/ss_24952fc1c8779c9a7a555c01489c76f9814f70a7.600x338.jpg?t=1796148026",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/24952fc1c8779c9a7a555c01489c76f9814f70a7/ss_24952fc1c8779c9a7a555c01489c76f9814f70a7.1920x1080.jpg?t=1796148026"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/7eda1d661ffde2750d56517e1a46406f340675e5/ss_7eda1d661ffde2750d56517e1a46406f340675e5.600x338.jpg?t=1796148026",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/7eda1d661ffde2750d56517e1a46406f340675e5/ss_7eda1d661ffde2750d56517e1a46406f340675e5.1920x1080.jpg?t=1796148026"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/38d64c37bf2e84bbec5138cf114529eada712ebc/ss_38d64c37bf2e84bbec5138cf114529eada712ebc.600x338.jpg?t=1796148026",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/38d64c37bf2e84bbec5138cf114529eada712ebc/ss_38d64c37bf2e84bbec5138cf114529eada712ebc.1920x1080.jpg?t=1796148026"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/11d4a9be127719b22681d823b83b0c6b4798bf1f/ss_11d4a9be127719b22681d823b83b0c6b4798bf1f.600x338.jpg?t=1796148026",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/11d4a9be127719b22681d823b83b0c6b4798bf1f/ss_11d4a9be127719b22681d823b83b0c6b4798bf1f.1920x1080.jpg?t=1796148026"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/ee4b4e1ba9c8a07f40aff563c7c43fd04477d60c/ss_ee4b4e1ba9c8a07f40aff563c7c43fd04477d60c.600x338.jpg?t=1796148026",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/ee4b4e1ba9c8a07f40aff563c7c43fd04477d60c/ss_ee4b4e1ba9c8a07f40aff563c7c43fd04477d60c.1920x1080.jpg?t=1796148026"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/7905f91c07b2cb828d0036389bc783300350fb74/ss_7905f91c07b2cb828d0036389bc783300350fb74.600x338.jpg?t=1796148026",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/7905f91c07b2cb828d0036389bc783300350fb74/ss_7905f91c07b2cb828d0036389bc783300350fb74.1920x1080.jpg?t=1796148026"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/73d3413a15dcde01592a1e8e3c998ec128ef9676/ss_73d3413a15dcde01592a1e8e3c998ec128ef9676.600x338.jpg?t=1796148026",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/73d3413a15dcde01592a1e8e3c998ec128ef9676/ss_73d3413a15dcde01592a1e8e3c998ec128ef9676.1920x1080.jpg?t=1796148026"
+    }
+  ],
+  "web": "https://diablo4.blizzard.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 17,
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 125165,
+  "youtube": [
+    {
+      "id": "7RdDpqCmjb4",
+      "nombre": "Traler Gameplay"
+    },
+    {
+      "id": "PwxIR4Qx6Fo",
+      "nombre": "Cinematic Trailer"
+    },
+    {
+      "id": "UnF_5xJfe5k",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "wc6OhSaXERA",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-17T18:39:38.493Z"
+}

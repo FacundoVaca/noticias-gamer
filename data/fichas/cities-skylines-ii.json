@@ -1,0 +1,562 @@
+{
+  "clave": "cities skylines ii",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6b8e-701a-8b52-fc6645051dd6",
+  "appid": "949230",
+  "lanzamiento": "2023-10-24",
+  "desarrolladores": [
+    "Colossal Order Ltd.",
+    "Iceflake Studios",
+    "Colossal Order",
+    "Iceflake Studios / Colossal Order"
+  ],
+  "editores": [
+    "Paradox Interactive",
+    "Colossal Order",
+    "Paradox"
+  ],
+  "etiquetas": [
+    "City Builder",
+    "Simulation",
+    "Building",
+    "Sandbox",
+    "Management"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 57,
+      "cantidad": 65770,
+      "url": "https://store.steampowered.com/app/949230/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 74,
+      "cantidad": 61,
+      "url": "https://metacritic.com/game/cities-skylines-ii/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 43,
+      "cantidad": 517,
+      "url": "https://metacritic.com/game/cities-skylines-ii/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "885642",
+      "nombre": "Cities: Skylines II",
+      "apps": [
+        {
+          "appid": "949230",
+          "nombre": "Cities: Skylines II"
+        }
+      ],
+      "usd": 24.49,
+      "antes": 34.99,
+      "descuento": 30
+    },
+    {
+      "packageid": "1614365",
+      "nombre": "Cities: Skylines II - Starter Editon",
+      "apps": [
+        {
+          "appid": "949230",
+          "nombre": "Cities: Skylines II"
+        },
+        {
+          "appid": "2427743",
+          "nombre": "Cities: Skylines II - Bridges & Ports"
+        },
+        {
+          "appid": "3579810",
+          "nombre": "Cities: Skylines II - Cloud Lounge FM"
+        },
+        {
+          "appid": "2427741",
+          "nombre": "Cities: Skylines II - Creator Pack: Modern Architecture"
+        },
+        {
+          "appid": "3579790",
+          "nombre": "Cities: Skylines II - Creator Pack: Skyscrapers"
+        }
+      ],
+      "usd": 36.39,
+      "antes": 45.49,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "949230": {
+      "usd": 24.49,
+      "gratis": false
+    },
+    "2427741": {
+      "usd": 4.19,
+      "gratis": false
+    },
+    "2427743": {
+      "usd": 9.09,
+      "gratis": false
+    },
+    "3579790": {
+      "usd": 4.49,
+      "gratis": false
+    },
+    "3579810": {
+      "usd": 2.61,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 30,
+  "dlcLista": [
+    {
+      "appid": "4544310",
+      "nombre": "Cities: Skylines II - Park Adventures",
+      "gratis": false,
+      "usd": 13.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3579840",
+      "nombre": "Cities: Skylines II - Expansion Pass 2",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3725980",
+      "nombre": "Cities: Skylines II - Downtown Market Set",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4544320",
+      "nombre": "Cities: Skylines II - Creator Pack: First Response",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4544340",
+      "nombre": "Cities: Skylines II - Creator Pack: Modern Suburbs",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4544350",
+      "nombre": "Cities: Skylines II - Corner Street Beats",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4544360",
+      "nombre": "Cities: Skylines II - City Vacations",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4544370",
+      "nombre": "Cities: Skylines II - Creator Pack: Map Pack",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3579770",
+      "nombre": "Cities: Skylines II - Creator Pack: City Stations",
+      "gratis": false,
+      "usd": 4.79,
+      "descuento": 20
+    },
+    {
+      "appid": "3579780",
+      "nombre": "Cities: Skylines II - Creator Pack: Office Evolution",
+      "gratis": false,
+      "usd": 4.79,
+      "descuento": 20
+    },
+    {
+      "appid": "3579820",
+      "nombre": "Cities: Skylines II - Smooth Vibes FM",
+      "gratis": false,
+      "usd": 2.79,
+      "descuento": 20
+    },
+    {
+      "appid": "3579830",
+      "nombre": "Cities: Skylines II - Skyrail Radio",
+      "gratis": false,
+      "usd": 2.79,
+      "descuento": 20
+    },
+    {
+      "appid": "3579790",
+      "nombre": "Cities: Skylines II - Creator Pack: Skyscrapers",
+      "gratis": false,
+      "usd": 4.49,
+      "descuento": 25
+    },
+    {
+      "appid": "3579760",
+      "nombre": "Cities: Skylines II - Creator Pack: Supply Chains",
+      "gratis": false,
+      "usd": 4.49,
+      "descuento": 25
+    },
+    {
+      "appid": "3579810",
+      "nombre": "Cities: Skylines II - Cloud Lounge FM",
+      "gratis": false,
+      "usd": 2.61,
+      "descuento": 25
+    },
+    {
+      "appid": "2427743",
+      "nombre": "Cities: Skylines II - Bridges & Ports",
+      "gratis": false,
+      "usd": 9.09,
+      "descuento": 35
+    },
+    {
+      "appid": "3579800",
+      "nombre": "Cities: Skylines II - Synth & Steel Radio",
+      "gratis": false,
+      "usd": 2.61,
+      "descuento": 25
+    },
+    {
+      "appid": "2427746",
+      "nombre": "Cities: Skylines II - Cold Wave Channel",
+      "gratis": false,
+      "usd": 2.44,
+      "descuento": 30
+    },
+    {
+      "appid": "2945630",
+      "nombre": "Cities: Skylines II - Creator Pack: Leisure Venues",
+      "gratis": false,
+      "usd": 4.19,
+      "descuento": 30
+    },
+    {
+      "appid": "2945610",
+      "nombre": "Cities: Skylines II - Creator Pack: Mediterranean Heritage",
+      "gratis": false,
+      "usd": 4.19,
+      "descuento": 30
+    },
+    {
+      "appid": "2945640",
+      "nombre": "Cities: Skylines II - Creator Pack: Dragon Gate",
+      "gratis": false,
+      "usd": 4.19,
+      "descuento": 30
+    },
+    {
+      "appid": "3055040",
+      "nombre": "Cities: Skylines II - Feelgood Funk Radio",
+      "gratis": false,
+      "usd": 2.44,
+      "descuento": 30
+    },
+    {
+      "appid": "3054840",
+      "nombre": "Cities: Skylines II - Jade Road Radio",
+      "gratis": false,
+      "usd": 2.44,
+      "descuento": 30
+    },
+    {
+      "appid": "3055080",
+      "nombre": "Cities: Skylines II - Atmospheric Piano Channel",
+      "gratis": false,
+      "usd": 2.44,
+      "descuento": 30
+    },
+    {
+      "appid": "2427741",
+      "nombre": "Cities: Skylines II - Creator Pack: Modern Architecture",
+      "gratis": false,
+      "usd": 4.19,
+      "descuento": 30
+    },
+    {
+      "appid": "2427742",
+      "nombre": "Cities: Skylines II - Creator Pack: Urban Promenades",
+      "gratis": false,
+      "usd": 4.19,
+      "descuento": 30
+    },
+    {
+      "appid": "2427745",
+      "nombre": "Cities: Skylines II - Soft Rock Radio",
+      "gratis": false,
+      "usd": 2.44,
+      "descuento": 30
+    },
+    {
+      "appid": "2427744",
+      "nombre": "Cities: Skylines II - Deluxe Relax Station",
+      "gratis": false,
+      "usd": 2.44,
+      "descuento": 30
+    },
+    {
+      "appid": "2427730",
+      "nombre": "Cities: Skylines II - San Francisco Set",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2427731",
+      "nombre": "Cities: Skylines II - Landmark Buildings",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Erige una próspera metrópolis desde cero. Pon a prueba tu creatividad y resolución con una simulación detallada y una economía dinámica: hay un mapa esperándote en Cities: Skylines II. Si lo sueñas, puedes crearlo.",
+  "generos": [
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "24 OCT 2023",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "Cities: Skylines II",
+  "acerca": [
+    [
+      "p",
+      "Toda ciudad empieza como un mapa en blanco. Considéralo un empujoncito para construir una metrópolis que solo tú puedes concebir."
+    ],
+    [
+      "p",
+      "Lo primero son los cimientos. Luego, la infraestructura que posibilita la vida en la ciudad: carreteras, tuberías, cables de alta tensión... De ella también depende la expansión urbana. Porque, tras fijar estos elementos, empiezan a amontonarse las decisiones que dictaminan el futuro de tu metrópolis."
+    ],
+    [
+      "p",
+      "Tu deber es decidir qué hacer. Planifícalo todo o improvisa. Hagas lo que hagas, no te descuides: cada cambio acarrea otro cambio. Ese efecto dominó es consecuencia de la simulación detallada. Es la razón por la que la economía crece y decrece sin que lo esperes. Es la razón por la que la gente se muda, el tráfico se complica y los índices de criminalidad suben y bajan. La vida no para en las ciudades de verdad. Ni tampoco lo hará en la tuya."
+    ],
+    [
+      "p",
+      "Las ciudades empiezan con un par de carreteras, viviendas y la industria justa para que se den unos servicios básicos. Al principio, los presupuestos urbanos parecen infinitos. Pero esa percepción dura poco. Tu ciudad se expandirá y, con ella, las gestiones y los problemas que deberás atajar sin descuidar todo lo demás."
+    ],
+    [
+      "p",
+      "A medida que construyas, la vida aquí se parece mucho a la real. Los días se convierten en noches, las estaciones se suceden y los años pasan. Los ciudadanos envejecen y nacen otros nuevos. Los materiales se desgastan y los sistemas se mejoran. Y tu metrópolis evoluciona tal y como planeabas y de maneras que no sabrías siquiera explicar."
+    ],
+    [
+      "p",
+      "En Cities: Skylines II construirás ciudades que te inspiren."
+    ],
+    [
+      "p",
+      "Construye para crear. Construye para resolver problemas. Construye para sorprenderte."
+    ],
+    [
+      "p",
+      "Tu mapa te está esperando. Las ciudades grandes son un mosaico de lugares con identidad propia. Cities: Skylines II te permite construir cada parte de tu ciudad como quieras. Así que adelante. Construye una metrópolis en la que merezca la pena perderse."
+    ],
+    [
+      "p",
+      "Esto no solo trata de llevar la batuta. Tomarás tantas decisiones que es inevitable que tu ciudad acabe pareciéndose a ti. Cities: Skylines II lleva la personalización hasta el último detalle."
+    ],
+    [
+      "p",
+      "Toma una decisión y observa cómo se desarrolla todo. La simulación detallada y la economía realista hacen que todo esté interconectado y, por tanto, que cada decisión que tomes tenga repercusiones. Menos mal que estás tú al cargo."
+    ],
+    [
+      "p",
+      "Elige tu mapa y su clima. Mientras tú construyes, la naturaleza sigue su curso. Los días se vuelven noches, las estaciones cambian y los climas se relevan. Pero todo esto tiene su razón de ser. Y determina qué y cómo puedes construir."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 Home 64 Bit"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i7-6700K | AMD® Ryzen™ 5 2600X"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia® GeForce™ GTX 970 (4 GB) | AMD® Radeon™ RX 480 (8 GB)"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows® 10 Home 64 Bit | Windows® 11"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5-12600K | AMD® Ryzen™ 7 5800X"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia® GeForce™ RTX 3080 (10 GB) | AMD® Radeon™ RX 6800 XT (16 GB)"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/ddeb0387afd486d345172a049da56f51aa08f38b/ss_ddeb0387afd486d345172a049da56f51aa08f38b.600x338.jpg?t=1796220173",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/ddeb0387afd486d345172a049da56f51aa08f38b/ss_ddeb0387afd486d345172a049da56f51aa08f38b.1920x1080.jpg?t=1796220173"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/cedb08924ea98f4707c566da3070a9dccd6fbc89/ss_cedb08924ea98f4707c566da3070a9dccd6fbc89.600x338.jpg?t=1796220173",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/cedb08924ea98f4707c566da3070a9dccd6fbc89/ss_cedb08924ea98f4707c566da3070a9dccd6fbc89.1920x1080.jpg?t=1796220173"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/d4d026f575a122df399763c566cecaa625cc41be/ss_d4d026f575a122df399763c566cecaa625cc41be.600x338.jpg?t=1796220173",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/d4d026f575a122df399763c566cecaa625cc41be/ss_d4d026f575a122df399763c566cecaa625cc41be.1920x1080.jpg?t=1796220173"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/f3f5a5fde092dd801c1a8a83061a433b7877f325/ss_f3f5a5fde092dd801c1a8a83061a433b7877f325.600x338.jpg?t=1796220173",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/f3f5a5fde092dd801c1a8a83061a433b7877f325/ss_f3f5a5fde092dd801c1a8a83061a433b7877f325.1920x1080.jpg?t=1796220173"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/8d67f8204d7dc432fbd976da0d755a73674bd6f3/ss_8d67f8204d7dc432fbd976da0d755a73674bd6f3.600x338.jpg?t=1796220173",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/8d67f8204d7dc432fbd976da0d755a73674bd6f3/ss_8d67f8204d7dc432fbd976da0d755a73674bd6f3.1920x1080.jpg?t=1796220173"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/4e91229d37b29c252e1200b5c70471f27edfd435/ss_4e91229d37b29c252e1200b5c70471f27edfd435.600x338.jpg?t=1796220173",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/4e91229d37b29c252e1200b5c70471f27edfd435/ss_4e91229d37b29c252e1200b5c70471f27edfd435.1920x1080.jpg?t=1796220173"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/b57dbc93a756030183746776588274f54e641eef/ss_b57dbc93a756030183746776588274f54e641eef.600x338.jpg?t=1796220173",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/b57dbc93a756030183746776588274f54e641eef/ss_b57dbc93a756030183746776588274f54e641eef.1920x1080.jpg?t=1796220173"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 240902,
+  "youtube": [
+    {
+      "id": "WdD66WGBVHM",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "QZW39Yml3a8",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "5lt_sE16yZk",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "wgjpo2lKt7I",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-17T18:39:21.701Z"
+}

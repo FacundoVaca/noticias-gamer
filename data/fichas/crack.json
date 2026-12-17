@@ -1,0 +1,340 @@
+{
+  "clave": "crack",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "01a066ed-53fb-7013-9576-4f1624cf9e45",
+  "appid": "4312190",
+  "lanzamiento": "2026-10-25",
+  "desarrolladores": [
+    "Rafoli"
+  ],
+  "editores": [
+    "Rafoli",
+    "PlayMakers SAS"
+  ],
+  "etiquetas": [
+    "Adventure",
+    "Co-op",
+    "incremental",
+    "Comedy",
+    "Simulation"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 93,
+      "cantidad": 4146,
+      "url": "https://store.steampowered.com/app/4312190/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 72,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/crack/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1507838",
+      "nombre": "CRACK",
+      "apps": [
+        {
+          "appid": "4312190",
+          "nombre": "CRACK"
+        }
+      ],
+      "usd": 3.83,
+      "antes": 4.79,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "4312190": {
+      "usd": 3.83,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "5364820",
+      "nombre": "CRACK Playtest",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¿Por qué hay un huevo gigante en este laboratorio? Tu trabajo es sencillo: abrirlo. No hagas preguntas. CRACK es una aventura incremental cooperativa para 1-4 jugadores en la que tendrás que descubrir qué se esconde dentro de un misterioso huevo gigante.",
+  "generos": [
+    "Aventura",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "26 OCT 2026",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "CRACK",
+  "acerca": [
+    [
+      "p",
+      "CRACK es una aventura cooperativa para 1-4 jugadores en la que tú y tus amigos trabajaréis juntos en un misterioso laboratorio para abrir un huevo gigante."
+    ],
+    [
+      "p",
+      "Hay un huevo."
+    ],
+    [
+      "p",
+      "Es muy grande."
+    ],
+    [
+      "p",
+      "Tu trabajo es sencillo: abrirlo. No preguntes por qué."
+    ],
+    [
+      "p",
+      "¿Quién construyó este laboratorio?"
+    ],
+    [
+      "p",
+      "¿Por qué estás aquí?"
+    ],
+    [
+      "p",
+      "Desbloquea salas ocultas y mejora tus herramientas mientras exploras las instalaciones."
+    ],
+    [
+      "p",
+      "El Huevo reacciona a tu presencia."
+    ],
+    [
+      "p",
+      "Escucha atentamente."
+    ],
+    [
+      "p",
+      "Descubre qué hay dentro. Lo que ocurra después está por encima de tu categoría salarial."
+    ],
+    [
+      "p",
+      "¡Estoy desarrollando CRACK en público desde el primer día! Sigue el desarrollo en las redes sociales y dime qué debería desarrollar a continuación."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "#category_playable_at_your_own_pace",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel i5-6600 / Ryzen 5 1600"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GTX 1050 Ti / RX 570, 4 GB VRAM"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10/11 64-bit"
+      ],
+      [
+        "Procesador",
+        "Intel i5-10400 / Ryzen 5 3600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GTX 1660 Super / RTX 2060 / RX 5600 XT, 6 GB"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "3 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/3bcfacdd8585e15df887b0f4d9afdd1c29ec8496/ss_3bcfacdd8585e15df887b0f4d9afdd1c29ec8496.600x338.jpg?t=1796670316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/3bcfacdd8585e15df887b0f4d9afdd1c29ec8496/ss_3bcfacdd8585e15df887b0f4d9afdd1c29ec8496.1920x1080.jpg?t=1796670316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/e6cc655bac4741c0a8630752c7ffafc589416296/ss_e6cc655bac4741c0a8630752c7ffafc589416296.600x338.jpg?t=1796670316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/e6cc655bac4741c0a8630752c7ffafc589416296/ss_e6cc655bac4741c0a8630752c7ffafc589416296.1920x1080.jpg?t=1796670316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/fafd364a7ae81f2f990544edbb9c443d388d0c23/ss_fafd364a7ae81f2f990544edbb9c443d388d0c23.600x338.jpg?t=1796670316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/fafd364a7ae81f2f990544edbb9c443d388d0c23/ss_fafd364a7ae81f2f990544edbb9c443d388d0c23.1920x1080.jpg?t=1796670316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/54db64f0575351164c534611312584705f6690c1/ss_54db64f0575351164c534611312584705f6690c1.600x338.jpg?t=1796670316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/54db64f0575351164c534611312584705f6690c1/ss_54db64f0575351164c534611312584705f6690c1.1920x1080.jpg?t=1796670316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/2a8fd0be2b9b2a7fb5484f8bf671f79cf001dd7b/ss_2a8fd0be2b9b2a7fb5484f8bf671f79cf001dd7b.600x338.jpg?t=1796670316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/2a8fd0be2b9b2a7fb5484f8bf671f79cf001dd7b/ss_2a8fd0be2b9b2a7fb5484f8bf671f79cf001dd7b.1920x1080.jpg?t=1796670316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/649afe61ce71575145f107604eea88f7a0ec5585/ss_649afe61ce71575145f107604eea88f7a0ec5585.600x338.jpg?t=1796670316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/649afe61ce71575145f107604eea88f7a0ec5585/ss_649afe61ce71575145f107604eea88f7a0ec5585.1920x1080.jpg?t=1796670316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/b30ddbb5018b22222864d1347b8cd52ced7fad92/ss_b30ddbb5018b22222864d1347b8cd52ced7fad92.600x338.jpg?t=1796670316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/b30ddbb5018b22222864d1347b8cd52ced7fad92/ss_b30ddbb5018b22222864d1347b8cd52ced7fad92.1920x1080.jpg?t=1796670316"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/8898ef91b5c30b94b83aa81a13b6604e576456c5/ss_8898ef91b5c30b94b83aa81a13b6604e576456c5.600x338.jpg?t=1796670316",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/8898ef91b5c30b94b83aa81a13b6604e576456c5/ss_8898ef91b5c30b94b83aa81a13b6604e576456c5.1920x1080.jpg?t=1796670316"
+    }
+  ],
+  "web": "https://www.rafolidev.com/",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 420601,
+  "youtube": [
+    {
+      "id": "VrFujAb2sf8",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "ZnOFwgP6RI4",
+      "nombre": "Launch Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-17T18:41:00.298Z"
+}
