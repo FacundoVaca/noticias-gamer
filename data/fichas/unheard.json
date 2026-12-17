@@ -1,0 +1,296 @@
+{
+  "clave": "unheard",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6c81-72ff-8bc4-d83889b0df15",
+  "appid": "942970",
+  "lanzamiento": "2019-03-28",
+  "desarrolladores": [
+    "NEXT Studio",
+    "NEXT Studios"
+  ],
+  "editores": [
+    "505 Games",
+    "NEXT Studios"
+  ],
+  "etiquetas": [
+    "Thriller",
+    "Detective",
+    "Mystery",
+    "Crime",
+    "Short"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 95,
+      "cantidad": 31285,
+      "url": "https://store.steampowered.com/app/942970/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 75,
+      "cantidad": 13,
+      "url": "https://metacritic.com/game/unheard-voices-of-crime/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "306444",
+      "nombre": "Unheard",
+      "apps": [
+        {
+          "appid": "942970",
+          "nombre": "Unheard"
+        }
+      ],
+      "usd": 1.59,
+      "antes": 3.99,
+      "descuento": 60
+    }
+  ],
+  "sueltos": {
+    "942970": {
+      "usd": 1.59,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 3,
+  "dlcLista": [
+    {
+      "appid": "1065280",
+      "nombre": "Unheard - The Lethal Script（致命剧本）",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1123960",
+      "nombre": "Unheard - 中元节特别篇",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1205600",
+      "nombre": "Unheard疑案追声 - 黑面观音",
+      "gratis": false,
+      "usd": 3.59,
+      "descuento": 40
+    }
+  ],
+  "descripcion": "What if you could hear every word spoken at the scene of a crime? “Acoustic Detectives” wanted for testing our new device! Return aurally to crime scenes and use the voices you hear to identify potential suspects and solve the mysteries. What is it that’s connecting these seemingly unrelated cases?",
+  "generos": [
+    "Indie",
+    "Rol",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "28 MAR 2019",
+  "metacritic": {
+    "puntaje": 72,
+    "url": "https://www.metacritic.com/game/pc/unheard?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "Unheard",
+  "acerca": [
+    [
+      "p",
+      "Put on your headphones and step back into the past. Use the voices you hear to return to crime scenes, tracking down each individual involved and solving the cases. But where do the voices come from? Can you trust what you hear? And what's the mysterious thread weaving all of these cases together?"
+    ],
+    [
+      "h",
+      "A Unique Case-Solving Experience"
+    ],
+    [
+      "p",
+      "Discover the truth hidden in the voices from the past."
+    ],
+    [
+      "p",
+      "Step through time as you use our device to eavesdrop on conversations from past crime scenes. Every clue, every move, and every motive will be presented in the form of audio. Rather than controlling any one character, you only need listen to their conversations, following along as the story evolves. Use the information you hear to match names to voices and determine how everything (and everyone) is related. Can you discover the truth?"
+    ],
+    [
+      "h",
+      "Open-Ended Narrative Mystery Game"
+    ],
+    [
+      "p",
+      "Explore the story and piece together the puzzle in your own way!"
+    ],
+    [
+      "p",
+      "Don't expect to be \"fed\" a pile of clues. Rather, take the role of a fly on the wall, observing and listening to the events as they unfold. Anyone could be the culprit; key clues may be revealed at any second; any character's storyline may cross paths with another at any point in time. YOU be the editor—the order of the story is up to you!"
+    ],
+    [
+      "p",
+      "——————————————————————————"
+    ],
+    [
+      "p",
+      "Tributes To:"
+    ],
+    [
+      "p",
+      "Detective Fiction: In Unheard, all the clues in a case will be presented to players. There's no hidden information, nor rooms that require a key to enter. Players will be privy to the same information as everyone present at the crime scenes."
+    ],
+    [
+      "p",
+      "Immersive Theater: All characters in Unheard have their own storylines; however, each of these storylines will become interwoven in the same space, and at the same time, resulting in complicated cases that force you to meticulously search for and track clues. You can choose to follow one character or move around between multiple characters. You can also replay the audio as many times as you want until you reach a conclusion."
+    ],
+    [
+      "p",
+      "Radio Drama: Unheard is, in a way, an interactive radio drama. By combining aural narrative techniques with the type of exploration elements present in video games, Unheard offers a brand-new, non-linear radio drama experience."
+    ],
+    [
+      "p",
+      "Special Thanks:"
+    ],
+    [
+      "p",
+      "Special thanks to our voice actors and directors in both China and the U.S. Thank you for your continued hard work and support."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows 7/8/10"
+      ],
+      [
+        "Procesador",
+        "Intel(R) Core(TM) i3-3220"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GT 610"
+      ],
+      [
+        "DirectX",
+        "Versión 9.0c"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "100% DirectX 9.0c compatible sound card"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO *",
+        "Windows 7/8/10"
+      ],
+      [
+        "Procesador",
+        "Intel(R) Core(TM) i5-3470"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GT 630"
+      ],
+      [
+        "DirectX",
+        "Versión 9.0c"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "100% DirectX 9.0c compatible sound card"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_9c4721d6775f0d3fb4cbe12e3c634cbaa2b27ba8.600x338.jpg?t=1728551840",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_9c4721d6775f0d3fb4cbe12e3c634cbaa2b27ba8.1920x1080.jpg?t=1728551840"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_90ec627a453e47c3350efe6ef82a33e3e1ce6def.600x338.jpg?t=1728551840",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_90ec627a453e47c3350efe6ef82a33e3e1ce6def.1920x1080.jpg?t=1728551840"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_d5101b9b336ba94633b134504012b9e1a94fd39e.600x338.jpg?t=1728551840",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_d5101b9b336ba94633b134504012b9e1a94fd39e.1920x1080.jpg?t=1728551840"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_d419fb010ca60b4d64f66c2c55940407cb5242b5.600x338.jpg?t=1728551840",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_d419fb010ca60b4d64f66c2c55940407cb5242b5.1920x1080.jpg?t=1728551840"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_7abebadd4e2b14b5271ad59be4bf7f73d88abf5f.600x338.jpg?t=1728551840",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_7abebadd4e2b14b5271ad59be4bf7f73d88abf5f.1920x1080.jpg?t=1728551840"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_c790252692cd5dc81e7ffdc2850264b25f54fc29.600x338.jpg?t=1728551840",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_c790252692cd5dc81e7ffdc2850264b25f54fc29.1920x1080.jpg?t=1728551840"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_c698c90d766cd181107a8ac05ec79b80533b992e.600x338.jpg?t=1728551840",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_c698c90d766cd181107a8ac05ec79b80533b992e.1920x1080.jpg?t=1728551840"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_ab9e4fd3038cd3a6667380bc33387786ea78df88.600x338.jpg?t=1728551840",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_ab9e4fd3038cd3a6667380bc33387786ea78df88.1920x1080.jpg?t=1728551840"
+    }
+  ],
+  "web": "https://www.thenextstudio.net/unheard/index_cn.html",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "avisoContenido": "Some voice acting involves common adult content.",
+  "igdbIntentado": true,
+  "igdb": 109148,
+  "youtube": [
+    {
+      "id": "ZywgxRzWI_Q",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-17T13:45:35.731Z"
+}
