@@ -1,0 +1,311 @@
+{
+  "clave": "kletka gastronom",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam"
+  ],
+  "itad": "01a21b1b-9e33-73cd-8b93-d0ee89a482c4",
+  "appid": "5456580",
+  "lanzamiento": "2026-12-17",
+  "desarrolladores": [
+    "Callback",
+    "ln404"
+  ],
+  "editores": [
+    "Callback"
+  ],
+  "etiquetas": [
+    "Horror",
+    "Co-op",
+    "Online Co-Op",
+    "First-Person",
+    "Action"
+  ],
+  "resenas": [],
+  "tipo": "dlc",
+  "juegoBase": {
+    "appid": "1699480",
+    "nombre": "KLETKA"
+  },
+  "ediciones": [
+    {
+      "packageid": "1882944",
+      "nombre": "KLETKA - GASTRONOM",
+      "apps": [
+        {
+          "appid": "5456580",
+          "nombre": "KLETKA - GASTRONOM"
+        }
+      ],
+      "usd": 2.69,
+      "antes": 2.99,
+      "descuento": 10
+    }
+  ],
+  "sueltos": {
+    "5456580": {
+      "usd": 2.69,
+      "gratis": false
+    }
+  },
+  "descripcion": "¡Hora de ir de compras! Explora Gastronom, el nuevo bioma de KLETKA, con nuevas salas, enemigos, armas y herramientas. Juega a solas o con amigos: solo el anfitrión necesita la expansión. Requiere el juego base KLETKA.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie"
+  ],
+  "lanzamientoTexto": "17 DIC 2026",
+  "metacritic": null,
+  "nombreSteam": "KLETKA - GASTRONOM",
+  "acerca": [
+    [
+      "h",
+      "Próxima parada: GASTRONOM"
+    ],
+    [
+      "p",
+      "¡Hora de ir de compras! Recorre las salas de ventas, cuélate en las trastiendas y descubre qué te espera en el nuevo bioma de KLETKA. Aventúrate a solas o con tus amigos."
+    ],
+    [
+      "p",
+      "Esto es lo que te espera:"
+    ],
+    [
+      "p",
+      "El nuevo bioma Gastronom."
+    ],
+    [
+      "p",
+      "Salas de ventas, trastiendas y nuevos espacios que explorar."
+    ],
+    [
+      "p",
+      "Nuevos enemigos, armas y herramientas."
+    ],
+    [
+      "h",
+      "Uno compra — todos juegan"
+    ],
+    [
+      "p",
+      "Reúne a tu grupo: solo el anfitrión necesita la expansión. Tus amigos pueden unirse sin comprar GASTRONOM — solo necesitan el juego base KLETKA con las últimas actualizaciones."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Cooperativo en LAN",
+    "Multijugador multiplataforma",
+    "Contenido descargable",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Workshop",
+    "Comodidad de la cámara",
+    "Alternativas de color",
+    "#category_contrast_controls"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Rumano",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": false
+    },
+    {
+      "nombre": "Catalán",
+      "voces": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5"
+      ],
+      [
+        "Memoria",
+        "6 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 650"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "1 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Requires AVX-AVX2 compatible processor. Only runs on 64 bit systems"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Geforce GTX 1080"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "1 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Requires AVX-AVX2 compatible processor. Only runs on 64 bit systems"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/f4a2931bd32a639399c512b47d33bd28d4db972f/ss_f4a2931bd32a639399c512b47d33bd28d4db972f.600x338.jpg?t=1797519676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/f4a2931bd32a639399c512b47d33bd28d4db972f/ss_f4a2931bd32a639399c512b47d33bd28d4db972f.1920x1080.jpg?t=1797519676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/f6e056d186c800060ac535c8229bf4457dabf729/ss_f6e056d186c800060ac535c8229bf4457dabf729.600x338.jpg?t=1797519676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/f6e056d186c800060ac535c8229bf4457dabf729/ss_f6e056d186c800060ac535c8229bf4457dabf729.1920x1080.jpg?t=1797519676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/48775fc454e3be138e3a3438e3a4c0958b7eda57/ss_48775fc454e3be138e3a3438e3a4c0958b7eda57.600x338.jpg?t=1797519676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/48775fc454e3be138e3a3438e3a4c0958b7eda57/ss_48775fc454e3be138e3a3438e3a4c0958b7eda57.1920x1080.jpg?t=1797519676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/b3f5c40e16ddeef282500827914e4487dd692233/ss_b3f5c40e16ddeef282500827914e4487dd692233.600x338.jpg?t=1797519676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/b3f5c40e16ddeef282500827914e4487dd692233/ss_b3f5c40e16ddeef282500827914e4487dd692233.1920x1080.jpg?t=1797519676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/c56a8c8a01fa3ff07ab69f675c2e80b7deca54bd/ss_c56a8c8a01fa3ff07ab69f675c2e80b7deca54bd.600x338.jpg?t=1797519676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/c56a8c8a01fa3ff07ab69f675c2e80b7deca54bd/ss_c56a8c8a01fa3ff07ab69f675c2e80b7deca54bd.1920x1080.jpg?t=1797519676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/3db7a4fb4499891202820d1919bbef638b925419/ss_3db7a4fb4499891202820d1919bbef638b925419.600x338.jpg?t=1797519676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/3db7a4fb4499891202820d1919bbef638b925419/ss_3db7a4fb4499891202820d1919bbef638b925419.1920x1080.jpg?t=1797519676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/98666a57abf88893fa4ce4208b4273bf7f365d1f/ss_98666a57abf88893fa4ce4208b4273bf7f365d1f.600x338.jpg?t=1797519676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/98666a57abf88893fa4ce4208b4273bf7f365d1f/ss_98666a57abf88893fa4ce4208b4273bf7f365d1f.1920x1080.jpg?t=1797519676"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/ac10d3f7e3afcfefdd9e11912a97d950b22d29f4/ss_ac10d3f7e3afcfefdd9e11912a97d950b22d29f4.600x338.jpg?t=1797519676",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456580/ac10d3f7e3afcfefdd9e11912a97d950b22d29f4/ss_ac10d3f7e3afcfefdd9e11912a97d950b22d29f4.1920x1080.jpg?t=1797519676"
+    }
+  ],
+  "web": "http://callbackgames.com/",
+  "sistemas": [
+    "Windows",
+    "Linux"
+  ],
+  "avisoContenido": "The DLC contains the occasional appearance of blood and human body parts, acts of murder.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "v": 7,
+  "consultado": "2026-12-17T17:45:50.065Z"
+}
