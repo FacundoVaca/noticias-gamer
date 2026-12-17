@@ -1,7 +1,376 @@
 {
   "clave": "sand land",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6eee-70ae-ad31-c1677f6e6ad1",
+  "appid": "1979440",
+  "lanzamiento": "2024-04-25",
+  "desarrolladores": [
+    "ILCA Inc.",
+    "ILCA, Inc."
+  ],
+  "editores": [
+    "BANDAI NAMCO Entertainment",
+    "Bandai Namco Entertainment Inc.",
+    "BANDAI NAMCO Entertainment US",
+    "Bandai Namco US",
+    "ILCA, Inc.",
+    "BANDAI NAMCO Entertainment Europe"
+  ],
+  "etiquetas": [
+    "Anime",
+    "Action RPG",
+    "Open World",
+    "Singleplayer",
+    "Action"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 86,
+      "cantidad": 1034,
+      "url": "https://store.steampowered.com/app/1979440/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 75,
+      "cantidad": 27,
+      "url": "https://metacritic.com/game/sand-land/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 74,
+      "cantidad": 186,
+      "url": "https://metacritic.com/game/sand-land/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 74,
+      "cantidad": 116,
+      "url": "https://opencritic.com/game/16617/sand-land"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "714643",
+      "nombre": "SAND LAND",
+      "apps": [
+        {
+          "appid": "1979440",
+          "nombre": "SAND LAND"
+        }
+      ],
+      "usd": 19.19,
+      "antes": 47.99,
+      "descuento": 60
+    },
+    {
+      "packageid": "976288",
+      "nombre": "SAND LAND Edición Deluxe",
+      "apps": [
+        {
+          "appid": "1979440",
+          "nombre": "SAND LAND"
+        }
+      ],
+      "usd": 27.99,
+      "antes": 55.99,
+      "descuento": 50
+    }
+  ],
+  "sueltos": {
+    "1979440": {
+      "usd": 19.19,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 3,
+  "dlcLista": [
+    {
+      "appid": "2680150",
+      "nombre": "SAND LAND - Deluxe Edition Upgrade Pack",
+      "gratis": false,
+      "usd": 11.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2602590",
+      "nombre": "SAND LAND - Colores personalizados para vehículos (3 tipos)",
+      "gratis": false,
+      "usd": 2.23,
+      "descuento": 30
+    },
+    {
+      "appid": "2624430",
+      "nombre": "SAND LAND - Paquete de calcomanías y arma principal especial",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "SAND LAND es un RPG de acción donde te pondrás en la piel de Beelzebub, el príncipe de los demonios. Lidera un grupo de héroes inadaptados y explora el mítico mundo de SAND LAND, creado por Akira Toriyama.",
+  "generos": [
+    "Acción",
+    "Rol"
+  ],
+  "lanzamientoTexto": "25 ABR 2024",
+  "metacritic": {
+    "puntaje": 75,
+    "url": "https://www.metacritic.com/game/pc/sand-land?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Jugable",
+  "nombreSteam": "SAND LAND",
+  "acerca": [
+    [
+      "p",
+      "Explora un mundo desértico donde tanto los humanos como los demonios sufren por culpa de una sequía extrema: SAND LAND. Conoce a Beelzebub, el príncipe de los demonios, a su acompañante, Thief, y al valiente sheriff Rao, y vive una gran aventura con ellos en busca del manantial legendario oculto en el desierto y mucho más. El final es solo el principio. Más allá de este territorio árido, existe un nuevo y misterioso reino por explorar: Forest Land."
+    ],
+    [
+      "p",
+      "Este RPG de acción es un mundo nostálgico y entrañable creado por Akira Toriyama. En él, te convertirás en su protagonista: Beelzebub. Aprende a controlar sus poderes y lidera un grupo de héroes inadaptados. Explora el mítico mundo de SAND LAND y el nuevo reino de Forest Land. ¡Pero ten cuidado con los muchos peligros que te rodean! Entre bandidos, criaturas salvajes y crueles militares, encontrar el manantial y salvar el mundo no será nada fácil."
+    ],
+    [
+      "p",
+      "Usa los sentidos y la imaginación para fabricar tanques y otros vehículos que te servirán para recorrer estas tierras repletas de recursos, y disfruta de una amplia gama de piezas. Transforma tu base de operaciones en una ciudad próspera con ayuda de la gente que vayas conociendo en este desierto."
+    ],
+    [
+      "h",
+      "CONDUCE VEHÍCULOS INIMAGINABLES"
+    ],
+    [
+      "p",
+      "Desbloquea vehículos que puedes ir mejorando con diferentes piezas mecánicas, incluyendo armas, motores y suspensiones. Diseña y conduce una gran variedad de vehículos mecánicos, como tanques de combate con potentes cañones, motos con las que atravesar el desierto a gran velocidad y robots saltadores que cruzan cualquier río para poder explorar todos los rincones de los continentes."
+    ],
+    [
+      "h",
+      "MEJORA Y PERSONALIZA TU EXPERIENCIA"
+    ],
+    [
+      "p",
+      "Domina los poderes demoníacos de Beelzebub y perfecciona sus habilidades de combate hasta dar con tu estilo de juego. Rao y Thief, tus secuaces, también pueden utilizar determinados ataques, por lo que nadie podrá derrotar al equipo, que será cada vez más fuerte. También puedes desarrollar y personalizar los vehículos para adaptarlos a tu gusto con un montón de opciones de pintura y adhesivos. ¡Salva Sand Land y desafía el poder celestial de Forest Land a tu manera y con tu estilo!"
+    ],
+    [
+      "h",
+      "EXPLORA MÁS ALLÁ DE LAS DUNAS"
+    ],
+    [
+      "p",
+      "Inicia una arriesgada aventura y descubre dos mundos asombrosos. Recorre SAND LAND y sus cañones, desvela sus secretos, vence a fieros enemigos y encuentra el manantial legendario. En Forest Land, conoce un mundo nuevo en el que te esperan exuberantes bosques, atardeceres rojizos, verdes campos y... ¡los codiciados manantiales!"
+    ],
+    [
+      "h",
+      "TÚ PUEDES SALVAR EL MUNDO"
+    ],
+    [
+      "p",
+      "Monta un campamento base en la ciudad de Spino y relaciónate con sus habitantes. Observa cómo crecen la ciudad y sus posibilidades gracias a los exiliados que irás trayendo desde el desierto. Escucha sus deseos y peticiones, y desbloquea materiales útiles y funciones de la ciudad que harán que SAND LAND vuelva a ser un lugar próspero."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 2400G / Intel Core i5-9400F"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "AMD Radeon RX 590 / Nvidia GeForce GTX 1060"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "20 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Estimated performance: 1080p/60fps with graphics settings at \"Low\". Framerate might drop in graphics-intensive scenes. - 64-bit processor and operating system are required."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 11"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 2400G / Intel Core i5-9400F"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "AMD Radeon RX Vega 56 / Nvidia GeForce GTX 1660 Ti / Intel Arc A750"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "20 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Estimated performance: 1080p/60fps with graphics settings at \"High\". Framerate might drop in graphics-intensive scenes. - 64-bit processor and operating system are required. - Windows 10 (Version 1809 or later) and a 4GB VRAM GPU (graphics board or video card) are required for DirectX 12 API."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_c0961370a5d776c2f07a0734e04ab3ca538c5378.600x338.jpg?t=1744601452",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_c0961370a5d776c2f07a0734e04ab3ca538c5378.1920x1080.jpg?t=1744601452"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_c6ddd4da18250d8d73aefaa80d30e8dc9abc5445.600x338.jpg?t=1744601452",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_c6ddd4da18250d8d73aefaa80d30e8dc9abc5445.1920x1080.jpg?t=1744601452"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_d628348cf2449d219d7a828d70fcd7ab012daacf.600x338.jpg?t=1744601452",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_d628348cf2449d219d7a828d70fcd7ab012daacf.1920x1080.jpg?t=1744601452"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_cfe2e4e89b5cab9a0a1a2e71a096aa9673862550.600x338.jpg?t=1744601452",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_cfe2e4e89b5cab9a0a1a2e71a096aa9673862550.1920x1080.jpg?t=1744601452"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_22d0b45a31ae18a3979e4dd106ece157c7067e34.600x338.jpg?t=1744601452",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_22d0b45a31ae18a3979e4dd106ece157c7067e34.1920x1080.jpg?t=1744601452"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_270c063c26f7b8d14b64e147355741d471bd12eb.600x338.jpg?t=1744601452",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_270c063c26f7b8d14b64e147355741d471bd12eb.1920x1080.jpg?t=1744601452"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_5c53e3cab9e9b162de5bbf9a6a8fe50b4eb8c07d.600x338.jpg?t=1744601452",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_5c53e3cab9e9b162de5bbf9a6a8fe50b4eb8c07d.1920x1080.jpg?t=1744601452"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_199c55bc55e3b5bf6078fa9863c6c784880cce89.600x338.jpg?t=1744601452",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/ss_199c55bc55e3b5bf6078fa9863c6c784880cce89.1920x1080.jpg?t=1744601452"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
+  "igdb": 252480,
+  "youtube": [
+    {
+      "id": "--plyeEv4Ag",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "JbKjqVtthPk",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "mooIZn7pCCM",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "SatQjDO6K24",
+      "nombre": "Release Date Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-12-14T09:47:54.110Z"
+  "consultado": "2026-12-17T16:07:01.942Z"
 }
