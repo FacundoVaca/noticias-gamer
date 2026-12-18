@@ -1,9 +1,9 @@
 {
   "clave": "endless space 2",
-  "v": 3,
   "fuentes": [
     "IsThereAnyDeal",
-    "Steam"
+    "Steam",
+    "IGDB"
   ],
   "itad": "018d937e-ff76-705d-9c76-1e86f76cb56c",
   "appid": "392110",
@@ -25,7 +25,7 @@
     {
       "fuente": "Steam",
       "puntaje": 83,
-      "cantidad": 17347,
+      "cantidad": 17377,
       "url": "https://store.steampowered.com/app/392110/"
     },
     {
@@ -37,7 +37,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 78,
-      "cantidad": 209,
+      "cantidad": 211,
       "url": "https://metacritic.com/game/endless-space-2/user-reviews/?platform=pc"
     },
     {
@@ -45,6 +45,178 @@
       "puntaje": 82,
       "cantidad": 46,
       "url": "https://opencritic.com/game/4204/endless-space-2"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "177494",
+      "nombre": "ENDLESS™ Space 2",
+      "apps": [
+        {
+          "appid": "392110",
+          "nombre": "ENDLESS Space™ 2"
+        }
+      ],
+      "usd": 3.39,
+      "antes": 33.99,
+      "descuento": 90
+    }
+  ],
+  "sueltos": {
+    "392110": {
+      "usd": 3.39,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 21,
+  "dlcLista": [
+    {
+      "appid": "1523730",
+      "nombre": "ENDLESS™ Space 2 - Dark Matter",
+      "gratis": false,
+      "usd": 0.75,
+      "descuento": 72
+    },
+    {
+      "appid": "1275500",
+      "nombre": "ENDLESS™ Space 2 - Original Soundtrack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 75
+    },
+    {
+      "appid": "1275570",
+      "nombre": "ENDLESS™ Space 2 - Harmonic Memories Soundtrack",
+      "gratis": false,
+      "usd": 1.15,
+      "descuento": 57
+    },
+    {
+      "appid": "1275580",
+      "nombre": "ENDLESS™ Space 2 - Lost Symphony Soundtrack",
+      "gratis": false,
+      "usd": 1.34,
+      "descuento": 50
+    },
+    {
+      "appid": "1128540",
+      "nombre": "ENDLESS™ Space 2 - Awakening",
+      "gratis": false,
+      "usd": 2.74,
+      "descuento": 75
+    },
+    {
+      "appid": "988440",
+      "nombre": "ENDLESS™ Space 2 - Penumbra",
+      "gratis": false,
+      "usd": 2.74,
+      "descuento": 75
+    },
+    {
+      "appid": "949081",
+      "nombre": "ENDLESS™ Space 2 - Celestial Worlds",
+      "gratis": false,
+      "usd": 0.61,
+      "descuento": 77
+    },
+    {
+      "appid": "949080",
+      "nombre": "ENDLESS™ Space 2 - Harmonic Memories",
+      "gratis": false,
+      "usd": 0.86,
+      "descuento": 68
+    },
+    {
+      "appid": "806780",
+      "nombre": "ENDLESS™ Space 2 - Supremacy",
+      "gratis": false,
+      "usd": 2.74,
+      "descuento": 75
+    },
+    {
+      "appid": "813410",
+      "nombre": "ENDLESS™ Space 2 - Untold Tales",
+      "gratis": false,
+      "usd": 0.61,
+      "descuento": 77
+    },
+    {
+      "appid": "813420",
+      "nombre": "ENDLESS™ Space 2 - Lost Symphony",
+      "gratis": false,
+      "usd": 0.67,
+      "descuento": 75
+    },
+    {
+      "appid": "733140",
+      "nombre": "ENDLESS™ Space 2 - Vaulters",
+      "gratis": false,
+      "usd": 0.94,
+      "descuento": 90
+    },
+    {
+      "appid": "921010",
+      "nombre": "ENDLESS™ Space 2 - Renegade Fleets",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "841000",
+      "nombre": "ENDLESS™ Space 2 - Stories",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "806920",
+      "nombre": "ENDLESS™ Space 2 - Guardians & the Galaxy Update",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "751830",
+      "nombre": "ENDLESS™ Space 2 - Target Locked Update",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "751831",
+      "nombre": "ENDLESS™ Space 2 - Little Grin Man Update",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "751832",
+      "nombre": "ENDLESS™ Space 2 - Galactic Statecraft Update",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "751840",
+      "nombre": "ENDLESS™ Space 2 - Stellar Prisoner Update",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "785060",
+      "nombre": "ENDLESS™ Space 2 - Endless Day Update",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1521000",
+      "nombre": "ENDLESS™ Space 2 - Digital Artbook",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
     }
   ],
   "descripcion": "Endless Space 2 es un juego estratégico de ciencia ficción espacial que incluye la fórmula “solo un turno más” y se ambienta en el misterioso universo Endless. Como líder de tu civilización, ¿impondrás tu visión y levantarás el imperio estelar más poderoso?",
@@ -56,6 +228,7 @@
     "puntaje": 80,
     "url": "https://www.metacritic.com/game/pc/endless-space-2?ftag=MCD-06-10aaa1f"
   },
+  "steamDeck": "Jugable",
   "nombreSteam": "ENDLESS Space™ 2",
   "acerca": [
     [
@@ -131,43 +304,53 @@
   "idiomas": [
     {
       "nombre": "Inglés",
-      "voces": true
+      "voces": true,
+      "subtitulos": true
     },
     {
       "nombre": "Francés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Alemán",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Español de España",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Coreano",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Polaco",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Portugués de Brasil",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Ruso",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Chino simplificado",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Chino tradicional",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     }
   ],
   "requisitos": {
@@ -283,5 +466,30 @@
     }
   ],
   "web": "http://www.endless-space-2.com",
-  "consultado": "2026-11-22T22:17:31.911Z"
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "igdbIntentado": true,
+  "igdb": 11550,
+  "youtube": [
+    {
+      "id": "mnE1F_Eym38",
+      "nombre": "Riftborn Prologue Trailer"
+    },
+    {
+      "id": "H6v-fhqYy9k",
+      "nombre": "Exploit Trailer"
+    },
+    {
+      "id": "3gVeIcnz3W0",
+      "nombre": "Horatio Update Trailer"
+    },
+    {
+      "id": "2XrIq7eb_ic",
+      "nombre": "Launch Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-18T17:45:37.728Z"
 }

@@ -1,7 +1,424 @@
 {
   "clave": "sniper elite resistance",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "01917506-318b-714c-a60c-a4812d006b09",
+  "appid": "2169200",
+  "lanzamiento": "2025-01-30",
+  "desarrolladores": [
+    "Rebellion"
+  ],
+  "editores": [
+    "Rebellion"
+  ],
+  "etiquetas": [
+    "Action",
+    "Adventure",
+    "Multiplayer",
+    "Singleplayer",
+    "Third-Person Shooter"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 75,
+      "cantidad": 5368,
+      "url": "https://store.steampowered.com/app/2169200/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 70,
+      "cantidad": 32,
+      "url": "https://metacritic.com/game/sniper-elite-resistance/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 58,
+      "cantidad": 189,
+      "url": "https://metacritic.com/game/sniper-elite-resistance/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 73,
+      "cantidad": 108,
+      "url": "https://opencritic.com/game/17739/sniper-elite-resistance"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1158714",
+      "nombre": "Sniper Elite: Resistance",
+      "apps": [
+        {
+          "appid": "2169200",
+          "nombre": "Sniper Elite: Resistance"
+        }
+      ],
+      "usd": 9.19,
+      "antes": 22.99,
+      "descuento": 60
+    },
+    {
+      "packageid": "1158713",
+      "nombre": "Sniper Elite: Resistance Deluxe Edition",
+      "apps": [
+        {
+          "appid": "2169200",
+          "nombre": "Sniper Elite: Resistance"
+        }
+      ],
+      "usd": 18.49,
+      "antes": 36.99,
+      "descuento": 50
+    }
+  ],
+  "sueltos": {
+    "2169200": {
+      "usd": 9.19,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 10,
+  "dlcLista": [
+    {
+      "appid": "2561520",
+      "nombre": "Sniper Elite: Resistance - Target Führer - Lights, Camera, Achtung",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "2729150",
+      "nombre": "Sniper Elite: Resistance - Vercors Vendetta Mission and Weapons Pack",
+      "gratis": false,
+      "usd": 3.29,
+      "descuento": 50
+    },
+    {
+      "appid": "2800240",
+      "nombre": "Sniper Elite: Resistance - Striking Range Mission, Weapons and Skins Pack",
+      "gratis": false,
+      "usd": 4.24,
+      "descuento": 50
+    },
+    {
+      "appid": "2800250",
+      "nombre": "Sniper Elite: Resistance - Mud and Thunder Mission, Weapons and Skin Pack",
+      "gratis": false,
+      "usd": 4.24,
+      "descuento": 50
+    },
+    {
+      "appid": "3003600",
+      "nombre": "Sniper Elite: Resistance - M1911 pistol",
+      "gratis": false,
+      "usd": 1.24,
+      "descuento": 50
+    },
+    {
+      "appid": "3003610",
+      "nombre": "Sniper Elite: Resistance - Karabiner 98 Rifle",
+      "gratis": false,
+      "usd": 1.24,
+      "descuento": 50
+    },
+    {
+      "appid": "3003620",
+      "nombre": "Sniper Elite: Resistance - Fairburne's Armoury Weapons and Skins Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3003630",
+      "nombre": "Sniper Elite: Resistance - Commando Weapon and Skin Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3258690",
+      "nombre": "Sniper Elite: Resistance Season Pass",
+      "gratis": false,
+      "usd": 8.99,
+      "descuento": 50
+    },
+    {
+      "appid": "3618300",
+      "nombre": "Sniper Elite: Resistance - Wrath of the Resistance Weapon and Skins Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "La aclamada franquicia Sniper Elite regresa con un nuevo agente principal. Infíltrate en la Francia ocupada y lucha junto a la Resistencia francesa para impedir que los nazis desarrollen una nueva y pérfida arma milagrosa que podría cambiar el curso de la guerra.",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "30 ENE 2025",
+  "metacritic": {
+    "puntaje": 70,
+    "url": "https://www.metacritic.com/game/pc/sniper-elite-resistance?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Sniper Elite: Resistance",
+  "acerca": [
+    [
+      "p",
+      "NUEVO OPERATIVO, NUEVA AMENAZA, NUEVA CAMPAÑA ÉPICA"
+    ],
+    [
+      "p",
+      "Con una mecánica de tiro, sigilo y combate táctico en tercera persona sin parangón, Sniper Elite: Resistance dirige la atención de la galardonada serie hacia una guerra oculta, lejos del frente, en lo más profundo del corazón de la Francia ocupada."
+    ],
+    [
+      "p",
+      "En una nueva y apasionante historia paralela a Sniper Elite 5, Harry Hawker, agente de la Dirección de Operaciones Especiales (SOE), toma por primera vez las riendas de la situación al descubrir una nueva y maligna Wunderwaffe, un arma tan poderosa que garantiza la victoria de los nazis en la guerra."
+    ],
+    [
+      "p",
+      "En colaboración con la Resistencia francesa, esta mortífera adición al arsenal del Reich debe eliminarse."
+    ],
+    [
+      "p",
+      "Los múltiples blancos de la lista de objetivos y los distintos puntos de infiltración y extracción te ofrecen una magnífica elección para cumplir los objetivos y crear tu propio estilo de juego."
+    ],
+    [
+      "p",
+      "La campaña completa también puede jugarse en modo cooperativo. Lucha contra la maquinaria de guerra nazi con un aliado para compartir armas, objetos y conocimientos tácticos, así como para ayudaros a volver a la contienda cuando caigáis en combate."
+    ],
+    [
+      "p",
+      "CÁMARA DE MUERTES DE RAYOS X VISCERAL Y FÍSICA AVANZADA DE DISPAROS"
+    ],
+    [
+      "p",
+      "Vuelve la característica cámara de muertes de rayos X, que te mostrará el verdadero poder destructivo de cada uno de tus disparos. Los huesos harán que las balas reboten de forma impredecible, abriéndose paso a través de los cuerpos enemigos. Las metralletas y las pistolas también pueden activar las cámaras de muerte, además de una cámara lenta para añadir dramatismo a los disparos múltiples."
+    ],
+    [
+      "p",
+      "Para acertar en el blanco, tendrás que pensar como un auténtico francotirador. Ten en cuenta las opciones de culata y cañón del rifle, así como la gravedad, el viento y el ritmo cardíaco mientras apuntas al objetivo."
+    ],
+    [
+      "p",
+      "AUTÉNTICAS ARMAS DE LA SEGUNDA GUERRA MUNDIAL CON OPCIONES DE PERSONALIZACIÓN"
+    ],
+    [
+      "p",
+      "El arsenal que tendrás a tu disposición incluirá los favoritos de la franquicia, así como una serie de nuevas armas auténticas de la Segunda Guerra Mundial. Elegir tu equipo será clave para acabar con los perversos planes del Reich."
+    ],
+    [
+      "p",
+      "Personaliza tu arma para adaptarla a tu estilo de juego. Encuentra mesas de trabajo a lo largo de la campaña para personalizar y mejorar tus rifles, armas secundarias y pistolas con nuevos visores, culatas, cañones, cargadores y mucho más. Recuerda también elegir la munición adecuada para cada tarea, desde proyectiles perforantes hasta balas no letales."
+    ],
+    [
+      "p",
+      "MISIONES DE PROPAGANDA: CONVIÉRTETE EN LA RESISTENCIA"
+    ],
+    [
+      "p",
+      "Localiza carteles de propaganda exclusivos durante la campaña principal y ponte en la piel de un combatiente de la Resistencia francesa en las nuevas misiones de propaganda. Escabúllete, dispara y derriba a enemigos en estos escenarios para completar objetivos urgentes y ayudar a poner fin a la ocupación nazi."
+    ],
+    [
+      "p",
+      "MODO INVASIÓN DEL EJE"
+    ],
+    [
+      "p",
+      "Vuelve el modo Invasión del Eje, el favorito de los fans: ¡invade la campaña de otro jugador como francotirador del Eje y participa en un mortal juego del gato y el ratón! Tanto si acechas a tu presa como si preparas una emboscada o entras directamente en combate, la amenaza de invasión hace que el desafío de la campaña adquiera una nueva dimensión."
+    ],
+    [
+      "p",
+      "MODO MULTIJUGADOR EN LÍNEA LLENO DE TENSIÓN"
+    ],
+    [
+      "p",
+      "Tras dominar tu rifle, personaliza tu personaje y tu equipamiento mientras luchas en línea en batallas competitivas de 16 jugadores para ganar EXP, medallas y galones."
+    ],
+    [
+      "p",
+      "Si la competición no es lo tuyo, también puedes formar equipo con hasta otros 3 jugadores contra oleadas de enemigos en el modo Supervivencia."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Tamaño del texto ajustable",
+    "Comodidad de la cámara",
+    "Alternativas de color",
+    "Dificultad ajustable",
+    "Opción solo teclado"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 or later"
+      ],
+      [
+        "Procesador",
+        "Intel CPU Core i5-9400f or equivalent"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia 2060, Intel Arc A750, AMD Radeon RX 6600 or equivalent (6GB minimum)"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "95 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Note: 1080p with medium graphics settings"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_7a9c148beef662231df4b29edb408f2ec163d001.600x338.jpg?t=1765448187",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_7a9c148beef662231df4b29edb408f2ec163d001.1920x1080.jpg?t=1765448187"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_dca3dca4ece0c62f13129423c4f5ff4338bdbe53.600x338.jpg?t=1765448187",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_dca3dca4ece0c62f13129423c4f5ff4338bdbe53.1920x1080.jpg?t=1765448187"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_e7cb64d6f2546ba87dd2c427a401eaa86ba3dcd5.600x338.jpg?t=1765448187",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_e7cb64d6f2546ba87dd2c427a401eaa86ba3dcd5.1920x1080.jpg?t=1765448187"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_3621ef1a5e5672c1572718b11a426d104bdd6bc1.600x338.jpg?t=1765448187",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_3621ef1a5e5672c1572718b11a426d104bdd6bc1.1920x1080.jpg?t=1765448187"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_9a63357f899472fe453afb2a3404743e1a9afc68.600x338.jpg?t=1765448187",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_9a63357f899472fe453afb2a3404743e1a9afc68.1920x1080.jpg?t=1765448187"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_676d7beb809af027df813b1701de1e7912fcb527.600x338.jpg?t=1765448187",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_676d7beb809af027df813b1701de1e7912fcb527.1920x1080.jpg?t=1765448187"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_45c09bf9870f32d5c9e300d524a2c81b37569061.600x338.jpg?t=1765448187",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_45c09bf9870f32d5c9e300d524a2c81b37569061.1920x1080.jpg?t=1765448187"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_2049dd2b12dfdfd523d0a7e29a5f186652b5ce92.600x338.jpg?t=1765448187",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/ss_2049dd2b12dfdfd523d0a7e29a5f186652b5ce92.1920x1080.jpg?t=1765448187"
+    }
+  ],
+  "web": "https://rebellion.com/games/sniper-elite-resistance/",
+  "sistemas": [
+    "Windows"
+  ],
   "igdbIntentado": true,
+  "igdb": 314238,
+  "youtube": [
+    {
+      "id": "_HiIzU5yWGg",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "lyqDitom1QQ",
+      "nombre": "Release Date Trailer"
+    },
+    {
+      "id": "MfZU8JnBtrY",
+      "nombre": "Launch Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-11-26T01:46:12.984Z"
+  "consultado": "2026-12-18T17:45:44.392Z"
 }
