@@ -1,0 +1,366 @@
+{
+  "clave": "tape to tape",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-69b9-70dd-997c-2322b1efcaca",
+  "appid": "1566200",
+  "lanzamiento": "2026-10-23",
+  "desarrolladores": [
+    "Excellent Rectangle"
+  ],
+  "editores": [
+    "Excellent Rectangle"
+  ],
+  "etiquetas": [
+    "Action Roguelike",
+    "Roguelite",
+    "Roguelike",
+    "Local Co-Op",
+    "Multiplayer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 92,
+      "cantidad": 5523,
+      "url": "https://store.steampowered.com/app/1566200/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 89,
+      "cantidad": 43,
+      "url": "https://metacritic.com/game/tape-to-tape/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "553324",
+      "nombre": "Tape to Tape",
+      "apps": [
+        {
+          "appid": "1566200",
+          "nombre": "Tape to Tape"
+        }
+      ],
+      "usd": 7.86,
+      "antes": 10.49,
+      "descuento": 25
+    }
+  ],
+  "sueltos": {
+    "1566200": {
+      "usd": 7.86,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "5475830",
+      "nombre": "Tape to Tape Original Soundtrack",
+      "gratis": false,
+      "usd": 3.44,
+      "descuento": 25
+    }
+  ],
+  "descripcion": "En Tape To Tape exporarás el increíble y emocionante mundo del Hockey intentando llegas a las Ligas Mayores. ¡Recluta jugadores, explora sinergias, descubre mejoras, adquiere equipamiento, dirige tu equipo y elige tu propio camino hacia la victoria! Embárcate en un épico viaje solo o con amigos!",
+  "generos": [
+    "Acción",
+    "Deportes"
+  ],
+  "lanzamientoTexto": "23 OCT 2026",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Tape to Tape",
+  "acerca": [
+    [
+      "p",
+      "Sumérgete en un alucinante mundo de hockey roguelite donde cada decisión cuenta en tu misión por devolver al hockey su antigua gloria. Contrata jugadores únicos, gestiona a tus suplentes, descubre sinergias entre ellos, elige nuevas habilidades, soborna a los árbitros, visita al Maestro de la Cuchilla para conseguir mejoras y mucho más."
+    ],
+    [
+      "h",
+      "CREA TU EQUIPO"
+    ],
+    [
+      "p",
+      "Toma el control de Angus McShaggy y lánzate a recorrer un mundo de hockey como ningún otro: equipos rivales, personajes de lo más chalados y desafíos que se vuelven más absurdos a cada paso."
+    ],
+    [
+      "p",
+      "Pásate por el Centro de Entrenamiento para subir tus atributos, visita al Fan N.º 1 para desbloquear un nuevo talento para uno de tus jugadores o date una vuelta por la Enfermería para sacrificar a un jugador... todo por el bien del equipo, claro."
+    ],
+    [
+      "p",
+      "Pero esto no es una temporada de hockey cualquiera. Aquí pierdes y se acabó. Fin de la partida. Nada de segundas oportunidades. Bueno... casi. Vuelve a empezar, elige una ruta diferente, monta un equipo nuevo con todo lo que hayas desbloqueado y descubre combinaciones que ni siquiera sabías que podían funcionar."
+    ],
+    [
+      "p",
+      "Porque cada partida es una nueva oportunidad para liarla todavía más."
+    ],
+    [
+      "h",
+      "ENFRÉNTATE A EQUIPOS QUE NO JUEGAN CONFORME A LAS REGLAS"
+    ],
+    [
+      "p",
+      "Tus rivales no han venido a jugar al hockey de forma limpia. Prepárate para árbitros tramposos, princesas que se tiran pedos y los enemigos más chungos de todos: ¡los Golfistas!"
+    ],
+    [
+      "p",
+      "Cada equipo tiene sus propios jugadores, habilidades, estrategias y una interpretación de las reglas que puede rozar lo surrealista. Descubre sus trucos, adapta tu estrategia y descubre cómo contrarrestar sus puntos fuertes antes de que te manden a casa con el rabo entre las piernas."
+    ],
+    [
+      "h",
+      "DOMINA CADA ESCUADRA"
+    ],
+    [
+      "p",
+      "Cada Escuadra juega con sus propias reglas y puede darle la vuelta por completo a tu partida."
+    ],
+    [
+      "p",
+      "Monta la plantilla de tus sueños: dale caña con la Escuadra del Mánager General, fichando Agentes Libres a diestro y siniestro. ¿Quieres bronca? La Escuadra de la Violencia lleva el hockey físico a otro nivel. ¿Te va más la vieja escuela? La Escuadra Retro recupera la física de los buenos tiempos. Y si lo tuyo es disparar como si no hubiera mañana, olvídate del lanzamiento de muñeca y prepárate para reventarlo todo con la Escuadra del Slapshot."
+    ],
+    [
+      "h",
+      "UNA JUGABILIDAD PROFUNDA Y RECOMPENSANTE"
+    ],
+    [
+      "p",
+      "Tape to Tape mezcla hockey arcade a toda pastilla con controles precisos, golpes brutales, one-timers, pases de platillo, paradas de infarto y un montón de ocasiones para hacer salir volando a tus rivales."
+    ],
+    [
+      "p",
+      "Aprender es fácil; dominarlo, no tanto. Aprende a colocarte, mover el disco y medir cada jugada para sacar todo el partido a las fortalezas de tu equipo."
+    ],
+    [
+      "h",
+      "CARACTERÍSTICAS PRINCIPALES"
+    ],
+    [
+      "p",
+      "Una campaña de hockey roguelite donde cada partida es una nueva oportunidad para meterte en líos: rutas diferentes, rivales de lo más chungos, eventos absurdos y un montón de formas de montar el equipo definitivo."
+    ],
+    [
+      "p",
+      "Todo lo bueno de un roguelite, repetir, desbloquear y volver a intentarlo, mezclado con hockey arcade a toda pastilla. Pierde, vuelve a la carga y prueba una nueva combinación hasta dar con la fórmula del desastre perfecto."
+    ],
+    [
+      "p",
+      "Enfréntate a un reparto de equipos rivales de lo más variopinto, cada uno con sus propios jugadores, habilidades y maneras completamente absurdas de jugar al hockey. Aquí las reglas son más bien orientativas."
+    ],
+    [
+      "p",
+      "Disfruta de toda la campaña en solitario o reúne a tus colegas y prepárate para liarla en cooperativo local."
+    ],
+    [
+      "p",
+      "Hockey arcade rápido, directo y sin demasiados miramientos: golpes salvajes, one-timers, pases de platillo, regates, rebotes y paradas de infarto. Y sí, también puedes mandar a alguien volando."
+    ],
+    [
+      "p",
+      "Desbloquea jugadores, habilidades, Reliquias y Escuadras que se quedan contigo para siempre. Porque perder una partida está bien; perderla sin llevarte nada, no tanto."
+    ],
+    [
+      "p",
+      "¿Tienes amigos que se creen mejores que tú? Ha llegado el momento de comprobarlo. Hasta 10 jugadores pueden enfrentarse en Jugar ahora, Torneo, Tanda de penaltis y otros modos de juego."
+    ],
+    [
+      "p",
+      "MULTIJUGADOR LOCAL / STEAM REMOTE PLAY"
+    ],
+    [
+      "p",
+      "Nota: Tape to Tape no incluye multijugador en línea nativo. Sin embargo, puedes jugar a distancia con tus amigos usando Steam Remote Play Together o servicios de terceros como Parsec ."
+    ],
+    [
+      "p",
+      "Vive la campaña roguelite en su máxima expresión en cooperativo . Forma equipo con tus amigos para conquistar la campaña, discutir cada elección de mejora y disfrutar del glorioso caos que hace que cada intento sea inolvidable."
+    ],
+    [
+      "p",
+      "También puedes lanzarte al modo Jugar ahora , donde hasta 10 jugadores pueden enfrentarse en local. Con una gran variedad de equipos, una jugabilidad profunda e innumerables mejoras, cada partido es caótico, competitivo e infinitamente rejugable."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ a pantalla (com)partida",
+    "Cooperativo",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Se recomienda usar un mando",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Finés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Rumano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Sueco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows 7"
+      ],
+      [
+        "Procesador",
+        "2.6 GHz Intel Quad Core"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GT 750M, 2 GB Memory"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "6 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "2.6 GHz Intel Quad Core"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "6 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/40c13543a85d9cdd3365364b0a9e979b6757903a/ss_40c13543a85d9cdd3365364b0a9e979b6757903a.600x338.jpg?t=1793653053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/40c13543a85d9cdd3365364b0a9e979b6757903a/ss_40c13543a85d9cdd3365364b0a9e979b6757903a.1920x1080.jpg?t=1793653053"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/4b2db5e6d66f649ff811d95d476e9e7456ec35de/ss_4b2db5e6d66f649ff811d95d476e9e7456ec35de.600x338.jpg?t=1793653053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/4b2db5e6d66f649ff811d95d476e9e7456ec35de/ss_4b2db5e6d66f649ff811d95d476e9e7456ec35de.1920x1080.jpg?t=1793653053"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/74960a2d3af8df7738cc2eec0b000ff5b04d7735/ss_74960a2d3af8df7738cc2eec0b000ff5b04d7735.600x338.jpg?t=1793653053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/74960a2d3af8df7738cc2eec0b000ff5b04d7735/ss_74960a2d3af8df7738cc2eec0b000ff5b04d7735.1920x1080.jpg?t=1793653053"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/3c8cae0f2eccd8e27601a7f19ec12482b5aaf175/ss_3c8cae0f2eccd8e27601a7f19ec12482b5aaf175.600x338.jpg?t=1793653053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/3c8cae0f2eccd8e27601a7f19ec12482b5aaf175/ss_3c8cae0f2eccd8e27601a7f19ec12482b5aaf175.1920x1080.jpg?t=1793653053"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/0c421e3dcf5c70af905117ad84126b1c48a8fc55/ss_0c421e3dcf5c70af905117ad84126b1c48a8fc55.600x338.jpg?t=1793653053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/0c421e3dcf5c70af905117ad84126b1c48a8fc55/ss_0c421e3dcf5c70af905117ad84126b1c48a8fc55.1920x1080.jpg?t=1793653053"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/31d027ad86d15351aeab9fa918d2cfbed36a39a1/ss_31d027ad86d15351aeab9fa918d2cfbed36a39a1.600x338.jpg?t=1793653053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/31d027ad86d15351aeab9fa918d2cfbed36a39a1/ss_31d027ad86d15351aeab9fa918d2cfbed36a39a1.1920x1080.jpg?t=1793653053"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/6f1d151050800f6ebf3ab47bb708f1c82b2dfcd3/ss_6f1d151050800f6ebf3ab47bb708f1c82b2dfcd3.600x338.jpg?t=1793653053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/6f1d151050800f6ebf3ab47bb708f1c82b2dfcd3/ss_6f1d151050800f6ebf3ab47bb708f1c82b2dfcd3.1920x1080.jpg?t=1793653053"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/e834224694365adf4ef6a80224d48ffe63128be8/ss_e834224694365adf4ef6a80224d48ffe63128be8.600x338.jpg?t=1793653053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/e834224694365adf4ef6a80224d48ffe63128be8/ss_e834224694365adf4ef6a80224d48ffe63128be8.1920x1080.jpg?t=1793653053"
+    }
+  ],
+  "web": "https://tapetotapegame.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 190280,
+  "youtube": [
+    {
+      "id": "4pVKfH31dlo",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-18T01:03:19.950Z"
+}

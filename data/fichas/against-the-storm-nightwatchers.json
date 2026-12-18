@@ -1,9 +1,9 @@
 {
   "clave": "against the storm nightwatchers",
-  "v": 4,
   "fuentes": [
     "IsThereAnyDeal",
-    "Steam"
+    "Steam",
+    "IGDB"
   ],
   "itad": "0197f993-058e-7122-b6cb-c17cf0ea3c6f",
   "appid": "3725110",
@@ -27,7 +27,7 @@
     {
       "fuente": "Steam",
       "puntaje": 81,
-      "cantidad": 213,
+      "cantidad": 214,
       "url": "https://store.steampowered.com/app/3725110/"
     }
   ],
@@ -35,6 +35,27 @@
   "juegoBase": {
     "appid": "1336490",
     "nombre": "Against the Storm"
+  },
+  "ediciones": [
+    {
+      "packageid": "1311444",
+      "nombre": "Against the Storm - Nightwatchers",
+      "apps": [
+        {
+          "appid": "3725110",
+          "nombre": "Against the Storm - Nightwatchers"
+        }
+      ],
+      "usd": 5.19,
+      "antes": 7.99,
+      "descuento": 35
+    }
+  ],
+  "sueltos": {
+    "3725110": {
+      "usd": 5.19,
+      "gratis": false
+    }
   },
   "descripcion": "Los Murciélagos se unen a la lucha en Against the Storm aportando sus puntos fuertes, sus debilidades y sus deseos. Asiéntate en biomas inéditos desafiantes, explora nuevas opciones de construcción y establece insólitas alianzas, todo al servicio de la Reina Abrasada.",
   "generos": [
@@ -108,75 +129,93 @@
   "idiomas": [
     {
       "nombre": "Inglés",
-      "voces": true
+      "voces": true,
+      "subtitulos": true
     },
     {
       "nombre": "Francés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Alemán",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Español de España",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Polaco",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Portugués de Brasil",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Ruso",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Chino simplificado",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Japonés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Coreano",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Chino tradicional",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Italiano",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Checo",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Húngaro",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Turco",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Ucraniano",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Tailandés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Español de Hispanoamérica",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     }
   ],
   "capturas": [
@@ -214,5 +253,21 @@
     }
   ],
   "web": "https://eremitegames.com",
-  "consultado": "2026-11-22T22:24:34.292Z"
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 356650,
+  "youtube": [
+    {
+      "id": "0emveMK0Wuo",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "gLh6LvA0VpM",
+      "nombre": "Launch Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-18T01:03:46.183Z"
 }
