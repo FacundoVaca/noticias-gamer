@@ -1,0 +1,550 @@
+{
+  "clave": "minecraft dungeons",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-4052-73ad-903f-e58576dc7146",
+  "appid": "1672970",
+  "lanzamiento": "2020-05-26",
+  "desarrolladores": [
+    "Mojang / Microsoft Studios",
+    "Double Eleven",
+    "Mojang Studios",
+    "Double Eleven Limited"
+  ],
+  "editores": [
+    "Xbox Game Studios",
+    "Xbox"
+  ],
+  "etiquetas": [
+    "Dungeon Crawler",
+    "Hack and Slash",
+    "Adventure",
+    "RPG",
+    "Action"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 90,
+      "cantidad": 19042,
+      "url": "https://store.steampowered.com/app/1672970/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 70,
+      "cantidad": 52,
+      "url": "https://metacritic.com/game/minecraft-dungeons/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 68,
+      "cantidad": 852,
+      "url": "https://metacritic.com/game/minecraft-dungeons/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 74,
+      "cantidad": 125,
+      "url": "https://opencritic.com/game/9258/minecraft-dungeons"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "594790",
+      "nombre": "Minecraft Dungeons",
+      "apps": [
+        {
+          "appid": "1672970",
+          "nombre": "Minecraft Dungeons"
+        }
+      ],
+      "usd": 5.99,
+      "antes": 11.99,
+      "descuento": 50
+    },
+    {
+      "packageid": "620265",
+      "nombre": "Edición definitiva de Minecraft Dungeons",
+      "apps": [
+        {
+          "appid": "1672970",
+          "nombre": "Minecraft Dungeons"
+        },
+        {
+          "appid": "1672986",
+          "nombre": "Minecraft Dungeons Hero DLC"
+        },
+        {
+          "appid": "1726570",
+          "nombre": "Minecraft Dungeons Ultimate Edition Digital Artwork"
+        },
+        {
+          "appid": "1717450",
+          "nombre": "Minecraft Dungeons Ultimate Edition Soundtrack"
+        },
+        {
+          "appid": "1672981",
+          "nombre": "Minecraft Dungeons: Invierno espeluznante"
+        },
+        {
+          "appid": "1672980",
+          "nombre": "Minecraft Dungeons: La jungla despierta"
+        },
+        {
+          "appid": "1672982",
+          "nombre": "Minecraft Dungeons: Las cumbres de los aullidos"
+        },
+        {
+          "appid": "1672983",
+          "nombre": "Minecraft Dungeons: Las llamas del Inframundo"
+        },
+        {
+          "appid": "1672984",
+          "nombre": "Minecraft Dungeons: Las profundidades ocultas"
+        },
+        {
+          "appid": "1672985",
+          "nombre": "Minecraft Dungeons: Vacío resonante"
+        }
+      ],
+      "usd": 11.99,
+      "antes": 23.99,
+      "descuento": 50
+    },
+    {
+      "packageid": "620264",
+      "nombre": "Lote de DLC definitivo de Minecraft Dungeons",
+      "apps": [
+        {
+          "appid": "1672986",
+          "nombre": "Minecraft Dungeons Hero DLC"
+        },
+        {
+          "appid": "1726570",
+          "nombre": "Minecraft Dungeons Ultimate Edition Digital Artwork"
+        },
+        {
+          "appid": "1717450",
+          "nombre": "Minecraft Dungeons Ultimate Edition Soundtrack"
+        },
+        {
+          "appid": "1672981",
+          "nombre": "Minecraft Dungeons: Invierno espeluznante"
+        },
+        {
+          "appid": "1672980",
+          "nombre": "Minecraft Dungeons: La jungla despierta"
+        },
+        {
+          "appid": "1672982",
+          "nombre": "Minecraft Dungeons: Las cumbres de los aullidos"
+        },
+        {
+          "appid": "1672983",
+          "nombre": "Minecraft Dungeons: Las llamas del Inframundo"
+        },
+        {
+          "appid": "1672984",
+          "nombre": "Minecraft Dungeons: Las profundidades ocultas"
+        },
+        {
+          "appid": "1672985",
+          "nombre": "Minecraft Dungeons: Vacío resonante"
+        }
+      ],
+      "usd": 5.99,
+      "antes": 11.99,
+      "descuento": 50
+    }
+  ],
+  "sueltos": {
+    "1672970": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "1672980": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "1672981": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "1672982": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "1672983": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "1672984": {
+      "usd": 1.79,
+      "gratis": false
+    },
+    "1672985": {
+      "usd": 1.99,
+      "gratis": false
+    },
+    "1672986": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "1717450": {
+      "usd": 5.99,
+      "gratis": false
+    },
+    "1726570": {
+      "usd": 5.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 12,
+  "dlcLista": [
+    {
+      "appid": "1776550",
+      "nombre": "Pase de aventura de Minecraft Dungeons: Cuesta nublada",
+      "gratis": false,
+      "usd": 1.24,
+      "descuento": 50
+    },
+    {
+      "appid": "1672980",
+      "nombre": "Minecraft Dungeons: La jungla despierta",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 50
+    },
+    {
+      "appid": "1672981",
+      "nombre": "Minecraft Dungeons: Invierno espeluznante",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 50
+    },
+    {
+      "appid": "1672982",
+      "nombre": "Minecraft Dungeons: Las cumbres de los aullidos",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 50
+    },
+    {
+      "appid": "1672983",
+      "nombre": "Minecraft Dungeons: Las llamas del Inframundo",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 50
+    },
+    {
+      "appid": "1672984",
+      "nombre": "Minecraft Dungeons: Las profundidades ocultas",
+      "gratis": false,
+      "usd": 1.79,
+      "descuento": 50
+    },
+    {
+      "appid": "1672985",
+      "nombre": "Minecraft Dungeons: Vacío resonante",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1672986",
+      "nombre": "Minecraft Dungeons Hero DLC",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1717450",
+      "nombre": "Minecraft Dungeons Ultimate Edition Soundtrack",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1726570",
+      "nombre": "Minecraft Dungeons Ultimate Edition Digital Artwork",
+      "gratis": false,
+      "usd": 5.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1850660",
+      "nombre": "Minecraft Dungeons: Pase de aventura Noche luminosa",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    },
+    {
+      "appid": "1979530",
+      "nombre": "Pase de aventura de Minecraft Dungeons: Fauna Faire",
+      "gratis": false,
+      "usd": 1.99,
+      "descuento": 50
+    }
+  ],
+  "descripcion": "¡Ábrete camino luchando en un juego de aventura y acción emocionante inspirado en los juegos de mazmorras clásicos y ambientado en el universo de Minecraft!",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Rol"
+  ],
+  "lanzamientoTexto": "22 SEP 2021",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "Minecraft Dungeons",
+  "acerca": [
+    [
+      "p",
+      "¡Ábrete camino luchando en un juego de aventura y acción emocionante inspirado en los juegos de mazmorras clásicos y ambientado en el universo de Minecraft! ¡Enfréntate a las mazmorras solo o con tus amigos! En estos variadísimos niveles repletos de acción y a rebosar de tesoros, pueden luchar juntos hasta cuatro jugadores. ¡Vivirás una aventura épica cuya misión será salvar a los aldeanos y acabar con el malvado Archimaldeano!"
+    ],
+    [
+      "h",
+      "¡Poténciate!"
+    ],
+    [
+      "p",
+      "Desbloquea más de 250 artefactos, piezas de equipo y encantamientos únicos para realizar ataques especiales devastadores... ¡y sobrevivir a ellos!"
+    ],
+    [
+      "h",
+      "¡Multijugador!"
+    ],
+    [
+      "p",
+      "Es posible formar equipos de hasta cuatro jugadores para luchar juntos en el modo cooperativo."
+    ],
+    [
+      "h",
+      "¡Muchas opciones!"
+    ],
+    [
+      "p",
+      "Personaliza tu personaje para luchar cuerpo a cuerpo con giros, atacar a distancia desde la retaguardia o lanzarte directamente a través de hordas de criaturas protegido con tu armadura pesada."
+    ],
+    [
+      "h",
+      "¡Épico!"
+    ],
+    [
+      "p",
+      "Explora niveles repletos de tesoros con el objetivo de acabar con el malvado Archimaldeano."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Sueco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 10 (November 2019 Update or higher), 8 or 7 (64-bit with the latest updates; some functionality not supported on Windows 7 and 8)"
+      ],
+      [
+        "Procesador",
+        "Core i5 2.8GHz or equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 660 or AMD Radeon HD 7870 or equivalent DX11 GPU"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "6 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Performance increases with higher-end systems. Not supported on Windows 10S."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 10 (November 2019 Update or higher), 8 or 7 (64-bit with the latest updates; some functionality not supported on Windows 7 and 8)"
+      ],
+      [
+        "Procesador",
+        "Core i5 2.8GHz or equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 660 or AMD Radeon HD 7870 or equivalent DX11 GPU"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "6 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Performance increases with higher-end systems. Not supported on Windows 10S."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_46ee31494b5d144d5ef6670cb5a1564abbc26fab.600x338.jpg?t=1787063807",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_46ee31494b5d144d5ef6670cb5a1564abbc26fab.1920x1080.jpg?t=1787063807"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_73b488e696e3ae45f5d0a5750de524c231dab8a2.600x338.jpg?t=1787063807",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_73b488e696e3ae45f5d0a5750de524c231dab8a2.1920x1080.jpg?t=1787063807"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_9cb3efba6636610ec78eddd550147ed5ee7be3a0.600x338.jpg?t=1787063807",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_9cb3efba6636610ec78eddd550147ed5ee7be3a0.1920x1080.jpg?t=1787063807"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_52883e4263c8f8bca14236118ab62c0f70f2c8d0.600x338.jpg?t=1787063807",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_52883e4263c8f8bca14236118ab62c0f70f2c8d0.1920x1080.jpg?t=1787063807"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_65f1edd2c869ba7bb98da64f263ec1a8b591d645.600x338.jpg?t=1787063807",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/ss_65f1edd2c869ba7bb98da64f263ec1a8b591d645.1920x1080.jpg?t=1787063807"
+    }
+  ],
+  "web": "https://www.minecraft.net/en-us/about-dungeons",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 110474,
+  "youtube": [
+    {
+      "id": "G0yh51p9P80",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "KCbE47v1qVk",
+      "nombre": "Launch Trailer"
+    },
+    {
+      "id": "HJicIi8Lvx0",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "vAdT4Kp9nGE",
+      "nombre": "DLC Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-18T05:45:46.590Z"
+}
