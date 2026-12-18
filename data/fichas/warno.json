@@ -1,0 +1,517 @@
+{
+  "clave": "warno",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-5c70-7304-b0fd-490c637a583c",
+  "appid": "1611600",
+  "lanzamiento": "2024-05-23",
+  "desarrolladores": [
+    "Eugen Systems"
+  ],
+  "editores": [
+    "Eugen Systems"
+  ],
+  "etiquetas": [
+    "Wargame",
+    "Military",
+    "Real Time Tactics",
+    "RTS",
+    "Strategy"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 80,
+      "cantidad": 14983,
+      "url": "https://store.steampowered.com/app/1611600/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 77,
+      "cantidad": 23,
+      "url": "https://metacritic.com/game/warno/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 83,
+      "cantidad": 5,
+      "url": "https://opencritic.com/game/16776/warno"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1075393",
+      "nombre": "WARNO",
+      "apps": [
+        {
+          "appid": "1611600",
+          "nombre": "WARNO"
+        }
+      ],
+      "usd": 11.99,
+      "antes": 39.99,
+      "descuento": 70
+    }
+  ],
+  "sueltos": {
+    "1611600": {
+      "usd": 11.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 27,
+  "dlcLista": [
+    {
+      "appid": "4734100",
+      "nombre": "WARNO - Tropic Storm",
+      "gratis": false,
+      "usd": 19.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5454080",
+      "nombre": "WARNO - Nemesis #9 - Havana Sunrise",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3594460",
+      "nombre": "WARNO - LANDJUT",
+      "gratis": false,
+      "usd": 15.99,
+      "descuento": 20
+    },
+    {
+      "appid": "3017370",
+      "nombre": "WARNO - Expansion Pass",
+      "gratis": false,
+      "usd": 32.15,
+      "descuento": 33
+    },
+    {
+      "appid": "2978630",
+      "nombre": "WARNO - SOUTHAG",
+      "gratis": false,
+      "usd": 16.74,
+      "descuento": 33
+    },
+    {
+      "appid": "4639630",
+      "nombre": "WARNO - Nemesis #8 - School’s Out!",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 20
+    },
+    {
+      "appid": "4579490",
+      "nombre": "WARNO - Nemesis #7 - State of Emergency",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 20
+    },
+    {
+      "appid": "4341720",
+      "nombre": "WARNO - Nemesis #6 - The Magdeburg Counterstrike",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 20
+    },
+    {
+      "appid": "4100510",
+      "nombre": "WARNO - Nemesis #5 - Southern Flank",
+      "gratis": false,
+      "usd": 3.34,
+      "descuento": 33
+    },
+    {
+      "appid": "4030770",
+      "nombre": "WARNO - Nemesis #4 - Capital Defence",
+      "gratis": false,
+      "usd": 3.34,
+      "descuento": 33
+    },
+    {
+      "appid": "3333260",
+      "nombre": "WARNO - Nemesis #3 - Homefront",
+      "gratis": false,
+      "usd": 3.34,
+      "descuento": 33
+    },
+    {
+      "appid": "2978620",
+      "nombre": "WARNO - NORTHAG",
+      "gratis": false,
+      "usd": 14.99,
+      "descuento": 40
+    },
+    {
+      "appid": "3628420",
+      "nombre": "WARNO - RP #11 - Low Countries' Lions",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2978610",
+      "nombre": "WARNO - Early Access Pack",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 50
+    },
+    {
+      "appid": "2978640",
+      "nombre": "WARNO - Nemesis #1 - Air Assault",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 40
+    },
+    {
+      "appid": "2978650",
+      "nombre": "WARNO - Nemesis #2 - Plateau d'Albion",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 40
+    },
+    {
+      "appid": "2981540",
+      "nombre": "WARNO - Digital Guides",
+      "gratis": false,
+      "usd": 4.99,
+      "descuento": 50
+    },
+    {
+      "appid": "3025400",
+      "nombre": "WARNO - Reinforcement Pack #1",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3261230",
+      "nombre": "WARNO - Reinforcement Pack #2 - Railway",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3309840",
+      "nombre": "WARNO - Reinforcement Pack #3 - Stoneware",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3333270",
+      "nombre": "WARNO - Reinforcement Pack #4 - Albion Map",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3363540",
+      "nombre": "WARNO - RP #5 - Valley and Factory",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3484700",
+      "nombre": "WARNO - RP #6 - Kreide",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3601220",
+      "nombre": "WARNO - RP #7 - Cliff",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3690960",
+      "nombre": "WARNO - RP #8 - Ohmen",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3746630",
+      "nombre": "WARNO - RP #9 - Surrounded",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3828990",
+      "nombre": "WARNO - RP #10 - Eiche",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "Realista, inmersivo, cautivador. WARNO es el mejor simulador de la Tercera Guerra Mundial hecho por los maestros de la estrategia, Eugen Systems. La Guerra Fría está que arde mientras diriges cientos de unidades en un campo de batalla brutal. Usa tu astucia y lleva tus fuerzas a la victoria total.",
+  "generos": [
+    "Acción",
+    "Indie",
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "23 MAY 2024",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "WARNO",
+  "acerca": [
+    [
+      "p",
+      "¿Estás listo para asumir el mando?"
+    ],
+    [
+      "p",
+      "Experimenta con WARNO un juego de estrategia en tiempo real basado en la Guerra Fría que es auténtico, extenso y se investigó meticulosamente. Como el sucesor espiritual de la aclamada serie Wargame , WARNO es el mejor simulador de combate de la Tercera Guerra Mundial."
+    ],
+    [
+      "p",
+      "Han pasado dos años desde el derrocamiento de Gorbachev en un golpe de estado llevado a cabo por comunistas radicales, y ahora, en los oscuros días de verano de 1989, la Guerra Fría finalmente entra en su apogeo. Los ejércitos de la OTAN y el Pacto de Varsovia se han desplegado en el dividido y tenso territorio alemán. El conflicto es inminente. Lo único que queda esperar la inevitable Orden de Advertencia que lo comenzará todo. La guerra se nos aproxima, comandantes…"
+    ],
+    [
+      "p",
+      "WARNO , Warning Order, te deja dirigir un grupo de combate personalizado y llevar a cientos de unidades de la época de la Guerra Fría a la victoria en campos de batalla tácticos y dinámicos. Elige entre los arsenales de la OTAN y el Pacto de Varsovia, y combate en una multitud de modos en línea y solitarios contra la desafiante IA u oponentes humanos en enormes batallas de 10vs10. Muestra tu temple como un comandante estratégico en las campañas por turnos de General del Ejército basadas en una Europa Oriental devastadora y técnicamente electrizante ambientada en la Tercera Guerra Mundial."
+    ],
+    [
+      "h",
+      "Toma el mando de tu grupo de combate"
+    ],
+    [
+      "li",
+      "Las fuerzas armadas de la época de la Guerra Fría de seis naciones, que pueden pertenecer a la OTAN o al Pacto de Varsovia, pueden ser dirigidas en una Tercera Guerra Mundial hiperdetallada: EE. UU., Alemania Occidental, Reino Unido y Francia se enfrentan a la Unión Soviética y Alemania Oriental. Con reclutas, tanques de batalla principales, sistemas SAM móviles, artillería autopropulsada, helicópteros scouts, aviones de asalto e interceptores rápidos, cada nación de WARNO tiene su propio arsenal único de vehículos, aviones y soldados."
+    ],
+    [
+      "li",
+      "Presentamos más de 1000 unidades militares diferentes , como el poderoso M1A1 Abrams , el MCV-80 Warrior británico, helicópteros scout Gazelle franceses, tanques Leopard alemanes, fuerzas especiales Spetsnaz , SU-25 Frogfoot , KPz T-55AM2 de Alemania Oriental o helicópteros de ataque Mil Mi-24 Hind . En el Arsenal, se puede inspeccionar cada unidad en detalle y compararla con otras."
+    ],
+    [
+      "li",
+      "Una variedad de formaciones y brigadas militares famosas, cada una con su propia identidad, actúa como la división principal de tu grupo de combate personal. Usa las unidades disponibles, elige la economía de tus fuerzas y personaliza tus tropas en el sistema de creación de grupo de combate mejorado de WARNO ."
+    ],
+    [
+      "h",
+      "Una nueva dimensión de la guerra"
+    ],
+    [
+      "li",
+      "Experimenta 5 campañas enormes estratégicas por turnos de General del Ejército centradas en el área de responsabilidad del CENTAG de la OTAN y el Grupo de Fuerzas del Centro del Pacto de Varsovia en 1989, que te posicionan justo en el centro de la guerra cerca de la infame Brecha de Fulda."
+    ],
+    [
+      "li",
+      "Las campañas de General del Ejército te dejan dirigir cientos de unidades y formaciones militares, hasta el nivel de un pelotón, y que incluyen el 11.º Regimiento de Caballería Blindado y la 3.ª División Blindada estadounidenses, la 5. Panzerdivision de Alemania Occidental, la 79.ª División de Tanques de la Guardia y la 27.ª División de Fusileros Motorizada de la Guardia soviéticas, así como la 7. Panzerdivision de Alemania Oriental."
+    ],
+    [
+      "li",
+      "Las 8 nuevas operaciones prediseñadas te permitirán participar en audaces misiones de combate táctico que cuentan las historias cautivadoras de un conflicto basado en hechos reales."
+    ],
+    [
+      "h",
+      "Sumérgete"
+    ],
+    [
+      "li",
+      "Presencia un campo de batalla cambiante que nunca se vio tan vistoso, desde los entornos detallados hasta la brutal destrucción que puedes encontrar. La última versión del motor patentado de Eugen simula el combate moderno aéreo y terrestre en Europa occidental en su máxima expresión."
+    ],
+    [
+      "li",
+      "Los mapas son complejos con sus opciones tácticas y objetivos, que incluyen colinas, pueblos pequeños, bosques densos, ríos serpenteantes, puentes y zonas industriales que puedes capturar. Cuídate de las emboscadas o maniobras de flanqueo mientras avanzas continuamente en la línea de fuego dinámica que contribuye a la victoria o la derrota de una facción."
+    ],
+    [
+      "li",
+      "Dirige a tu grupo de combate a la batalla como un comandante experto, aprovechando al máximo todas las herramientas tácticas disponibles. El combate en WARNO es una lucha total que requiere astucia, buenas tácticas y el dominio de tus unidades."
+    ],
+    [
+      "h",
+      "La evolución del combate"
+    ],
+    [
+      "li",
+      "Participa en la guerra en una variedad de modos de juegos que incluyen misiones individuales de escaramuza que puedes jugar en solitario, cooperativo o multijugador."
+    ],
+    [
+      "li",
+      "Combate contra una IA desafiante y mejorada o prueba tu destreza táctica contra otros jugadores humanos, en partidas en equipo de 1vs1, 2vs2, 4vs4 y amplias batallas de 10vs10."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Steam Cloud",
+    "Incluye editor de niveles",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "64-bit Windows 11 / 10 / 8.1 / 7 with Service Pack 1"
+      ],
+      [
+        "Procesador",
+        "2 cores Intel (Intel Celeron G6900, G4920 or i3-2100) | AMD CPU (AMD Athlon 200GE)"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia GeForce GT 1030 (Legacy: Nvidia GeForce GTS 450), AMD Radeon RX 460 (Legacy: ATI Radeon HD 5570)"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "95 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX Compatible Sound Card"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "64-bit Windows 11 / 10 / 8.1 / 7 with Service Pack 1"
+      ],
+      [
+        "Procesador",
+        "4 cores Intel (Intel i3-12100 or i3-8100) | AMD CPU (AMD Ryzen 3 1200)"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Nvidia Geforce GTX 1060 3 GB (Legacy: Nvidia Geforce GTX 780), AMD Radeon RX 580 (Legacy: AMD Radeon R9 290X)"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "95 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX Compatible Sound Card"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_41c049fec5049ee8ee574ab10aa413d887ec7ae3.600x338.jpg?t=1797235215",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_41c049fec5049ee8ee574ab10aa413d887ec7ae3.1920x1080.jpg?t=1797235215"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_02c2e9a85772cd372e17949abb7bd22e34b98d80.600x338.jpg?t=1797235215",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_02c2e9a85772cd372e17949abb7bd22e34b98d80.1920x1080.jpg?t=1797235215"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_e717794984190d4ef45a2d86a27c58e35e42ec0b.600x338.jpg?t=1797235215",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_e717794984190d4ef45a2d86a27c58e35e42ec0b.1920x1080.jpg?t=1797235215"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_daa39f555217baacc364e6572b50b4c6ef61a526.600x338.jpg?t=1797235215",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_daa39f555217baacc364e6572b50b4c6ef61a526.1920x1080.jpg?t=1797235215"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_539bf094c8c2fdaf96332aeddaf143d5d90d712e.600x338.jpg?t=1797235215",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_539bf094c8c2fdaf96332aeddaf143d5d90d712e.1920x1080.jpg?t=1797235215"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_73aaf7101aef4976878b84cf5a48e026825c5e10.600x338.jpg?t=1797235215",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_73aaf7101aef4976878b84cf5a48e026825c5e10.1920x1080.jpg?t=1797235215"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_53b82e0d304d0bb643ad071367b202c449ea3912.600x338.jpg?t=1797235215",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_53b82e0d304d0bb643ad071367b202c449ea3912.1920x1080.jpg?t=1797235215"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_94d19d228b0f1e128eca02502628b86de2e39d6b.600x338.jpg?t=1797235215",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/ss_94d19d228b0f1e128eca02502628b86de2e39d6b.1920x1080.jpg?t=1797235215"
+    }
+  ],
+  "web": "https://eugensystems.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 187246,
+  "youtube": [
+    {
+      "id": "z4yZRkFsQUM",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-18T18:24:18.205Z"
+}
