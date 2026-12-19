@@ -17,61 +17,82 @@
   "etiquetas": [
     "World War II",
     "FPS",
-    "First-Person",
     "Sandbox",
+    "First-Person",
     "Singleplayer"
   ],
   "resenas": [
     {
       "fuente": "Steam",
       "puntaje": 90,
-      "cantidad": 15129,
+      "cantidad": 16037,
       "url": "https://store.steampowered.com/app/1324780/"
     },
     {
       "fuente": "Metacritic User Score",
       "puntaje": 79,
-      "cantidad": 19,
+      "cantidad": 20,
       "url": "https://metacritic.com/game/easy-red-2/user-reviews/?platform=pc"
     }
   ],
   "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "462588",
+      "nombre": "Easy Red 2",
+      "apps": [
+        {
+          "appid": "1324780",
+          "nombre": "Easy Red 2"
+        }
+      ],
+      "usd": 3.89,
+      "antes": 5.99,
+      "descuento": 35
+    }
+  ],
+  "sueltos": {
+    "1324780": {
+      "usd": 3.89,
+      "gratis": false
+    }
+  },
   "dlcTotal": 5,
   "dlcLista": [
     {
       "appid": "2317930",
       "nombre": "Easy Red 2: Normandy",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 2.59,
+      "descuento": 35
     },
     {
       "appid": "4563790",
       "nombre": "Easy Red 2: Blood on the Danube",
       "gratis": false,
-      "usd": 4.99,
-      "descuento": 0
+      "usd": 3.24,
+      "descuento": 35
     },
     {
       "appid": "1888350",
       "nombre": "Easy Red 2: Stalingrad",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 2.59,
+      "descuento": 35
     },
     {
       "appid": "3499380",
       "nombre": "Easy Red 2: Shanghai - Nanking",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 2.59,
+      "descuento": 35
     },
     {
       "appid": "2617770",
       "nombre": "Easy Red 2: Ardennes 1940 & 1944",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 2.59,
+      "descuento": 35
     }
   ],
   "descripcion": "Lucha en batallas masivas enfrentando infantería, cañones, vehículos blindados y aviones. Administra de manera realista tu armamento y equipo, coordina con tu escuadrón para navegar tácticamente grandes mapas de mundo abierto con entornos totalmente destructibles. En solitario, pvp online o co-op",
@@ -83,6 +104,7 @@
   ],
   "lanzamientoTexto": "6 ENE 2022",
   "metacritic": null,
+  "steamDeck": "Verificado",
   "nombreSteam": "Easy Red 2",
   "acerca": [
     [
@@ -91,11 +113,11 @@
     ],
     [
       "p",
-      "Easy Red II es un shooter táctico, realista e históricamente auténtico de la Segunda Guerra Mundial centrado en batallas a gran escala e inmersivas que te sitúan directamente en primera línea del caos."
+      "Easy Red II es un shooter táctico e históricamente auténtico de la Segunda Guerra Mundial centrado en batallas a gran escala que te sitúan directamente en primera línea."
     ],
     [
       "p",
-      "Comanda tu escuadrón, coordina asaltos combinados y lucha a través de extensos campos de batalla modelados según ubicaciones históricas reales de guerra. Totalmente jugable en solitario contra la IA, o lleva la lucha a otros jugadores."
+      "Comanda tu escuadrón y coordina asaltos combinados en grandes mapas modelados según campos de batalla reales. Juega totalmente en solitario contra la IA, o lleva la lucha a otros jugadores."
     ],
     [
       "h",
@@ -103,7 +125,11 @@
     ],
     [
       "p",
-      "Lucha en todo el mundo. En el juego base, Easy Red II presenta 6 extensas campañas:"
+      "Lucha en todo el mundo. En el juego base, Easy Red II presenta 9 extensas campañas:"
+    ],
+    [
+      "p",
+      "Khalkhin Gol, Mongolia : la guerra fronteriza de 1939 entre las fuerzas soviético-mongolas y las de Japón y Manchukuo, donde las escaramuzas de caballería cerca de Nomonhan se convirtieron en grandes batallas de tanques en la estepa."
     ],
     [
       "p",
@@ -115,7 +141,7 @@
     ],
     [
       "p",
-      "Túnez : la última batalla de las fuerzas alemanas en el norte de África en 1943."
+      "Túnez : la última batalla de las fuerzas alemanas en el norte de África en 1943, en dos campañas: Operaciones del Norte y del Sur."
     ],
     [
       "p",
@@ -131,11 +157,19 @@
     ],
     [
       "p",
-      "A través de todas estas campañas, hay más de 75 misiones únicas."
+      "Iwo Jima : la batalla de 1945 en la que los Marines de EE. UU. lucharon durante 36 días contra los defensores japoneses atrincherados en los túneles y búnkeres de la isla."
     ],
     [
       "p",
-      "Easy Red II también presenta paquetes de expansión DLC asequibles, que van desde el Frente Oriental en Stalingrado , el Frente Occidental en Normandía e incluso hasta las calles devastadas por la guerra de Shanghái, China . Estas campañas DLC añaden vehículos, facciones y armas de época, así como más de 80 misiones adicionales combinadas."
+      "A través de todas estas campañas, hay más de 100 misiones únicas."
+    ],
+    [
+      "h",
+      "Campañas DLC"
+    ],
+    [
+      "p",
+      "Easy Red II también presenta paquetes de expansión DLC asequibles, que van desde el Frente Oriental en Stalingrado y Hungría , el Frente Occidental en Normandía y las Ardenas e incluso hasta las calles devastadas por la guerra de Shanghái y Nankín, China . Estas campañas DLC añaden vehículos, facciones y armas de época, así como más de 100 misiones adicionales combinadas."
     ],
     [
       "h",
@@ -143,11 +177,11 @@
     ],
     [
       "p",
-      "Easy Red II está en constante evolución. Ya sean revisiones de IA, actualizaciones de animación, adiciones gratuitas de vehículos, armas o uniformes, el juego seguramente mejorará constantemente con el tiempo."
+      "Easy Red II está en constante evolución. Campañas como las del sur de Túnez y Khalkhin Gol se añadieron gratis, y las actualizaciones siguen trayendo revisiones de la IA, animaciones mejoradas y nuevos vehículos, armas y uniformes."
     ],
     [
       "h",
-      "Sumérgete en la guerra"
+      "El soldado de a pie"
     ],
     [
       "p",
@@ -155,7 +189,7 @@
     ],
     [
       "p",
-      "No eres un supersoldado especial — debes abrirte camino a través de rugidos de disparos y explosiones estremecedoras mientras avanzas por el campo de batalla. Tu supervivencia no está garantizada."
+      "No eres un supersoldado especial. Debes abrirte camino a través de rugidos de disparos y explosiones estremecedoras mientras avanzas por el campo de batalla. Tu supervivencia no está garantizada."
     ],
     [
       "h",
@@ -163,7 +197,7 @@
     ],
     [
       "p",
-      "Ningún hombre es enviado solo. En Easy Red II, puedes controlar escuadrones de soldados con varios roles: Líder de escuadrón, Operador de radio, Médico, Artillero de apoyo y más, todos con habilidades únicas que te permiten cambiar el rumbo de cualquier batalla."
+      "Ningún hombre es enviado solo. En Easy Red II, puedes controlar escuadrones de soldados con varios roles: Líder de escuadrón, Operador de radio, Médico, Artillero de apoyo y más. Cada uno tiene habilidades únicas que te permiten cambiar el rumbo de cualquier batalla."
     ],
     [
       "h",
@@ -175,7 +209,15 @@
     ],
     [
       "p",
-      "Algunos vehículos icónicos van desde el M4 Sherman, Jeep Willys, Churchill, tanques Panther y Tiger en tierra hasta vehículos aéreos como el Spitfire, P-51 Mustang, P-40 Warhawk, P-38 Lightning, F4F Wildcat y Bf 109 en el aire, y muchos más."
+      "Entre los vehículos icónicos se incluyen:"
+    ],
+    [
+      "p",
+      "En tierra: los tanques M4 Sherman, Churchill, Panther y Tiger , y el Jeep Willys ."
+    ],
+    [
+      "p",
+      "En el aire: Spitfire, P-51 Mustang, P-40 Warhawk, P-38 Lightning, F4F Wildcat y Bf 109 ."
     ],
     [
       "h",
@@ -211,7 +253,7 @@
     ],
     [
       "p",
-      "Crea y comparte tus propios escenarios , mapas y otro contenido personalizado a través del editor de mapas y misiones integrado de fácil acceso ."
+      "Crea y comparte tus propios escenarios, mapas y otro contenido personalizado a través del editor de mapas y misiones integrado de fácil acceso."
     ],
     [
       "p",
@@ -219,7 +261,7 @@
     ],
     [
       "p",
-      "Comparte tu creación en el Steam Workshop y juégalas en un jugador o multijugador ."
+      "Comparte tus creaciones en el Steam Workshop y juégalas en un jugador o multijugador."
     ],
     [
       "h",
@@ -245,63 +287,78 @@
   "idiomas": [
     {
       "nombre": "Inglés",
-      "voces": true
+      "voces": true,
+      "subtitulos": false
     },
     {
       "nombre": "Italiano",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Francés",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Alemán",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Español de España",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Chino simplificado",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Ruso",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Español de Hispanoamérica",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Árabe",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Portugués de Portugal",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Portugués de Brasil",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Polaco",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Turco",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Japonés",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     },
     {
       "nombre": "Ucraniano",
-      "voces": false
+      "voces": false,
+      "subtitulos": false
     }
   ],
   "requisitos": {
@@ -368,39 +425,46 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/27557fc7e727c647b9bf6f68b01010426a7742c1/ss_27557fc7e727c647b9bf6f68b01010426a7742c1.600x338.jpg?t=1793538691",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/27557fc7e727c647b9bf6f68b01010426a7742c1/ss_27557fc7e727c647b9bf6f68b01010426a7742c1.1920x1080.jpg?t=1793538691"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/27557fc7e727c647b9bf6f68b01010426a7742c1/ss_27557fc7e727c647b9bf6f68b01010426a7742c1.600x338.jpg?t=1797653926",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/27557fc7e727c647b9bf6f68b01010426a7742c1/ss_27557fc7e727c647b9bf6f68b01010426a7742c1.1920x1080.jpg?t=1797653926"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/251dac69b8a757f4d0758b41436adf06dad8e6bc/ss_251dac69b8a757f4d0758b41436adf06dad8e6bc.600x338.jpg?t=1793538691",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/251dac69b8a757f4d0758b41436adf06dad8e6bc/ss_251dac69b8a757f4d0758b41436adf06dad8e6bc.1920x1080.jpg?t=1793538691"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/251dac69b8a757f4d0758b41436adf06dad8e6bc/ss_251dac69b8a757f4d0758b41436adf06dad8e6bc.600x338.jpg?t=1797653926",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/251dac69b8a757f4d0758b41436adf06dad8e6bc/ss_251dac69b8a757f4d0758b41436adf06dad8e6bc.1920x1080.jpg?t=1797653926"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/5dd82da6339395360c7095ede968483f9bf77f9d/ss_5dd82da6339395360c7095ede968483f9bf77f9d.600x338.jpg?t=1793538691",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/5dd82da6339395360c7095ede968483f9bf77f9d/ss_5dd82da6339395360c7095ede968483f9bf77f9d.1920x1080.jpg?t=1793538691"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/5dd82da6339395360c7095ede968483f9bf77f9d/ss_5dd82da6339395360c7095ede968483f9bf77f9d.600x338.jpg?t=1797653926",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/5dd82da6339395360c7095ede968483f9bf77f9d/ss_5dd82da6339395360c7095ede968483f9bf77f9d.1920x1080.jpg?t=1797653926"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/3b366dacbd43bf67aa0cffa76a86514221d82bad/ss_3b366dacbd43bf67aa0cffa76a86514221d82bad.600x338.jpg?t=1793538691",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/3b366dacbd43bf67aa0cffa76a86514221d82bad/ss_3b366dacbd43bf67aa0cffa76a86514221d82bad.1920x1080.jpg?t=1793538691"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/3b366dacbd43bf67aa0cffa76a86514221d82bad/ss_3b366dacbd43bf67aa0cffa76a86514221d82bad.600x338.jpg?t=1797653926",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/3b366dacbd43bf67aa0cffa76a86514221d82bad/ss_3b366dacbd43bf67aa0cffa76a86514221d82bad.1920x1080.jpg?t=1797653926"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/8c5d7bbdae4f1dea054a40308c07576d0308d475/ss_8c5d7bbdae4f1dea054a40308c07576d0308d475.600x338.jpg?t=1793538691",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/8c5d7bbdae4f1dea054a40308c07576d0308d475/ss_8c5d7bbdae4f1dea054a40308c07576d0308d475.1920x1080.jpg?t=1793538691"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/8c5d7bbdae4f1dea054a40308c07576d0308d475/ss_8c5d7bbdae4f1dea054a40308c07576d0308d475.600x338.jpg?t=1797653926",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/8c5d7bbdae4f1dea054a40308c07576d0308d475/ss_8c5d7bbdae4f1dea054a40308c07576d0308d475.1920x1080.jpg?t=1797653926"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/9ed1296708c0d0b478770d2dfd13745d7da7933f/ss_9ed1296708c0d0b478770d2dfd13745d7da7933f.600x338.jpg?t=1793538691",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/9ed1296708c0d0b478770d2dfd13745d7da7933f/ss_9ed1296708c0d0b478770d2dfd13745d7da7933f.1920x1080.jpg?t=1793538691"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/7de51f14f82af02d0ef6aabbacf35d7ce6125dad/ss_7de51f14f82af02d0ef6aabbacf35d7ce6125dad.600x338.jpg?t=1797653926",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/7de51f14f82af02d0ef6aabbacf35d7ce6125dad/ss_7de51f14f82af02d0ef6aabbacf35d7ce6125dad.1920x1080.jpg?t=1797653926"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/6eec1ed4c737ceedc3bf0f38522a67f15f4749d6/ss_6eec1ed4c737ceedc3bf0f38522a67f15f4749d6.600x338.jpg?t=1793538691",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/6eec1ed4c737ceedc3bf0f38522a67f15f4749d6/ss_6eec1ed4c737ceedc3bf0f38522a67f15f4749d6.1920x1080.jpg?t=1793538691"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/9ed1296708c0d0b478770d2dfd13745d7da7933f/ss_9ed1296708c0d0b478770d2dfd13745d7da7933f.600x338.jpg?t=1797653926",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/9ed1296708c0d0b478770d2dfd13745d7da7933f/ss_9ed1296708c0d0b478770d2dfd13745d7da7933f.1920x1080.jpg?t=1797653926"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/a943b72058c75c784791dc9e150f39a93354e1af/ss_a943b72058c75c784791dc9e150f39a93354e1af.600x338.jpg?t=1793538691",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/a943b72058c75c784791dc9e150f39a93354e1af/ss_a943b72058c75c784791dc9e150f39a93354e1af.1920x1080.jpg?t=1793538691"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/6eec1ed4c737ceedc3bf0f38522a67f15f4749d6/ss_6eec1ed4c737ceedc3bf0f38522a67f15f4749d6.600x338.jpg?t=1797653926",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/6eec1ed4c737ceedc3bf0f38522a67f15f4749d6/ss_6eec1ed4c737ceedc3bf0f38522a67f15f4749d6.1920x1080.jpg?t=1797653926"
     }
   ],
   "web": "https://www.easyred2.com/",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "avisoContenido": "Easy Red 2 contains simulative war scenarios.",
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
   "igdb": 166920,
   "youtube": [
@@ -417,6 +481,6 @@
       "nombre": "Trailer"
     }
   ],
-  "v": 6,
-  "consultado": "2026-11-22T22:50:03.411Z"
+  "v": 7,
+  "consultado": "2026-12-19T17:45:13.705Z"
 }
