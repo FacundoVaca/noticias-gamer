@@ -1,0 +1,539 @@
+{
+  "clave": "funko fusion",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-6fb4-728e-97b0-95395d5a8169",
+  "appid": "1843310",
+  "lanzamiento": "2024-09-13",
+  "desarrolladores": [
+    "1010 Games Ltd",
+    "1010 Games"
+  ],
+  "editores": [
+    "1010 Games Ltd",
+    "1010 Games"
+  ],
+  "etiquetas": [
+    "Action",
+    "Adventure",
+    "Online Co-Op",
+    "Singleplayer",
+    "Puzzle Platformer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 63,
+      "cantidad": 694,
+      "url": "https://store.steampowered.com/app/1843310/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 50,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/funko-fusion/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 58,
+      "cantidad": 97,
+      "url": "https://metacritic.com/game/funko-fusion/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 53,
+      "cantidad": 65,
+      "url": "https://opencritic.com/game/17293/funko-fusion"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1073291",
+      "nombre": "Funko Fusion",
+      "apps": [
+        {
+          "appid": "1843310",
+          "nombre": "Funko Fusion"
+        }
+      ],
+      "usd": 1.79,
+      "antes": 17.99,
+      "descuento": 90
+    }
+  ],
+  "sueltos": {
+    "1843310": {
+      "usd": 1.79,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 31,
+  "dlcLista": [
+    {
+      "appid": "4022990",
+      "nombre": "Funko Fusion - Fantastik Plastik Pack 1 - Monkey Assassin and Sam",
+      "gratis": false,
+      "usd": 0.52,
+      "descuento": 65
+    },
+    {
+      "appid": "3780200",
+      "nombre": "Funko Fusion - Jurassic World Rebirth Pack 1 -Zora Bennett and Spinosaurus",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 70
+    },
+    {
+      "appid": "3780210",
+      "nombre": "Funko Fusion - Jurassic World Rebirth Pack 2 - Dr Henry Loomis and Raptor",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 70
+    },
+    {
+      "appid": "3307530",
+      "nombre": "Funko Fusion - The Office Cameo Pack",
+      "gratis": false,
+      "usd": 2.09,
+      "descuento": 70
+    },
+    {
+      "appid": "3551550",
+      "nombre": "Funko Fusion - Manchester City Pack",
+      "gratis": false,
+      "usd": 2.09,
+      "descuento": 70
+    },
+    {
+      "appid": "4023000",
+      "nombre": "Funko Fusion - Fantastik Plastik Pack 2 - Rocko Billy and Chet",
+      "gratis": false,
+      "usd": 0.52,
+      "descuento": 65
+    },
+    {
+      "appid": "4023010",
+      "nombre": "Funko Fusion - Fantastik Plastik Pack 3 - Frank Von Veiner and Cutey Corn",
+      "gratis": false,
+      "usd": 0.52,
+      "descuento": 65
+    },
+    {
+      "appid": "4023020",
+      "nombre": "Funko Fusion - Fantastik Plastik Pack 4 - T-Bone and El Diablo",
+      "gratis": false,
+      "usd": 0.52,
+      "descuento": 65
+    },
+    {
+      "appid": "3957700",
+      "nombre": "Funko Fusion - Happy Funkoween Pack",
+      "gratis": false,
+      "usd": 0.52,
+      "descuento": 65
+    },
+    {
+      "appid": "3942910",
+      "nombre": "Funko Fusion - Birthday Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3112750",
+      "nombre": "Funko Fusion - WDC Pack",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "3462760",
+      "nombre": "Funko Fusion - Wicked Movie Pack 3",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 70
+    },
+    {
+      "appid": "3462750",
+      "nombre": "Funko Fusion - Universal Monsters Pack",
+      "gratis": false,
+      "usd": 2.09,
+      "descuento": 70
+    },
+    {
+      "appid": "3307520",
+      "nombre": "Funko Fusion - Invincible Pack",
+      "gratis": false,
+      "usd": 2.09,
+      "descuento": 70
+    },
+    {
+      "appid": "3307540",
+      "nombre": "Funko Fusion - Mega Man Pack",
+      "gratis": false,
+      "usd": 1.74,
+      "descuento": 75
+    },
+    {
+      "appid": "3172000",
+      "nombre": "Funko Fusion - SpecialEffect's Streamer Bear",
+      "gratis": false,
+      "usd": 1.49,
+      "descuento": 0
+    },
+    {
+      "appid": "3037360",
+      "nombre": "Funko Fusion - Team Fortress 2 Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3112600",
+      "nombre": "Funko Fusion - Bob Ross Pack",
+      "gratis": false,
+      "usd": 0.74,
+      "descuento": 75
+    },
+    {
+      "appid": "3037350",
+      "nombre": "Funko Fusion - The Walking Dead Pack",
+      "gratis": false,
+      "usd": 1.74,
+      "descuento": 75
+    },
+    {
+      "appid": "3361290",
+      "nombre": "Funko Fusion - Wicked Movie Pack 1",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 70
+    },
+    {
+      "appid": "3350580",
+      "nombre": "Funko Fusion - Yuletide Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3361300",
+      "nombre": "Funko Fusion - Wicked Movie Pack 2",
+      "gratis": false,
+      "usd": 0.89,
+      "descuento": 70
+    },
+    {
+      "appid": "3268220",
+      "nombre": "Funko Fusion - Kim Pine",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3268110",
+      "nombre": "Funko Fusion - Trap Jaw",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3268090",
+      "nombre": "Funko Fusion - Jurassic World Bonus Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3268050",
+      "nombre": "Funko Fusion - Sun Wukong",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3268230",
+      "nombre": "Funko Fusion - Frankenstein",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3268060",
+      "nombre": "Funko Fusion - Back to the Future Outfits Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3268240",
+      "nombre": "Funko Fusion - Hazel & Cha Cha",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3462740",
+      "nombre": "Funko Fusion - Wolfie Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3829370",
+      "nombre": "Funko Fusion Deluxe Edition Upgrade",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Disfruta de un festival de universos como nunca antes en Funko Fusion! Juega en mundos icónicos con un popurrí de personajes inspirados en algunas de tus franquicias favoritas en este juego de humor único, auténtico e irreverente sacado de las mentes creativas de 10:10 Games.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Casual"
+  ],
+  "lanzamientoTexto": "13 SEP 2024",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Funko Fusion",
+  "acerca": [
+    [
+      "p",
+      "Funko Fusion es un juego de accion en tercera persona para celebrar tu fandom. Juega con algunos de tus personajes favoritos de TV, cine, juegos y comics y explira increibles mundos inspirados den Jurassic World, Regreso al Futro, Tuburón, La Cosa,Chucky, Battlestar Galactica, Hot Fuzz, The Umbrella Academy, Five Nights at Freddy's, Masters del Universo, Invincible ¡y muchos más!"
+    ],
+    [
+      "p",
+      "Selecciona,desbloquea y juega con más de 60 personajes jugables de más de 20 de tus franquicias favoritas, todas recreadas con el amor de FUNKO POP!"
+    ],
+    [
+      "p",
+      "Cada personaje tiene sus propias armas y movimientos especiales, y algunos incluso sus propias habilidades exclusivas para resolver puzles y encontrar secretos."
+    ],
+    [
+      "p",
+      "¡Explora algunas de tus franquicias favoritas en forma de videojuego, revive momentos memorables y juega una nueva historia que los conecta a todos!"
+    ],
+    [
+      "p",
+      "Dispara, destruye y golpea a los enemigos en combates a distancia y cuerpo a cuerpo. Crea artilugios y elementos para obtener ventajas o desbloquear áreas ocultas."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Tamaño del texto ajustable",
+    "Comodidad de la cámara",
+    "Controles de volumen personalizados",
+    "Se recomienda usar un mando",
+    "Compatible con DualSense",
+    "Opciones de subtítulos",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Holandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-4790K or AMD Ryzen 5 1500X"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 470"
+      ],
+      [
+        "Almacenamiento",
+        "40 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7-9700K or AMD Ryzen 5 5600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce RTX 3060 or AMD Radeon RX 6600 XT"
+      ],
+      [
+        "Almacenamiento",
+        "40 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/744b7d1dcf150c944413e87631b9522338d28af2/ss_744b7d1dcf150c944413e87631b9522338d28af2.600x338.jpg?t=1775833909",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/744b7d1dcf150c944413e87631b9522338d28af2/ss_744b7d1dcf150c944413e87631b9522338d28af2.1920x1080.jpg?t=1775833909"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/98b83d2974710228e7a4680cf88931b6bd0bc96c/ss_98b83d2974710228e7a4680cf88931b6bd0bc96c.600x338.jpg?t=1775833909",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/98b83d2974710228e7a4680cf88931b6bd0bc96c/ss_98b83d2974710228e7a4680cf88931b6bd0bc96c.1920x1080.jpg?t=1775833909"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/6f59644b48cde6c95b08cbd4df63b64bca405f7d/ss_6f59644b48cde6c95b08cbd4df63b64bca405f7d.600x338.jpg?t=1775833909",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/6f59644b48cde6c95b08cbd4df63b64bca405f7d/ss_6f59644b48cde6c95b08cbd4df63b64bca405f7d.1920x1080.jpg?t=1775833909"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/b0276ad12c587f0feb399942346009414773d161/ss_b0276ad12c587f0feb399942346009414773d161.600x338.jpg?t=1775833909",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/b0276ad12c587f0feb399942346009414773d161/ss_b0276ad12c587f0feb399942346009414773d161.1920x1080.jpg?t=1775833909"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/6e6992e15f89571d06194209bd60ca42c7c5cd31/ss_6e6992e15f89571d06194209bd60ca42c7c5cd31.600x338.jpg?t=1775833909",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/6e6992e15f89571d06194209bd60ca42c7c5cd31/ss_6e6992e15f89571d06194209bd60ca42c7c5cd31.1920x1080.jpg?t=1775833909"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/ss_428faa6215faa5dfdf2b6e66efe9ac46b213c45d.600x338.jpg?t=1775833909",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/ss_428faa6215faa5dfdf2b6e66efe9ac46b213c45d.1920x1080.jpg?t=1775833909"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/ss_d6fdc9f1b0753112dd2cbdaa97d958a5144981a7.600x338.jpg?t=1775833909",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/ss_d6fdc9f1b0753112dd2cbdaa97d958a5144981a7.1920x1080.jpg?t=1775833909"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/ss_c56de4d2c1c4dfef8bd7b01f488752fad1ddbf47.600x338.jpg?t=1775833909",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843310/ss_c56de4d2c1c4dfef8bd7b01f488752fad1ddbf47.1920x1080.jpg?t=1775833909"
+    }
+  ],
+  "web": "https://www.funkofusion.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 247567,
+  "youtube": [
+    {
+      "id": "DCtkVAz5h0A",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "q6XoSA_wZJ4",
+      "nombre": "Gameplay Video"
+    },
+    {
+      "id": "KgKlhrsyMng",
+      "nombre": "Announcement Trailer"
+    },
+    {
+      "id": "vcA4iSXESFo",
+      "nombre": "Announcement Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-19T09:47:28.686Z"
+}
