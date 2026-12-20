@@ -1,0 +1,335 @@
+{
+  "clave": "arise a simple story",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-3995-7028-ad78-9788f4abea26",
+  "appid": "866140",
+  "lanzamiento": "2019-12-03",
+  "desarrolladores": [
+    "Piccolo Studio",
+    "Piccolo"
+  ],
+  "editores": [
+    "Plug In Digital",
+    "Untold Tales",
+    "Plug-in Digital",
+    "Piccolo"
+  ],
+  "etiquetas": [
+    "3D Platformer",
+    "Emotional",
+    "Time Manipulation",
+    "Exploration",
+    "Cute"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 91,
+      "cantidad": 2810,
+      "url": "https://store.steampowered.com/app/866140/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 79,
+      "cantidad": 14,
+      "url": "https://metacritic.com/game/arise-a-simple-story/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 77,
+      "cantidad": 173,
+      "url": "https://metacritic.com/game/arise-a-simple-story/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 82,
+      "cantidad": 65,
+      "url": "https://opencritic.com/game/8536/arise-a-simple-story"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "273209",
+      "nombre": "Arise",
+      "apps": [
+        {
+          "appid": "866140",
+          "nombre": "Arise: A Simple Story"
+        }
+      ],
+      "usd": 2.78,
+      "antes": 13.9,
+      "descuento": 80
+    }
+  ],
+  "sueltos": {
+    "866140": {
+      "usd": 2.78,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 4,
+  "dlcLista": [
+    {
+      "appid": "1946040",
+      "nombre": "Arise: A Simple Story - Soundtrack",
+      "gratis": false,
+      "usd": 0.62,
+      "descuento": 75
+    },
+    {
+      "appid": "1946100",
+      "nombre": "Arise: A Simple Story - Main Theme",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1946101",
+      "nombre": "Arise: A Simple Story - Wallpapers",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2018010",
+      "nombre": "Arise: A Simple Story - Artbook",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    }
+  ],
+  "descripcion": "Embárcate en una aventura emotiva que habla sobre la pérdida del amor de toda una vida. Controla el tiempo, resuelve rompecabezas y modifica el entorno conforme revives los momentos agridulces de una vida pasada. Una historia sobre la felicidad y la tristeza que todos viviremos algún día.",
+  "generos": [
+    "Aventura",
+    "Indie"
+  ],
+  "lanzamientoTexto": "3 DIC 2020",
+  "metacritic": {
+    "puntaje": 79,
+    "url": "https://www.metacritic.com/game/pc/arise-a-simple-story?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Arise: A Simple Story",
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Remote Play Together",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Windows 7 / 8.1 / 10 (64 bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3 4340 3.6 GHz or AMD equivalent"
+      ],
+      [
+        "Memoria",
+        "6 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 670 2 GB or AMD Radeon equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "6 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX 9.0c Compliant"
+      ],
+      [
+        "Notas adicionales",
+        "Recommended input: Controller"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 (64 bit)"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7 3770K 3.5 GHz or AMD equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1060 6 GB or AMD Radeon equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "6 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "DirectX 9.0c Compliant"
+      ],
+      [
+        "Notas adicionales",
+        "Recommended input: Controller"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_1828a7b0a37f411a26e217402f6a3ad12dd62a18.600x338.jpg?t=1797252170",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_1828a7b0a37f411a26e217402f6a3ad12dd62a18.1920x1080.jpg?t=1797252170"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_b812df720f5239531616772cbc79cb9beb479f93.600x338.jpg?t=1797252170",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_b812df720f5239531616772cbc79cb9beb479f93.1920x1080.jpg?t=1797252170"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_4b4602ee12c4adec763fe2ba2fb315f22f8f286b.600x338.jpg?t=1797252170",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_4b4602ee12c4adec763fe2ba2fb315f22f8f286b.1920x1080.jpg?t=1797252170"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_cd83bb4721224f41f65c67d53c394e68684a10dd.600x338.jpg?t=1797252170",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_cd83bb4721224f41f65c67d53c394e68684a10dd.1920x1080.jpg?t=1797252170"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_6673197af709665a210fb6a8a57ce88e5ddcbe82.600x338.jpg?t=1797252170",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_6673197af709665a210fb6a8a57ce88e5ddcbe82.1920x1080.jpg?t=1797252170"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_bfa8bcb3ff24e6c501e47b8b23ed5d4c34c50a78.600x338.jpg?t=1797252170",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_bfa8bcb3ff24e6c501e47b8b23ed5d4c34c50a78.1920x1080.jpg?t=1797252170"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_9a433275c2155fc83b0b78b051878f0779025b99.600x338.jpg?t=1797252170",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_9a433275c2155fc83b0b78b051878f0779025b99.1920x1080.jpg?t=1797252170"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_1a6f1318317c379e8c7dacec58a6e6c6fe924b03.600x338.jpg?t=1797252170",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866140/ss_1a6f1318317c379e8c7dacec58a6e6c6fe924b03.1920x1080.jpg?t=1797252170"
+    }
+  ],
+  "web": "https://arise-game.com",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 122563,
+  "youtube": [
+    {
+      "id": "ty7_6f9nKRA",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "h0OY8837ITE",
+      "nombre": "Announcement Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-20T09:48:05.733Z"
+}

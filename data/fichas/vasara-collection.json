@@ -1,0 +1,289 @@
+{
+  "clave": "vasara collection",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-3483-7087-9d52-b5792e7f0fd5",
+  "appid": "1085630",
+  "lanzamiento": "2019-08-12",
+  "desarrolladores": [
+    "QUBYTE INTERACTIVE"
+  ],
+  "editores": [
+    "QUBYTE INTERACTIVE",
+    "Azura Interactive"
+  ],
+  "etiquetas": [
+    "Shoot 'Em Up",
+    "Bullet Hell",
+    "Top-Down Shooter",
+    "Anime",
+    "Pixel Graphics"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 79,
+      "cantidad": 130,
+      "url": "https://store.steampowered.com/app/1085630/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 75,
+      "cantidad": 12,
+      "url": "https://metacritic.com/game/vasara-collection/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 68,
+      "cantidad": 14,
+      "url": "https://opencritic.com/game/8103/vasara-collection"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "364782",
+      "nombre": "VASARA Collection",
+      "apps": [
+        {
+          "appid": "1085630",
+          "nombre": "VASARA Collection"
+        }
+      ],
+      "usd": 5.49,
+      "antes": 9.99,
+      "descuento": 45
+    }
+  ],
+  "sueltos": {
+    "1085630": {
+      "usd": 5.49,
+      "gratis": false
+    }
+  },
+  "descripcion": "Por primera vez, los aclamados clásicos japoneses, VASARA (2000) y VASARA 2 (2001), están disponibles en las consolas a través de esta colección: ¡VASARA COLLECTION!",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Casual"
+  ],
+  "lanzamientoTexto": "13 AGO 2019",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "VASARA Collection",
+  "acerca": [
+    [
+      "p",
+      "Por primera vez, los aclamados clásicos japoneses, VASARA (2000) y VASARA 2 (2001), están disponibles en las consolas a través de esta colección: ¡VASARA COLLECTION!"
+    ],
+    [
+      "p",
+      "Ciencia Ficción e Historia se encuentran en estos clásicos, en el Japón Feudal en una línea temporal alternativa donde las armas y los equipos tecnológicamente avanzados son una realidad, y los héroes usan motocicletas voladoras con una increíble potencia de fuego y armas de combate poderosas para destruir a los enemigos."
+    ],
+    [
+      "p",
+      "¡Manténgase vivo en este juego frenético donde todo y todos están dispuestos a matarlo!"
+    ],
+    [
+      "h",
+      "Nuevo modo de juego: Timeless"
+    ],
+    [
+      "h",
+      "Principales características:"
+    ],
+    [
+      "p",
+      "Compatible con Tate Mode/ Modo Vertical;"
+    ],
+    [
+      "p",
+      "8 personajes jugables inspirados en figuras históricas japonesas reales;"
+    ],
+    [
+      "p",
+      "La ciencia ficción y el Japón Feudal se encuentran en esta nueva versión de batallas históricas;"
+    ],
+    [
+      "p",
+      "Lucha contra robots gigantes y samurais usando disparos y poderosos ataques cuerpo a cuerpo;"
+    ],
+    [
+      "p",
+      "Jugabilidad altamente desafiante para expertos;"
+    ],
+    [
+      "p",
+      "Modo Fácil para principiantes;"
+    ],
+    [
+      "p",
+      "Múltiples rutas y finales según sus personajes y acciones en el juego;"
+    ],
+    [
+      "h",
+      "Los aclamados clásicos japoneses: VASARA y VASARA 2"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ a pantalla (com)partida",
+    "Cooperativo",
+    "Coop. a pantalla (com)partida",
+    "Pantalla partida/compartida",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Tablas de clasificación de Steam",
+    "Remote Play Together",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Microsoft Windows 7 SP1"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3 or AMD equivalent"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 550 Ti or AMD equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Almacenamiento",
+        "4 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Windows compatible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO *",
+        "Microsoft Windows 7 SP1 / Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 or AMD equivalent"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 960 or AMD equivalent"
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Almacenamiento",
+        "4 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "Windows compatible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_ec292858301d371008af5c550e77768ba970d8b0.600x338.jpg?t=1778291131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_ec292858301d371008af5c550e77768ba970d8b0.1920x1080.jpg?t=1778291131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_968f7e9fcf856d92bbe71877e2b2c2f3e2128fb2.600x338.jpg?t=1778291131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_968f7e9fcf856d92bbe71877e2b2c2f3e2128fb2.1920x1080.jpg?t=1778291131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_ea904fc9457c41dd6ea6d629a18a6e1190979cc5.600x338.jpg?t=1778291131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_ea904fc9457c41dd6ea6d629a18a6e1190979cc5.1920x1080.jpg?t=1778291131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_7ad2e11ba74a3fcffa3bd4d98e979dfd42c3660e.600x338.jpg?t=1778291131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_7ad2e11ba74a3fcffa3bd4d98e979dfd42c3660e.1920x1080.jpg?t=1778291131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_eb44a696e8c12b3edffde2c492d64da8f9548a83.600x338.jpg?t=1778291131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_eb44a696e8c12b3edffde2c492d64da8f9548a83.1920x1080.jpg?t=1778291131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_240acadbabafdd838d8fb27ad0e3bb7752a79f80.600x338.jpg?t=1778291131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_240acadbabafdd838d8fb27ad0e3bb7752a79f80.1920x1080.jpg?t=1778291131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_6a0c24b183ca241a766141358d1c677fb3cb452d.600x338.jpg?t=1778291131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_6a0c24b183ca241a766141358d1c677fb3cb452d.1920x1080.jpg?t=1778291131"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_722d5a7aaa1d99c2d0e59a9f0b05fa5d571bd140.600x338.jpg?t=1778291131",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085630/ss_722d5a7aaa1d99c2d0e59a9f0b05fa5d571bd140.1920x1080.jpg?t=1778291131"
+    }
+  ],
+  "web": "http://www.qubyteinteractive.com/games/vasara/",
+  "sistemas": [
+    "Windows"
+  ],
+  "igdbIntentado": true,
+  "igdb": 114765,
+  "youtube": [
+    {
+      "id": "8SE1n3N_0Rs",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "UxNtIaamaRA",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "3_QutY7594g",
+      "nombre": "Gameplay video"
+    },
+    {
+      "id": "5SMHGvbvOkc",
+      "nombre": "Gameplay Video"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-20T09:47:58.993Z"
+}
