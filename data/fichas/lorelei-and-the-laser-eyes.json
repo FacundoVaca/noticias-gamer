@@ -1,0 +1,291 @@
+{
+  "clave": "lorelei and the laser eyes",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-63a8-711f-85a8-c34ab38c6596",
+  "appid": "2008920",
+  "lanzamiento": "2024-05-16",
+  "desarrolladores": [
+    "Simogo"
+  ],
+  "editores": [
+    "Annapurna Interactive"
+  ],
+  "etiquetas": [
+    "Puzzle",
+    "Adventure",
+    "Exploration",
+    "Mystery",
+    "Horror"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 93,
+      "cantidad": 3273,
+      "url": "https://store.steampowered.com/app/2008920/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 88,
+      "cantidad": 19,
+      "url": "https://metacritic.com/game/lorelei-and-the-laser-eyes/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 77,
+      "cantidad": 129,
+      "url": "https://metacritic.com/game/lorelei-and-the-laser-eyes/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 87,
+      "cantidad": 55,
+      "url": "https://opencritic.com/game/16721/lorelei-and-the-laser-eyes"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "725254",
+      "nombre": "Lorelei and the Laser Eyes",
+      "apps": [
+        {
+          "appid": "2008920",
+          "nombre": "Lorelei and the Laser Eyes"
+        }
+      ],
+      "usd": 5.19,
+      "antes": 12.99,
+      "descuento": 60
+    }
+  ],
+  "sueltos": {
+    "2008920": {
+      "usd": 5.19,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "2940730",
+      "nombre": "Lorelei and the Laser Eyes - Original Soundtrack",
+      "gratis": false,
+      "usd": 2.89,
+      "descuento": 50
+    }
+  ],
+  "descripcion": "El escenario está preparado. Imagina una antigua casa señorial barroca, tal vez un hotel o un museo, en algún lugar del Europa Central. Una mujer deambula en busca de respuestas.",
+  "generos": [
+    "Aventura",
+    "Indie"
+  ],
+  "lanzamientoTexto": "16 MAY 2024",
+  "metacritic": {
+    "puntaje": 88,
+    "url": "https://www.metacritic.com/game/pc/lorelei-and-the-laser-eyes?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "Lorelei and the Laser Eyes",
+  "acerca": [
+    [
+      "p",
+      "Una mujer, a la que un hombre excéntrico ha llamado para participar en un proyecto en un antiguo hotel en algún lugar del centro de Europa, se ve envuelta en un juego de ilusiones, cada vez más peligroso y surrealista."
+    ],
+    [
+      "p",
+      "Ahora se te ha invitado a caer en la misma madriguera del conejo. Sumérgete en un misterio no lineal repleto de acertijos diseñados a mano, que constantemente te presentan nuevos rompecabezas para resolver que te acercarán a descifrar el enigma de Lorelei and the Laser Eyes ."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-540 or AMD Phenom II X4 965"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce 8800 GT, 512 MB or AMD Radeon HD 5670, 2GB or Intel HD Graphics 4600"
+      ],
+      [
+        "DirectX",
+        "Versión 9.0c"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "If playing on Steam Deck, there's a small issue with line rendering not being pixel perfect in the latest revisions of Proton. Proton 7 is verified to work as intended."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-650 or AMD FX-4350"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GT 730, 2 GB or AMD Radeon R7 240, 2 GB or Intel iris XE Graphics"
+      ],
+      [
+        "DirectX",
+        "Versión 9.0c"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "If playing on Steam Deck, there's a small issue with line rendering not being pixel perfect in the latest revisions of Proton. Proton 7 is verified to work as intended."
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_86f62a07410301ecd069518695cfca290c185785.600x338.jpg?t=1759241374",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_86f62a07410301ecd069518695cfca290c185785.1920x1080.jpg?t=1759241374"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_6d6585ba21a31dff78818170b3090b738c3d2851.600x338.jpg?t=1759241374",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_6d6585ba21a31dff78818170b3090b738c3d2851.1920x1080.jpg?t=1759241374"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_5fb55deabca4eb6e739dbc7349d22aa812f19345.600x338.jpg?t=1759241374",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_5fb55deabca4eb6e739dbc7349d22aa812f19345.1920x1080.jpg?t=1759241374"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_c37c597f912935bad034f34449a06b9d948c992f.600x338.jpg?t=1759241374",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_c37c597f912935bad034f34449a06b9d948c992f.1920x1080.jpg?t=1759241374"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_a17a6c305aa71449f39443e3666f092e9cd93443.600x338.jpg?t=1759241374",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_a17a6c305aa71449f39443e3666f092e9cd93443.1920x1080.jpg?t=1759241374"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_73125f5b55ba8fdb2f8c5c4f35d3b23ad0be7573.600x338.jpg?t=1759241374",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_73125f5b55ba8fdb2f8c5c4f35d3b23ad0be7573.1920x1080.jpg?t=1759241374"
+    }
+  ],
+  "web": "https://annapurnainteractive.com/en/games/lorelei-and-the-laser-eyes",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 206806,
+  "youtube": [
+    {
+      "id": "-O4Q33l05js",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "mJVCBBMsrf0",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "4cUALKIQm4c",
+      "nombre": "Release Date Trailer"
+    },
+    {
+      "id": "kEm173DYHE0",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-21T09:49:45.425Z"
+}
