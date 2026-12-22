@@ -1,0 +1,267 @@
+{
+  "clave": "in between",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "Microsoft Store",
+    "IGDB"
+  ],
+  "itad": "018d937f-283a-7113-9d0f-ae944cf972c4",
+  "appid": "388420",
+  "lanzamiento": "2015-08-21",
+  "desarrolladores": [
+    "Gentlymad"
+  ],
+  "editores": [
+    "Headup Games",
+    "Assemble Entertainment"
+  ],
+  "etiquetas": [
+    "2D",
+    "Indie",
+    "Puzzle Platformer",
+    "Atmospheric",
+    "Platformer"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 85,
+      "cantidad": 150,
+      "url": "https://store.steampowered.com/app/388420/"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 70,
+      "cantidad": 12,
+      "url": "https://opencritic.com/game/2787/in-between"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "73562",
+      "nombre": "In Between",
+      "apps": [
+        {
+          "appid": "388420",
+          "nombre": "In Between"
+        }
+      ],
+      "usd": 0.65,
+      "antes": 6.59,
+      "descuento": 90
+    },
+    {
+      "packageid": "75857",
+      "nombre": "In Between - Deluxe",
+      "apps": [
+        {
+          "appid": "388420",
+          "nombre": "In Between"
+        }
+      ],
+      "usd": 0.79,
+      "antes": 7.99,
+      "descuento": 90
+    }
+  ],
+  "sueltos": {
+    "388420": {
+      "usd": 0.65,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "391080",
+      "nombre": "In Between Soundtrack",
+      "gratis": false,
+      "usd": 0.46,
+      "descuento": 87
+    }
+  ],
+  "descripcion": "El juego de plataformas In Between consigue crear una atmósfera muy especial. Galardonado con varios premios, te ofrece puzles que pondrán a prueba tu mente. Manipula tu entorno y la gravedad para avanzar.",
+  "generos": [
+    "Indie"
+  ],
+  "lanzamientoTexto": "21 AGO 2015",
+  "metacritic": {
+    "puntaje": 68,
+    "url": "https://www.metacritic.com/game/pc/in-between?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "In Between",
+  "acerca": [
+    [
+      "p",
+      "El juego de plataformas In Between consigue crear una atmósfera muy especial. Galardonado con varios premios, te ofrece puzles que pondrán a prueba tu mente. Manipula tu entorno y la gravedad para avanzar."
+    ],
+    [
+      "p",
+      "Un reto en 60 niveles"
+    ],
+    [
+      "p",
+      "In Between se desarrolla en el interior de la mente de un hombre atormentado por un cruel giro del destino. Embárcate en un viaje a través del cerebro del protagonista, un mundo que no obedece a las leyes de la física. Libera tu mente y desafía la gravedad en más de 60 rompecabezas como nunca has visto, que pondrán a prueba tu ingenio y tu agilidad."
+    ],
+    [
+      "p",
+      "Diferentes mecánicas de juego"
+    ],
+    [
+      "p",
+      "A medida que acompañes al protagonista a través de las fases de aceptación de su propia mortalidad, se incorporarán diferentes mecánicas de juego. Así, cada etapa tiene un estilo de juego propio y diferente a las demás, para reflejar las emociones del protagonista a medida que afronta su destino."
+    ],
+    [
+      "p",
+      "Una historia conmovedora"
+    ],
+    [
+      "p",
+      "Cada persona tiene una historia digna de ser contada, Pero nunca se sabe cuándo va a terminar. Te invitamos a descubrir la vida del protagonista y su lucha por tener un final feliz. In Between incluye secuencias narrativas interactivas y un narrador que te sumergirá en los avatares de una vida de perdición, salpicada por momentos de felicidad."
+    ],
+    [
+      "p",
+      "Todo a mano"
+    ],
+    [
+      "p",
+      "Hemos cuidado todos los detalles para ofrecerte un diseño único en el que todos los elementos se han hecho totalmente a mano. Todos los escenarios están dibujados y crean un marco espectacular para una historia dramática. También se ha hecho así con el diseño de los sonidos y de la música, con paisajes sonoros poco habituales e interactivos."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Remote Play en TV",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "Windows 7"
+      ],
+      [
+        "Procesador",
+        "Intel Core 2 Duo at 2 GHz, or AMD Athlon 64 X2 2 GHz"
+      ],
+      [
+        "Memoria",
+        "2 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Intel HD4000"
+      ],
+      [
+        "DirectX",
+        "Versión 9.0c"
+      ],
+      [
+        "Almacenamiento",
+        "1 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": null
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_f6dc98e850d97198c1e3651638fae14d9bc94531.600x338.jpg?t=1790618287",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_f6dc98e850d97198c1e3651638fae14d9bc94531.1920x1080.jpg?t=1790618287"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_a72fd01faab09746a5b6fe8056d387f6b1cab2fe.600x338.jpg?t=1790618287",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_a72fd01faab09746a5b6fe8056d387f6b1cab2fe.1920x1080.jpg?t=1790618287"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_7366c4425fc2f619956d384eb38f459e0a6ed44c.600x338.jpg?t=1790618287",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_7366c4425fc2f619956d384eb38f459e0a6ed44c.1920x1080.jpg?t=1790618287"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_874f6cbd0d9437d0385af7a5768dc9b90f9584cb.600x338.jpg?t=1790618287",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_874f6cbd0d9437d0385af7a5768dc9b90f9584cb.1920x1080.jpg?t=1790618287"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_e380fda951ae996809a478bacd4791136571ee99.600x338.jpg?t=1790618287",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_e380fda951ae996809a478bacd4791136571ee99.1920x1080.jpg?t=1790618287"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_9f0ea3d1e3f768a5fc99e88b225de9fb790cba0b.600x338.jpg?t=1790618287",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_9f0ea3d1e3f768a5fc99e88b225de9fb790cba0b.1920x1080.jpg?t=1790618287"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_265cf565753f921a5830e4d7f9b66bc3b0ff6cfe.600x338.jpg?t=1790618287",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_265cf565753f921a5830e4d7f9b66bc3b0ff6cfe.1920x1080.jpg?t=1790618287"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_8c62c65cafd6a8c941237c782b319d23fb81d2b8.600x338.jpg?t=1790618287",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388420/ss_8c62c65cafd6a8c941237c782b319d23fb81d2b8.1920x1080.jpg?t=1790618287"
+    }
+  ],
+  "web": "http://inbetween.gentlymad.org",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 3.3,
+    "cantidad": 251,
+    "escala": 5
+  },
+  "xbox": "BT4KVQ198M8P",
+  "igdbIntentado": true,
+  "igdb": 18492,
+  "youtube": [
+    {
+      "id": "13gxNQwJrBE",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "xt-dFxkpO-8",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-22T01:45:45.088Z"
+}
