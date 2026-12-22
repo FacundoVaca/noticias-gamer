@@ -1,0 +1,384 @@
+{
+  "clave": "madison",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-524f-7039-bc33-487aa7927036",
+  "appid": "1670870",
+  "lanzamiento": "2022-07-08",
+  "desarrolladores": [
+    "BLOODIOUS GAMES LLC",
+    "BLOODIOUS GAMES"
+  ],
+  "editores": [
+    "BLOODIOUS GAMES LLC",
+    "BLOODIOUS GAMES"
+  ],
+  "etiquetas": [
+    "Horror",
+    "Psychological Horror",
+    "Dark",
+    "Survival Horror",
+    "First-Person"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 87,
+      "cantidad": 3124,
+      "url": "https://store.steampowered.com/app/1670870/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 75,
+      "cantidad": 19,
+      "url": "https://metacritic.com/game/madison/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 80,
+      "cantidad": 380,
+      "url": "https://metacritic.com/game/madison/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 74,
+      "cantidad": 54,
+      "url": "https://opencritic.com/game/12420/madison"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "594085",
+      "nombre": "MADiSON",
+      "apps": [
+        {
+          "appid": "1670870",
+          "nombre": "MADiSON"
+        }
+      ],
+      "usd": 7.79,
+      "antes": 11.99,
+      "descuento": 35
+    }
+  ],
+  "sueltos": {
+    "1670870": {
+      "usd": 7.79,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 2,
+  "dlcLista": [
+    {
+      "appid": "2624150",
+      "nombre": "MADiSON: The Maxwells' Curse",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1949860",
+      "nombre": "MADiSON - Possessed Camera DLC",
+      "gratis": false,
+      "usd": 0.64,
+      "descuento": 35
+    }
+  ],
+  "descripcion": "MADiSON es un videojuego de terror psicológico que ofrece una experiencia inmersiva y terrorífica. Con la ayuda de una cámara instantánea, une el mundo de los vivos con el de los muertos, toma fotografías y agítalas para revelarlas. Resuelve puzles, explora tus alrededores y trata de sobrevivir.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "7 JUL 2022",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "MADiSON",
+  "acerca": [
+    [
+      "p",
+      "MADiSON es un videojuego de terror psicológico en primera persona, con una jugabilidad terrorífica y una narrativa inquietante y convincente."
+    ],
+    [
+      "p",
+      "HISTORIA"
+    ],
+    [
+      "p",
+      "¿Qué harías si te despiertas encerrado en una habitación oscura con tus manos cubiertas de sangre? Juega como Luca, y sobrevive a la brutal tortura de MADiSON, un demonio que lo forzó a continuar un ritual macabro comenzado décadas atrás, llevándolo a cometer actos aterradores. ¿Serás capaz de terminar esta siniestra ceremonia?"
+    ],
+    [
+      "p",
+      "PERSONAJES"
+    ],
+    [
+      "p",
+      "Cada personaje en MADiSON tiene una historia perturbadora que se une perfectamente con la narrativa principal. Piensa cada paso que das y ten cuidado de no atraer atención no deseada, no estarás solo."
+    ],
+    [
+      "p",
+      "JUGABILIDAD"
+    ],
+    [
+      "p",
+      "Utiliza la cámara instantánea para sobrevivir a esta tortura o sumergirte aún más en ella."
+    ],
+    [
+      "p",
+      "Agita las fotos que tomas para revelarlas y enfrenta el miedo de descubrir la verdad."
+    ],
+    [
+      "p",
+      "Investiga cada lugar, recoge elementos e interactúa con ellos para sobrevivir a las entidades."
+    ],
+    [
+      "p",
+      "Eventos activados aleatoriamente y puzles cambiantes a lo largo del juego aseguran un mayor nivel de rejugabilidad."
+    ],
+    [
+      "p",
+      "Sumérgete en esta terrorífica e inmersiva experiencia gracias a gráficas de alta calidad y sonidos 3D."
+    ],
+    [
+      "p",
+      "Links a nuestras redes sociales y servidor de discord están disponibles en nuestro sitio web. ¡No dudes en seguirnos!"
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Rumano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Griego",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Húngaro",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Sueco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO *",
+        "WINDOWS® 7, 8, 8.1, 10, 11"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i3 or AMD Ryzen™ 3"
+      ],
+      [
+        "Memoria",
+        "6 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 950 or AMD Radeon™ R7 370"
+      ],
+      [
+        "DirectX",
+        "Versión 10"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel® Core™ i5 or AMD Ryzen™ 5"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA® GeForce® GTX 1060 or AMD Radeon™ RX 480"
+      ],
+      [
+        "Almacenamiento",
+        "10 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_f8a79fdf7249fba6c952a69fe9ee85b245390ce5.600x338.jpg?t=1793030910",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_f8a79fdf7249fba6c952a69fe9ee85b245390ce5.1920x1080.jpg?t=1793030910"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_1d6f3f87a77f5bdce8aee3109b3e219d7d0324a8.600x338.jpg?t=1793030910",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_1d6f3f87a77f5bdce8aee3109b3e219d7d0324a8.1920x1080.jpg?t=1793030910"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_f4b2a32bc27cb61684dd21aee08a00d019ec8b4a.600x338.jpg?t=1793030910",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_f4b2a32bc27cb61684dd21aee08a00d019ec8b4a.1920x1080.jpg?t=1793030910"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_9e161d17084767e18d5658e597b8b2a199b95016.600x338.jpg?t=1793030910",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_9e161d17084767e18d5658e597b8b2a199b95016.1920x1080.jpg?t=1793030910"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_04b974d739ca319537b804c73a731098f288de67.600x338.jpg?t=1793030910",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_04b974d739ca319537b804c73a731098f288de67.1920x1080.jpg?t=1793030910"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_c3bb18d4b6293a05e178f4eb7fb6ded66ad56208.600x338.jpg?t=1793030910",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_c3bb18d4b6293a05e178f4eb7fb6ded66ad56208.1920x1080.jpg?t=1793030910"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_4219fbe9fd09df72b0081520fa4d859f8a0d08a8.600x338.jpg?t=1793030910",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_4219fbe9fd09df72b0081520fa4d859f8a0d08a8.1920x1080.jpg?t=1793030910"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_764f95522424549e37acb6de2603a602d5f2438d.600x338.jpg?t=1793030910",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/ss_764f95522424549e37acb6de2603a602d5f2438d.1920x1080.jpg?t=1793030910"
+    }
+  ],
+  "web": "http://madisongame.com",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 17,
+  "avisoContenido": "This video game may contain content not appropriate for all ages, and may potentially trigger seizures for people with photosensitive epilepsy. Player discretion is advised.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 164243,
+  "youtube": [
+    {
+      "id": "11ydYRrfHJg",
+      "nombre": "Gameplay Trailer"
+    },
+    {
+      "id": "acAoEiO6VZk",
+      "nombre": "Release Date Trailer"
+    },
+    {
+      "id": "LequESlo33E",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "Cx1lbFsvJX8",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-22T09:49:32.164Z"
+}
