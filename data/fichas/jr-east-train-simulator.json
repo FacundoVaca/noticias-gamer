@@ -1,0 +1,460 @@
+{
+  "clave": "jr east train simulator",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-64d3-727e-b521-87992058a52a",
+  "appid": "2111630",
+  "lanzamiento": "2022-11-15",
+  "desarrolladores": [
+    "ONGAKUKAN Co.,Ltd."
+  ],
+  "editores": [
+    "EAST JAPAN RAILWAY TRADING CO., LTD."
+  ],
+  "etiquetas": [
+    "Trains",
+    "Simulation",
+    "Driving",
+    "Transportation",
+    "Realistic"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 77,
+      "cantidad": 1244,
+      "url": "https://store.steampowered.com/app/2111630/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 100,
+      "cantidad": 4,
+      "url": "https://metacritic.com/game/jr-east-train-simulator/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "755100",
+      "nombre": "JR EAST Train Simulator",
+      "apps": [
+        {
+          "appid": "2111630",
+          "nombre": "JR EAST Train Simulator"
+        }
+      ],
+      "usd": 18.39,
+      "antes": 22.99,
+      "descuento": 20
+    }
+  ],
+  "sueltos": {
+    "2111630": {
+      "usd": 18.39,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 34,
+  "dlcLista": [
+    {
+      "appid": "2210720",
+      "nombre": "JR EAST Train Simulator: Tokaido Line Outbound (Tokyo to Atami) E233-3000 series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2216300",
+      "nombre": "JR EAST Train Simulator: Chuo Line Rapid Service (Takao to  Tokyo) E233-0 series",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2219200",
+      "nombre": "JR EAST Train Simulator: Oito Line (Matsumoto to Minami-Otari) 211 series",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2260870",
+      "nombre": "JR EAST Train Simulator: Saikyo-Kawagoe Line (Osaki to Kawagoe) E233-7000 series",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2433290",
+      "nombre": "JR EAST Train Simulator: Senseki Line (Aobadori to Ishinomaki) 205-3100 series",
+      "gratis": false,
+      "usd": 22.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2476590",
+      "nombre": "JR EAST Train Simulator: Keiyo Line (Soga to Tokyo) E233-5000 series",
+      "gratis": false,
+      "usd": 22.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2514660",
+      "nombre": "JR EAST Train Simulator: Yamanote Line (Osaki to Osaki) E235-0 series",
+      "gratis": false,
+      "usd": 22.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2553940",
+      "nombre": "JR EAST Train Simulator: Joban Line (Shinagawa to  Katsuta) E531-0 series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2602460",
+      "nombre": "JR EAST Train Simulator: Shin-etsu Line (Naoetsu to Niigata) E129-0 series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2646190",
+      "nombre": "JR EAST Train Simulator: Hachinohe Line (Hachinohe to Kuji) Kiha E130-500 series",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2696300",
+      "nombre": "JR EAST Train Simulator: Nambu Line (Kawasaki to Tachikawa) E233-8000 series Nambu Branchi Line (Hamakawasaki to Shitte) 205-1000 series Tsurumi Line (Tsurumi to Ogimachi,Okawa,Umi-Shibaura) 205-1100 series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2735590",
+      "nombre": "JR EAST Train Simulator: Sobu Line Rapid Service (Tokyo to Narita Airport Terminal 1) E217 series",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2788350",
+      "nombre": "JR EAST Train Simulator: Koumi Line (Kobuchizawa to Komoro) Kiha E200 series",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2844540",
+      "nombre": "JR EAST Train Simulator: Takasaki Line (Ueno to Takasaki) E233-3000 series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2889350",
+      "nombre": "JR EAST Train Simulator: Rumoi Line (Fukagawa to Rumoi) Kiha 54-500 series",
+      "gratis": false,
+      "usd": 53.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2942990",
+      "nombre": "JR EAST Train Simulator: Oga Line (Akita to Oga) EV-E801 series",
+      "gratis": false,
+      "usd": 22.99,
+      "descuento": 0
+    },
+    {
+      "appid": "2998930",
+      "nombre": "JR EAST Train Simulator: Narita Line (Choshi to Chiba) 209-2100 series Kashima Line (Kashima-Soccer Stadium to Sawara) 209-2100 series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3166710",
+      "nombre": "JR EAST Train Simulator: Utsunomiya Line (Kuroiso to Tokyo) E233-3000 series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3280130",
+      "nombre": "JR EAST Train Simulator: Yokosuka Line (Kurihama to Tokyo) Series E217",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3349810",
+      "nombre": "JR EAST Train Simulator: Ome Line (Tachikawa to Okutama) E233-0 Series",
+      "gratis": false,
+      "usd": 22.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3390940",
+      "nombre": "JR EAST Train Simulator: Tōkaidō Freight Line (Nebukawa to Tokyo,Shinjuku） E257-2000,5500 Series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3532910",
+      "nombre": "JR EAST Train Simulator: 185 series",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3586360",
+      "nombre": "JR EAST Train Simulator: Hachikō Line（Takasaki to Komagawa）KIHA110 - 200 series",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3811380",
+      "nombre": "JR East Train Simulator: Senzan Line(Sendai to Yamagata) E721 Series",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3907540",
+      "nombre": "JR EAST Train Simulator: Tobu Railway (Kita-kasukabe to Kita-senju,Shiki to Ikebukuro) 10030 Series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "3996090",
+      "nombre": "JR EAST Train Simulator: Shōnan-Shinjuku Line (Ōmiya to Zushi) E233-3000",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4110510",
+      "nombre": "JR EAST Train Simulator: Yokohama Line (Ōfuna to Hachiōji）Series E233-6000",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4150600",
+      "nombre": "JR EAST Train Simulator: E231 series",
+      "gratis": false,
+      "usd": 22.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4240730",
+      "nombre": "JR EAST Train Simulator: Chūō・Sōbu Line(Local) (Chiba to Mitaka) E231-500 Series",
+      "gratis": false,
+      "usd": 26.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4463440",
+      "nombre": "JR EAST Train Simulator: 209-500 series",
+      "gratis": false,
+      "usd": 22.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4583320",
+      "nombre": "JR EAST Train Simulator: Seibu Railway Ikebukuro Line (Ikebukuro to Hannō) 40000 Series",
+      "gratis": false,
+      "usd": 38.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4893760",
+      "nombre": "JR EAST Train Simulator:Tōkaidō Line Inbound(Atami to Tokyo)E233-3000 series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5345470",
+      "nombre": "JR EAST Train Simulator: Musashino Line (Tōkyō to Fuchūhommachi) E231-0 Series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5777640",
+      "nombre": "JR EAST Train Simulator:Itō Line(Atami to Itō)・Agatsuma Line(Takasaki・Ōmae)・E257 series",
+      "gratis": false,
+      "usd": 30.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "The official train company's authentic driving simulator is here! JR East Train Simulator\" is a train driving simulator that allows you to experience live-action images and realistic driving sounds of JR East's actual train lines in your own home.",
+  "generos": [
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "14 NOV 2022",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "JR EAST Train Simulator",
+  "caracteristicas": [
+    "Un jugador",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con Steam Input",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "64-bit Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-8500 or AMD Ryzen 5 2600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce GTX 1060 (VRAM 6GB)"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "need resolution 1920×1080@60Hz"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "64-bit Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 12400 or AMD Ryzen 5 5500"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce RTX 3060 (VRAM 8GB)"
+      ],
+      [
+        "DirectX",
+        "Versión 12"
+      ],
+      [
+        "Almacenamiento",
+        "60 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Recommended SSD"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_08a45360f644918dc3067a102fd91f80d8b9cfab.600x338.jpg?t=1797231295",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_08a45360f644918dc3067a102fd91f80d8b9cfab.1920x1080.jpg?t=1797231295"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_cc3a8c344b39b963a56e9e3539d2f37f055f019a.600x338.jpg?t=1797231295",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_cc3a8c344b39b963a56e9e3539d2f37f055f019a.1920x1080.jpg?t=1797231295"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_2dde78628842155a101fee5a5adce370c54a7f0e.600x338.jpg?t=1797231295",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_2dde78628842155a101fee5a5adce370c54a7f0e.1920x1080.jpg?t=1797231295"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_2c8d3e3d03f26b773fd34ca307c20dd5de2e6e3d.600x338.jpg?t=1797231295",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_2c8d3e3d03f26b773fd34ca307c20dd5de2e6e3d.1920x1080.jpg?t=1797231295"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_eebc58dd7c8519141e51495b969eb228b276809c.600x338.jpg?t=1797231295",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_eebc58dd7c8519141e51495b969eb228b276809c.1920x1080.jpg?t=1797231295"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_7652e07c6c4d2bb54eddaa560956faef6e588a88.600x338.jpg?t=1797231295",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_7652e07c6c4d2bb54eddaa560956faef6e588a88.1920x1080.jpg?t=1797231295"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_a96fde9f4cb79472335102d4fa0ab435135ce721.600x338.jpg?t=1797231295",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_a96fde9f4cb79472335102d4fa0ab435135ce721.1920x1080.jpg?t=1797231295"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_254ac9b55fcd75308a02e6a87efffd0e709fb48e.600x338.jpg?t=1797231295",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_254ac9b55fcd75308a02e6a87efffd0e709fb48e.1920x1080.jpg?t=1797231295"
+    }
+  ],
+  "web": "https://www.ejrt.co.jp/simulator/",
+  "sistemas": [
+    "Windows"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 215093,
+  "youtube": [
+    {
+      "id": "n1By5hU2vWw",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "j_Iiwgtd8WI",
+      "nombre": "Dev Diary"
+    },
+    {
+      "id": "myI6q4RL0Fg",
+      "nombre": "Dev Diary"
+    },
+    {
+      "id": "gRWe0bumrN8",
+      "nombre": "Dev Diary"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-22T07:57:37.131Z"
+}
