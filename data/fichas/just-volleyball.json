@@ -17,21 +17,21 @@
   "etiquetas": [
     "Sports",
     "Action",
-    "Volleyball",
     "Multiplayer",
+    "Volleyball",
     "Arcade"
   ],
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 98,
-      "cantidad": 231,
+      "puntaje": 97,
+      "cantidad": 8941,
       "url": "https://store.steampowered.com/app/5037200/"
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 98,
-      "cantidad": 5,
+      "puntaje": 99,
+      "cantidad": 7,
       "url": "https://metacritic.com/game/just-volleyball/user-reviews/?platform=pc"
     }
   ],
@@ -46,14 +46,14 @@
           "nombre": "just volleyball"
         }
       ],
-      "usd": 2.84,
+      "usd": 3.21,
       "antes": 4.59,
-      "descuento": 38
+      "descuento": 30
     }
   ],
   "sueltos": {
     "5037200": {
-      "usd": 2.84,
+      "usd": 3.21,
       "gratis": false
     }
   },
@@ -76,6 +76,7 @@
   ],
   "lanzamientoTexto": "16 NOV 2026",
   "metacritic": null,
+  "steamDeck": "No compatible",
   "nombreSteam": "just volleyball",
   "acerca": [
     [
@@ -246,5 +247,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T04:22:14.847Z"
+  "consultado": "2026-12-23T05:57:02.366Z"
 }

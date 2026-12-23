@@ -28,7 +28,7 @@
     {
       "fuente": "Steam",
       "puntaje": 88,
-      "cantidad": 323368,
+      "cantidad": 324376,
       "url": "https://store.steampowered.com/app/1172620/"
     },
     {
@@ -39,8 +39,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 57,
-      "cantidad": 2830,
+      "puntaje": 58,
+      "cantidad": 2879,
       "url": "https://metacritic.com/game/sea-of-thieves/user-reviews/?platform=pc"
     },
     {
@@ -61,9 +61,9 @@
           "nombre": "Sea of Thieves: 2026 Edition"
         }
       ],
-      "usd": 8.39,
+      "usd": 5.99,
       "antes": 23.99,
-      "descuento": 65
+      "descuento": 75
     },
     {
       "packageid": "1486117",
@@ -86,9 +86,9 @@
           "nombre": "The Rough Guide to Sea of Thieves eBook"
         }
       ],
-      "usd": 10.49,
+      "usd": 7.49,
       "antes": 29.99,
-      "descuento": 65
+      "descuento": 75
     },
     {
       "packageid": "1486118",
@@ -115,14 +115,14 @@
           "nombre": "The Rough Guide to Sea of Thieves eBook"
         }
       ],
-      "usd": 12.59,
+      "usd": 8.99,
       "antes": 35.99,
-      "descuento": 65
+      "descuento": 75
     }
   ],
   "sueltos": {
     "1172620": {
-      "usd": 8.39,
+      "usd": 5.99,
       "gratis": false
     },
     "2838630": {
@@ -134,11 +134,11 @@
       "gratis": true
     },
     "4373360": {
-      "usd": 10.49,
+      "usd": 7.49,
       "gratis": false
     },
     "4373370": {
-      "usd": 12.59,
+      "usd": 8.99,
       "gratis": false
     }
   },
@@ -155,15 +155,15 @@
       "appid": "4373360",
       "nombre": "Sea of Thieves: 2026 Deluxe Bundle",
       "gratis": false,
-      "usd": 10.49,
-      "descuento": 65
+      "usd": 7.49,
+      "descuento": 75
     },
     {
       "appid": "4373370",
       "nombre": "Sea of Thieves: 2026 Premium Bundle",
       "gratis": false,
-      "usd": 12.59,
-      "descuento": 65
+      "usd": 8.99,
+      "descuento": 75
     },
     {
       "appid": "2838630",
@@ -454,7 +454,7 @@
   "resenaXbox": {
     "fuente": "Usuarios de Microsoft Store",
     "puntaje": 3.7,
-    "cantidad": 118985,
+    "cantidad": 119094,
     "escala": 5
   },
   "xbox": "9P2N57MC619K",
@@ -479,5 +479,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T04:25:30.324Z"
+  "consultado": "2026-12-23T05:51:05.085Z"
 }

@@ -26,8 +26,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 83,
-      "cantidad": 1535,
+      "puntaje": 85,
+      "cantidad": 1882,
       "url": "https://store.steampowered.com/app/3717330/"
     },
     {
@@ -38,8 +38,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 80,
-      "cantidad": 1092,
+      "puntaje": 81,
+      "cantidad": 1132,
       "url": "https://metacritic.com/game/yakuza-kiwami/user-reviews/?platform=pc"
     },
     {
@@ -52,6 +52,19 @@
   "tipo": "juego",
   "ediciones": [
     {
+      "packageid": "1308688",
+      "nombre": "Yakuza Kiwami",
+      "apps": [
+        {
+          "appid": "3717330",
+          "nombre": "Yakuza Kiwami"
+        }
+      ],
+      "usd": 1.79,
+      "antes": 17.99,
+      "descuento": 90
+    },
+    {
       "packageid": "1466003",
       "nombre": "Yakuza Kiwami - Actualización",
       "apps": [
@@ -63,24 +76,11 @@
       "usd": 1.99,
       "antes": 1.99,
       "descuento": 0
-    },
-    {
-      "packageid": "1308688",
-      "nombre": "Yakuza Kiwami",
-      "apps": [
-        {
-          "appid": "3717330",
-          "nombre": "Yakuza Kiwami"
-        }
-      ],
-      "usd": 8.99,
-      "antes": 17.99,
-      "descuento": 50
     }
   ],
   "sueltos": {
     "3717330": {
-      "usd": 8.99,
+      "usd": 1.79,
       "gratis": false
     }
   },
@@ -278,28 +278,28 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/149c196db11c34987d6573d8e9980240d7695ca4/ss_149c196db11c34987d6573d8e9980240d7695ca4.600x338.jpg?t=1784876186",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/149c196db11c34987d6573d8e9980240d7695ca4/ss_149c196db11c34987d6573d8e9980240d7695ca4.1920x1080.jpg?t=1784876186"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/149c196db11c34987d6573d8e9980240d7695ca4/ss_149c196db11c34987d6573d8e9980240d7695ca4.600x338.jpg?t=1796997636",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/149c196db11c34987d6573d8e9980240d7695ca4/ss_149c196db11c34987d6573d8e9980240d7695ca4.1920x1080.jpg?t=1796997636"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/a3fe61e383ec2686c1df138fd10ccec4d341f11e/ss_a3fe61e383ec2686c1df138fd10ccec4d341f11e.600x338.jpg?t=1784876186",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/a3fe61e383ec2686c1df138fd10ccec4d341f11e/ss_a3fe61e383ec2686c1df138fd10ccec4d341f11e.1920x1080.jpg?t=1784876186"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/a3fe61e383ec2686c1df138fd10ccec4d341f11e/ss_a3fe61e383ec2686c1df138fd10ccec4d341f11e.600x338.jpg?t=1796997636",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/a3fe61e383ec2686c1df138fd10ccec4d341f11e/ss_a3fe61e383ec2686c1df138fd10ccec4d341f11e.1920x1080.jpg?t=1796997636"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/84a81bf7397a6c9baa8e898afa9c51510291fb24/ss_84a81bf7397a6c9baa8e898afa9c51510291fb24.600x338.jpg?t=1784876186",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/84a81bf7397a6c9baa8e898afa9c51510291fb24/ss_84a81bf7397a6c9baa8e898afa9c51510291fb24.1920x1080.jpg?t=1784876186"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/84a81bf7397a6c9baa8e898afa9c51510291fb24/ss_84a81bf7397a6c9baa8e898afa9c51510291fb24.600x338.jpg?t=1796997636",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/84a81bf7397a6c9baa8e898afa9c51510291fb24/ss_84a81bf7397a6c9baa8e898afa9c51510291fb24.1920x1080.jpg?t=1796997636"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/de558c224b73496d63c9e4d4db454590807db642/ss_de558c224b73496d63c9e4d4db454590807db642.600x338.jpg?t=1784876186",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/de558c224b73496d63c9e4d4db454590807db642/ss_de558c224b73496d63c9e4d4db454590807db642.1920x1080.jpg?t=1784876186"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/de558c224b73496d63c9e4d4db454590807db642/ss_de558c224b73496d63c9e4d4db454590807db642.600x338.jpg?t=1796997636",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/de558c224b73496d63c9e4d4db454590807db642/ss_de558c224b73496d63c9e4d4db454590807db642.1920x1080.jpg?t=1796997636"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/334809241d509548cf4083713c84e75be2847dfd/ss_334809241d509548cf4083713c84e75be2847dfd.600x338.jpg?t=1784876186",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/334809241d509548cf4083713c84e75be2847dfd/ss_334809241d509548cf4083713c84e75be2847dfd.1920x1080.jpg?t=1784876186"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/334809241d509548cf4083713c84e75be2847dfd/ss_334809241d509548cf4083713c84e75be2847dfd.600x338.jpg?t=1796997636",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/334809241d509548cf4083713c84e75be2847dfd/ss_334809241d509548cf4083713c84e75be2847dfd.1920x1080.jpg?t=1796997636"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/9ede06e1a36f9a67e373bb1b2a806bf24e1ead48/ss_9ede06e1a36f9a67e373bb1b2a806bf24e1ead48.600x338.jpg?t=1784876186",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/9ede06e1a36f9a67e373bb1b2a806bf24e1ead48/ss_9ede06e1a36f9a67e373bb1b2a806bf24e1ead48.1920x1080.jpg?t=1784876186"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/9ede06e1a36f9a67e373bb1b2a806bf24e1ead48/ss_9ede06e1a36f9a67e373bb1b2a806bf24e1ead48.600x338.jpg?t=1796997636",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/9ede06e1a36f9a67e373bb1b2a806bf24e1ead48/ss_9ede06e1a36f9a67e373bb1b2a806bf24e1ead48.1920x1080.jpg?t=1796997636"
     }
   ],
   "web": "https://www.sega.com/like-a-dragon-yakuza/yakuza-kiwami",
@@ -337,5 +337,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T03:37:48.829Z"
+  "consultado": "2026-12-23T05:55:37.472Z"
 }

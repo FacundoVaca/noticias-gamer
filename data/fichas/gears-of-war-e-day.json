@@ -25,8 +25,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 71,
-      "cantidad": 11679,
+      "puntaje": 72,
+      "cantidad": 13331,
       "url": "https://store.steampowered.com/app/3010850/"
     },
     {
@@ -37,14 +37,14 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 85,
-      "cantidad": 2179,
+      "puntaje": 82,
+      "cantidad": 2660,
       "url": "https://metacritic.com/game/gears-of-war-e-day/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
       "puntaje": 85,
-      "cantidad": 142,
+      "cantidad": 145,
       "url": "https://opencritic.com/game/20801/gears-of-war-e-day"
     }
   ],
@@ -83,11 +83,18 @@
       "gratis": false
     }
   },
-  "dlcTotal": 2,
+  "dlcTotal": 3,
   "dlcLista": [
     {
       "appid": "4637140",
       "nombre": "Gears of War: E-Day Emergence Customization Pack",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4637160",
+      "nombre": "Gears of War: E-Day Legacy Customization Pack",
       "gratis": false,
       "usd": null,
       "descuento": 0
@@ -500,7 +507,7 @@
   "resenaXbox": {
     "fuente": "Usuarios de Microsoft Store",
     "puntaje": 3.9,
-    "cantidad": 19398,
+    "cantidad": 21022,
     "escala": 5
   },
   "xbox": "9N4PT8HGCDHQ",
@@ -525,5 +532,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T04:17:11.895Z"
+  "consultado": "2026-12-23T05:55:53.907Z"
 }

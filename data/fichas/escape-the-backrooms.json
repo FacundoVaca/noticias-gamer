@@ -30,13 +30,13 @@
     {
       "fuente": "Steam",
       "puntaje": 89,
-      "cantidad": 141402,
+      "cantidad": 143351,
       "url": "https://store.steampowered.com/app/1943950/"
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 73,
-      "cantidad": 35,
+      "puntaje": 71,
+      "cantidad": 50,
       "url": "https://metacritic.com/game/escape-the-backrooms/user-reviews/?platform=pc"
     }
   ],
@@ -51,19 +51,33 @@
           "nombre": "Escape the Backrooms"
         }
       ],
-      "usd": 4.99,
+      "usd": 3.49,
       "antes": 4.99,
-      "descuento": 0
+      "descuento": 30
     }
   ],
   "sueltos": {
     "1943950": {
-      "usd": 4.99,
+      "usd": 3.49,
       "gratis": false
     }
   },
-  "dlcTotal": 1,
+  "dlcTotal": 3,
   "dlcLista": [
+    {
+      "appid": "5002720",
+      "nombre": "Escape the Backrooms Misremembered Cosmetic Pack",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5002710",
+      "nombre": "Escape the Backrooms Hostile Imitation Cosmetic Pack",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
     {
       "appid": "5002700",
       "nombre": "Escape the Backrooms Lost & Found Cosmetic Pack",
@@ -248,36 +262,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_391a7c8a4ff906726977d9d72f82c0336be46bfd.600x338.jpg?t=1793277465",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_391a7c8a4ff906726977d9d72f82c0336be46bfd.1920x1080.jpg?t=1793277465"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_391a7c8a4ff906726977d9d72f82c0336be46bfd.600x338.jpg?t=1797512811",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_391a7c8a4ff906726977d9d72f82c0336be46bfd.1920x1080.jpg?t=1797512811"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/7ec4526ee8cf906377d44ff5e0284e2f9191dcaa/ss_7ec4526ee8cf906377d44ff5e0284e2f9191dcaa.600x338.jpg?t=1793277465",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/7ec4526ee8cf906377d44ff5e0284e2f9191dcaa/ss_7ec4526ee8cf906377d44ff5e0284e2f9191dcaa.1920x1080.jpg?t=1793277465"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/7ec4526ee8cf906377d44ff5e0284e2f9191dcaa/ss_7ec4526ee8cf906377d44ff5e0284e2f9191dcaa.600x338.jpg?t=1797512811",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/7ec4526ee8cf906377d44ff5e0284e2f9191dcaa/ss_7ec4526ee8cf906377d44ff5e0284e2f9191dcaa.1920x1080.jpg?t=1797512811"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/31c55970a7cc9a08c6ff72ba165cc0124e2224f9/ss_31c55970a7cc9a08c6ff72ba165cc0124e2224f9.600x338.jpg?t=1793277465",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/31c55970a7cc9a08c6ff72ba165cc0124e2224f9/ss_31c55970a7cc9a08c6ff72ba165cc0124e2224f9.1920x1080.jpg?t=1793277465"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/31c55970a7cc9a08c6ff72ba165cc0124e2224f9/ss_31c55970a7cc9a08c6ff72ba165cc0124e2224f9.600x338.jpg?t=1797512811",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/31c55970a7cc9a08c6ff72ba165cc0124e2224f9/ss_31c55970a7cc9a08c6ff72ba165cc0124e2224f9.1920x1080.jpg?t=1797512811"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/de0d406d4946b22d174bb9ce1e64317516d92b5a/ss_de0d406d4946b22d174bb9ce1e64317516d92b5a.600x338.jpg?t=1793277465",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/de0d406d4946b22d174bb9ce1e64317516d92b5a/ss_de0d406d4946b22d174bb9ce1e64317516d92b5a.1920x1080.jpg?t=1793277465"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/de0d406d4946b22d174bb9ce1e64317516d92b5a/ss_de0d406d4946b22d174bb9ce1e64317516d92b5a.600x338.jpg?t=1797512811",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/de0d406d4946b22d174bb9ce1e64317516d92b5a/ss_de0d406d4946b22d174bb9ce1e64317516d92b5a.1920x1080.jpg?t=1797512811"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_bd0c8faa3e219d4a8489a9e9f8c69dae3f5653d1.600x338.jpg?t=1793277465",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_bd0c8faa3e219d4a8489a9e9f8c69dae3f5653d1.1920x1080.jpg?t=1793277465"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_bd0c8faa3e219d4a8489a9e9f8c69dae3f5653d1.600x338.jpg?t=1797512811",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_bd0c8faa3e219d4a8489a9e9f8c69dae3f5653d1.1920x1080.jpg?t=1797512811"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_be8a2441bfd9c6853c9e8091ce0c146ec6bea6ae.600x338.jpg?t=1793277465",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_be8a2441bfd9c6853c9e8091ce0c146ec6bea6ae.1920x1080.jpg?t=1793277465"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_be8a2441bfd9c6853c9e8091ce0c146ec6bea6ae.600x338.jpg?t=1797512811",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_be8a2441bfd9c6853c9e8091ce0c146ec6bea6ae.1920x1080.jpg?t=1797512811"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f660fbae0d7b6aae223449cf102fa575ca1fd297/ss_f660fbae0d7b6aae223449cf102fa575ca1fd297.600x338.jpg?t=1793277465",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f660fbae0d7b6aae223449cf102fa575ca1fd297/ss_f660fbae0d7b6aae223449cf102fa575ca1fd297.1920x1080.jpg?t=1793277465"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f660fbae0d7b6aae223449cf102fa575ca1fd297/ss_f660fbae0d7b6aae223449cf102fa575ca1fd297.600x338.jpg?t=1797512811",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f660fbae0d7b6aae223449cf102fa575ca1fd297/ss_f660fbae0d7b6aae223449cf102fa575ca1fd297.1920x1080.jpg?t=1797512811"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/fcad6110fc59ef9179e72ce0e463a537f727885c/ss_fcad6110fc59ef9179e72ce0e463a537f727885c.600x338.jpg?t=1793277465",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/fcad6110fc59ef9179e72ce0e463a537f727885c/ss_fcad6110fc59ef9179e72ce0e463a537f727885c.1920x1080.jpg?t=1793277465"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/fcad6110fc59ef9179e72ce0e463a537f727885c/ss_fcad6110fc59ef9179e72ce0e463a537f727885c.600x338.jpg?t=1797512811",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/fcad6110fc59ef9179e72ce0e463a537f727885c/ss_fcad6110fc59ef9179e72ce0e463a537f727885c.1920x1080.jpg?t=1797512811"
     }
   ],
   "sistemas": [
@@ -312,5 +326,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T03:42:44.678Z"
+  "consultado": "2026-12-23T05:55:47.596Z"
 }

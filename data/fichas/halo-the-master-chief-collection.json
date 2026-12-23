@@ -3,6 +3,7 @@
   "fuentes": [
     "IsThereAnyDeal",
     "Steam",
+    "Microsoft Store",
     "IGDB"
   ],
   "itad": "018d937f-1155-7183-9b7b-f4f3f65b7b11",
@@ -33,13 +34,13 @@
     {
       "fuente": "Steam",
       "puntaje": 92,
-      "cantidad": 241307,
+      "cantidad": 242166,
       "url": "https://store.steampowered.com/app/976730/"
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 78,
-      "cantidad": 2073,
+      "puntaje": 79,
+      "cantidad": 2101,
       "url": "https://metacritic.com/game/the-master-chief-collection/user-reviews/?platform=pc"
     },
     {
@@ -363,6 +364,14 @@
   "edad": 18,
   "avisoContenido": "FPS with frequent violence and blood with some mature language.",
   "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 4.4,
+    "cantidad": 9266,
+    "escala": 5
+  },
+  "xbox": "9MT8PTGVHX2P",
   "igdbIntentado": true,
   "igdb": 7348,
   "youtube": [
@@ -384,5 +393,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T04:25:19.896Z"
+  "consultado": "2026-12-23T05:47:37.255Z"
 }

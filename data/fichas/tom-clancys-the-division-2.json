@@ -27,7 +27,7 @@
     {
       "fuente": "Steam",
       "puntaje": 79,
-      "cantidad": 34072,
+      "cantidad": 35243,
       "url": "https://store.steampowered.com/app/2221490/"
     },
     {
@@ -38,8 +38,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 63,
-      "cantidad": 1848,
+      "puntaje": 64,
+      "cantidad": 1870,
       "url": "https://metacritic.com/game/tom-clancys-the-division-2/user-reviews/?platform=pc"
     },
     {
@@ -60,9 +60,9 @@
           "nombre": "Tom Clancy’s The Division® 2"
         }
       ],
-      "usd": 23.99,
+      "usd": 5.99,
       "antes": 23.99,
-      "descuento": 0
+      "descuento": 75
     },
     {
       "packageid": "1793617",
@@ -73,9 +73,9 @@
           "nombre": "Tom Clancy’s The Division® 2"
         }
       ],
-      "usd": 47.99,
+      "usd": 28.79,
       "antes": 47.99,
-      "descuento": 0
+      "descuento": 40
     },
     {
       "packageid": "1793620",
@@ -86,67 +86,60 @@
           "nombre": "Tom Clancy’s The Division® 2"
         }
       ],
-      "usd": 55.99,
+      "usd": 36.39,
       "antes": 55.99,
-      "descuento": 0
+      "descuento": 35
     }
   ],
   "sueltos": {
     "2221490": {
-      "usd": 23.99,
+      "usd": 5.99,
       "gratis": false
     }
   },
   "dlcTotal": 9,
   "dlcLista": [
     {
-      "appid": "5109220",
-      "nombre": "Contenido descargable Deluxe Echoes of Central Park - Tom Clancy's The Division 2",
+      "appid": "5333250",
+      "nombre": "Tom Clancy's The Division 2: Alijo de suministros de Caída de lanza",
+      "gratis": false,
+      "usd": 39.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5333240",
+      "nombre": "Tom Clancy's The Division 2: Lote Caída de lanza",
       "gratis": false,
       "usd": 23.99,
       "descuento": 0
+    },
+    {
+      "appid": "5109220",
+      "nombre": "Contenido descargable Deluxe Echoes of Central Park - Tom Clancy's The Division 2",
+      "gratis": false,
+      "usd": 20.39,
+      "descuento": 15
     },
     {
       "appid": "5109260",
       "nombre": "Contenido descargable Echoes of Central Park - Tom Clancy's The Division 2",
       "gratis": false,
-      "usd": 15.99,
-      "descuento": 0
+      "usd": 12.79,
+      "descuento": 20
     },
     {
       "appid": "5109160",
       "nombre": "Colección de Nueva York - Tom Clancy's The Division 2",
       "gratis": false,
-      "usd": 39.99,
-      "descuento": 0
-    },
-    {
-      "appid": "5182420",
-      "nombre": "Tom Clancy's The Division 2: Pack de máscara de rape",
-      "gratis": false,
-      "usd": 15.99,
-      "descuento": 0
-    },
-    {
-      "appid": "4974000",
-      "nombre": "Tom Clancy’s The Division 2: Envío de suministros Horizonte rojo",
-      "gratis": false,
-      "usd": 39.99,
-      "descuento": 0
-    },
-    {
-      "appid": "4973980",
-      "nombre": "Tom Clancy’s The Division 2: Lote Horizonte rojo",
-      "gratis": false,
-      "usd": 23.99,
-      "descuento": 0
+      "usd": 29.99,
+      "descuento": 25
     },
     {
       "appid": "3572140",
       "nombre": "Tom Clancy's The Division 2 – Battle for Brooklyn DLC",
       "gratis": false,
-      "usd": 10.49,
-      "descuento": 0
+      "usd": 6.29,
+      "descuento": 40
     },
     {
       "appid": "2222570",
@@ -160,6 +153,13 @@
       "nombre": "Tom Clancy's The Division 2 – Activation Bundle",
       "gratis": false,
       "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5333260",
+      "nombre": "Tom Clancy's The Division 2: Pack Máscara hibernal",
+      "gratis": false,
+      "usd": 15.99,
       "descuento": 0
     }
   ],
@@ -230,7 +230,7 @@
     "Cooperativo",
     "Cooperativo en línea",
     "Logros de Steam",
-    "Subtítulos disponibles",
+    "Subtítulos descriptivos disponibles",
     "Compras dentro de la aplicación",
     "Compat. parcial con mando",
     "HDR disponible"
@@ -371,36 +371,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/6f05e8a12c31edef7658d6f382ea348131c5ca26/ss_6f05e8a12c31edef7658d6f382ea348131c5ca26.600x338.jpg?t=1793697026",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/6f05e8a12c31edef7658d6f382ea348131c5ca26/ss_6f05e8a12c31edef7658d6f382ea348131c5ca26.1920x1080.jpg?t=1793697026"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/6f05e8a12c31edef7658d6f382ea348131c5ca26/ss_6f05e8a12c31edef7658d6f382ea348131c5ca26.600x338.jpg?t=1797501562",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/6f05e8a12c31edef7658d6f382ea348131c5ca26/ss_6f05e8a12c31edef7658d6f382ea348131c5ca26.1920x1080.jpg?t=1797501562"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/17c27624d35a167621a0097b324ebf693ac8db97/ss_17c27624d35a167621a0097b324ebf693ac8db97.600x338.jpg?t=1793697026",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/17c27624d35a167621a0097b324ebf693ac8db97/ss_17c27624d35a167621a0097b324ebf693ac8db97.1920x1080.jpg?t=1793697026"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/17c27624d35a167621a0097b324ebf693ac8db97/ss_17c27624d35a167621a0097b324ebf693ac8db97.600x338.jpg?t=1797501562",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/17c27624d35a167621a0097b324ebf693ac8db97/ss_17c27624d35a167621a0097b324ebf693ac8db97.1920x1080.jpg?t=1797501562"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/4c19d531d113e269e1e5d1d32c9412964920f41d/ss_4c19d531d113e269e1e5d1d32c9412964920f41d.600x338.jpg?t=1793697026",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/4c19d531d113e269e1e5d1d32c9412964920f41d/ss_4c19d531d113e269e1e5d1d32c9412964920f41d.1920x1080.jpg?t=1793697026"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/4c19d531d113e269e1e5d1d32c9412964920f41d/ss_4c19d531d113e269e1e5d1d32c9412964920f41d.600x338.jpg?t=1797501562",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/4c19d531d113e269e1e5d1d32c9412964920f41d/ss_4c19d531d113e269e1e5d1d32c9412964920f41d.1920x1080.jpg?t=1797501562"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/143534912ee8a4e699684d5d716e287a4739b682/ss_143534912ee8a4e699684d5d716e287a4739b682.600x338.jpg?t=1793697026",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/143534912ee8a4e699684d5d716e287a4739b682/ss_143534912ee8a4e699684d5d716e287a4739b682.1920x1080.jpg?t=1793697026"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/143534912ee8a4e699684d5d716e287a4739b682/ss_143534912ee8a4e699684d5d716e287a4739b682.600x338.jpg?t=1797501562",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/143534912ee8a4e699684d5d716e287a4739b682/ss_143534912ee8a4e699684d5d716e287a4739b682.1920x1080.jpg?t=1797501562"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/a66fb9edbd7ced68ee106e1ec847b29328dc748b/ss_a66fb9edbd7ced68ee106e1ec847b29328dc748b.600x338.jpg?t=1793697026",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/a66fb9edbd7ced68ee106e1ec847b29328dc748b/ss_a66fb9edbd7ced68ee106e1ec847b29328dc748b.1920x1080.jpg?t=1793697026"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/a66fb9edbd7ced68ee106e1ec847b29328dc748b/ss_a66fb9edbd7ced68ee106e1ec847b29328dc748b.600x338.jpg?t=1797501562",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/a66fb9edbd7ced68ee106e1ec847b29328dc748b/ss_a66fb9edbd7ced68ee106e1ec847b29328dc748b.1920x1080.jpg?t=1797501562"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/b344c21b491393c628e55ec1da83abd3224fe8a5/ss_b344c21b491393c628e55ec1da83abd3224fe8a5.600x338.jpg?t=1793697026",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/b344c21b491393c628e55ec1da83abd3224fe8a5/ss_b344c21b491393c628e55ec1da83abd3224fe8a5.1920x1080.jpg?t=1793697026"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/b344c21b491393c628e55ec1da83abd3224fe8a5/ss_b344c21b491393c628e55ec1da83abd3224fe8a5.600x338.jpg?t=1797501562",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/b344c21b491393c628e55ec1da83abd3224fe8a5/ss_b344c21b491393c628e55ec1da83abd3224fe8a5.1920x1080.jpg?t=1797501562"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/db8e97048b12128aa48731089db6091becf6fd6d/ss_db8e97048b12128aa48731089db6091becf6fd6d.600x338.jpg?t=1793697026",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/db8e97048b12128aa48731089db6091becf6fd6d/ss_db8e97048b12128aa48731089db6091becf6fd6d.1920x1080.jpg?t=1793697026"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/db8e97048b12128aa48731089db6091becf6fd6d/ss_db8e97048b12128aa48731089db6091becf6fd6d.600x338.jpg?t=1797501562",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/db8e97048b12128aa48731089db6091becf6fd6d/ss_db8e97048b12128aa48731089db6091becf6fd6d.1920x1080.jpg?t=1797501562"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/d6677f95dab7b92f456498e35b80199d505866a7/ss_d6677f95dab7b92f456498e35b80199d505866a7.600x338.jpg?t=1793697026",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/d6677f95dab7b92f456498e35b80199d505866a7/ss_d6677f95dab7b92f456498e35b80199d505866a7.1920x1080.jpg?t=1793697026"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/d6677f95dab7b92f456498e35b80199d505866a7/ss_d6677f95dab7b92f456498e35b80199d505866a7.600x338.jpg?t=1797501562",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/d6677f95dab7b92f456498e35b80199d505866a7/ss_d6677f95dab7b92f456498e35b80199d505866a7.1920x1080.jpg?t=1797501562"
     }
   ],
   "web": "https://www.ubisoft.com/en-gb/game/the-division",
@@ -430,5 +430,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T03:45:02.379Z"
+  "consultado": "2026-12-23T05:54:32.251Z"
 }

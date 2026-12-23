@@ -20,26 +20,32 @@
     "Extraction Shooter",
     "FPS",
     "Horror",
-    "PvE",
-    "PvP"
+    "PvP",
+    "PvE"
   ],
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 78,
-      "cantidad": 4890,
+      "puntaje": 80,
+      "cantidad": 6304,
       "url": "https://store.steampowered.com/app/2887580/"
     },
     {
+      "fuente": "Metascore",
+      "puntaje": 74,
+      "cantidad": 4,
+      "url": "https://metacritic.com/game/active-matter/critic-reviews/?platform=pc"
+    },
+    {
       "fuente": "Metacritic User Score",
-      "puntaje": 66,
-      "cantidad": 10,
+      "puntaje": 68,
+      "cantidad": 16,
       "url": "https://metacritic.com/game/active-matter/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
       "puntaje": 78,
-      "cantidad": 13,
+      "cantidad": 15,
       "url": "https://opencritic.com/game/21380/active-matter"
     }
   ],
@@ -54,14 +60,14 @@
           "nombre": "Active Matter"
         }
       ],
-      "usd": 29.99,
+      "usd": 20.99,
       "antes": 29.99,
-      "descuento": 0
+      "descuento": 30
     }
   ],
   "sueltos": {
     "2887580": {
-      "usd": 29.99,
+      "usd": 20.99,
       "gratis": false
     }
   },
@@ -327,5 +333,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T03:42:38.681Z"
+  "consultado": "2026-12-23T05:57:13.731Z"
 }

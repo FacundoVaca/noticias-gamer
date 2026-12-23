@@ -25,8 +25,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 71,
-      "cantidad": 11679,
+      "puntaje": 72,
+      "cantidad": 13331,
       "url": "https://store.steampowered.com/app/3010850/"
     }
   ],
@@ -65,11 +65,18 @@
       "gratis": false
     }
   },
-  "dlcTotal": 2,
+  "dlcTotal": 3,
   "dlcLista": [
     {
       "appid": "4637140",
       "nombre": "Gears of War: E-Day Emergence Customization Pack",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4637160",
+      "nombre": "Gears of War: E-Day Legacy Customization Pack",
       "gratis": false,
       "usd": null,
       "descuento": 0
@@ -481,8 +488,8 @@
   "xboxIntentado": true,
   "resenaXbox": {
     "fuente": "Usuarios de Microsoft Store",
-    "puntaje": 4.4,
-    "cantidad": 19,
+    "puntaje": 4.5,
+    "cantidad": 29,
     "escala": 5
   },
   "xbox": "9PHPXPZ0JQ4T",
@@ -507,5 +514,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T03:42:28.963Z"
+  "consultado": "2026-12-23T05:55:23.981Z"
 }

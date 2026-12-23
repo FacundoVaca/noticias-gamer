@@ -3,6 +3,7 @@
   "fuentes": [
     "IsThereAnyDeal",
     "Steam",
+    "Microsoft Store",
     "IGDB"
   ],
   "itad": "0190378e-1a64-720e-8971-4595157e24f3",
@@ -18,15 +19,15 @@
   "etiquetas": [
     "RPG",
     "Action",
-    "Adventure",
     "JRPG",
+    "Adventure",
     "Open World"
   ],
   "resenas": [
     {
       "fuente": "Steam",
       "puntaje": 74,
-      "cantidad": 27084,
+      "cantidad": 28185,
       "url": "https://store.steampowered.com/app/2909400/"
     },
     {
@@ -38,13 +39,13 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 88,
-      "cantidad": 7119,
+      "cantidad": 7421,
       "url": "https://metacritic.com/game/final-fantasy-vii-rebirth/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
       "puntaje": 91,
-      "cantidad": 231,
+      "cantidad": 232,
       "url": "https://opencritic.com/game/15136/final-fantasy-vii-rebirth"
     }
   ],
@@ -379,6 +380,14 @@
   ],
   "edad": 13,
   "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 4.2,
+    "cantidad": 1222,
+    "escala": 5
+  },
+  "xbox": "9NP9F7WWKRP1",
   "igdbIntentado": true,
   "igdb": 133236,
   "youtube": [
@@ -400,5 +409,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T04:16:41.715Z"
+  "consultado": "2026-12-23T05:47:12.410Z"
 }

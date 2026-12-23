@@ -25,8 +25,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 91,
-      "cantidad": 15619,
+      "puntaje": 92,
+      "cantidad": 19299,
       "url": "https://store.steampowered.com/app/3669870/"
     },
     {
@@ -37,19 +37,32 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 87,
-      "cantidad": 1633,
+      "puntaje": 86,
+      "cantidad": 1871,
       "url": "https://metacritic.com/game/control-resonant/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
       "puntaje": 83,
-      "cantidad": 153,
+      "cantidad": 164,
       "url": "https://opencritic.com/game/20766/control-resonant"
     }
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "1616853",
+      "nombre": "CONTROL Resonant",
+      "apps": [
+        {
+          "appid": "3669870",
+          "nombre": "CONTROL Resonant"
+        }
+      ],
+      "usd": 35.99,
+      "antes": 44.99,
+      "descuento": 20
+    },
     {
       "packageid": "1616863",
       "nombre": "CONTROL Resonant Digital Deluxe Edition",
@@ -62,24 +75,11 @@
       "usd": 41.99,
       "antes": 52.49,
       "descuento": 20
-    },
-    {
-      "packageid": "1616853",
-      "nombre": "CONTROL Resonant",
-      "apps": [
-        {
-          "appid": "3669870",
-          "nombre": "CONTROL Resonant"
-        }
-      ],
-      "usd": 44.99,
-      "antes": 44.99,
-      "descuento": 0
     }
   ],
   "sueltos": {
     "3669870": {
-      "usd": 41.99,
+      "usd": 34.05,
       "gratis": false
     }
   },
@@ -89,8 +89,8 @@
       "appid": "4403940",
       "nombre": "CONTROL Resonant Digital Deluxe Upgrade",
       "gratis": false,
-      "usd": 7.5,
-      "descuento": 0
+      "usd": 6,
+      "descuento": 20
     }
   ],
   "descripcion": "Explora un Manhattan deformado al borde de la aniquilación sobrenatural en este emocionante RPG de acción y aventuras. Desata los extraordinarios poderes de Dylan Faden mientras lucha por su humanidad y nuestra supervivencia contra una amenaza cósmica que desafía a la realidad.",
@@ -334,36 +334,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.600x338.jpg?t=1795010502",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1795010502"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.600x338.jpg?t=1796909401",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796909401"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/422f3eed36d3033c4b0f4fde485c29b980e49454/ss_422f3eed36d3033c4b0f4fde485c29b980e49454.600x338.jpg?t=1795010502",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/422f3eed36d3033c4b0f4fde485c29b980e49454/ss_422f3eed36d3033c4b0f4fde485c29b980e49454.1920x1080.jpg?t=1795010502"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/422f3eed36d3033c4b0f4fde485c29b980e49454/ss_422f3eed36d3033c4b0f4fde485c29b980e49454.600x338.jpg?t=1796909401",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/422f3eed36d3033c4b0f4fde485c29b980e49454/ss_422f3eed36d3033c4b0f4fde485c29b980e49454.1920x1080.jpg?t=1796909401"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/195a46fccb4276003092c87c9d6d034a0dfbe355/ss_195a46fccb4276003092c87c9d6d034a0dfbe355.600x338.jpg?t=1795010502",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/195a46fccb4276003092c87c9d6d034a0dfbe355/ss_195a46fccb4276003092c87c9d6d034a0dfbe355.1920x1080.jpg?t=1795010502"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/1366631b5a4a1c776e715453f82cf74a7a485522/ss_1366631b5a4a1c776e715453f82cf74a7a485522.600x338.jpg?t=1796909401",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/1366631b5a4a1c776e715453f82cf74a7a485522/ss_1366631b5a4a1c776e715453f82cf74a7a485522.1920x1080.jpg?t=1796909401"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/e9e5561bffc6ac8630ff63cbeb1fbb9e2d702e13/ss_e9e5561bffc6ac8630ff63cbeb1fbb9e2d702e13.600x338.jpg?t=1795010502",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/e9e5561bffc6ac8630ff63cbeb1fbb9e2d702e13/ss_e9e5561bffc6ac8630ff63cbeb1fbb9e2d702e13.1920x1080.jpg?t=1795010502"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/195a46fccb4276003092c87c9d6d034a0dfbe355/ss_195a46fccb4276003092c87c9d6d034a0dfbe355.600x338.jpg?t=1796909401",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/195a46fccb4276003092c87c9d6d034a0dfbe355/ss_195a46fccb4276003092c87c9d6d034a0dfbe355.1920x1080.jpg?t=1796909401"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/4ce55d730791b45afae9fe2573ff764b34103a75/ss_4ce55d730791b45afae9fe2573ff764b34103a75.600x338.jpg?t=1795010502",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/4ce55d730791b45afae9fe2573ff764b34103a75/ss_4ce55d730791b45afae9fe2573ff764b34103a75.1920x1080.jpg?t=1795010502"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/58d0d6becc13a35d1dabf3a3b8e5e66842d758c7/ss_58d0d6becc13a35d1dabf3a3b8e5e66842d758c7.600x338.jpg?t=1796909401",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/58d0d6becc13a35d1dabf3a3b8e5e66842d758c7/ss_58d0d6becc13a35d1dabf3a3b8e5e66842d758c7.1920x1080.jpg?t=1796909401"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b4160022502f74d3647d3eb1d43e41d17bbd6c52/ss_b4160022502f74d3647d3eb1d43e41d17bbd6c52.600x338.jpg?t=1795010502",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b4160022502f74d3647d3eb1d43e41d17bbd6c52/ss_b4160022502f74d3647d3eb1d43e41d17bbd6c52.1920x1080.jpg?t=1795010502"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/e9e5561bffc6ac8630ff63cbeb1fbb9e2d702e13/ss_e9e5561bffc6ac8630ff63cbeb1fbb9e2d702e13.600x338.jpg?t=1796909401",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/e9e5561bffc6ac8630ff63cbeb1fbb9e2d702e13/ss_e9e5561bffc6ac8630ff63cbeb1fbb9e2d702e13.1920x1080.jpg?t=1796909401"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/75b1cde9947eea89eed52cf8f6471683f2e666a9/ss_75b1cde9947eea89eed52cf8f6471683f2e666a9.600x338.jpg?t=1795010502",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/75b1cde9947eea89eed52cf8f6471683f2e666a9/ss_75b1cde9947eea89eed52cf8f6471683f2e666a9.1920x1080.jpg?t=1795010502"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/4ce55d730791b45afae9fe2573ff764b34103a75/ss_4ce55d730791b45afae9fe2573ff764b34103a75.600x338.jpg?t=1796909401",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/4ce55d730791b45afae9fe2573ff764b34103a75/ss_4ce55d730791b45afae9fe2573ff764b34103a75.1920x1080.jpg?t=1796909401"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/3ce961567ea1fd039c684adab3f19eed9f8b52bd/ss_3ce961567ea1fd039c684adab3f19eed9f8b52bd.600x338.jpg?t=1795010502",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/3ce961567ea1fd039c684adab3f19eed9f8b52bd/ss_3ce961567ea1fd039c684adab3f19eed9f8b52bd.1920x1080.jpg?t=1795010502"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/75b1cde9947eea89eed52cf8f6471683f2e666a9/ss_75b1cde9947eea89eed52cf8f6471683f2e666a9.600x338.jpg?t=1796909401",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/75b1cde9947eea89eed52cf8f6471683f2e666a9/ss_75b1cde9947eea89eed52cf8f6471683f2e666a9.1920x1080.jpg?t=1796909401"
     }
   ],
   "sistemas": [
@@ -391,5 +391,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T04:22:28.372Z"
+  "consultado": "2026-12-23T05:51:27.184Z"
 }
