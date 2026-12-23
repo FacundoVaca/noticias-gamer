@@ -29,7 +29,7 @@
     {
       "fuente": "Steam",
       "puntaje": 81,
-      "cantidad": 128423,
+      "cantidad": 128684,
       "url": "https://store.steampowered.com/app/397540/"
     },
     {
@@ -41,7 +41,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 57,
-      "cantidad": 3465,
+      "cantidad": 3518,
       "url": "https://metacritic.com/game/borderlands-3/user-reviews/?platform=pc"
     },
     {
@@ -53,6 +53,19 @@
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "76737",
+      "nombre": "Borderlands 3",
+      "apps": [
+        {
+          "appid": "397540",
+          "nombre": "Borderlands 3"
+        }
+      ],
+      "usd": 5.99,
+      "antes": 59.99,
+      "descuento": 90
+    },
     {
       "packageid": "427289",
       "nombre": "Borderlands 3: Super Deluxe Edition",
@@ -73,24 +86,11 @@
       "usd": 11.99,
       "antes": 79.99,
       "descuento": 85
-    },
-    {
-      "packageid": "76737",
-      "nombre": "Borderlands 3",
-      "apps": [
-        {
-          "appid": "397540",
-          "nombre": "Borderlands 3"
-        }
-      ],
-      "usd": 59.99,
-      "antes": 59.99,
-      "descuento": 0
     }
   ],
   "sueltos": {
     "397540": {
-      "usd": 11.99,
+      "usd": 5.99,
       "gratis": false
     },
     "1233062": {
@@ -115,8 +115,8 @@
       "appid": "1396474",
       "nombre": "Borderlands 3: Season Pass 2",
       "gratis": false,
-      "usd": 29.99,
-      "descuento": 0
+      "usd": 17.99,
+      "descuento": 40
     }
   ],
   "descripcion": "¡Vuelve el padre de los shooter-looter, con una aventura llena de caos y tropecientas mil armas!",
@@ -322,39 +322,39 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_9868ee40f39749a4c8222502cf86525ee32c1bef.600x338.jpg?t=1793288452",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_9868ee40f39749a4c8222502cf86525ee32c1bef.1920x1080.jpg?t=1793288452"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_9868ee40f39749a4c8222502cf86525ee32c1bef.600x338.jpg?t=1795638441",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_9868ee40f39749a4c8222502cf86525ee32c1bef.1920x1080.jpg?t=1795638441"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_f2053d688ec55f2269c47b24313539938bef9064.600x338.jpg?t=1793288452",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_f2053d688ec55f2269c47b24313539938bef9064.1920x1080.jpg?t=1793288452"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_f2053d688ec55f2269c47b24313539938bef9064.600x338.jpg?t=1795638441",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_f2053d688ec55f2269c47b24313539938bef9064.1920x1080.jpg?t=1795638441"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_624638e46ed590d4bb1835558a5ab0981f7baadd.600x338.jpg?t=1793288452",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_624638e46ed590d4bb1835558a5ab0981f7baadd.1920x1080.jpg?t=1793288452"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_624638e46ed590d4bb1835558a5ab0981f7baadd.600x338.jpg?t=1795638441",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_624638e46ed590d4bb1835558a5ab0981f7baadd.1920x1080.jpg?t=1795638441"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_3531d9f91265d94fc06f6587eba1ca49f2c423d1.600x338.jpg?t=1793288452",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_3531d9f91265d94fc06f6587eba1ca49f2c423d1.1920x1080.jpg?t=1793288452"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_3531d9f91265d94fc06f6587eba1ca49f2c423d1.600x338.jpg?t=1795638441",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_3531d9f91265d94fc06f6587eba1ca49f2c423d1.1920x1080.jpg?t=1795638441"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_6f1836277ffe8733503a9446d51b8c7eb3d20d5f.600x338.jpg?t=1793288452",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_6f1836277ffe8733503a9446d51b8c7eb3d20d5f.1920x1080.jpg?t=1793288452"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_6f1836277ffe8733503a9446d51b8c7eb3d20d5f.600x338.jpg?t=1795638441",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_6f1836277ffe8733503a9446d51b8c7eb3d20d5f.1920x1080.jpg?t=1795638441"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_bd8b719de92cfc9e65cd96d5da74426918964291.600x338.jpg?t=1793288452",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_bd8b719de92cfc9e65cd96d5da74426918964291.1920x1080.jpg?t=1793288452"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_bd8b719de92cfc9e65cd96d5da74426918964291.600x338.jpg?t=1795638441",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_bd8b719de92cfc9e65cd96d5da74426918964291.1920x1080.jpg?t=1795638441"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_f983c0c1cc566b8ca21a6c45e6f044b57aff0f0f.600x338.jpg?t=1793288452",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_f983c0c1cc566b8ca21a6c45e6f044b57aff0f0f.1920x1080.jpg?t=1793288452"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_f983c0c1cc566b8ca21a6c45e6f044b57aff0f0f.600x338.jpg?t=1795638441",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_f983c0c1cc566b8ca21a6c45e6f044b57aff0f0f.1920x1080.jpg?t=1795638441"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_bb22ac18c1db1a87d779db0c3fb480eb1ce79f0e.600x338.jpg?t=1793288452",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_bb22ac18c1db1a87d779db0c3fb480eb1ce79f0e.1920x1080.jpg?t=1793288452"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_bb22ac18c1db1a87d779db0c3fb480eb1ce79f0e.600x338.jpg?t=1795638441",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_bb22ac18c1db1a87d779db0c3fb480eb1ce79f0e.1920x1080.jpg?t=1795638441"
     }
   ],
-  "web": "https://www.borderlands.com",
+  "web": "https://2k.com/games/borderlands/borderlands-3/",
   "sistemas": [
     "Windows"
   ],
@@ -382,5 +382,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T09:55:03.007Z"
+  "consultado": "2026-12-23T13:53:02.908Z"
 }

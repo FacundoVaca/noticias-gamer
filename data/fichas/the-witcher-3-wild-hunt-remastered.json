@@ -2,93 +2,352 @@
   "clave": "the witcher 3 wild hunt remastered",
   "fuentes": [
     "IsThereAnyDeal",
+    "Steam",
+    "Microsoft Store",
     "IGDB"
   ],
-  "itad": "01a03ad0-d2bd-71cd-b2cf-3436397e437f",
-  "appid": null,
-  "lanzamiento": "2026-09-29",
+  "itad": "018d937f-1212-7232-b23f-a046f6fd4a57",
+  "appid": "292030",
+  "lanzamiento": "2015-05-18",
   "desarrolladores": [
-    "CD Projekt RED"
+    "CD PROJEKT RED S.A.",
+    "CD Project Red",
+    "CD PROJEKT RED"
   ],
   "editores": [
-    "CD Projekt RED"
+    "CD PROJEKT S.A.",
+    "CD PROJEKT RED S.A.",
+    "CD Project Red",
+    "CD PROJEKT RED",
+    "Microsoft"
   ],
-  "etiquetas": [],
+  "etiquetas": [
+    "Open World",
+    "RPG",
+    "Story Rich",
+    "Atmospheric",
+    "Fantasy"
+  ],
   "resenas": [
     {
+      "fuente": "Steam",
+      "puntaje": 96,
+      "cantidad": 859800,
+      "url": "https://store.steampowered.com/app/292030/"
+    },
+    {
       "fuente": "Metascore",
-      "puntaje": 92,
-      "cantidad": 13,
-      "url": "https://metacritic.com/game/the-witcher-3-wild-hunt-remastered/critic-reviews/?platform=pc"
+      "puntaje": 93,
+      "cantidad": 32,
+      "url": "https://metacritic.com/game/the-witcher-3-wild-hunt/critic-reviews/?platform=pc"
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 87,
-      "cantidad": 828,
-      "url": "https://metacritic.com/game/the-witcher-3-wild-hunt-remastered/user-reviews/?platform=pc"
+      "puntaje": 91,
+      "cantidad": 20344,
+      "url": "https://metacritic.com/game/the-witcher-3-wild-hunt/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
-      "puntaje": 91,
-      "cantidad": 30,
-      "url": "https://opencritic.com/game/21276/the-witcher-3-wild-hunt-remastered"
+      "puntaje": 93,
+      "cantidad": 181,
+      "url": "https://opencritic.com/game/463/the-witcher-3-wild-hunt"
     }
   ],
-  "igdbIntentado": true,
-  "igdb": 415005,
-  "youtube": [
+  "tipo": "juego",
+  "ediciones": [
     {
-      "id": "IGk17XQ7IrQ",
-      "nombre": "Announcement Trailer"
-    },
-    {
-      "id": "jNKo-EH76rY",
-      "nombre": "Trailer"
-    },
-    {
-      "id": "OlmuIckOX0c",
-      "nombre": "Launch Trailer"
+      "packageid": "68476",
+      "nombre": "The Witcher 3: Wild Hunt — Remastered",
+      "apps": [
+        {
+          "appid": "292030",
+          "nombre": "The Witcher 3: Wild Hunt — Remastered"
+        }
+      ],
+      "usd": 13.99,
+      "antes": 34.99,
+      "descuento": 60
     }
   ],
+  "sueltos": {
+    "292030": {
+      "usd": 13.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 4,
+  "dlcLista": [
+    {
+      "appid": "5006530",
+      "nombre": "The Witcher 3: Wild Hunt — Songs of the Past",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "1229320",
+      "nombre": "The Witcher 3: Wild Hunt — Remastered Soundtrack",
+      "gratis": false,
+      "usd": 2.39,
+      "descuento": 70
+    },
+    {
+      "appid": "1233280",
+      "nombre": "The Witcher 3: Wild Hunt - Hearts of Stone Soundtrack",
+      "gratis": false,
+      "usd": 2.27,
+      "descuento": 65
+    },
+    {
+      "appid": "1233340",
+      "nombre": "The Witcher 3: Wild Hunt - Blood and Wine Soundtrack",
+      "gratis": false,
+      "usd": 2.27,
+      "descuento": 65
+    }
+  ],
+  "descripcion": "The Witcher 3: Wild Hunt — Remastered moderniza el célebre título de rol con multitud de mejoras. En la piel de Geralt de Rivia, cazador de monstruos a sueldo, recorre a tus anchas un tétrico mundo a rebosar de fantasía épica en busca de Ciri, tu hija adoptiva.",
+  "generos": [
+    "Rol"
+  ],
+  "lanzamientoTexto": "18 MAY 2015",
+  "metacritic": {
+    "puntaje": 93,
+    "url": "https://www.metacritic.com/game/pc/the-witcher-3-wild-hunt?ftag=MCD-06-10aaa1f"
+  },
+  "steamDeck": "Verificado",
+  "nombreSteam": "The Witcher 3: Wild Hunt — Remastered",
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Cromos de Steam",
+    "Steam Workshop",
+    "Tamaño del texto ajustable",
+    "Comodidad de la cámara",
+    "Alternativas de color",
+    "Controles de volumen personalizados",
+    "Dificultad ajustable",
+    "Jugable sin restricciones de tiempo",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Guardar en cualquier momento",
+    "Sonido estéreo"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Húngaro",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "64-bit Windows 11"
+      ],
+      [
+        "Procesador",
+        "Core i5-8400 / Ryzen 5 2600"
+      ],
+      [
+        "Memoria",
+        "12 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580"
+      ],
+      [
+        "Almacenamiento",
+        "60 SSD GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "VRAM 6 GB"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "64-bit Windows 11"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7 8700K / AMD Ryzen 5 3600X"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "RTX 2060 Super / AMD Radeon RX 6600 XT / Intel Arc B580"
+      ],
+      [
+        "Almacenamiento",
+        "60 SSD GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "VRAM 8 GB"
+      ]
+    ]
+  },
   "capturas": [
     {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wre.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sc14wre.jpg"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.600x338.jpg?t=1797005586",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1797005586"
     },
     {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wr9.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sc14wr9.jpg"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/0a38e4d0d57f15934772dbe09b322d08132d5518/ss_0a38e4d0d57f15934772dbe09b322d08132d5518.600x338.jpg?t=1797005586",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/0a38e4d0d57f15934772dbe09b322d08132d5518/ss_0a38e4d0d57f15934772dbe09b322d08132d5518.1920x1080.jpg?t=1797005586"
     },
     {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wrm.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sc14wrm.jpg"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0/ss_19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0.600x338.jpg?t=1797005586",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0/ss_19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0.1920x1080.jpg?t=1797005586"
     },
     {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wr7.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sc14wr7.jpg"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/3a3f430982cc3bccac1633d3ea60a30bf3d1ae9e/ss_3a3f430982cc3bccac1633d3ea60a30bf3d1ae9e.600x338.jpg?t=1797005586",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/3a3f430982cc3bccac1633d3ea60a30bf3d1ae9e/ss_3a3f430982cc3bccac1633d3ea60a30bf3d1ae9e.1920x1080.jpg?t=1797005586"
     },
     {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wrd.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sc14wrd.jpg"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/78ecbfb8bc64b8e9d4a372f4a8ffa5069e9325d0/ss_78ecbfb8bc64b8e9d4a372f4a8ffa5069e9325d0.600x338.jpg?t=1797005586",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/78ecbfb8bc64b8e9d4a372f4a8ffa5069e9325d0/ss_78ecbfb8bc64b8e9d4a372f4a8ffa5069e9325d0.1920x1080.jpg?t=1797005586"
     },
     {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wr8.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sc14wr8.jpg"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/203487f667e4ac00baf482b1c93c87a2b830a6fc/ss_203487f667e4ac00baf482b1c93c87a2b830a6fc.600x338.jpg?t=1797005586",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/203487f667e4ac00baf482b1c93c87a2b830a6fc/ss_203487f667e4ac00baf482b1c93c87a2b830a6fc.1920x1080.jpg?t=1797005586"
     },
     {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wri.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sc14wri.jpg"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/bd815be52023e2632855e01d3d7ba813a0b8d1a3/ss_bd815be52023e2632855e01d3d7ba813a0b8d1a3.600x338.jpg?t=1797005586",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/bd815be52023e2632855e01d3d7ba813a0b8d1a3/ss_bd815be52023e2632855e01d3d7ba813a0b8d1a3.1920x1080.jpg?t=1797005586"
     },
     {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wrg.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sc14wrg.jpg"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/a8bb0ff704918927e07002cf0901d7195bb6a13e/ss_a8bb0ff704918927e07002cf0901d7195bb6a13e.600x338.jpg?t=1797005586",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/a8bb0ff704918927e07002cf0901d7195bb6a13e/ss_a8bb0ff704918927e07002cf0901d7195bb6a13e.1920x1080.jpg?t=1797005586"
     }
   ],
-  "generos": [
-    "Role-playing (RPG)",
-    "Adventure"
+  "web": "https://www.thewitcher.com/witcher3",
+  "sistemas": [
+    "Windows"
   ],
-  "resumenEn": "The Witcher 3: Wild Hunt — Remastered modernizes the acclaimed role-playing game with a range of upgrades and enhancements. Become monster slayer for hire Geralt of Rivia and journey across a dark fantasy open world in an epic quest to find your adopted daughter Ciri.\n\nThe Remastered update is free for players who own The Witcher 3 and includes both Hearts of Stone and Blood and Wine expansions.",
+  "edad": 17,
+  "avisoContenido": "The Witcher 3: Wild Hunt contains strong language, intense violence, blood and gore, as well as nudity and sexual material.",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 4.7,
+    "cantidad": 26253,
+    "escala": 5
+  },
+  "xbox": "C261457LCNMJ",
+  "igdbIntentado": true,
+  "igdb": 1942,
+  "youtube": [
+    {
+      "id": "8ZLfJjlZKvc",
+      "nombre": "A Night to Remember Trailer"
+    },
+    {
+      "id": "p14dHAwLOmo",
+      "nombre": "Rage & Steel Trailer"
+    },
+    {
+      "id": "sb81f-ejNSI",
+      "nombre": "Debut Gameplay Trailer"
+    },
+    {
+      "id": "6f8TbvsZ5Mk",
+      "nombre": "Elder Blood Trailer"
+    }
+  ],
   "v": 7,
-  "consultado": "2026-11-23T12:47:48.057Z"
+  "consultado": "2026-12-23T13:45:50.003Z"
 }

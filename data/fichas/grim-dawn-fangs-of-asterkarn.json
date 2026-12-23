@@ -25,8 +25,14 @@
     {
       "fuente": "Steam",
       "puntaje": 70,
-      "cantidad": 1417,
+      "cantidad": 1440,
       "url": "https://store.steampowered.com/app/2699230/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 60,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/grim-dawn-fangs-of-asterkarn/user-reviews/?platform=pc"
     }
   ],
   "tipo": "dlc",
@@ -44,14 +50,14 @@
           "nombre": "Grim Dawn - Fangs of Asterkarn"
         }
       ],
-      "usd": 7.86,
+      "usd": 7.34,
       "antes": 10.49,
-      "descuento": 25
+      "descuento": 30
     }
   ],
   "sueltos": {
     "2699230": {
-      "usd": 7.86,
+      "usd": 7.34,
       "gratis": false
     }
   },
@@ -259,5 +265,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T11:38:31.359Z"
+  "consultado": "2026-12-23T13:53:54.432Z"
 }

@@ -26,7 +26,7 @@
     {
       "fuente": "Steam",
       "puntaje": 84,
-      "cantidad": 81458,
+      "cantidad": 82514,
       "url": "https://store.steampowered.com/app/815370/"
     },
     {
@@ -38,7 +38,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 74,
-      "cantidad": 302,
+      "cantidad": 311,
       "url": "https://metacritic.com/game/green-hell/user-reviews/?platform=pc"
     },
     {
@@ -51,6 +51,19 @@
   "tipo": "juego",
   "ediciones": [
     {
+      "packageid": "1135912",
+      "nombre": "Green Hell",
+      "apps": [
+        {
+          "appid": "815370",
+          "nombre": "Green Hell"
+        }
+      ],
+      "usd": 1.24,
+      "antes": 12.49,
+      "descuento": 90
+    },
+    {
       "packageid": "1120600",
       "nombre": "Green Hell - Anniversary Edition",
       "apps": [
@@ -62,24 +75,11 @@
       "usd": 1.35,
       "antes": 13.53,
       "descuento": 90
-    },
-    {
-      "packageid": "1135912",
-      "nombre": "Green Hell",
-      "apps": [
-        {
-          "appid": "815370",
-          "nombre": "Green Hell"
-        }
-      ],
-      "usd": 12.49,
-      "antes": 12.49,
-      "descuento": 0
     }
   ],
   "sueltos": {
     "815370": {
-      "usd": 1.35,
+      "usd": 1.24,
       "gratis": false
     }
   },
@@ -335,36 +335,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_5acf01bcbf6f17e2fbeb9378f9e604f03d60e81b.600x338.jpg?t=1783077147",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_5acf01bcbf6f17e2fbeb9378f9e604f03d60e81b.1920x1080.jpg?t=1783077147"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_5acf01bcbf6f17e2fbeb9378f9e604f03d60e81b.600x338.jpg?t=1797932135",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_5acf01bcbf6f17e2fbeb9378f9e604f03d60e81b.1920x1080.jpg?t=1797932135"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_d87e2a79e9ac8de98c69a38b8447607d7ad3a4b5.600x338.jpg?t=1783077147",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_d87e2a79e9ac8de98c69a38b8447607d7ad3a4b5.1920x1080.jpg?t=1783077147"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_d87e2a79e9ac8de98c69a38b8447607d7ad3a4b5.600x338.jpg?t=1797932135",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_d87e2a79e9ac8de98c69a38b8447607d7ad3a4b5.1920x1080.jpg?t=1797932135"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_138caa0409f2a2afd94f2f38a7362f7c63169423.600x338.jpg?t=1783077147",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_138caa0409f2a2afd94f2f38a7362f7c63169423.1920x1080.jpg?t=1783077147"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_138caa0409f2a2afd94f2f38a7362f7c63169423.600x338.jpg?t=1797932135",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_138caa0409f2a2afd94f2f38a7362f7c63169423.1920x1080.jpg?t=1797932135"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_a350eb858d655890495ba116fe641266d23315c0.600x338.jpg?t=1783077147",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_a350eb858d655890495ba116fe641266d23315c0.1920x1080.jpg?t=1783077147"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_a350eb858d655890495ba116fe641266d23315c0.600x338.jpg?t=1797932135",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_a350eb858d655890495ba116fe641266d23315c0.1920x1080.jpg?t=1797932135"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_9c5e649f1c5774db50db4368b762015ae8207b43.600x338.jpg?t=1783077147",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_9c5e649f1c5774db50db4368b762015ae8207b43.1920x1080.jpg?t=1783077147"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_9c5e649f1c5774db50db4368b762015ae8207b43.600x338.jpg?t=1797932135",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_9c5e649f1c5774db50db4368b762015ae8207b43.1920x1080.jpg?t=1797932135"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_209053061cc9ceda23a60bc537984daf2a061ce1.600x338.jpg?t=1783077147",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_209053061cc9ceda23a60bc537984daf2a061ce1.1920x1080.jpg?t=1783077147"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_209053061cc9ceda23a60bc537984daf2a061ce1.600x338.jpg?t=1797932135",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_209053061cc9ceda23a60bc537984daf2a061ce1.1920x1080.jpg?t=1797932135"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_34d6e81887d5b46d8f3e099f191ff7096dce70ba.600x338.jpg?t=1783077147",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_34d6e81887d5b46d8f3e099f191ff7096dce70ba.1920x1080.jpg?t=1783077147"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_34d6e81887d5b46d8f3e099f191ff7096dce70ba.600x338.jpg?t=1797932135",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_34d6e81887d5b46d8f3e099f191ff7096dce70ba.1920x1080.jpg?t=1797932135"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_a86af9e1ba0910d2d0827b655299ca5a7e997c22.600x338.jpg?t=1783077147",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_a86af9e1ba0910d2d0827b655299ca5a7e997c22.1920x1080.jpg?t=1783077147"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_a86af9e1ba0910d2d0827b655299ca5a7e997c22.600x338.jpg?t=1797932135",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/ss_a86af9e1ba0910d2d0827b655299ca5a7e997c22.1920x1080.jpg?t=1797932135"
     }
   ],
   "web": "https://greenhell-game.com/",
@@ -393,5 +393,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:59:34.858Z"
+  "consultado": "2026-12-23T13:53:08.615Z"
 }

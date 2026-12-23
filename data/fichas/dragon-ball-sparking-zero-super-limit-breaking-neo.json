@@ -27,15 +27,9 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 65,
-      "cantidad": 181,
+      "puntaje": 60,
+      "cantidad": 375,
       "url": "https://store.steampowered.com/app/4433900/"
-    },
-    {
-      "fuente": "Metacritic User Score",
-      "puntaje": 89,
-      "cantidad": 21,
-      "url": "https://metacritic.com/game/dragon-ball-sparking-zero-super-limit-breaking-neo/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
@@ -59,14 +53,14 @@
           "nombre": "DRAGON BALL: Sparking! ZERO - Super Limit-Breaking NEO"
         }
       ],
-      "usd": 27.99,
+      "usd": 19.59,
       "antes": 27.99,
-      "descuento": 0
+      "descuento": 30
     }
   ],
   "sueltos": {
     "4433900": {
-      "usd": 27.99,
+      "usd": 19.59,
       "gratis": false
     }
   },
@@ -268,5 +262,5 @@
   "igdbIntentado": true,
   "igdb": 375182,
   "v": 7,
-  "consultado": "2026-11-23T12:47:19.471Z"
+  "consultado": "2026-12-23T13:46:48.641Z"
 }

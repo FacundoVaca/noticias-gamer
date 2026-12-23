@@ -29,7 +29,7 @@
     {
       "fuente": "Steam",
       "puntaje": 81,
-      "cantidad": 35484,
+      "cantidad": 35951,
       "url": "https://store.steampowered.com/app/612880/"
     },
     {
@@ -41,25 +41,12 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 75,
-      "cantidad": 2174,
+      "cantidad": 2221,
       "url": "https://metacritic.com/game/wolfenstein-ii-the-new-colossus/user-reviews/?platform=pc"
     }
   ],
   "tipo": "juego",
   "ediciones": [
-    {
-      "packageid": "164072",
-      "nombre": "Wolfenstein II: The New Colossus",
-      "apps": [
-        {
-          "appid": "612880",
-          "nombre": "Wolfenstein II: The New Colossus"
-        }
-      ],
-      "usd": 23.99,
-      "antes": 23.99,
-      "descuento": 0
-    },
     {
       "packageid": "183036",
       "nombre": "Wolfenstein II: The New Colossus Digital Deluxe Edition",
@@ -73,18 +60,31 @@
           "nombre": "Wolfenstein II: The New Colossus"
         }
       ],
-      "usd": 35.99,
+      "usd": 2.87,
       "antes": 35.99,
-      "descuento": 0
+      "descuento": 92
+    },
+    {
+      "packageid": "164072",
+      "nombre": "Wolfenstein II: The New Colossus",
+      "apps": [
+        {
+          "appid": "612880",
+          "nombre": "Wolfenstein II: The New Colossus"
+        }
+      ],
+      "usd": 4.8,
+      "antes": 23.99,
+      "descuento": 80
     }
   ],
   "sueltos": {
     "612880": {
-      "usd": 23.99,
+      "usd": 2.87,
       "gratis": false
     },
     "650410": {
-      "usd": 14.99,
+      "usd": 2.87,
       "gratis": false
     }
   },
@@ -94,29 +94,29 @@
       "appid": "624620",
       "nombre": "Wolfenstein II: The Freedom Chronicles - Episode 1",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 2.39,
+      "descuento": 60
     },
     {
       "appid": "624621",
       "nombre": "Wolfenstein II: The Freedom Chronicles - Episode 2",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 2.39,
+      "descuento": 60
     },
     {
       "appid": "624622",
       "nombre": "Wolfenstein II: The Freedom Chronicles - Episode 3",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 2.39,
+      "descuento": 60
     },
     {
       "appid": "650410",
       "nombre": "Wolfenstein II: The Freedom Chronicles - Season Pass",
       "gratis": false,
-      "usd": 14.99,
-      "descuento": 0
+      "usd": 2.87,
+      "descuento": 92
     }
   ],
   "descripcion": "América, 1961. El asesinato del general nazi Calavera fue una victoria breve. Los nazis siguen dominando el mundo. Eres BJ Blazkowicz, alias \"Terror Billy\", miembro de la resistencia, azote del imperio nazi y última esperanza de la humanidad.",
@@ -355,5 +355,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T13:10:02.289Z"
+  "consultado": "2026-12-23T13:50:09.029Z"
 }

@@ -24,8 +24,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 66,
-      "cantidad": 274,
+      "puntaje": 67,
+      "cantidad": 305,
       "url": "https://store.steampowered.com/app/3875050/"
     },
     {
@@ -33,12 +33,6 @@
       "puntaje": 78,
       "cantidad": 4,
       "url": "https://metacritic.com/game/motogp-26/critic-reviews/?platform=pc"
-    },
-    {
-      "fuente": "Metacritic User Score",
-      "puntaje": 67,
-      "cantidad": 11,
-      "url": "https://metacritic.com/game/motogp-26/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
@@ -58,14 +52,14 @@
           "nombre": "MotoGP™26"
         }
       ],
-      "usd": 59.99,
+      "usd": 23.99,
       "antes": 59.99,
-      "descuento": 0
+      "descuento": 60
     }
   ],
   "sueltos": {
     "3875050": {
-      "usd": 59.99,
+      "usd": 23.99,
       "gratis": false
     }
   },
@@ -75,15 +69,15 @@
       "appid": "4332650",
       "nombre": "MotoGP™26 - Scorpion Helmet Pack",
       "gratis": false,
-      "usd": 0.99,
-      "descuento": 0
+      "usd": 0.49,
+      "descuento": 51
     },
     {
       "appid": "4332660",
       "nombre": "MotoGP™26 - HJC Helmet Pack",
       "gratis": false,
-      "usd": 0.99,
-      "descuento": 0
+      "usd": 0.49,
+      "descuento": 51
     }
   ],
   "descripcion": "Disfruta de una experiencia MotoGP™ con toda la emoción de la temporada oficial de 2026, una física renovada basada en un sistema de conducción nuevo adaptado a los pilotos, una Trayectoria más completa, valoraciones dinámicas de los pilotos y mucho más.",
@@ -323,5 +317,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T13:04:35.024Z"
+  "consultado": "2026-12-23T13:49:55.706Z"
 }

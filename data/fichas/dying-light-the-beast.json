@@ -2,38 +2,528 @@
   "clave": "dying light the beast",
   "fuentes": [
     "IsThereAnyDeal",
+    "Steam",
     "IGDB"
   ],
-  "itad": "0191710d-faea-717d-a2d1-6ec3951eaf4f",
-  "appid": null,
+  "itad": "019d2aa9-203c-7306-a681-237e427bc869",
+  "appid": "3008130",
   "lanzamiento": "2025-09-18",
   "desarrolladores": [
     "Techland"
   ],
   "editores": [
-    "Techland"
+    "Techland",
+    "Techland S.A.",
+    "Techland Publishing"
   ],
-  "etiquetas": [],
+  "etiquetas": [
+    "Zombies",
+    "Open World",
+    "Multiplayer",
+    "Parkour",
+    "Horror"
+  ],
   "resenas": [
     {
-      "fuente": "Metascore",
-      "puntaje": 79,
-      "cantidad": 80,
-      "url": "https://metacritic.com/game/dying-light-the-beast/critic-reviews/?platform=pc"
-    },
-    {
-      "fuente": "Metacritic User Score",
-      "puntaje": 81,
-      "cantidad": 1043,
-      "url": "https://metacritic.com/game/dying-light-the-beast/user-reviews/?platform=pc"
+      "fuente": "Steam",
+      "puntaje": 86,
+      "cantidad": 62701,
+      "url": "https://store.steampowered.com/app/3008130/"
     },
     {
       "fuente": "OpenCritic",
-      "puntaje": 81,
-      "cantidad": 130,
-      "url": "https://opencritic.com/game/18724/dying-light-the-beast"
+      "puntaje": 87,
+      "cantidad": 3,
+      "url": "https://opencritic.com/game/20374/dying-light-the-beast-restored-land"
     }
   ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1070051",
+      "nombre": "Dying Light: The Beast",
+      "apps": [
+        {
+          "appid": "3008130",
+          "nombre": "Dying Light: The Beast"
+        }
+      ],
+      "usd": 20.24,
+      "antes": 44.99,
+      "descuento": 55
+    },
+    {
+      "packageid": "1305353",
+      "nombre": "Dying Light: The Beast Deluxe Edition",
+      "apps": [
+        {
+          "appid": "3008130",
+          "nombre": "Dying Light: The Beast"
+        },
+        {
+          "appid": "3707650",
+          "nombre": "Dying Light: The Beast - Castor Woods Prepper Bundle"
+        },
+        {
+          "appid": "3707630",
+          "nombre": "Dying Light: The Beast - Castor Woods Tourist Map"
+        },
+        {
+          "appid": "3707620",
+          "nombre": "Dying Light: The Beast - Official Soundtrack"
+        },
+        {
+          "appid": "3707640",
+          "nombre": "Dying Light: The Beast - Wallpaper Pack"
+        }
+      ],
+      "usd": 23.39,
+      "antes": 51.99,
+      "descuento": 55
+    },
+    {
+      "packageid": "1574857",
+      "nombre": "Dying Light: The Beast Definitive Edition",
+      "apps": [
+        {
+          "appid": "3008130",
+          "nombre": "Dying Light: The Beast"
+        },
+        {
+          "appid": "4355450",
+          "nombre": "Dying Light: The Beast - Action Hero Essentials"
+        },
+        {
+          "appid": "3707650",
+          "nombre": "Dying Light: The Beast - Castor Woods Prepper Bundle"
+        },
+        {
+          "appid": "3707630",
+          "nombre": "Dying Light: The Beast - Castor Woods Tourist Map"
+        },
+        {
+          "appid": "4355480",
+          "nombre": "Dying Light: The Beast - Discharge Weapon Pack"
+        },
+        {
+          "appid": "4355470",
+          "nombre": "Dying Light: The Beast - Fire Lotus Weapon Pack"
+        },
+        {
+          "appid": "4355460",
+          "nombre": "Dying Light: The Beast - Hunter Essentials"
+        },
+        {
+          "appid": "3707620",
+          "nombre": "Dying Light: The Beast - Official Soundtrack"
+        },
+        {
+          "appid": "3707640",
+          "nombre": "Dying Light: The Beast - Wallpaper Pack"
+        }
+      ],
+      "usd": 30.37,
+      "antes": 67.49,
+      "descuento": 55
+    }
+  ],
+  "sueltos": {
+    "3008130": {
+      "usd": 20.24,
+      "gratis": false
+    },
+    "3707620": {
+      "usd": 23.39,
+      "gratis": false
+    },
+    "3707630": {
+      "usd": 23.39,
+      "gratis": false
+    },
+    "3707640": {
+      "usd": 23.39,
+      "gratis": false
+    },
+    "3707650": {
+      "usd": 23.39,
+      "gratis": false
+    },
+    "4355450": {
+      "usd": 5.6,
+      "gratis": false
+    },
+    "4355460": {
+      "usd": 5.6,
+      "gratis": false
+    },
+    "4355470": {
+      "usd": 2.8,
+      "gratis": false
+    },
+    "4355480": {
+      "usd": 2.8,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 12,
+  "dlcLista": [
+    {
+      "appid": "4537200",
+      "nombre": "Dying Light: The Beast Definitive Upgrade",
+      "gratis": false,
+      "usd": 12.36,
+      "descuento": 45
+    },
+    {
+      "appid": "5202030",
+      "nombre": "Immerse Gamepack Dying Light",
+      "gratis": false,
+      "usd": 14.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4355450",
+      "nombre": "Dying Light: The Beast - Action Hero Essentials",
+      "gratis": false,
+      "usd": 5.6,
+      "descuento": 20
+    },
+    {
+      "appid": "4355460",
+      "nombre": "Dying Light: The Beast - Hunter Essentials",
+      "gratis": false,
+      "usd": 5.6,
+      "descuento": 20
+    },
+    {
+      "appid": "4355470",
+      "nombre": "Dying Light: The Beast - Fire Lotus Weapon Pack",
+      "gratis": false,
+      "usd": 2.8,
+      "descuento": 20
+    },
+    {
+      "appid": "4355480",
+      "nombre": "Dying Light: The Beast - Discharge Weapon Pack",
+      "gratis": false,
+      "usd": 2.8,
+      "descuento": 20
+    },
+    {
+      "appid": "3707710",
+      "nombre": "Dying Light: The Beast Standard to Deluxe Upgrade",
+      "gratis": false,
+      "usd": 3.85,
+      "descuento": 45
+    },
+    {
+      "appid": "3592040",
+      "nombre": "Dying Light: The Beast - Hero Of Harran Bundle",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3707620",
+      "nombre": "Dying Light: The Beast - Official Soundtrack",
+      "gratis": false,
+      "usd": 23.39,
+      "descuento": 55
+    },
+    {
+      "appid": "3707630",
+      "nombre": "Dying Light: The Beast - Castor Woods Tourist Map",
+      "gratis": false,
+      "usd": 23.39,
+      "descuento": 55
+    },
+    {
+      "appid": "3707640",
+      "nombre": "Dying Light: The Beast - Wallpaper Pack",
+      "gratis": false,
+      "usd": 23.39,
+      "descuento": 55
+    },
+    {
+      "appid": "3707650",
+      "nombre": "Dying Light: The Beast - Castor Woods Prepper Bundle",
+      "gratis": false,
+      "usd": 23.39,
+      "descuento": 55
+    }
+  ],
+  "descripcion": "Eres Kyle Crane y buscas vengarte tras haber sufrido años de experimentos. Descubre un mundo abierto que mezcla la acción, la supervivencia y el terror mientras buscas a quien te convirtió en mitad bestia, mitad humano.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Rol"
+  ],
+  "lanzamientoTexto": "18 SEP 2025",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Dying Light: The Beast",
+  "acerca": [
+    [
+      "p",
+      "Eres Kyle Crane, y tras haber sido atrapado por el Barón y sufrir sus horribles experimentos durante años, consigues escapar. Pero las secuelas de ese horror permanecen. Estás a un paso de convertirte en un monstruo, ya que tienes ADN zombi aparte de humano. Apenas puedes controlar a la bestia que hay en tu interior, con todos los problemas que eso conlleva. Pero tendrás que aprender a controlarla si quieres vengarte del hombre que te hizo todo esto."
+    ],
+    [
+      "p",
+      "Dying Light: The Beast combina los géneros de acción y supervivencia en el mundo abierto del valle de Castor Woods, un lugar antaño precioso pero que ahora está hasta arriba de zombis en vez de turistas. Para acabar con quien te capturó, tendrás que formar alianzas frágiles y usar todas las opciones de combate y de movimiento que tienes a tu disposición."
+    ],
+    [
+      "p",
+      "Pero, ¡cuidado! En este sitio, cada paso es una lucha por la supervivencia y más aún al ponerse el sol, pues la tensión se dispara y los verdaderos horrores salen durante la noche."
+    ],
+    [
+      "p",
+      "Mitad Bestia, mitad superviviente"
+    ],
+    [
+      "p",
+      "Conviértete en Kyle Crane, un héroe único con el ADN de un superviviente... y el de una bestia. Alterna dos estilos de juego y enfréntate a un brutal conflicto interno entre tu parte humana y tu lado más bestial, hasta aceptar al fin el poder imparable que llevas dentro."
+    ],
+    [
+      "p",
+      "Brutalidad primitiva"
+    ],
+    [
+      "p",
+      "Lleva la crudeza del combate de Dying Light al extremo y sobrepasa los límites humanos de la brutalidad. Aplasta cráneos, corta cabezas y parte enemigos en dos mientras luchas por controlar los salvajes poderes bestiales de nuestro héroe, en constante evolución y alimentados por una rabia incontrolable."
+    ],
+    [
+      "p",
+      "Días seguros, noches horrendas"
+    ],
+    [
+      "p",
+      "El sello propio de la saga Dying Light: dos experiencias completamente diferentes de día y de noche que se unen para formar un todo inolvidable. Explora el entorno de día y siente la presión del paso del tiempo, pues cada segundo que pasa te acerca al atardecer. Cuando cae la noche, los horrores que la habitan solo te permitirán correr, esconderte o luchar por tu vida."
+    ],
+    [
+      "p",
+      "Domina los tejados, gobierna en los caminos"
+    ],
+    [
+      "p",
+      "Siente la adrenalina del mejor parkour en primera persona mientras saltas de azotea en azotea y superas cualquier obstáculo con un sistema de movimiento accesible para todos, pero quienes lo dominen podrán hacer virguerías con él. También puedes ponerte al volante de un vehículo todoterreno y arrasar con hordas de zombis. ¡Disfruta de una libertad de movimiento sin igual en un mundo abierto!"
+    ],
+    [
+      "p",
+      "Un apocalipsis zombi «precioso»"
+    ],
+    [
+      "p",
+      "Impresionantes gráficos de nueva generación dan vida a un apocalipsis zombi artesanal, donde cada detalle cuenta una historia de supervivencia. Piérdete en la majestuosidad del valle de Castor Woods, inspirado en los Alpes suizos, con sus diversos biomas: el pueblo turístico, la zona industrial, el parque nacional, los campos de cultivo, los pantanos, todos repletos de belleza... y decadencia."
+    ],
+    [
+      "p",
+      "Comparte la aventura"
+    ],
+    [
+      "p",
+      "Haz grupos de hasta 4 jugadores en modo cooperativo para hacer frente a los peligros de Castor Woods: podréis enfrentaros a cada batalla, descubrimiento y giro de los acontecimientos en compañía. Aprovechad el progreso compartido para completar la aventura codo con codo mientras lucháis contra enemigos despiadados, buscáis recursos y os salváis la vida unos a los otros."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Remote Play en TV",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 or newer"
+      ],
+      [
+        "Procesador",
+        "Intel i5-9600K / AMD Ryzen 5 3600"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce 1060 / AMD Radeon 5500 XT / Intel ARC A750"
+      ],
+      [
+        "Almacenamiento",
+        "70 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD Required"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 or newer"
+      ],
+      [
+        "Procesador",
+        "Intel i5-13400F / AMD Ryzen 7 7700"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce RTX 3070 TI / AMD Radeon 6750 XT / Intel ARC B580"
+      ],
+      [
+        "Almacenamiento",
+        "70 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "SSD Required"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/26ac72d16d3bdec63948f769f34446feba126cb9/ss_26ac72d16d3bdec63948f769f34446feba126cb9.600x338.jpg?t=1797517442",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/26ac72d16d3bdec63948f769f34446feba126cb9/ss_26ac72d16d3bdec63948f769f34446feba126cb9.1920x1080.jpg?t=1797517442"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/664fb0500ab6dfeb8378e90ae45ddcfc86a9d53b/ss_664fb0500ab6dfeb8378e90ae45ddcfc86a9d53b.600x338.jpg?t=1797517442",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/664fb0500ab6dfeb8378e90ae45ddcfc86a9d53b/ss_664fb0500ab6dfeb8378e90ae45ddcfc86a9d53b.1920x1080.jpg?t=1797517442"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/50a84a957ec4fcd627c75692fb50123bb6d799b3/ss_50a84a957ec4fcd627c75692fb50123bb6d799b3.600x338.jpg?t=1797517442",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/50a84a957ec4fcd627c75692fb50123bb6d799b3/ss_50a84a957ec4fcd627c75692fb50123bb6d799b3.1920x1080.jpg?t=1797517442"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/a470b06ba2d33e31f50f075efe3fabed1756ce70/ss_a470b06ba2d33e31f50f075efe3fabed1756ce70.600x338.jpg?t=1797517442",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/a470b06ba2d33e31f50f075efe3fabed1756ce70/ss_a470b06ba2d33e31f50f075efe3fabed1756ce70.1920x1080.jpg?t=1797517442"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/2b048ee561f5911b6b2bb207bda7519cec0e6766/ss_2b048ee561f5911b6b2bb207bda7519cec0e6766.600x338.jpg?t=1797517442",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/2b048ee561f5911b6b2bb207bda7519cec0e6766/ss_2b048ee561f5911b6b2bb207bda7519cec0e6766.1920x1080.jpg?t=1797517442"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/42517dcaa43cfe5c00eed3e63ae55a151a024bc8/ss_42517dcaa43cfe5c00eed3e63ae55a151a024bc8.600x338.jpg?t=1797517442",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/42517dcaa43cfe5c00eed3e63ae55a151a024bc8/ss_42517dcaa43cfe5c00eed3e63ae55a151a024bc8.1920x1080.jpg?t=1797517442"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/7e7088ae4652018a26b705294eb9455cda78eb1f/ss_7e7088ae4652018a26b705294eb9455cda78eb1f.600x338.jpg?t=1797517442",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/7e7088ae4652018a26b705294eb9455cda78eb1f/ss_7e7088ae4652018a26b705294eb9455cda78eb1f.1920x1080.jpg?t=1797517442"
+    }
+  ],
+  "web": "https://dyinglightgame.com/the-beast/pre-order?page_index=usps001110&amp;utm_medium=usps001110",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "This Game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence or Gore, General Mature Content",
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
   "igdb": 314252,
   "youtube": [
@@ -54,33 +544,6 @@
       "nombre": "Dev Diary"
     }
   ],
-  "capturas": [
-    {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctohj.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sctohj.jpg"
-    },
-    {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctohk.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sctohk.jpg"
-    },
-    {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctohl.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sctohl.jpg"
-    },
-    {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctohq.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sctohq.jpg"
-    },
-    {
-      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctogy.jpg",
-      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/sctogy.jpg"
-    }
-  ],
-  "generos": [
-    "Role-playing (RPG)",
-    "Adventure"
-  ],
-  "resumenEn": "Dying Light: The Beast Restored Land is a new enhanced version of the game that includes the base game, all previously released updates and the premiere Restored Land content in one package. This includes Legend Levels, New Game+, Ray Tracing, Nightmare Mode, dozens of new brutal finishers, hundreds of parkour and gameplay improvements, and numerous visual and audio enhancements - delivering new ways to experience the apocalypse.",
   "v": 7,
-  "consultado": "2026-11-23T12:49:28.751Z"
+  "consultado": "2026-12-23T13:48:36.337Z"
 }

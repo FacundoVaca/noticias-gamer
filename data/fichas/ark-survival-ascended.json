@@ -3,6 +3,7 @@
   "fuentes": [
     "IsThereAnyDeal",
     "Steam",
+    "Microsoft Store",
     "IGDB"
   ],
   "itad": "018d937f-7682-727c-91e4-4abbc012b5bb",
@@ -28,13 +29,13 @@
     {
       "fuente": "Steam",
       "puntaje": 60,
-      "cantidad": 109951,
+      "cantidad": 112571,
       "url": "https://store.steampowered.com/app/2399830/"
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 46,
-      "cantidad": 124,
+      "puntaje": 50,
+      "cantidad": 149,
       "url": "https://metacritic.com/game/ark-survival-ascended/user-reviews/?platform=pc"
     }
   ],
@@ -49,26 +50,19 @@
           "nombre": "ARK: Survival Ascended"
         }
       ],
-      "usd": 44.99,
+      "usd": 11.24,
       "antes": 44.99,
-      "descuento": 0
+      "descuento": 75
     }
   ],
   "sueltos": {
     "2399830": {
-      "usd": 44.99,
+      "usd": 11.24,
       "gratis": false
     }
   },
-  "dlcTotal": 20,
+  "dlcTotal": 22,
   "dlcLista": [
-    {
-      "appid": "4558480",
-      "nombre": "ARK Tides of Fortune",
-      "gratis": false,
-      "usd": 19.99,
-      "descuento": 0
-    },
     {
       "appid": "4558490",
       "nombre": "ARK: Dragontopia",
@@ -77,53 +71,60 @@
       "descuento": 0
     },
     {
+      "appid": "4558480",
+      "nombre": "ARK Tides of Fortune",
+      "gratis": false,
+      "usd": 15.99,
+      "descuento": 20
+    },
+    {
       "appid": "3720100",
       "nombre": "ARK: Lost Colony Expansion Pass",
       "gratis": false,
-      "usd": 29.99,
-      "descuento": 0
+      "usd": 14.99,
+      "descuento": 50
     },
     {
       "appid": "2881150",
       "nombre": "ARK: Bob's Tall Tales",
       "gratis": false,
-      "usd": 29.99,
-      "descuento": 0
+      "usd": 9.89,
+      "descuento": 67
     },
     {
       "appid": "3483400",
       "nombre": "ARK: Astraeos",
       "gratis": false,
-      "usd": 14.99,
-      "descuento": 0
+      "usd": 4.94,
+      "descuento": 67
     },
     {
       "appid": "4558510",
       "nombre": "ARK Fantastic Tames Season 1",
       "gratis": false,
-      "usd": 9.99,
-      "descuento": 0
+      "usd": 7.99,
+      "descuento": 20
     },
     {
       "appid": "3282470",
       "nombre": "ARK Fantastic Tames - Dreadmare",
       "gratis": false,
-      "usd": 4.99,
-      "descuento": 0
+      "usd": 1.64,
+      "descuento": 67
     },
     {
       "appid": "2972680",
       "nombre": "ARK Fantastic Tames - Pyromane",
       "gratis": false,
-      "usd": 4.99,
-      "descuento": 0
+      "usd": 1.64,
+      "descuento": 67
     },
     {
       "appid": "3571730",
       "nombre": "ARK Animated Series 109-Costumes Pack",
       "gratis": false,
-      "usd": 14.99,
-      "descuento": 0
+      "usd": 4.94,
+      "descuento": 67
     },
     {
       "appid": "3583650",
@@ -189,6 +190,13 @@
       "descuento": 0
     },
     {
+      "appid": "4274570",
+      "nombre": "ARK: Dragontopia Soundtrack",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
       "appid": "4274580",
       "nombre": "ARK: Lost Colony Original Soundtrack",
       "gratis": false,
@@ -200,6 +208,13 @@
       "nombre": "ARK: Genesis Ascended Part 1",
       "gratis": true,
       "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "5524540",
+      "nombre": "ARK Galaxy Wars",
+      "gratis": false,
+      "usd": 19.99,
       "descuento": 0
     }
   ],
@@ -428,36 +443,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_44f74e86ebd6620a4f0a1f3f8ea97f73dc215e69.600x338.jpg?t=1793226168",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_44f74e86ebd6620a4f0a1f3f8ea97f73dc215e69.1920x1080.jpg?t=1793226168"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_44f74e86ebd6620a4f0a1f3f8ea97f73dc215e69.600x338.jpg?t=1797457053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_44f74e86ebd6620a4f0a1f3f8ea97f73dc215e69.1920x1080.jpg?t=1797457053"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_65c0de5ced28281764990a299eb3926629b2863e.600x338.jpg?t=1793226168",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_65c0de5ced28281764990a299eb3926629b2863e.1920x1080.jpg?t=1793226168"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_65c0de5ced28281764990a299eb3926629b2863e.600x338.jpg?t=1797457053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_65c0de5ced28281764990a299eb3926629b2863e.1920x1080.jpg?t=1797457053"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_0ce49e629369dbf9e8fba324667167568c05c66f.600x338.jpg?t=1793226168",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_0ce49e629369dbf9e8fba324667167568c05c66f.1920x1080.jpg?t=1793226168"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_0ce49e629369dbf9e8fba324667167568c05c66f.600x338.jpg?t=1797457053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_0ce49e629369dbf9e8fba324667167568c05c66f.1920x1080.jpg?t=1797457053"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_63a6ea13596a948b7873ed6de4fd4d01f9cbe57b.600x338.jpg?t=1793226168",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_63a6ea13596a948b7873ed6de4fd4d01f9cbe57b.1920x1080.jpg?t=1793226168"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_63a6ea13596a948b7873ed6de4fd4d01f9cbe57b.600x338.jpg?t=1797457053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_63a6ea13596a948b7873ed6de4fd4d01f9cbe57b.1920x1080.jpg?t=1797457053"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_37b5cb9485658f91b856a0714a8cbdc69f1802b1.600x338.jpg?t=1793226168",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_37b5cb9485658f91b856a0714a8cbdc69f1802b1.1920x1080.jpg?t=1793226168"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_37b5cb9485658f91b856a0714a8cbdc69f1802b1.600x338.jpg?t=1797457053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_37b5cb9485658f91b856a0714a8cbdc69f1802b1.1920x1080.jpg?t=1797457053"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_f9e156d2b818d808c65476997283b5da8be8324f.600x338.jpg?t=1793226168",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_f9e156d2b818d808c65476997283b5da8be8324f.1920x1080.jpg?t=1793226168"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_f9e156d2b818d808c65476997283b5da8be8324f.600x338.jpg?t=1797457053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_f9e156d2b818d808c65476997283b5da8be8324f.1920x1080.jpg?t=1797457053"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_b3f20fcdde1cd0254fca51b342b27bff3d46e031.600x338.jpg?t=1793226168",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_b3f20fcdde1cd0254fca51b342b27bff3d46e031.1920x1080.jpg?t=1793226168"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_b3f20fcdde1cd0254fca51b342b27bff3d46e031.600x338.jpg?t=1797457053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_b3f20fcdde1cd0254fca51b342b27bff3d46e031.1920x1080.jpg?t=1797457053"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_605387fbf8257c111978ed900f3346ef350fc236.600x338.jpg?t=1793226168",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_605387fbf8257c111978ed900f3346ef350fc236.1920x1080.jpg?t=1793226168"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_605387fbf8257c111978ed900f3346ef350fc236.600x338.jpg?t=1797457053",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_605387fbf8257c111978ed900f3346ef350fc236.1920x1080.jpg?t=1797457053"
     }
   ],
   "web": "http://www.playark.com",
@@ -465,6 +480,14 @@
     "Windows"
   ],
   "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 2.7,
+    "cantidad": 21137,
+    "escala": 5
+  },
+  "xbox": "9P33VJGVPHVP",
   "igdbIntentado": true,
   "igdb": 250509,
   "youtube": [
@@ -478,5 +501,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T12:46:52.706Z"
+  "consultado": "2026-12-23T13:46:11.479Z"
 }
