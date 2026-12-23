@@ -23,13 +23,13 @@
     "Looter Shooter",
     "Open World",
     "PvE",
-    "Loot"
+    "Co-op"
   ],
   "resenas": [
     {
       "fuente": "Steam",
       "puntaje": 59,
-      "cantidad": 59541,
+      "cantidad": 60071,
       "url": "https://store.steampowered.com/app/1285190/"
     },
     {
@@ -41,7 +41,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 48,
-      "cantidad": 951,
+      "cantidad": 1002,
       "url": "https://metacritic.com/game/borderlands-4/user-reviews/?platform=pc"
     },
     {
@@ -54,19 +54,6 @@
   "tipo": "juego",
   "ediciones": [
     {
-      "packageid": "1278740",
-      "nombre": "Borderlands 4 Edición Deluxe",
-      "apps": [
-        {
-          "appid": "1285190",
-          "nombre": "Borderlands 4"
-        }
-      ],
-      "usd": 49.99,
-      "antes": 99.99,
-      "descuento": 50
-    },
-    {
       "packageid": "447947",
       "nombre": "Borderlands 4",
       "apps": [
@@ -75,9 +62,22 @@
           "nombre": "Borderlands 4"
         }
       ],
-      "usd": 69.99,
+      "usd": 23.09,
       "antes": 69.99,
-      "descuento": 0
+      "descuento": 67
+    },
+    {
+      "packageid": "1278740",
+      "nombre": "Borderlands 4 Edición Deluxe",
+      "apps": [
+        {
+          "appid": "1285190",
+          "nombre": "Borderlands 4"
+        }
+      ],
+      "usd": 32.99,
+      "antes": 99.99,
+      "descuento": 67
     },
     {
       "packageid": "1278742",
@@ -88,14 +88,14 @@
           "nombre": "Borderlands 4"
         }
       ],
-      "usd": 129.99,
+      "usd": 42.89,
       "antes": 129.99,
-      "descuento": 0
+      "descuento": 67
     }
   ],
   "sueltos": {
     "1285190": {
-      "usd": 49.99,
+      "usd": 23.09,
       "gratis": false
     }
   },
@@ -112,29 +112,29 @@
       "appid": "4627500",
       "nombre": "Borderlands®4 - Desamor la hacker",
       "gratis": false,
-      "usd": 9.99,
-      "descuento": 0
+      "usd": 6.99,
+      "descuento": 30
     },
     {
       "appid": "4627490",
       "nombre": "Borderlands®4 - P4RNÉ el Granuja",
       "gratis": false,
-      "usd": 9.99,
-      "descuento": 0
+      "usd": 6.99,
+      "descuento": 30
     },
     {
       "appid": "3802450",
       "nombre": "Borderlands®4 - Pack Historia 1: Mad Ellie y la Cámara de los Condenados",
       "gratis": false,
-      "usd": 19.99,
-      "descuento": 0
+      "usd": 13.99,
+      "descuento": 30
     },
     {
       "appid": "3802460",
       "nombre": "Borderlands®4 - Pack Historia 2: FL4K y las Últimas Vacaciones",
       "gratis": false,
-      "usd": 19.99,
-      "descuento": 0
+      "usd": 13.99,
+      "descuento": 30
     },
     {
       "appid": "3829670",
@@ -147,78 +147,78 @@
       "appid": "3802420",
       "nombre": "Borderlands®4 - Pack Lote de recompensas 2: La Leyenda del Demonio de Piedra",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 4.19,
+      "descuento": 30
     },
     {
       "appid": "4598000",
       "nombre": "Borderlands®4 - Pack Lote de recompensas 3: Un Zane por el que matar",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 4.19,
+      "descuento": 30
     },
     {
       "appid": "4614350",
       "nombre": "Borderlands®4 - Pack Lote de recompensas 4: Fusiles y adquisiciones",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 4.19,
+      "descuento": 30
     },
     {
       "appid": "4614370",
       "nombre": "Borderlands®4 - Pack Lote de recompensas 5: Amara y las sombras viles",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 4.19,
+      "descuento": 30
     },
     {
       "appid": "4602020",
       "nombre": "Borderlands®4 - Lote de recompensas 2: tarjeta de la Cámara 2",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 4.19,
+      "descuento": 30
     },
     {
       "appid": "4598010",
       "nombre": "Borderlands®4 - Pack Lote de recompensas 3: tarjeta de la cámara 3",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 4.19,
+      "descuento": 30
     },
     {
       "appid": "4614360",
       "nombre": "Borderlands®4 - Pack Lote de recompensas 4: tarjeta de la cámara 4",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 4.19,
+      "descuento": 30
     },
     {
       "appid": "4614380",
       "nombre": "Borderlands®4 - Pack Lote de recompensas 5: tarjeta de la Cámara 5",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 4.19,
+      "descuento": 30
     },
     {
       "appid": "3802360",
       "nombre": "Borderlands®4: Modelo de arma Firehawk's Fury",
       "gratis": false,
-      "usd": 4.99,
-      "descuento": 0
+      "usd": 3.49,
+      "descuento": 30
     },
     {
       "appid": "3802370",
       "nombre": "Borderlands®4: Pack Ornate Order",
       "gratis": false,
-      "usd": 9.99,
-      "descuento": 0
+      "usd": 6.99,
+      "descuento": 30
     },
     {
       "appid": "2013850",
       "nombre": "Borderlands®4: Pack Gilded Glory",
       "gratis": false,
-      "usd": 9.99,
-      "descuento": 0
+      "usd": 6.99,
+      "descuento": 30
     }
   ],
   "descripcion": "Borderlands 4 es un shooter de botín cargado de caos, repleto de miles de millones de armas, enemigos letales y una intensa acción cooperativa. Juega como uno de nuestros cuatro nuevos buscacámaras más chungos y escápate de un misterioso planeta oculto.",
@@ -416,39 +416,39 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/9e2b137a204b18b38ad65966b334e164338f1188/ss_9e2b137a204b18b38ad65966b334e164338f1188.600x338.jpg?t=1795201629",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/9e2b137a204b18b38ad65966b334e164338f1188/ss_9e2b137a204b18b38ad65966b334e164338f1188.1920x1080.jpg?t=1795201629"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/9e2b137a204b18b38ad65966b334e164338f1188/ss_9e2b137a204b18b38ad65966b334e164338f1188.600x338.jpg?t=1795638417",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/9e2b137a204b18b38ad65966b334e164338f1188/ss_9e2b137a204b18b38ad65966b334e164338f1188.1920x1080.jpg?t=1795638417"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/fddecc4fa3cba9f54584eab765e13c8f660e06f5/ss_fddecc4fa3cba9f54584eab765e13c8f660e06f5.600x338.jpg?t=1795201629",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/fddecc4fa3cba9f54584eab765e13c8f660e06f5/ss_fddecc4fa3cba9f54584eab765e13c8f660e06f5.1920x1080.jpg?t=1795201629"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/fddecc4fa3cba9f54584eab765e13c8f660e06f5/ss_fddecc4fa3cba9f54584eab765e13c8f660e06f5.600x338.jpg?t=1795638417",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/fddecc4fa3cba9f54584eab765e13c8f660e06f5/ss_fddecc4fa3cba9f54584eab765e13c8f660e06f5.1920x1080.jpg?t=1795638417"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/a0edeca7c1fbfd7cfa4419aa49d9787eabff09a6/ss_a0edeca7c1fbfd7cfa4419aa49d9787eabff09a6.600x338.jpg?t=1795201629",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/a0edeca7c1fbfd7cfa4419aa49d9787eabff09a6/ss_a0edeca7c1fbfd7cfa4419aa49d9787eabff09a6.1920x1080.jpg?t=1795201629"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/a0edeca7c1fbfd7cfa4419aa49d9787eabff09a6/ss_a0edeca7c1fbfd7cfa4419aa49d9787eabff09a6.600x338.jpg?t=1795638417",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/a0edeca7c1fbfd7cfa4419aa49d9787eabff09a6/ss_a0edeca7c1fbfd7cfa4419aa49d9787eabff09a6.1920x1080.jpg?t=1795638417"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/fd5e457944165fe16d80bed69726ab66fe9b5e29/ss_fd5e457944165fe16d80bed69726ab66fe9b5e29.600x338.jpg?t=1795201629",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/fd5e457944165fe16d80bed69726ab66fe9b5e29/ss_fd5e457944165fe16d80bed69726ab66fe9b5e29.1920x1080.jpg?t=1795201629"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/fd5e457944165fe16d80bed69726ab66fe9b5e29/ss_fd5e457944165fe16d80bed69726ab66fe9b5e29.600x338.jpg?t=1795638417",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/fd5e457944165fe16d80bed69726ab66fe9b5e29/ss_fd5e457944165fe16d80bed69726ab66fe9b5e29.1920x1080.jpg?t=1795638417"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/8fceeab16cf2ee08708eda429b21c6923da440e7/ss_8fceeab16cf2ee08708eda429b21c6923da440e7.600x338.jpg?t=1795201629",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/8fceeab16cf2ee08708eda429b21c6923da440e7/ss_8fceeab16cf2ee08708eda429b21c6923da440e7.1920x1080.jpg?t=1795201629"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/8fceeab16cf2ee08708eda429b21c6923da440e7/ss_8fceeab16cf2ee08708eda429b21c6923da440e7.600x338.jpg?t=1795638417",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/8fceeab16cf2ee08708eda429b21c6923da440e7/ss_8fceeab16cf2ee08708eda429b21c6923da440e7.1920x1080.jpg?t=1795638417"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/6ba305da89282ad488e2574d9826da8d9f19cc65/ss_6ba305da89282ad488e2574d9826da8d9f19cc65.600x338.jpg?t=1795201629",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/6ba305da89282ad488e2574d9826da8d9f19cc65/ss_6ba305da89282ad488e2574d9826da8d9f19cc65.1920x1080.jpg?t=1795201629"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/6ba305da89282ad488e2574d9826da8d9f19cc65/ss_6ba305da89282ad488e2574d9826da8d9f19cc65.600x338.jpg?t=1795638417",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/6ba305da89282ad488e2574d9826da8d9f19cc65/ss_6ba305da89282ad488e2574d9826da8d9f19cc65.1920x1080.jpg?t=1795638417"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/839e42450db5a80971c093ff81b3798f7a7b0dc3/ss_839e42450db5a80971c093ff81b3798f7a7b0dc3.600x338.jpg?t=1795201629",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/839e42450db5a80971c093ff81b3798f7a7b0dc3/ss_839e42450db5a80971c093ff81b3798f7a7b0dc3.1920x1080.jpg?t=1795201629"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/839e42450db5a80971c093ff81b3798f7a7b0dc3/ss_839e42450db5a80971c093ff81b3798f7a7b0dc3.600x338.jpg?t=1795638417",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/839e42450db5a80971c093ff81b3798f7a7b0dc3/ss_839e42450db5a80971c093ff81b3798f7a7b0dc3.1920x1080.jpg?t=1795638417"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/c060cefe57946268eec12d02ccbac8ae6eea50ab/ss_c060cefe57946268eec12d02ccbac8ae6eea50ab.600x338.jpg?t=1795201629",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/c060cefe57946268eec12d02ccbac8ae6eea50ab/ss_c060cefe57946268eec12d02ccbac8ae6eea50ab.1920x1080.jpg?t=1795201629"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/c060cefe57946268eec12d02ccbac8ae6eea50ab/ss_c060cefe57946268eec12d02ccbac8ae6eea50ab.600x338.jpg?t=1795638417",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/c060cefe57946268eec12d02ccbac8ae6eea50ab/ss_c060cefe57946268eec12d02ccbac8ae6eea50ab.1920x1080.jpg?t=1795638417"
     }
   ],
-  "web": "https://borderlands.2k.com/",
+  "web": "https://2k.com/games/borderlands/",
   "sistemas": [
     "Windows"
   ],
@@ -475,5 +475,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:52:32.323Z"
+  "consultado": "2026-12-23T07:51:02.333Z"
 }

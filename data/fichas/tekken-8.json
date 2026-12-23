@@ -33,7 +33,7 @@
     {
       "fuente": "Steam",
       "puntaje": 56,
-      "cantidad": 46825,
+      "cantidad": 47364,
       "url": "https://store.steampowered.com/app/1778820/"
     },
     {
@@ -45,7 +45,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 74,
-      "cantidad": 1322,
+      "cantidad": 1388,
       "url": "https://metacritic.com/game/tekken-8/user-reviews/?platform=pc"
     },
     {
@@ -58,6 +58,19 @@
   "tipo": "juego",
   "ediciones": [
     {
+      "packageid": "912716",
+      "nombre": "TEKKEN 8",
+      "apps": [
+        {
+          "appid": "1778820",
+          "nombre": "TEKKEN 8"
+        }
+      ],
+      "usd": 19.19,
+      "antes": 31.99,
+      "descuento": 40
+    },
+    {
       "packageid": "1262248",
       "nombre": "TEKKEN 8 Advanced Edition",
       "apps": [
@@ -69,19 +82,6 @@
       "usd": 21.99,
       "antes": 39.99,
       "descuento": 45
-    },
-    {
-      "packageid": "912716",
-      "nombre": "TEKKEN 8",
-      "apps": [
-        {
-          "appid": "1778820",
-          "nombre": "TEKKEN 8"
-        }
-      ],
-      "usd": 31.99,
-      "antes": 31.99,
-      "descuento": 0
     },
     {
       "packageid": "1262249",
@@ -105,14 +105,14 @@
           "nombre": "TEKKEN 8"
         }
       ],
-      "usd": 71.99,
+      "usd": 50.39,
       "antes": 71.99,
-      "descuento": 0
+      "descuento": 30
     }
   ],
   "sueltos": {
     "1778820": {
-      "usd": 21.99,
+      "usd": 19.19,
       "gratis": false
     }
   },
@@ -150,15 +150,15 @@
       "appid": "3417270",
       "nombre": "TEKKEN 8: Pase de personajes y escenarios de la temporada 2",
       "gratis": false,
-      "usd": 31.99,
-      "descuento": 0
+      "usd": 28.79,
+      "descuento": 10
     },
     {
       "appid": "3417250",
       "nombre": "TEKKEN 8: Pase de personajes de la temporada 2",
       "gratis": false,
-      "usd": 23.99,
-      "descuento": 0
+      "usd": 21.59,
+      "descuento": 10
     },
     {
       "appid": "4001560",
@@ -185,8 +185,8 @@
       "appid": "3564540",
       "nombre": "TEKKEN 8 - Fahkumram",
       "gratis": false,
-      "usd": 6.39,
-      "descuento": 0
+      "usd": 4.79,
+      "descuento": 25
     },
     {
       "appid": "3564550",
@@ -199,43 +199,43 @@
       "appid": "3417000",
       "nombre": "TEKKEN 8 - Anna Williams",
       "gratis": false,
-      "usd": 6.39,
-      "descuento": 0
+      "usd": 4.79,
+      "descuento": 25
     },
     {
       "appid": "3417240",
       "nombre": "TEKKEN 8: Pase de personajes y escenarios de la temporada 1",
       "gratis": false,
-      "usd": 31.99,
-      "descuento": 0
+      "usd": 23.99,
+      "descuento": 25
     },
     {
       "appid": "3417230",
       "nombre": "TEKKEN 8: Pase de personajes de la temporada 1",
       "gratis": false,
-      "usd": 23.99,
-      "descuento": 0
+      "usd": 15.83,
+      "descuento": 34
     },
     {
       "appid": "2732280",
       "nombre": "TEKKEN 8 - Eddy Gordo",
       "gratis": false,
-      "usd": 6.39,
-      "descuento": 0
+      "usd": 4.79,
+      "descuento": 25
     },
     {
       "appid": "2891170",
       "nombre": "TEKKEN 8 - Lidia Sobieska",
       "gratis": false,
-      "usd": 6.39,
-      "descuento": 0
+      "usd": 4.79,
+      "descuento": 25
     },
     {
       "appid": "3024980",
       "nombre": "TEKKEN 8 - Heihachi Mishima",
       "gratis": false,
-      "usd": 6.39,
-      "descuento": 0
+      "usd": 4.79,
+      "descuento": 25
     },
     {
       "appid": "3303020",
@@ -561,5 +561,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:53:11.808Z"
+  "consultado": "2026-12-23T07:53:32.109Z"
 }

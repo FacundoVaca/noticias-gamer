@@ -38,7 +38,7 @@
     {
       "fuente": "Steam",
       "puntaje": 86,
-      "cantidad": 277852,
+      "cantidad": 278665,
       "url": "https://store.steampowered.com/app/289070/"
     },
     {
@@ -50,7 +50,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 73,
-      "cantidad": 2403,
+      "cantidad": 2453,
       "url": "https://metacritic.com/game/sid-meiers-civilization-vi/user-reviews/?platform=pc"
     },
     {
@@ -85,6 +85,20 @@
   "dlcTotal": 10,
   "dlcLista": [
     {
+      "appid": "947510",
+      "nombre": "Sid Meier's Civilization® VI: Gathering Storm",
+      "gratis": false,
+      "usd": 9.99,
+      "descuento": 75
+    },
+    {
+      "appid": "645402",
+      "nombre": "Sid Meier’s Civilization® VI: Rise and Fall",
+      "gratis": false,
+      "usd": 9.89,
+      "descuento": 67
+    },
+    {
       "appid": "2158250",
       "nombre": "Pase de líder de Civilization VI",
       "gratis": false,
@@ -99,60 +113,46 @@
       "descuento": 0
     },
     {
-      "appid": "947510",
-      "nombre": "Sid Meier's Civilization® VI: Gathering Storm",
-      "gratis": false,
-      "usd": 39.99,
-      "descuento": 0
-    },
-    {
-      "appid": "645402",
-      "nombre": "Sid Meier’s Civilization® VI: Rise and Fall",
-      "gratis": false,
-      "usd": 29.99,
-      "descuento": 0
-    },
-    {
       "appid": "1478300",
       "nombre": "Sid Meier's Civilization® VI: Portugal Pack",
       "gratis": false,
-      "usd": 4.49,
-      "descuento": 10
+      "usd": 4.99,
+      "descuento": 0
     },
     {
       "appid": "1436950",
       "nombre": "Sid Meier's Civilization® VI: Vietnam & Kublai Khan Pack",
       "gratis": false,
-      "usd": 8.09,
-      "descuento": 10
+      "usd": 8.99,
+      "descuento": 0
     },
     {
       "appid": "1388850",
       "nombre": "Sid Meier's Civilization® VI: Babylon Pack",
       "gratis": false,
-      "usd": 4.49,
-      "descuento": 10
+      "usd": 4.99,
+      "descuento": 0
     },
     {
       "appid": "1284470",
       "nombre": "Sid Meier's Civilization® VI: Byzantium & Gaul Pack",
       "gratis": false,
-      "usd": 8.09,
-      "descuento": 10
+      "usd": 8.99,
+      "descuento": 0
     },
     {
       "appid": "1270540",
       "nombre": "Sid Meier's Civilization® VI: Ethiopia Pack",
       "gratis": false,
-      "usd": 4.49,
-      "descuento": 10
+      "usd": 4.99,
+      "descuento": 0
     },
     {
       "appid": "1253990",
       "nombre": "Sid Meier's Civilization® VI: Maya & Gran Colombia Pack",
       "gratis": false,
-      "usd": 8.09,
-      "descuento": 10
+      "usd": 8.99,
+      "descuento": 0
     }
   ],
   "descripcion": "Expande tu imperio, haz avanzar tu cultura y enfréntate a los mejores líderes de la historia. ¿Podrá tu civilización superar la prueba del tiempo?",
@@ -218,11 +218,11 @@
     "Pantalla partida/compartida",
     "Multijugador multiplataforma",
     "Logros de Steam",
+    "Compat. total con mando",
     "Cromos de Steam",
     "Steam Workshop",
     "Compras dentro de la aplicación",
-    "Notificaciones de turnos de Steam",
-    "Remote Play en tableta"
+    "Tamaño del texto ajustable"
   ],
   "idiomas": [
     {
@@ -362,36 +362,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_12cc6e1f4084de5bc0f66bfdbe3aaf3e59388b53.600x338.jpg?t=1792718069",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_12cc6e1f4084de5bc0f66bfdbe3aaf3e59388b53.1920x1080.jpg?t=1792718069"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_12cc6e1f4084de5bc0f66bfdbe3aaf3e59388b53.600x338.jpg?t=1797456354",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_12cc6e1f4084de5bc0f66bfdbe3aaf3e59388b53.1920x1080.jpg?t=1797456354"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_6c4a3cfb61f1a9677cf2ac549c2816a4e651f741.600x338.jpg?t=1792718069",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_6c4a3cfb61f1a9677cf2ac549c2816a4e651f741.1920x1080.jpg?t=1792718069"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_6c4a3cfb61f1a9677cf2ac549c2816a4e651f741.600x338.jpg?t=1797456354",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_6c4a3cfb61f1a9677cf2ac549c2816a4e651f741.1920x1080.jpg?t=1797456354"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_b2bf12299c38214fe520af0f724a6349d17ed330.600x338.jpg?t=1792718069",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_b2bf12299c38214fe520af0f724a6349d17ed330.1920x1080.jpg?t=1792718069"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_b2bf12299c38214fe520af0f724a6349d17ed330.600x338.jpg?t=1797456354",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_b2bf12299c38214fe520af0f724a6349d17ed330.1920x1080.jpg?t=1797456354"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_7f598198526afc260d939a98af4d76d95f5349e4.600x338.jpg?t=1792718069",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_7f598198526afc260d939a98af4d76d95f5349e4.1920x1080.jpg?t=1792718069"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_7f598198526afc260d939a98af4d76d95f5349e4.600x338.jpg?t=1797456354",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_7f598198526afc260d939a98af4d76d95f5349e4.1920x1080.jpg?t=1797456354"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_7ca34ff8ae81fb10ddc540187e2e21d1b8e1dfe9.600x338.jpg?t=1792718069",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_7ca34ff8ae81fb10ddc540187e2e21d1b8e1dfe9.1920x1080.jpg?t=1792718069"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_7ca34ff8ae81fb10ddc540187e2e21d1b8e1dfe9.600x338.jpg?t=1797456354",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_7ca34ff8ae81fb10ddc540187e2e21d1b8e1dfe9.1920x1080.jpg?t=1797456354"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_36c63ebeb006b246cb740fdafeb41bb20e3b330d.600x338.jpg?t=1792718069",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_36c63ebeb006b246cb740fdafeb41bb20e3b330d.1920x1080.jpg?t=1792718069"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_36c63ebeb006b246cb740fdafeb41bb20e3b330d.600x338.jpg?t=1797456354",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_36c63ebeb006b246cb740fdafeb41bb20e3b330d.1920x1080.jpg?t=1797456354"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_cf53258cb8c4d283e52cf8dce3edf8656f83adc6.600x338.jpg?t=1792718069",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_cf53258cb8c4d283e52cf8dce3edf8656f83adc6.1920x1080.jpg?t=1792718069"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_cf53258cb8c4d283e52cf8dce3edf8656f83adc6.600x338.jpg?t=1797456354",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_cf53258cb8c4d283e52cf8dce3edf8656f83adc6.1920x1080.jpg?t=1797456354"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_f501156a69223131ee8b12452f3003698334e964.600x338.jpg?t=1792718069",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_f501156a69223131ee8b12452f3003698334e964.1920x1080.jpg?t=1792718069"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_f501156a69223131ee8b12452f3003698334e964.600x338.jpg?t=1797456354",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_f501156a69223131ee8b12452f3003698334e964.1920x1080.jpg?t=1797456354"
     }
   ],
   "web": "http://www.civilization.com/",
@@ -400,6 +400,7 @@
     "macOS",
     "Linux"
   ],
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
   "igdb": 19130,
   "youtube": [
@@ -421,5 +422,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:49:30.857Z"
+  "consultado": "2026-12-23T07:53:23.673Z"
 }

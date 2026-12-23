@@ -26,8 +26,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 81,
-      "cantidad": 45661,
+      "puntaje": 82,
+      "cantidad": 48153,
       "url": "https://store.steampowered.com/app/3065800/"
     },
     {
@@ -38,19 +38,32 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 56,
-      "cantidad": 1491,
+      "puntaje": 57,
+      "cantidad": 1563,
       "url": "https://metacritic.com/game/marathon/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
       "puntaje": 81,
-      "cantidad": 135,
+      "cantidad": 136,
       "url": "https://opencritic.com/game/20182/marathon"
     }
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "1501379",
+      "nombre": "Marathon",
+      "apps": [
+        {
+          "appid": "3065800",
+          "nombre": "Marathon"
+        }
+      ],
+      "usd": 13.99,
+      "antes": 27.99,
+      "descuento": 50
+    },
     {
       "packageid": "1501378",
       "nombre": "Marathon Edición Deluxe",
@@ -63,32 +76,19 @@
       "usd": 18.89,
       "antes": 41.99,
       "descuento": 55
-    },
-    {
-      "packageid": "1501379",
-      "nombre": "Marathon",
-      "apps": [
-        {
-          "appid": "3065800",
-          "nombre": "Marathon"
-        }
-      ],
-      "usd": 27.99,
-      "antes": 27.99,
-      "descuento": 0
     }
   ],
   "sueltos": {
     "3065800": {
-      "usd": 18.89,
+      "usd": 13.99,
       "gratis": false
     }
   },
   "dlcTotal": 3,
   "dlcLista": [
     {
-      "appid": "4623170",
-      "nombre": "Marathon: Lote de LUX de temporada Diversión//Policía",
+      "appid": "4918450",
+      "nombre": "Lote de LUX de Marathon – Poli [Destrucción]",
       "gratis": false,
       "usd": 9.99,
       "descuento": 0
@@ -108,7 +108,7 @@
       "descuento": 0
     }
   ],
-  "descripcion": "Explora la colonia perdida de Tau Ceti IV saqueando botín de gran valor en un shooter de supervivencia de alto riesgo en primera persona de los creadores de Halo y Destiny.",
+  "descripcion": "Un mundo alienígena. Descarga tu consciencia en un armazón biocibernético en el shooter de ciencia ficción multijugador de Bungie. Enfréntate a las amenazas de Tau Ceti IV en brigada o en solitario. Con cada carrera, llegarás más lejos que tu último cuerpo.",
   "generos": [
     "Acción"
   ],
@@ -119,71 +119,107 @@
   "acerca": [
     [
       "p",
-      "Infíltrate en el oscuro mundo de ciencia ficción de Marathon lleno de jugadores rivales, fuerzas enemigas y peligros impredecibles. Explora sus mapas en solitario o con una brigada, luego lucha por exfiltrarte en combates de PvP y PvE tensos y de alto riesgo."
+      "Un shooter multijugador ambientado en los confines de la humanidad en el que mercenarios biocibernéticos luchan, exploran e intentan sobrevivir a las amenazas cósmicas de Tau Ceti IV."
+    ],
+    [
+      "p",
+      "Los jugadores habitan armazones cibernéticos y se enfrentan a desafíos cada vez más difíciles. Tanto en brigadas como en solitario, y en PvE, PvP o PvPvE, cada carrera los fortalece. Cuanto más lejos llegan, más difíciles son de detener."
     ],
     [
       "h",
-      "SOBREVIVE Y PROSPERA"
+      "TU ESTRATEGIA, TU ARMAZÓN"
     ],
     [
       "p",
-      "Explora lugares peligrosos en busca de objetos de valor, botín e información sobre la colonia perdida."
+      "Elige un armazón de corredor que encaje con tu estilo de juego; cada uno de ellos tiene habilidades únicas."
     ],
     [
       "p",
-      "Toma el equipamiento de jugadores y enemigos abatidos. Exfíltrate con éxito y llena tu depósito."
+      "Mejora tu equipamiento con un arsenal de armas modificables y habilidades personalizables."
     ],
     [
       "p",
-      "Completa contratos para ganar recompensas, mejorar tu dotación y regresar con más fuerza."
+      "Crea innumerables combinaciones, ya sea para infiltrarte con sigilo, dejarte la piel luchando en el frente o asistir a tus compañeros."
     ],
     [
       "h",
-      "TU ESTRATEGIA, TU CORREDOR"
+      "EXPEDICIÓN: PRIMERA FASE"
     ],
     [
       "p",
-      "Elige una carcasa de corredor que encaje con tu estilo de juego; cada una tiene habilidades únicas."
+      "Desafía a la UESC y haz frente a amenazas cósmicas en combates PvE cada vez más difíciles por todo Tau Ceti IV."
     ],
     [
       "p",
-      "Mejora tu dotación con un arsenal de armas modificables y habilidades personalizables."
+      "Cada serie te vuelve más fuerte."
     ],
     [
       "p",
-      "Arma innumerables combinaciones de equipamiento, desde infiltradores sigilosos hasta matones de la línea frontal y especialistas de apoyo."
+      "Únete a una brigada o enfréntate al desafío en solitario."
     ],
     [
       "h",
-      "CUENTA CON TU BRIGADA, CONFÍA EN TI"
+      "TODOS CONTRA TODOS (BETA)"
     ],
     [
       "p",
-      "Forma una brigada de dos o tres jugadores o enfréntate a Tau Ceti en solitario."
+      "Arachne te invita a luchar en combates PvP para vencer al enemigo."
     ],
     [
       "p",
-      "Crea alianzas cautelosas que penden de un hilo. Haz tratos con jugadores enemigos o traiciona su confianza para tu propio beneficio."
+      "Gana recompensas y botín único que podrás usar en Extracción para tener ventaja sobre tus competidores."
     ],
     [
       "p",
-      "Juega como ROOK, un chatarrero solitario sin nada que perder, excepto lo que encuentres en el camino."
+      "Prepárate para la experiencia PvP completa que llegará en marzo de 2027."
     ],
     [
       "h",
-      "AVANZA Y AUMENTA TU POTENCIA"
+      "EXTRACCIÓN"
     ],
     [
       "p",
-      "Vuélvete más fuerte durante la temporada y arriesga tu mejor botín para obtener recompensas increíbles."
+      "Busca objetos de valor, botín e información en ubicaciones peligrosas de la colonia perdida."
     ],
     [
       "p",
-      "Asciende y demuestra que eres uno de los mejores corredores en el modo Competitivo."
+      "Hazte con el equipamiento de los jugadores y los enemigos derrotados. Logra evacuar para llenar tu depósito."
     ],
     [
       "p",
-      "Entra al Crioarchivo para completar desafíos como los de incursión, resolver rompecabezas en capas y enfrentarte a brigadas rivales por botines de alto nivel."
+      "Completa contratos para conseguir recompensas, mejorar tu equipamiento y volver con más fuerza."
+    ],
+    [
+      "h",
+      "CUENTA CON TU BRIGADA Y NO TE FÍES DE LOS DEMÁS"
+    ],
+    [
+      "p",
+      "Únete a brigadas de dos o tres miembros o enfréntate a Tau Ceti IV en solitario."
+    ],
+    [
+      "p",
+      "Forma alianzas y ten cuidado para que no se vuelvan en tu contra. Forma una alianza con otros jugadores o traiciónalos por tu propio bien."
+    ],
+    [
+      "p",
+      "Juega como ROOK para saquear todo lo que puedas en solitario; lo único que estará en juego será lo que te encuentres por el camino."
+    ],
+    [
+      "h",
+      "AVANZA Y AUMENTA TU PODER"
+    ],
+    [
+      "p",
+      "En Simbiosis, te irás haciendo más fuerte y podrás enfrentarte a desafíos más duros por todo Tau Ceti IV."
+    ],
+    [
+      "p",
+      "Completa contratos de cada facción para desbloquear recompensas."
+    ],
+    [
+      "p",
+      "Entra en el Crioarchivo para superar desafíos dignos de las incursiones, resolver rompecabezas con varias capas y enfrentarte a brigadas rivales por el botín de mayor nivel."
     ]
   ],
   "caracteristicas": [
@@ -333,36 +369,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/8d6f12e089ef10ea63ce7dedb75225bc94670480/ss_8d6f12e089ef10ea63ce7dedb75225bc94670480.600x338.jpg?t=1795213517",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/8d6f12e089ef10ea63ce7dedb75225bc94670480/ss_8d6f12e089ef10ea63ce7dedb75225bc94670480.1920x1080.jpg?t=1795213517"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/91c4faf693aff2aaf10c46cbea39f46ee42cc308/ss_91c4faf693aff2aaf10c46cbea39f46ee42cc308.600x338.jpg?t=1797357696",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/91c4faf693aff2aaf10c46cbea39f46ee42cc308/ss_91c4faf693aff2aaf10c46cbea39f46ee42cc308.1920x1080.jpg?t=1797357696"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/43cd320382cb63d6eba654d6fd47d4faf76dac89/ss_43cd320382cb63d6eba654d6fd47d4faf76dac89.600x338.jpg?t=1795213517",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/43cd320382cb63d6eba654d6fd47d4faf76dac89/ss_43cd320382cb63d6eba654d6fd47d4faf76dac89.1920x1080.jpg?t=1795213517"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/6d77d5dbb3fa3a659b15d8e229507b35619dcf6e/ss_6d77d5dbb3fa3a659b15d8e229507b35619dcf6e.600x338.jpg?t=1797357696",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/6d77d5dbb3fa3a659b15d8e229507b35619dcf6e/ss_6d77d5dbb3fa3a659b15d8e229507b35619dcf6e.1920x1080.jpg?t=1797357696"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/0e2c92f7cdf26d06c793101b26efb572ac8b3102/ss_0e2c92f7cdf26d06c793101b26efb572ac8b3102.600x338.jpg?t=1795213517",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/0e2c92f7cdf26d06c793101b26efb572ac8b3102/ss_0e2c92f7cdf26d06c793101b26efb572ac8b3102.1920x1080.jpg?t=1795213517"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/82ff817b8d3bcb46ef84d00fd831103cc685851a/ss_82ff817b8d3bcb46ef84d00fd831103cc685851a.600x338.jpg?t=1797357696",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/82ff817b8d3bcb46ef84d00fd831103cc685851a/ss_82ff817b8d3bcb46ef84d00fd831103cc685851a.1920x1080.jpg?t=1797357696"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/2c6cd7296eea42d71cf6ca061adf3853393b3a13/ss_2c6cd7296eea42d71cf6ca061adf3853393b3a13.600x338.jpg?t=1795213517",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/2c6cd7296eea42d71cf6ca061adf3853393b3a13/ss_2c6cd7296eea42d71cf6ca061adf3853393b3a13.1920x1080.jpg?t=1795213517"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/920fb4c8d64afb824e431183d72034de666e5ead/ss_920fb4c8d64afb824e431183d72034de666e5ead.600x338.jpg?t=1797357696",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/920fb4c8d64afb824e431183d72034de666e5ead/ss_920fb4c8d64afb824e431183d72034de666e5ead.1920x1080.jpg?t=1797357696"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/56d5dedc360ba2744057f5d58f577e40bcd1ac65/ss_56d5dedc360ba2744057f5d58f577e40bcd1ac65.600x338.jpg?t=1795213517",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/56d5dedc360ba2744057f5d58f577e40bcd1ac65/ss_56d5dedc360ba2744057f5d58f577e40bcd1ac65.1920x1080.jpg?t=1795213517"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/bae21b1cc4bb6cc21afb536782c38f4133717e04/ss_bae21b1cc4bb6cc21afb536782c38f4133717e04.600x338.jpg?t=1797357696",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/bae21b1cc4bb6cc21afb536782c38f4133717e04/ss_bae21b1cc4bb6cc21afb536782c38f4133717e04.1920x1080.jpg?t=1797357696"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/1a2035410e3637918229a6664d2835d036b71176/ss_1a2035410e3637918229a6664d2835d036b71176.600x338.jpg?t=1795213517",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/1a2035410e3637918229a6664d2835d036b71176/ss_1a2035410e3637918229a6664d2835d036b71176.1920x1080.jpg?t=1795213517"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/8d6f12e089ef10ea63ce7dedb75225bc94670480/ss_8d6f12e089ef10ea63ce7dedb75225bc94670480.600x338.jpg?t=1797357696",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/8d6f12e089ef10ea63ce7dedb75225bc94670480/ss_8d6f12e089ef10ea63ce7dedb75225bc94670480.1920x1080.jpg?t=1797357696"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/0e0f153c268acaa62f40f468f98306a4f8b5dc88/ss_0e0f153c268acaa62f40f468f98306a4f8b5dc88.600x338.jpg?t=1795213517",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/0e0f153c268acaa62f40f468f98306a4f8b5dc88/ss_0e0f153c268acaa62f40f468f98306a4f8b5dc88.1920x1080.jpg?t=1795213517"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/43cd320382cb63d6eba654d6fd47d4faf76dac89/ss_43cd320382cb63d6eba654d6fd47d4faf76dac89.600x338.jpg?t=1797357696",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/43cd320382cb63d6eba654d6fd47d4faf76dac89/ss_43cd320382cb63d6eba654d6fd47d4faf76dac89.1920x1080.jpg?t=1797357696"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/61ca79eb9da9e2d77e10c0ba32c097ea01ebede7/ss_61ca79eb9da9e2d77e10c0ba32c097ea01ebede7.600x338.jpg?t=1795213517",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/61ca79eb9da9e2d77e10c0ba32c097ea01ebede7/ss_61ca79eb9da9e2d77e10c0ba32c097ea01ebede7.1920x1080.jpg?t=1795213517"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/0e2c92f7cdf26d06c793101b26efb572ac8b3102/ss_0e2c92f7cdf26d06c793101b26efb572ac8b3102.600x338.jpg?t=1797357696",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/0e2c92f7cdf26d06c793101b26efb572ac8b3102/ss_0e2c92f7cdf26d06c793101b26efb572ac8b3102.1920x1080.jpg?t=1797357696"
     }
   ],
   "web": "https://www.marathonthegame.com/",
@@ -390,5 +426,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:59:11.950Z"
+  "consultado": "2026-12-23T07:51:23.142Z"
 }

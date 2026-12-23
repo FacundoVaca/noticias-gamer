@@ -26,13 +26,19 @@
     {
       "fuente": "Steam",
       "puntaje": 91,
-      "cantidad": 14836,
+      "cantidad": 15981,
       "url": "https://store.steampowered.com/app/2163330/"
     },
     {
+      "fuente": "Metacritic User Score",
+      "puntaje": 73,
+      "cantidad": 4,
+      "url": "https://metacritic.com/game/yet-another-zombie-survivors/user-reviews/?platform=pc"
+    },
+    {
       "fuente": "OpenCritic",
-      "puntaje": 79,
-      "cantidad": 9,
+      "puntaje": 80,
+      "cantidad": 11,
       "url": "https://opencritic.com/game/21178/yet-another-zombie-survivors"
     }
   ],
@@ -47,14 +53,14 @@
           "nombre": "Yet Another Zombie Survivors"
         }
       ],
-      "usd": 4.39,
+      "usd": 3.99,
       "antes": 7.99,
-      "descuento": 45
+      "descuento": 50
     }
   ],
   "sueltos": {
     "2163330": {
-      "usd": 4.39,
+      "usd": 3.99,
       "gratis": false
     }
   },
@@ -64,8 +70,8 @@
       "appid": "4377470",
       "nombre": "Yet Another Zombie Survivors Soundtrack",
       "gratis": false,
-      "usd": 3.18,
-      "descuento": 45
+      "usd": 2.89,
+      "descuento": 50
     }
   ],
   "descripcion": "¡La Horda se acerca, pero estás listo para luchar! Reúne a tu equipo y decide sus mejoras para encontrar las sinergias más eficientes contra miles de muertos vivientes. Sobrevive. Luego evoluciona. Luego rompe todos los límites en este engañosamente simple pero adictivo infierno de balas inverso.",
@@ -279,7 +285,7 @@
   "resenaXbox": {
     "fuente": "Usuarios de Microsoft Store",
     "puntaje": 4.8,
-    "cantidad": 1043,
+    "cantidad": 1086,
     "escala": 5
   },
   "xbox": "9NCK0FXQL38F",
@@ -304,5 +310,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:46:38.717Z"
+  "consultado": "2026-12-23T07:51:35.388Z"
 }

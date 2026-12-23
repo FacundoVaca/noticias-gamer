@@ -27,7 +27,7 @@
     {
       "fuente": "Steam",
       "puntaje": 85,
-      "cantidad": 29089,
+      "cantidad": 29503,
       "url": "https://store.steampowered.com/app/1681430/"
     },
     {
@@ -39,7 +39,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 77,
-      "cantidad": 928,
+      "cantidad": 955,
       "url": "https://metacritic.com/game/robocop-rogue-city/user-reviews/?platform=pc"
     },
     {
@@ -51,6 +51,19 @@
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "934741",
+      "nombre": "RoboCop: Rogue City",
+      "apps": [
+        {
+          "appid": "1681430",
+          "nombre": "RoboCop: Rogue City"
+        }
+      ],
+      "usd": 2.29,
+      "antes": 22.99,
+      "descuento": 90
+    },
     {
       "packageid": "934747",
       "nombre": "RoboCop: Rogue City Alex Murphy Edition",
@@ -71,32 +84,19 @@
       "usd": 2.99,
       "antes": 29.99,
       "descuento": 90
-    },
-    {
-      "packageid": "934741",
-      "nombre": "RoboCop: Rogue City",
-      "apps": [
-        {
-          "appid": "1681430",
-          "nombre": "RoboCop: Rogue City"
-        }
-      ],
-      "usd": 22.99,
-      "antes": 22.99,
-      "descuento": 0
     }
   ],
   "sueltos": {
     "1681430": {
-      "usd": 2.99,
+      "usd": 2.29,
       "gratis": false
     },
     "2436841": {
-      "usd": 2.99,
+      "usd": 2.24,
       "gratis": false
     },
     "2436842": {
-      "usd": 2.99,
+      "usd": 1.99,
       "gratis": false
     }
   },
@@ -106,22 +106,22 @@
       "appid": "2436840",
       "nombre": "RoboCop: Rogue City - Vanguard Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 1.49,
+      "descuento": 50
     },
     {
       "appid": "2436841",
       "nombre": "RoboCop: Rogue City - Alex Murphy Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 90
+      "usd": 2.24,
+      "descuento": 50
     },
     {
       "appid": "2436842",
       "nombre": "RoboCop: Rogue City - Digital Artbook",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 90
+      "usd": 1.99,
+      "descuento": 50
     }
   ],
   "descripcion": "Conviértete en el legendario héroe parte hombre, parte máquina, todo policía y haz justicia en el Viejo Detroit.",
@@ -327,5 +327,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:56:56.543Z"
+  "consultado": "2026-12-23T07:51:08.890Z"
 }

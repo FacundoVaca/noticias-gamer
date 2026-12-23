@@ -30,7 +30,7 @@
     {
       "fuente": "Steam",
       "puntaje": 77,
-      "cantidad": 24303,
+      "cantidad": 24847,
       "url": "https://store.steampowered.com/app/934700/"
     },
     {
@@ -42,7 +42,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 71,
-      "cantidad": 1259,
+      "cantidad": 1337,
       "url": "https://metacritic.com/game/dead-island-2/user-reviews/?platform=pc"
     },
     {
@@ -54,6 +54,19 @@
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "303210",
+      "nombre": "Dead Island 2",
+      "apps": [
+        {
+          "appid": "934700",
+          "nombre": "Dead Island 2"
+        }
+      ],
+      "usd": 3.74,
+      "antes": 37.49,
+      "descuento": 90
+    },
     {
       "packageid": "1004410",
       "nombre": "Dead Island 2 Ultimate Edition",
@@ -106,64 +119,51 @@
       "usd": 5.24,
       "antes": 52.49,
       "descuento": 90
-    },
-    {
-      "packageid": "303210",
-      "nombre": "Dead Island 2",
-      "apps": [
-        {
-          "appid": "934700",
-          "nombre": "Dead Island 2"
-        }
-      ],
-      "usd": 37.49,
-      "antes": 37.49,
-      "descuento": 0
     }
   ],
   "sueltos": {
     "934700": {
-      "usd": 5.24,
+      "usd": 3.74,
       "gratis": false
     },
     "2667910": {
-      "usd": 2.99,
+      "usd": 2,
       "gratis": false
     },
     "2813000": {
-      "usd": 2.49,
+      "usd": 1.66,
       "gratis": false
     },
     "2813010": {
-      "usd": 2.49,
+      "usd": 1.66,
       "gratis": false
     },
     "2813020": {
-      "usd": 2.49,
+      "usd": 1.66,
       "gratis": false
     },
     "2813040": {
-      "usd": 2.49,
+      "usd": 1.66,
       "gratis": false
     },
     "2813050": {
-      "usd": 2.49,
+      "usd": 1.66,
       "gratis": false
     },
     "2813070": {
-      "usd": 2.49,
+      "usd": 1.66,
       "gratis": false
     },
     "2813080": {
-      "usd": 2.49,
+      "usd": 1.66,
       "gratis": false
     },
     "2813090": {
-      "usd": 2.49,
+      "usd": 1.66,
       "gratis": false
     },
     "2813110": {
-      "usd": 5.24,
+      "usd": 2.39,
       "gratis": false
     }
   },
@@ -173,99 +173,99 @@
       "appid": "2667910",
       "nombre": "Dead Island 2 - Kingdom Come: Deliverance II Weapons Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 2,
+      "descuento": 33
     },
     {
       "appid": "2813110",
       "nombre": "Dead Island 2 - Expansion Pass",
       "gratis": false,
-      "usd": 5.24,
-      "descuento": 90
+      "usd": 2.39,
+      "descuento": 80
     },
     {
       "appid": "2813310",
       "nombre": "Dead Island 2 - SoLA",
       "gratis": false,
-      "usd": 7.99,
-      "descuento": 0
+      "usd": 1.59,
+      "descuento": 80
     },
     {
       "appid": "2813100",
       "nombre": "Dead Island 2 - Haus",
       "gratis": false,
-      "usd": 5.49,
-      "descuento": 0
+      "usd": 1.09,
+      "descuento": 80
     },
     {
       "appid": "2813030",
       "nombre": "Dead Island 2 - Red’s Demise Katana",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.24,
+      "descuento": 50
     },
     {
       "appid": "2813010",
       "nombre": "Dead Island 2 - Golden Weapons Pack",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.66,
+      "descuento": 33
     },
     {
       "appid": "2813020",
       "nombre": "Dead Island 2 - Pulp Weapons Pack",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.66,
+      "descuento": 33
     },
     {
       "appid": "2813000",
       "nombre": "Dead Island 2 - Memories of Banoi Pack",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.66,
+      "descuento": 33
     },
     {
       "appid": "2813040",
       "nombre": "Dead Island 2 - Character Pack: Silver Star Jacob",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.66,
+      "descuento": 33
     },
     {
       "appid": "2813050",
       "nombre": "Dead Island 2 - Character Pack: Cyber Slayer Amy",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.66,
+      "descuento": 33
     },
     {
       "appid": "2813060",
       "nombre": "Dead Island 2 - Character Pack: Gaelic Queen Dani",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.66,
+      "descuento": 33
     },
     {
       "appid": "2813070",
       "nombre": "Dead Island 2 - Character Pack: Jungle Fantasy Ryan",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.66,
+      "descuento": 33
     },
     {
       "appid": "2813080",
       "nombre": "Dead Island 2 - Character Pack: Steel Horse Carla",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.66,
+      "descuento": 33
     },
     {
       "appid": "2813090",
       "nombre": "Dead Island 2 - Character Pack: Venice Vogue Bruno",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.66,
+      "descuento": 33
     }
   ],
   "descripcion": "Un virus mortal se extiende por Los Ángeles y está convirtiendo a sus habitantes en zombis. Te han mordido y te han infectado, pero tu cuerpo es inmune. Descubre la verdad tras el brote y quién (o qué) eres. Sobrevive, evoluciona y conviértete en el matazombis supremo.",
@@ -496,5 +496,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:54:14.359Z"
+  "consultado": "2026-12-23T07:51:29.572Z"
 }

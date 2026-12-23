@@ -28,18 +28,31 @@
     {
       "fuente": "Steam",
       "puntaje": 87,
-      "cantidad": 60681,
+      "cantidad": 62373,
       "url": "https://store.steampowered.com/app/1659040/"
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 83,
-      "cantidad": 139,
+      "puntaje": 84,
+      "cantidad": 145,
       "url": "https://metacritic.com/game/hitman-world-of-assassination/user-reviews/?platform=pc"
     }
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "963307",
+      "nombre": "HITMAN World of Assassination Part One",
+      "apps": [
+        {
+          "appid": "1659040",
+          "nombre": "HITMAN World of Assassination"
+        }
+      ],
+      "usd": 1.49,
+      "antes": 14.99,
+      "descuento": 90
+    },
     {
       "packageid": "672746",
       "nombre": "HITMAN World of Assassination",
@@ -54,19 +67,6 @@
       "descuento": 60
     },
     {
-      "packageid": "963307",
-      "nombre": "HITMAN World of Assassination Part One",
-      "apps": [
-        {
-          "appid": "1659040",
-          "nombre": "HITMAN World of Assassination"
-        }
-      ],
-      "usd": 14.99,
-      "antes": 14.99,
-      "descuento": 0
-    },
-    {
       "packageid": "963308",
       "nombre": "HITMAN World of Assassination Deluxe Edition",
       "apps": [
@@ -75,32 +75,39 @@
           "nombre": "HITMAN World of Assassination"
         }
       ],
-      "usd": 45.99,
+      "usd": 20.69,
       "antes": 45.99,
-      "descuento": 0
+      "descuento": 55
     }
   ],
   "sueltos": {
     "1659040": {
-      "usd": 13.19,
+      "usd": 1.49,
       "gratis": false
     }
   },
-  "dlcTotal": 15,
+  "dlcTotal": 16,
   "dlcLista": [
+    {
+      "appid": "5494910",
+      "nombre": "HITMAN WOA - Rockstar Pack",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    },
     {
       "appid": "5235590",
       "nombre": "HITMAN WOA - The Host Pack",
       "gratis": false,
-      "usd": 4.99,
-      "descuento": 0
+      "usd": 3.99,
+      "descuento": 20
     },
     {
       "appid": "5235600",
       "nombre": "HITMAN WOA - Alter Ego Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 2.39,
+      "descuento": 20
     },
     {
       "appid": "4911210",
@@ -134,8 +141,8 @@
       "appid": "3711140",
       "nombre": "HITMAN WOA - The Banker Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 2.09,
+      "descuento": 30
     },
     {
       "appid": "4328240",
@@ -148,15 +155,15 @@
       "appid": "3254350",
       "nombre": "HITMAN WOA - The Splitter Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 2.09,
+      "descuento": 30
     },
     {
       "appid": "3110360",
       "nombre": "HITMAN WOA - The Drop Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 2.09,
+      "descuento": 30
     },
     {
       "appid": "2828470",
@@ -169,29 +176,29 @@
       "appid": "2475260",
       "nombre": "HITMAN WOA - Sarajevo Six Campaign Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 2.09,
+      "descuento": 30
     },
     {
       "appid": "1829596",
       "nombre": "HITMAN WOA - Trinity Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 2.09,
+      "descuento": 30
     },
     {
       "appid": "2184790",
       "nombre": "HITMAN WOA - Street Art Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 2.09,
+      "descuento": 30
     },
     {
       "appid": "2184791",
       "nombre": "HITMAN WOA - Makeshift Pack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 2.09,
+      "descuento": 30
     }
   ],
   "descripcion": "Entra al mundo del asesino definitivo. HITMAN: mundo del asesinato reúne lo mejor de HITMAN, HITMAN 2 y HITMAN 3. Incluye la campaña principal, contratos, intensificaciones, objetivos escurridizos y HITMAN: Freelancer, un modo inspirado en el género roguelike.",
@@ -375,36 +382,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/b9a4acc2bffb09405a1a2cd4accf20de5eca52ce/ss_b9a4acc2bffb09405a1a2cd4accf20de5eca52ce.600x338.jpg?t=1795174276",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/b9a4acc2bffb09405a1a2cd4accf20de5eca52ce/ss_b9a4acc2bffb09405a1a2cd4accf20de5eca52ce.1920x1080.jpg?t=1795174276"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/73e4c1ba6f4153fb1f8d3c6895229d0c4887479c/ss_73e4c1ba6f4153fb1f8d3c6895229d0c4887479c.600x338.jpg?t=1797249952",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/73e4c1ba6f4153fb1f8d3c6895229d0c4887479c/ss_73e4c1ba6f4153fb1f8d3c6895229d0c4887479c.1920x1080.jpg?t=1797249952"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/fc5fad74dbee95b765993b26496116a06d9e1d69/ss_fc5fad74dbee95b765993b26496116a06d9e1d69.600x338.jpg?t=1795174276",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/fc5fad74dbee95b765993b26496116a06d9e1d69/ss_fc5fad74dbee95b765993b26496116a06d9e1d69.1920x1080.jpg?t=1795174276"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/b09a7fd5b01f0beab4848783d54465d6178a5400/ss_b09a7fd5b01f0beab4848783d54465d6178a5400.600x338.jpg?t=1797249952",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/b09a7fd5b01f0beab4848783d54465d6178a5400/ss_b09a7fd5b01f0beab4848783d54465d6178a5400.1920x1080.jpg?t=1797249952"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/8017647351e7c4a2e9f8ff146d0963acc04901ae/ss_8017647351e7c4a2e9f8ff146d0963acc04901ae.600x338.jpg?t=1795174276",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/8017647351e7c4a2e9f8ff146d0963acc04901ae/ss_8017647351e7c4a2e9f8ff146d0963acc04901ae.1920x1080.jpg?t=1795174276"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_f3a815f62dea7af43eebff863b49ded1bcf8098e.600x338.jpg?t=1797249952",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_f3a815f62dea7af43eebff863b49ded1bcf8098e.1920x1080.jpg?t=1797249952"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_f3a815f62dea7af43eebff863b49ded1bcf8098e.600x338.jpg?t=1795174276",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_f3a815f62dea7af43eebff863b49ded1bcf8098e.1920x1080.jpg?t=1795174276"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_271349780bd2aab343e3f705ba5244a0956314f5.600x338.jpg?t=1797249952",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_271349780bd2aab343e3f705ba5244a0956314f5.1920x1080.jpg?t=1797249952"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_271349780bd2aab343e3f705ba5244a0956314f5.600x338.jpg?t=1795174276",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_271349780bd2aab343e3f705ba5244a0956314f5.1920x1080.jpg?t=1795174276"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_691a534e333e33a4d6b994c9d63be26c83a687d7.600x338.jpg?t=1797249952",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_691a534e333e33a4d6b994c9d63be26c83a687d7.1920x1080.jpg?t=1797249952"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_691a534e333e33a4d6b994c9d63be26c83a687d7.600x338.jpg?t=1795174276",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_691a534e333e33a4d6b994c9d63be26c83a687d7.1920x1080.jpg?t=1795174276"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_33965f74f31503257ea4e4af3d31b10faedd5250.600x338.jpg?t=1797249952",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_33965f74f31503257ea4e4af3d31b10faedd5250.1920x1080.jpg?t=1797249952"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_33965f74f31503257ea4e4af3d31b10faedd5250.600x338.jpg?t=1795174276",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_33965f74f31503257ea4e4af3d31b10faedd5250.1920x1080.jpg?t=1795174276"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_599eba3c826e792a0260a8748e1e32d1ee4e13ec.600x338.jpg?t=1797249952",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_599eba3c826e792a0260a8748e1e32d1ee4e13ec.1920x1080.jpg?t=1797249952"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_599eba3c826e792a0260a8748e1e32d1ee4e13ec.600x338.jpg?t=1795174276",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_599eba3c826e792a0260a8748e1e32d1ee4e13ec.1920x1080.jpg?t=1795174276"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_0d982ccc2b91093d71a7ae607e7ae0542651bc79.600x338.jpg?t=1797249952",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ss_0d982ccc2b91093d71a7ae607e7ae0542651bc79.1920x1080.jpg?t=1797249952"
     }
   ],
   "web": "https://hitman.com/",
@@ -436,5 +443,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:50:25.213Z"
+  "consultado": "2026-12-23T07:51:53.895Z"
 }

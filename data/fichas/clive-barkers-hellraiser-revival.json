@@ -19,50 +19,37 @@
     "Gore",
     "Sexual Content",
     "Nudity",
-    "Action",
-    "Horror"
+    "Horror",
+    "Action"
   ],
   "resenas": [
     {
       "fuente": "Steam",
       "puntaje": 92,
-      "cantidad": 8804,
+      "cantidad": 11054,
       "url": "https://store.steampowered.com/app/1551980/"
     },
     {
       "fuente": "Metascore",
       "puntaje": 74,
-      "cantidad": 35,
+      "cantidad": 36,
       "url": "https://metacritic.com/game/clive-barkers-hellraiser-revival/critic-reviews/?platform=pc"
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 82,
-      "cantidad": 502,
+      "puntaje": 81,
+      "cantidad": 579,
       "url": "https://metacritic.com/game/clive-barkers-hellraiser-revival/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
       "puntaje": 74,
-      "cantidad": 116,
+      "cantidad": 121,
       "url": "https://opencritic.com/game/21457/clive-barkers-hellraiser-revival"
     }
   ],
   "tipo": "juego",
   "ediciones": [
-    {
-      "packageid": "1835145",
-      "nombre": "Clive Barker's Hellraiser: Revival Deluxe Edition",
-      "apps": [
-        {
-          "appid": "1551980",
-          "nombre": "Clive Barker's Hellraiser: Revival"
-        }
-      ],
-      "usd": 24.39,
-      "antes": 30.49,
-      "descuento": 20
-    },
     {
       "packageid": "1835144",
       "nombre": "Clive Barker's Hellraiser: Revival",
@@ -72,14 +59,27 @@
           "nombre": "Clive Barker's Hellraiser: Revival"
         }
       ],
-      "usd": 24.99,
+      "usd": 18.74,
       "antes": 24.99,
-      "descuento": 0
+      "descuento": 25
+    },
+    {
+      "packageid": "1835145",
+      "nombre": "Clive Barker's Hellraiser: Revival Deluxe Edition",
+      "apps": [
+        {
+          "appid": "1551980",
+          "nombre": "Clive Barker's Hellraiser: Revival"
+        }
+      ],
+      "usd": 22.86,
+      "antes": 30.49,
+      "descuento": 25
     }
   ],
   "sueltos": {
     "1551980": {
-      "usd": 24.39,
+      "usd": 18.74,
       "gratis": false
     }
   },
@@ -177,6 +177,10 @@
       "nombre": "Portugués de Brasil",
       "voces": false,
       "subtitulos": true
+    },
+    {
+      "nombre": "Serbio",
+      "voces": false
     }
   ],
   "requisitos": {
@@ -243,36 +247,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/ee693688114623ede11637a3aceeb24636b85fae/ss_ee693688114623ede11637a3aceeb24636b85fae.600x338.jpg?t=1791462446",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/ee693688114623ede11637a3aceeb24636b85fae/ss_ee693688114623ede11637a3aceeb24636b85fae.1920x1080.jpg?t=1791462446"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/ee693688114623ede11637a3aceeb24636b85fae/ss_ee693688114623ede11637a3aceeb24636b85fae.600x338.jpg?t=1796037896",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/ee693688114623ede11637a3aceeb24636b85fae/ss_ee693688114623ede11637a3aceeb24636b85fae.1920x1080.jpg?t=1796037896"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/957f5c82ab19603419738c47e96f4a4c750e8214/ss_957f5c82ab19603419738c47e96f4a4c750e8214.600x338.jpg?t=1791462446",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/957f5c82ab19603419738c47e96f4a4c750e8214/ss_957f5c82ab19603419738c47e96f4a4c750e8214.1920x1080.jpg?t=1791462446"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/957f5c82ab19603419738c47e96f4a4c750e8214/ss_957f5c82ab19603419738c47e96f4a4c750e8214.600x338.jpg?t=1796037896",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/957f5c82ab19603419738c47e96f4a4c750e8214/ss_957f5c82ab19603419738c47e96f4a4c750e8214.1920x1080.jpg?t=1796037896"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/678f626dbe4c7aee9a9be3adc7d8fe40749b14ce/ss_678f626dbe4c7aee9a9be3adc7d8fe40749b14ce.600x338.jpg?t=1791462446",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/678f626dbe4c7aee9a9be3adc7d8fe40749b14ce/ss_678f626dbe4c7aee9a9be3adc7d8fe40749b14ce.1920x1080.jpg?t=1791462446"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/678f626dbe4c7aee9a9be3adc7d8fe40749b14ce/ss_678f626dbe4c7aee9a9be3adc7d8fe40749b14ce.600x338.jpg?t=1796037896",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/678f626dbe4c7aee9a9be3adc7d8fe40749b14ce/ss_678f626dbe4c7aee9a9be3adc7d8fe40749b14ce.1920x1080.jpg?t=1796037896"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/21d919f04b42d75acc471040851b9b34fe39fee1/ss_21d919f04b42d75acc471040851b9b34fe39fee1.600x338.jpg?t=1791462446",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/21d919f04b42d75acc471040851b9b34fe39fee1/ss_21d919f04b42d75acc471040851b9b34fe39fee1.1920x1080.jpg?t=1791462446"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/21d919f04b42d75acc471040851b9b34fe39fee1/ss_21d919f04b42d75acc471040851b9b34fe39fee1.600x338.jpg?t=1796037896",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/21d919f04b42d75acc471040851b9b34fe39fee1/ss_21d919f04b42d75acc471040851b9b34fe39fee1.1920x1080.jpg?t=1796037896"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/9b74be37e56cceaae86904138eefe0b80cff3531/ss_9b74be37e56cceaae86904138eefe0b80cff3531.600x338.jpg?t=1791462446",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/9b74be37e56cceaae86904138eefe0b80cff3531/ss_9b74be37e56cceaae86904138eefe0b80cff3531.1920x1080.jpg?t=1791462446"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/9b74be37e56cceaae86904138eefe0b80cff3531/ss_9b74be37e56cceaae86904138eefe0b80cff3531.600x338.jpg?t=1796037896",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/9b74be37e56cceaae86904138eefe0b80cff3531/ss_9b74be37e56cceaae86904138eefe0b80cff3531.1920x1080.jpg?t=1796037896"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/2aa71fefa0c6e99f07dc2d3fba09607fb26e82ca/ss_2aa71fefa0c6e99f07dc2d3fba09607fb26e82ca.600x338.jpg?t=1791462446",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/2aa71fefa0c6e99f07dc2d3fba09607fb26e82ca/ss_2aa71fefa0c6e99f07dc2d3fba09607fb26e82ca.1920x1080.jpg?t=1791462446"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/2aa71fefa0c6e99f07dc2d3fba09607fb26e82ca/ss_2aa71fefa0c6e99f07dc2d3fba09607fb26e82ca.600x338.jpg?t=1796037896",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/2aa71fefa0c6e99f07dc2d3fba09607fb26e82ca/ss_2aa71fefa0c6e99f07dc2d3fba09607fb26e82ca.1920x1080.jpg?t=1796037896"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/bf55a0ac040064dba42864b59be7a156cca57925/ss_bf55a0ac040064dba42864b59be7a156cca57925.600x338.jpg?t=1791462446",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/bf55a0ac040064dba42864b59be7a156cca57925/ss_bf55a0ac040064dba42864b59be7a156cca57925.1920x1080.jpg?t=1791462446"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/bf55a0ac040064dba42864b59be7a156cca57925/ss_bf55a0ac040064dba42864b59be7a156cca57925.600x338.jpg?t=1796037896",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/bf55a0ac040064dba42864b59be7a156cca57925/ss_bf55a0ac040064dba42864b59be7a156cca57925.1920x1080.jpg?t=1796037896"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/486582a5ff8ef90a1ca3001dac987b0b2a09e381/ss_486582a5ff8ef90a1ca3001dac987b0b2a09e381.600x338.jpg?t=1791462446",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/486582a5ff8ef90a1ca3001dac987b0b2a09e381/ss_486582a5ff8ef90a1ca3001dac987b0b2a09e381.1920x1080.jpg?t=1791462446"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/486582a5ff8ef90a1ca3001dac987b0b2a09e381/ss_486582a5ff8ef90a1ca3001dac987b0b2a09e381.600x338.jpg?t=1796037896",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/486582a5ff8ef90a1ca3001dac987b0b2a09e381/ss_486582a5ff8ef90a1ca3001dac987b0b2a09e381.1920x1080.jpg?t=1796037896"
     }
   ],
   "web": "https://hellraisergame.com",
@@ -302,5 +306,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:55:52.174Z"
+  "consultado": "2026-12-23T07:55:21.444Z"
 }

@@ -31,7 +31,7 @@
     {
       "fuente": "Steam",
       "puntaje": 81,
-      "cantidad": 109056,
+      "cantidad": 111455,
       "url": "https://store.steampowered.com/app/1643320/"
     },
     {
@@ -43,7 +43,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 76,
-      "cantidad": 2748,
+      "cantidad": 2781,
       "url": "https://metacritic.com/game/stalker-2-heart-of-chornobyl/user-reviews/?platform=pc"
     },
     {
@@ -55,6 +55,19 @@
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "1175936",
+      "nombre": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "apps": [
+        {
+          "appid": "1643320",
+          "nombre": "S.T.A.L.K.E.R. 2: Heart of Chornobyl"
+        }
+      ],
+      "usd": 25.79,
+      "antes": 42.99,
+      "descuento": 40
+    },
     {
       "packageid": "1175937",
       "nombre": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Deluxe Edition",
@@ -68,22 +81,9 @@
           "nombre": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Deluxe Upgrade"
         }
       ],
-      "usd": 40.59,
+      "usd": 34.79,
       "antes": 57.99,
-      "descuento": 30
-    },
-    {
-      "packageid": "1175936",
-      "nombre": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-      "apps": [
-        {
-          "appid": "1643320",
-          "nombre": "S.T.A.L.K.E.R. 2: Heart of Chornobyl"
-        }
-      ],
-      "usd": 42.99,
-      "antes": 42.99,
-      "descuento": 0
+      "descuento": 40
     },
     {
       "packageid": "1175938",
@@ -106,26 +106,26 @@
           "nombre": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Ultimate Upgrade"
         }
       ],
-      "usd": 78.99,
+      "usd": 47.39,
       "antes": 78.99,
-      "descuento": 0
+      "descuento": 40
     }
   ],
   "sueltos": {
     "1643320": {
-      "usd": 40.59,
+      "usd": 25.79,
       "gratis": false
     },
     "1661620": {
-      "usd": 17.99,
+      "usd": 10.79,
       "gratis": false
     },
     "1661621": {
-      "usd": 39.5,
+      "usd": 23.7,
       "gratis": false
     },
     "3765020": {
-      "usd": 21.99,
+      "usd": 18.69,
       "gratis": false
     }
   },
@@ -135,22 +135,22 @@
       "appid": "3765020",
       "nombre": "S.T.A.L.K.E.R. 2: Cost of Hope",
       "gratis": false,
-      "usd": 21.99,
-      "descuento": 0
+      "usd": 18.69,
+      "descuento": 15
     },
     {
       "appid": "1661620",
       "nombre": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Deluxe Upgrade",
       "gratis": false,
-      "usd": 17.99,
-      "descuento": 0
+      "usd": 10.79,
+      "descuento": 40
     },
     {
       "appid": "1661621",
       "nombre": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Ultimate Upgrade",
       "gratis": false,
-      "usd": 39.5,
-      "descuento": 0
+      "usd": 23.7,
+      "descuento": 40
     }
   ],
   "descripcion": "Adéntrate en la Zona anómala de Chernóbil, un extenso mundo abierto donde anomalías, mutantes y rivales se interponen en tu camino. Explora, rapiña y trata de sobrevivir en esta tierra brutal y peligrosa, un entorno que evoluciona con cada renovación y que ahora se corona con la ACTUALIZACIÓN 2.0.",
@@ -321,36 +321,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6467b08ef0929424e016dc9ac613656f2119f9a0/ss_6467b08ef0929424e016dc9ac613656f2119f9a0.600x338.jpg?t=1793009305",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6467b08ef0929424e016dc9ac613656f2119f9a0/ss_6467b08ef0929424e016dc9ac613656f2119f9a0.1920x1080.jpg?t=1793009305"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6467b08ef0929424e016dc9ac613656f2119f9a0/ss_6467b08ef0929424e016dc9ac613656f2119f9a0.600x338.jpg?t=1797411860",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6467b08ef0929424e016dc9ac613656f2119f9a0/ss_6467b08ef0929424e016dc9ac613656f2119f9a0.1920x1080.jpg?t=1797411860"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/dc84227622e39f7af2595cddcab10f131b3640c3/ss_dc84227622e39f7af2595cddcab10f131b3640c3.600x338.jpg?t=1793009305",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/dc84227622e39f7af2595cddcab10f131b3640c3/ss_dc84227622e39f7af2595cddcab10f131b3640c3.1920x1080.jpg?t=1793009305"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/dc84227622e39f7af2595cddcab10f131b3640c3/ss_dc84227622e39f7af2595cddcab10f131b3640c3.600x338.jpg?t=1797411860",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/dc84227622e39f7af2595cddcab10f131b3640c3/ss_dc84227622e39f7af2595cddcab10f131b3640c3.1920x1080.jpg?t=1797411860"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/343b6833c0c0e565c92db8d73a4863ceece7d450/ss_343b6833c0c0e565c92db8d73a4863ceece7d450.600x338.jpg?t=1793009305",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/343b6833c0c0e565c92db8d73a4863ceece7d450/ss_343b6833c0c0e565c92db8d73a4863ceece7d450.1920x1080.jpg?t=1793009305"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/343b6833c0c0e565c92db8d73a4863ceece7d450/ss_343b6833c0c0e565c92db8d73a4863ceece7d450.600x338.jpg?t=1797411860",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/343b6833c0c0e565c92db8d73a4863ceece7d450/ss_343b6833c0c0e565c92db8d73a4863ceece7d450.1920x1080.jpg?t=1797411860"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5/ss_17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5.600x338.jpg?t=1793009305",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5/ss_17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5.1920x1080.jpg?t=1793009305"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5/ss_17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5.600x338.jpg?t=1797411860",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5/ss_17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5.1920x1080.jpg?t=1797411860"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/f3c2e3184bce5e28d930f4a02df37065c4094d1a/ss_f3c2e3184bce5e28d930f4a02df37065c4094d1a.600x338.jpg?t=1793009305",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/f3c2e3184bce5e28d930f4a02df37065c4094d1a/ss_f3c2e3184bce5e28d930f4a02df37065c4094d1a.1920x1080.jpg?t=1793009305"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/f3c2e3184bce5e28d930f4a02df37065c4094d1a/ss_f3c2e3184bce5e28d930f4a02df37065c4094d1a.600x338.jpg?t=1797411860",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/f3c2e3184bce5e28d930f4a02df37065c4094d1a/ss_f3c2e3184bce5e28d930f4a02df37065c4094d1a.1920x1080.jpg?t=1797411860"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6c2eb259419a9c1c07fcfa80fc92b89545d919e8/ss_6c2eb259419a9c1c07fcfa80fc92b89545d919e8.600x338.jpg?t=1793009305",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6c2eb259419a9c1c07fcfa80fc92b89545d919e8/ss_6c2eb259419a9c1c07fcfa80fc92b89545d919e8.1920x1080.jpg?t=1793009305"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6c2eb259419a9c1c07fcfa80fc92b89545d919e8/ss_6c2eb259419a9c1c07fcfa80fc92b89545d919e8.600x338.jpg?t=1797411860",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6c2eb259419a9c1c07fcfa80fc92b89545d919e8/ss_6c2eb259419a9c1c07fcfa80fc92b89545d919e8.1920x1080.jpg?t=1797411860"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/c66c2891f7e896b7b3669a97010e78d7efb36ffa/ss_c66c2891f7e896b7b3669a97010e78d7efb36ffa.600x338.jpg?t=1793009305",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/c66c2891f7e896b7b3669a97010e78d7efb36ffa/ss_c66c2891f7e896b7b3669a97010e78d7efb36ffa.1920x1080.jpg?t=1793009305"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/c66c2891f7e896b7b3669a97010e78d7efb36ffa/ss_c66c2891f7e896b7b3669a97010e78d7efb36ffa.600x338.jpg?t=1797411860",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/c66c2891f7e896b7b3669a97010e78d7efb36ffa/ss_c66c2891f7e896b7b3669a97010e78d7efb36ffa.1920x1080.jpg?t=1797411860"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6dd918e8d8fd9697b281cffa9ca3d8935f5d870d/ss_6dd918e8d8fd9697b281cffa9ca3d8935f5d870d.600x338.jpg?t=1793009305",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6dd918e8d8fd9697b281cffa9ca3d8935f5d870d/ss_6dd918e8d8fd9697b281cffa9ca3d8935f5d870d.1920x1080.jpg?t=1793009305"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6dd918e8d8fd9697b281cffa9ca3d8935f5d870d/ss_6dd918e8d8fd9697b281cffa9ca3d8935f5d870d.600x338.jpg?t=1797411860",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6dd918e8d8fd9697b281cffa9ca3d8935f5d870d/ss_6dd918e8d8fd9697b281cffa9ca3d8935f5d870d.1920x1080.jpg?t=1797411860"
     }
   ],
   "web": "https://www.stalker2.com/",
@@ -379,5 +379,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:49:14.305Z"
+  "consultado": "2026-12-23T07:51:16.597Z"
 }
