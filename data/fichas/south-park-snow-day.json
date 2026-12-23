@@ -1,0 +1,422 @@
+{
+  "clave": "south park snow day",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-781b-70f6-b08f-752ad995a415",
+  "appid": "1214650",
+  "lanzamiento": "2024-03-26",
+  "desarrolladores": [
+    "Question"
+  ],
+  "editores": [
+    "THQ Nordic",
+    "THQ Nordic GmbH",
+    "680",
+    "Question"
+  ],
+  "etiquetas": [
+    "Action",
+    "Adventure",
+    "Action RPG",
+    "Action-Adventure",
+    "Hack and Slash"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 48,
+      "cantidad": 3177,
+      "url": "https://store.steampowered.com/app/1214650/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 59,
+      "cantidad": 60,
+      "url": "https://metacritic.com/game/south-park-snow-day/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 44,
+      "cantidad": 174,
+      "url": "https://metacritic.com/game/south-park-snow-day/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 59,
+      "cantidad": 86,
+      "url": "https://opencritic.com/game/16489/south-park-snow-day"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "420294",
+      "nombre": "SOUTH PARK: SNOW DAY!",
+      "apps": [
+        {
+          "appid": "1214650",
+          "nombre": "SOUTH PARK: SNOW DAY!"
+        }
+      ],
+      "usd": 3.74,
+      "antes": 14.99,
+      "descuento": 75
+    },
+    {
+      "packageid": "976991",
+      "nombre": "SOUTH PARK: SNOW DAY! Digital Deluxe Edition",
+      "apps": [
+        {
+          "appid": "1214650",
+          "nombre": "SOUTH PARK: SNOW DAY!"
+        },
+        {
+          "appid": "2717700",
+          "nombre": "SOUTH PARK: SNOW DAY! - Season Pass"
+        }
+      ],
+      "usd": 5.74,
+      "antes": 22.99,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "1214650": {
+      "usd": 3.74,
+      "gratis": false
+    },
+    "2717700": {
+      "usd": 3.12,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 15,
+  "dlcLista": [
+    {
+      "appid": "2717700",
+      "nombre": "SOUTH PARK: SNOW DAY! - Season Pass",
+      "gratis": false,
+      "usd": 3.12,
+      "descuento": 75
+    },
+    {
+      "appid": "2534280",
+      "nombre": "SOUTH PARK: SNOW DAY! - Underpants Gnome Cosmetics Pack",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "3312150",
+      "nombre": "SOUTH PARK: SNOW DAY! - Chaos Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3013230",
+      "nombre": "SOUTH PARK: SNOW DAY! - Nonconformist Weapon Variation Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3053410",
+      "nombre": "SOUTH PARK: SNOW DAY! - Bigger, Longer & Uncut Anniversary Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3000090",
+      "nombre": "SOUTH PARK: SNOW DAY! - To Danse with the Veiled Horde",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2856250",
+      "nombre": "SOUTH PARK: SNOW DAY! - Bear-serker Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2904870",
+      "nombre": "SOUTH PARK: SNOW DAY! - 420 Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "2777700",
+      "nombre": "SOUTH PARK: SNOW DAY! - To Danse with Ravenous Shadows",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "3223240",
+      "nombre": "SOUTH PARK: SNOW DAY! - Nichole's Home Brew",
+      "gratis": false,
+      "usd": 1.24,
+      "descuento": 75
+    },
+    {
+      "appid": "3126400",
+      "nombre": "SOUTH PARK: SNOW DAY! - Good Times with Weapons - Weapon Variation Pack",
+      "gratis": false,
+      "usd": 0.74,
+      "descuento": 75
+    },
+    {
+      "appid": "3126390",
+      "nombre": "SOUTH PARK: SNOW DAY! - Hammer",
+      "gratis": false,
+      "usd": 0.74,
+      "descuento": 75
+    },
+    {
+      "appid": "2895790",
+      "nombre": "SOUTH PARK: SNOW DAY! - Asspen Pack",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    },
+    {
+      "appid": "2777690",
+      "nombre": "SOUTH PARK: SNOW DAY! - Snowball",
+      "gratis": false,
+      "usd": 0.74,
+      "descuento": 75
+    },
+    {
+      "appid": "2856260",
+      "nombre": "SOUTH PARK: SNOW DAY! - CRED Pack",
+      "gratis": false,
+      "usd": 0.49,
+      "descuento": 75
+    }
+  ],
+  "descripcion": "Ponte en la piel de le Niñe Nueve en South Park y únete a Cartman, Stan, Kyle y Kenny en todo su esplendor tridimensional para celebrar el día más mágico de la infancia: ¡un día de nieve!",
+  "generos": [
+    "Acción",
+    "Aventura"
+  ],
+  "lanzamientoTexto": "26 MAR 2024",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "SOUTH PARK: SNOW DAY!",
+  "acerca": [
+    [
+      "p",
+      "South Park Digital Studios, el estudio responsable de South Park: La Vara de la Verdad, South Park: Retaguardia en Peligro y South Park: Phone Destroyer, te trae el siguiente capítulo en el viaje de le Niñe Nueve."
+    ],
+    [
+      "p",
+      "Únete a Cartman, Stan, Kyle y Kenny en todo su esplendor tridimensional para celebrar el día más mágico de la infancia: ¡un día de nieve! Una ventisca gigantesca ha desatado el caos en South Park y, lo que es más importante, se han cancelado las clases."
+    ],
+    [
+      "p",
+      "Júntate con hasta tres colegas, usa el emparejamiento o juega en solitario con bots aliados para abriros paso luchando por el nevado pueblo de South Park. Vivid frenéticos combates llenos de acción contra las facciones en guerra de una nueva historia en la que tú dictas las reglas. Equípate con armas únicas y emplea devastadoras habilidades especiales mejorables en una nueva aventura para salvar el mundo y disfrutar de un día sin cole."
+    ],
+    [
+      "h",
+      "¡Es día de nieve, joder!"
+    ],
+    [
+      "li",
+      "Ábrete paso luchando por el nevado pueblo de South Park en este nuevo juego cooperativo en 3D."
+    ],
+    [
+      "li",
+      "Una ventisca de proporciones épicas ha cubierto South Park de nieve y depende de Cartman, Stan, Kenny, Kyle y de ti, le Niñe Nueve, salvar la ciudad de un invierno eterno."
+    ],
+    [
+      "li",
+      "Disfruta del juego cooperativo por primera vez en un juego de South Park con hasta tres amigos o bots aliados, con quienes podrás desatar poderosos ataques coordinados contra tus enemigos."
+    ],
+    [
+      "li",
+      "Equípate y mejora devastadoras armas cuerpo a cuerpo y a distancia. Emplea habilidades y poderes especiales que pondrán de rodillas a hordas de enemigos y jefes épicos."
+    ],
+    [
+      "li",
+      "Usa una amplia variedad de emblemáticos cosméticos y personaliza a tu Niñe Nueve con infinitas combinaciones posibles, desde gorritos y camisetas de Peditos de queso hasta unas bolas en el mentón."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Cromos de Steam",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de Hispanoamérica",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64 bit"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 3 1300X / Intel Core i5-3570K"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GeForce GTX 1050TI / Radeon RX 470"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "45 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64 bit"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 3600 / Intel Core i5-8600K"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "NVidia GTX 1070 / Radeon RX 5700"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "45 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_bcedb3c3615339cd191a3f8e2cd755bc3f2dc99e.600x338.jpg?t=1733320616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_bcedb3c3615339cd191a3f8e2cd755bc3f2dc99e.1920x1080.jpg?t=1733320616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_bc14e9492499f4b3cf760b5d8cec8f6094111120.600x338.jpg?t=1733320616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_bc14e9492499f4b3cf760b5d8cec8f6094111120.1920x1080.jpg?t=1733320616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_70780e998de776c1d28e73a2d5aa68a333e48d0a.600x338.jpg?t=1733320616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_70780e998de776c1d28e73a2d5aa68a333e48d0a.1920x1080.jpg?t=1733320616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_70de70a2e60cf19b44eb88fbd8285ffba406cf97.600x338.jpg?t=1733320616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_70de70a2e60cf19b44eb88fbd8285ffba406cf97.1920x1080.jpg?t=1733320616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_4e12c226d0cced14f69cb8423c785be31f1e5fc6.600x338.jpg?t=1733320616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_4e12c226d0cced14f69cb8423c785be31f1e5fc6.1920x1080.jpg?t=1733320616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_ffe9dcea234a1100a33abd89669a8951c0b8f37a.600x338.jpg?t=1733320616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_ffe9dcea234a1100a33abd89669a8951c0b8f37a.1920x1080.jpg?t=1733320616"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_86a6bb534497e478fe3527d0f9d863e2aab20e83.600x338.jpg?t=1733320616",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214650/ss_86a6bb534497e478fe3527d0f9d863e2aab20e83.1920x1080.jpg?t=1733320616"
+    }
+  ],
+  "web": "https://southpark.thqnordic.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 17,
+  "avisoContenido": "Frequent depiction of fart clouds, feces, urine and other gross ways to use against enemies.",
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 261145,
+  "youtube": [
+    {
+      "id": "yEv35KH-DXQ",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "B3Mj8Ht0g8M",
+      "nombre": "Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-23T09:48:40.945Z"
+}

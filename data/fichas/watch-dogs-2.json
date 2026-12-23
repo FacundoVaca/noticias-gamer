@@ -5,30 +5,34 @@
     "Steam",
     "IGDB"
   ],
-  "itad": "018d937e-ff88-70fb-8ce4-9bda48f3048d",
-  "appid": "447040",
+  "itad": "018d937f-0f95-7237-86f5-897bfe44bfca",
+  "appid": null,
   "lanzamiento": "2016-11-15",
   "desarrolladores": [
-    "Ubisoft",
     "Ubisoft Montreal"
   ],
   "editores": [
-    "Ubisoft Entertainment",
-    "Ubisoft"
+    "Ubisoft Entertainment"
   ],
-  "etiquetas": [
-    "Open World",
-    "Hacking",
-    "Multiplayer",
-    "Action",
-    "Parkour"
-  ],
+  "etiquetas": [],
   "resenas": [
     {
-      "fuente": "Steam",
+      "fuente": "Metascore",
+      "puntaje": 75,
+      "cantidad": 16,
+      "url": "https://metacritic.com/game/watch-dogs-2/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 75,
+      "cantidad": 3005,
+      "url": "https://metacritic.com/game/watch-dogs-2/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
       "puntaje": 82,
-      "cantidad": 99453,
-      "url": "https://store.steampowered.com/app/447040/"
+      "cantidad": 137,
+      "url": "https://opencritic.com/game/2846/watch-dogs-2"
     }
   ],
   "tipo": "juego",
@@ -294,8 +298,8 @@
   ],
   "descripcion": "Bienvenido a San Francisco. Juega como Marcus, un brillante hacker, y únete al grupo de hackers más famoso de la ciudad, DedSec. Tu objetivo es ejecutar el mayor pirateo de la historia.",
   "generos": [
-    "Acción",
-    "Aventura"
+    "Shooter",
+    "Adventure"
   ],
   "lanzamientoTexto": "28 NOV 2016",
   "metacritic": null,
@@ -513,24 +517,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/ss_8071f719fea2d45baa805449ec550395db700118.600x338.jpg?t=1751986887",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/ss_8071f719fea2d45baa805449ec550395db700118.1920x1080.jpg?t=1751986887"
+      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/mfuq53zm8lhzlshmqrux.jpg",
+      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/mfuq53zm8lhzlshmqrux.jpg"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/ss_b93d600b2a0372d6b5a5d191b46654ba489819d1.600x338.jpg?t=1751986887",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/ss_b93d600b2a0372d6b5a5d191b46654ba489819d1.1920x1080.jpg?t=1751986887"
+      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/un0qlfwn5i5roafrqwfk.jpg",
+      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/un0qlfwn5i5roafrqwfk.jpg"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/ss_6eb9108a5ac2f33942d15ebf0801f0e69373d4f8.600x338.jpg?t=1751986887",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/ss_6eb9108a5ac2f33942d15ebf0801f0e69373d4f8.1920x1080.jpg?t=1751986887"
+      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/jaj2rfqtl1sy7kpscva5.jpg",
+      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/jaj2rfqtl1sy7kpscva5.jpg"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/ss_3466ea1a9e73594961b9f73fd560f379f7f49870.600x338.jpg?t=1751986887",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/ss_3466ea1a9e73594961b9f73fd560f379f7f49870.1920x1080.jpg?t=1751986887"
+      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/symavesoxuljlslcw0jo.jpg",
+      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/symavesoxuljlslcw0jo.jpg"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/ss_a3787b7673e663ef78a59397eaf6b50a61ef70ff.600x338.jpg?t=1751986887",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/ss_a3787b7673e663ef78a59397eaf6b50a61ef70ff.1920x1080.jpg?t=1751986887"
+      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/ooubot1nhubptdxtnruw.jpg",
+      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/ooubot1nhubptdxtnruw.jpg"
+    },
+    {
+      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2d1.jpg",
+      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/scz2d1.jpg"
+    },
+    {
+      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2d3.jpg",
+      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/scz2d3.jpg"
+    },
+    {
+      "chica": "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2cz.jpg",
+      "grande": "https://images.igdb.com/igdb/image/upload/t_1080p/scz2cz.jpg"
     }
   ],
   "web": "http://watchdogs.com/",
@@ -560,5 +576,6 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T05:48:34.606Z"
+  "consultado": "2026-12-23T09:49:20.375Z",
+  "resumenEn": "Explore a massive and dynamic open world offering an incredible variety of gameplay possibilities. Hack your way through traffic while you engage in dangerous car chases through the winding streets of San Francisco, traverse the rooftops of the colorful and vibrant neighborhoods of Oakland, and infiltrate the cutting-edge offices of Silicon Valley companies. There are many secrets to uncover in the birthplace of the tech revolution."
 }
