@@ -25,8 +25,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 80,
-      "cantidad": 543,
+      "puntaje": 82,
+      "cantidad": 665,
       "url": "https://store.steampowered.com/app/4678800/"
     },
     {
@@ -34,6 +34,12 @@
       "puntaje": 81,
       "cantidad": 4,
       "url": "https://metacritic.com/game/train-sim-world-7/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 48,
+      "cantidad": 6,
+      "url": "https://metacritic.com/game/train-sim-world-7/user-reviews/?platform=pc"
     }
   ],
   "tipo": "juego",
@@ -59,9 +65,9 @@
           "nombre": "Train Sim World® 7: Florida Tri-Rail: Miami - Boca Raton Route Add-On"
         }
       ],
-      "usd": 17.24,
+      "usd": 14.94,
       "antes": 22.99,
-      "descuento": 25
+      "descuento": 35
     },
     {
       "packageid": "1875272",
@@ -80,9 +86,9 @@
           "nombre": "Train Sim World® 7: Northern BR Class 333 EMU Add-On"
         }
       ],
-      "usd": 26.49,
+      "usd": 21.19,
       "antes": 26.49,
-      "descuento": 0
+      "descuento": 20
     },
     {
       "packageid": "1875289",
@@ -101,9 +107,9 @@
           "nombre": "Train Sim World® 7: Tri-Rail GP49H-3 Loco Add-On"
         }
       ],
-      "usd": 26.49,
+      "usd": 21.19,
       "antes": 26.49,
-      "descuento": 0
+      "descuento": 20
     },
     {
       "packageid": "1875300",
@@ -122,9 +128,9 @@
           "nombre": "Train Sim World® 7: DB BR 412 ICE 4 High Speed EMU Add-On"
         }
       ],
-      "usd": 26.49,
+      "usd": 21.19,
       "antes": 26.49,
-      "descuento": 0
+      "descuento": 20
     },
     {
       "packageid": "1646702",
@@ -159,9 +165,9 @@
           "nombre": "Train Sim World® 7: Tri-Rail GP49H-3 Loco Add-On"
         }
       ],
-      "usd": 27.74,
+      "usd": 24.04,
       "antes": 36.99,
-      "descuento": 25
+      "descuento": 35
     },
     {
       "packageid": "1646704",
@@ -220,14 +226,14 @@
           "nombre": "Train Sim World® 7: Tri-Rail GP49H-3 Loco Add-On"
         }
       ],
-      "usd": 44.99,
+      "usd": 35.99,
       "antes": 59.99,
-      "descuento": 25
+      "descuento": 40
     }
   ],
   "sueltos": {
     "4678800": {
-      "usd": 17.24,
+      "usd": 14.94,
       "gratis": false
     },
     "4680320": {
@@ -243,27 +249,27 @@
       "gratis": false
     },
     "4680350": {
-      "usd": 6.2,
+      "usd": 9.55,
       "gratis": false
     },
     "4680360": {
-      "usd": 6.2,
+      "usd": 5.25,
       "gratis": false
     },
     "4680370": {
-      "usd": 6.2,
+      "usd": 5.25,
       "gratis": false
     },
     "4680800": {
-      "usd": 16.03,
+      "usd": 14.94,
       "gratis": false
     },
     "4680810": {
-      "usd": 16.03,
+      "usd": 14.94,
       "gratis": false
     },
     "4714890": {
-      "usd": 16.03,
+      "usd": 14.94,
       "gratis": false
     },
     "4714910": {
@@ -279,48 +285,90 @@
       "gratis": false
     }
   },
-  "dlcTotal": 173,
+  "dlcTotal": 178,
   "dlcLista": [
     {
-      "appid": "4679380",
-      "nombre": "Train Sim World® 7: Southeastern Highspeed: London St Pancras – Ashford Intl & Faversham Route Add-On",
+      "appid": "4714950",
+      "nombre": "Train Sim World® 7: Birmingham - Shrewsbury Route Add-On",
+      "gratis": false,
+      "usd": 18.49,
+      "descuento": 0
+    },
+    {
+      "appid": "4680240",
+      "nombre": "Train Sim World® 7: Metrolink Holiday Train Pack",
+      "gratis": true,
+      "usd": 0,
+      "descuento": 100
+    },
+    {
+      "appid": "4680120",
+      "nombre": "Train Sim World® 7: San Bernardino Line: Los Angeles - San Bernardino Route Add-On",
       "gratis": false,
       "usd": 1.84,
       "descuento": 90
     },
     {
-      "appid": "4679270",
-      "nombre": "Train Sim World® 7: Northeast Corridor: Boston - Providence Route Add-On",
+      "appid": "4680220",
+      "nombre": "Train Sim World® 7: Cardiff City Network: Radur & Coryton – Penarth & Bae Caerdydd Route Add-On",
       "gratis": false,
-      "usd": 1.44,
+      "usd": 1.84,
       "descuento": 90
     },
     {
-      "appid": "4679600",
-      "nombre": "Train Sim World® 7: The Holiday Express - Runaway Elf",
+      "appid": "4952610",
+      "nombre": "Train Sim World® 7: Spoorlijn Amsterdam - Den Haag & Zandvoort Route Add-On",
       "gratis": false,
-      "usd": 1.25,
-      "descuento": 80
+      "usd": null,
+      "descuento": 0
     },
     {
-      "appid": "4680550",
-      "nombre": "Train Sim World® 7: West Coast Main Line: Birmingham - Crewe Route Add-On",
+      "appid": "4714900",
+      "nombre": "Train Sim World® 7: Southern Pacific Ore Lines: Hayden Branch Route Add-On",
       "gratis": false,
-      "usd": 9.24,
-      "descuento": 50
+      "usd": null,
+      "descuento": 0
     },
     {
-      "appid": "4680540",
-      "nombre": "Train Sim World® 7: West Coast Main Line: Crewe - Preston Route Add-On",
+      "appid": "4952580",
+      "nombre": "Train Sim World® 7: Northern BR Class 195 DMU Add-On",
       "gratis": false,
-      "usd": 15.34,
-      "descuento": 17
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "5270830",
+      "nombre": "Train Sim World® 7: Southeastern BR Class 466 & Isle of Sheppey: Sittingbourne - Sheerness Add-On ",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4952600",
+      "nombre": "Train Sim World® 7: DB BR 323 “Köf II” Loco Add-On",
+      "gratis": false,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "4679720",
+      "nombre": "Train Sim World® 7: Linke Rheinstrecke: Mainz - Koblenz Route Add-On",
+      "gratis": false,
+      "usd": 1.84,
+      "descuento": 90
+    },
+    {
+      "appid": "4714940",
+      "nombre": "Train Sim World® 7: Neckartalbahn: Heidelberg - Neckarelz Route Add-On",
+      "gratis": false,
+      "usd": 20.49,
+      "descuento": 0
     },
     {
       "appid": "4680790",
       "nombre": "Train Sim World® 7: Cargo Line Vol. 8 - Taschenwagen ",
       "gratis": false,
-      "usd": null,
+      "usd": 8.55,
       "descuento": 0
     },
     {
@@ -348,15 +396,15 @@
       "appid": "4714890",
       "nombre": "Train Sim World® 7: Airedale & Wharfedale Network: Leeds & Bradford - Skipton & Ilkley Route Add-On",
       "gratis": false,
-      "usd": 16.03,
-      "descuento": 20
+      "usd": 14.94,
+      "descuento": 35
     },
     {
       "appid": "4680810",
       "nombre": "Train Sim World® 7: Florida Tri-Rail: Miami - Boca Raton Route Add-On",
       "gratis": false,
-      "usd": 16.03,
-      "descuento": 20
+      "usd": 14.94,
+      "descuento": 35
     },
     {
       "appid": "4714920",
@@ -376,8 +424,8 @@
       "appid": "4680800",
       "nombre": "Train Sim World® 7: Bahnstrecke Nürnberg - Würzburg Route Add-On",
       "gratis": false,
-      "usd": 16.03,
-      "descuento": 20
+      "usd": 14.94,
+      "descuento": 35
     },
     {
       "appid": "4714930",
@@ -394,13 +442,6 @@
       "descuento": 25
     },
     {
-      "appid": "4714950",
-      "nombre": "Train Sim World® 7: Birmingham - Shrewsbury Route Add-On",
-      "gratis": false,
-      "usd": null,
-      "descuento": 0
-    },
-    {
       "appid": "4714960",
       "nombre": "Train Sim World® 7: East Coast Main Line: London King’s Cross - Peterborough Route Add-On",
       "gratis": false,
@@ -410,13 +451,6 @@
     {
       "appid": "4952520",
       "nombre": "Train Sim World® 7: Cumbrian Coast: Carlisle - Whitehaven Route Add-On",
-      "gratis": false,
-      "usd": null,
-      "descuento": 0
-    },
-    {
-      "appid": "4714940",
-      "nombre": "Train Sim World® 7: Neckartalbahn: Heidelberg - Neckarelz Route Add-On",
       "gratis": false,
       "usd": null,
       "descuento": 0
@@ -432,8 +466,8 @@
       "appid": "4680750",
       "nombre": "Train Sim World® 7: Thames Valley: Windsor, Henley & Marlow Branches Route Add-On",
       "gratis": false,
-      "usd": 6.96,
-      "descuento": 30
+      "usd": 7.96,
+      "descuento": 20
     },
     {
       "appid": "4680770",
@@ -460,22 +494,22 @@
       "appid": "4680760",
       "nombre": "Train Sim World® 7: Great British Railways Class 802 BMU Add-On",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 25
+      "usd": 2.79,
+      "descuento": 30
     },
     {
       "appid": "4680610",
       "nombre": "Train Sim World® 7: GWR HST Farewell Pack",
       "gratis": false,
-      "usd": 6.68,
-      "descuento": 30
+      "usd": 7.64,
+      "descuento": 20
     },
     {
       "appid": "4680730",
       "nombre": "Train Sim World® 7: DB BR 147 Loco Add-On",
       "gratis": false,
-      "usd": 5.97,
-      "descuento": 40
+      "usd": 4.97,
+      "descuento": 50
     },
     {
       "appid": "4680710",
@@ -483,6 +517,13 @@
       "gratis": false,
       "usd": 7.64,
       "descuento": 20
+    },
+    {
+      "appid": "4680550",
+      "nombre": "Train Sim World® 7: West Coast Main Line: Birmingham - Crewe Route Add-On",
+      "gratis": false,
+      "usd": 7.39,
+      "descuento": 60
     },
     {
       "appid": "4680660",
@@ -520,46 +561,11 @@
       "descuento": 50
     },
     {
-      "appid": "4680560",
-      "nombre": "Train Sim World® 7: Avanti West Coast BR Class 805 Evero BMU Add-On",
+      "appid": "4680540",
+      "nombre": "Train Sim World® 7: West Coast Main Line: Crewe - Preston Route Add-On",
       "gratis": false,
-      "usd": 6.96,
-      "descuento": 30
-    },
-    {
-      "appid": "4680680",
-      "nombre": "Train Sim World® 7: Frankenbahn: Stuttgart - Heilbronn Route Add-On",
-      "gratis": false,
-      "usd": 11.09,
-      "descuento": 40
-    },
-    {
-      "appid": "4680630",
-      "nombre": "Train Sim World® 7: Transport for Wales BR Class 142 Pacer DMU Add-On",
-      "gratis": false,
-      "usd": 6.68,
-      "descuento": 30
-    },
-    {
-      "appid": "4680450",
-      "nombre": "Train Sim World® 7: Cargo Line Vol. 5 - Nuclear",
-      "gratis": false,
-      "usd": 4.77,
-      "descuento": 50
-    },
-    {
-      "appid": "4680600",
-      "nombre": "Train Sim World® 7: Santa Fe on Cajon Pass Add-On",
-      "gratis": false,
-      "usd": 4.97,
-      "descuento": 50
-    },
-    {
-      "appid": "4680340",
-      "nombre": "Train Sim World® 7: Riviera Line: Exeter – Plymouth & Paignton Route Add-On",
-      "gratis": false,
-      "usd": 18.49,
-      "descuento": 0
+      "usd": 15.34,
+      "descuento": 17
     }
   ],
   "descripcion": "Experimente la vida en las vías y descubra el deleite de la simulación de trenes. Ya sea si busca un recorrido relajante o si lo que busca es la emoción de dominar su carrera virtual como maquinista de tren, encuentre su propia camino en Train Sim World 7.",
@@ -811,36 +817,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/fb4d692354fcdfbc87f871429b4a0df1a0ab5865/ss_fb4d692354fcdfbc87f871429b4a0df1a0ab5865.600x338.jpg?t=1795430031",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/fb4d692354fcdfbc87f871429b4a0df1a0ab5865/ss_fb4d692354fcdfbc87f871429b4a0df1a0ab5865.1920x1080.jpg?t=1795430031"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/fb4d692354fcdfbc87f871429b4a0df1a0ab5865/ss_fb4d692354fcdfbc87f871429b4a0df1a0ab5865.600x338.jpg?t=1797532992",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/fb4d692354fcdfbc87f871429b4a0df1a0ab5865/ss_fb4d692354fcdfbc87f871429b4a0df1a0ab5865.1920x1080.jpg?t=1797532992"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/1532bf21b63414973e61ff1e49409ea2b07ae8fe/ss_1532bf21b63414973e61ff1e49409ea2b07ae8fe.600x338.jpg?t=1795430031",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/1532bf21b63414973e61ff1e49409ea2b07ae8fe/ss_1532bf21b63414973e61ff1e49409ea2b07ae8fe.1920x1080.jpg?t=1795430031"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/1532bf21b63414973e61ff1e49409ea2b07ae8fe/ss_1532bf21b63414973e61ff1e49409ea2b07ae8fe.600x338.jpg?t=1797532992",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/1532bf21b63414973e61ff1e49409ea2b07ae8fe/ss_1532bf21b63414973e61ff1e49409ea2b07ae8fe.1920x1080.jpg?t=1797532992"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/3b3c60c4c90d31e31b0887fc02ca06d37697dccf/ss_3b3c60c4c90d31e31b0887fc02ca06d37697dccf.600x338.jpg?t=1795430031",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/3b3c60c4c90d31e31b0887fc02ca06d37697dccf/ss_3b3c60c4c90d31e31b0887fc02ca06d37697dccf.1920x1080.jpg?t=1795430031"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/3b3c60c4c90d31e31b0887fc02ca06d37697dccf/ss_3b3c60c4c90d31e31b0887fc02ca06d37697dccf.600x338.jpg?t=1797532992",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/3b3c60c4c90d31e31b0887fc02ca06d37697dccf/ss_3b3c60c4c90d31e31b0887fc02ca06d37697dccf.1920x1080.jpg?t=1797532992"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/4bc68f174a7fae18e86c0d312392936303b0a320/ss_4bc68f174a7fae18e86c0d312392936303b0a320.600x338.jpg?t=1795430031",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/4bc68f174a7fae18e86c0d312392936303b0a320/ss_4bc68f174a7fae18e86c0d312392936303b0a320.1920x1080.jpg?t=1795430031"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/4bc68f174a7fae18e86c0d312392936303b0a320/ss_4bc68f174a7fae18e86c0d312392936303b0a320.600x338.jpg?t=1797532992",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/4bc68f174a7fae18e86c0d312392936303b0a320/ss_4bc68f174a7fae18e86c0d312392936303b0a320.1920x1080.jpg?t=1797532992"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/8bfc0ad26d1b600b384515a89608b178ad9b0ae8/ss_8bfc0ad26d1b600b384515a89608b178ad9b0ae8.600x338.jpg?t=1795430031",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/8bfc0ad26d1b600b384515a89608b178ad9b0ae8/ss_8bfc0ad26d1b600b384515a89608b178ad9b0ae8.1920x1080.jpg?t=1795430031"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/8bfc0ad26d1b600b384515a89608b178ad9b0ae8/ss_8bfc0ad26d1b600b384515a89608b178ad9b0ae8.600x338.jpg?t=1797532992",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/8bfc0ad26d1b600b384515a89608b178ad9b0ae8/ss_8bfc0ad26d1b600b384515a89608b178ad9b0ae8.1920x1080.jpg?t=1797532992"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/2e6dc52bebc425233a9415a64d511825db34d01a/ss_2e6dc52bebc425233a9415a64d511825db34d01a.600x338.jpg?t=1795430031",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/2e6dc52bebc425233a9415a64d511825db34d01a/ss_2e6dc52bebc425233a9415a64d511825db34d01a.1920x1080.jpg?t=1795430031"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/2e6dc52bebc425233a9415a64d511825db34d01a/ss_2e6dc52bebc425233a9415a64d511825db34d01a.600x338.jpg?t=1797532992",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/2e6dc52bebc425233a9415a64d511825db34d01a/ss_2e6dc52bebc425233a9415a64d511825db34d01a.1920x1080.jpg?t=1797532992"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/05412ad580a77e23adc5896c1c8bbc900f52fdd1/ss_05412ad580a77e23adc5896c1c8bbc900f52fdd1.600x338.jpg?t=1795430031",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/05412ad580a77e23adc5896c1c8bbc900f52fdd1/ss_05412ad580a77e23adc5896c1c8bbc900f52fdd1.1920x1080.jpg?t=1795430031"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/05412ad580a77e23adc5896c1c8bbc900f52fdd1/ss_05412ad580a77e23adc5896c1c8bbc900f52fdd1.600x338.jpg?t=1797532992",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/05412ad580a77e23adc5896c1c8bbc900f52fdd1/ss_05412ad580a77e23adc5896c1c8bbc900f52fdd1.1920x1080.jpg?t=1797532992"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/0579afae61e48589ccb76c10fc3771d57bcb7e34/ss_0579afae61e48589ccb76c10fc3771d57bcb7e34.600x338.jpg?t=1795430031",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/0579afae61e48589ccb76c10fc3771d57bcb7e34/ss_0579afae61e48589ccb76c10fc3771d57bcb7e34.1920x1080.jpg?t=1795430031"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/0579afae61e48589ccb76c10fc3771d57bcb7e34/ss_0579afae61e48589ccb76c10fc3771d57bcb7e34.600x338.jpg?t=1797532992",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/0579afae61e48589ccb76c10fc3771d57bcb7e34/ss_0579afae61e48589ccb76c10fc3771d57bcb7e34.1920x1080.jpg?t=1797532992"
     }
   ],
   "web": "http://trainsimworld.com",
@@ -860,5 +866,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T18:20:23.211Z"
+  "consultado": "2026-12-23T19:44:50.846Z"
 }

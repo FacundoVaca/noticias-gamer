@@ -27,7 +27,7 @@
     {
       "fuente": "Steam",
       "puntaje": 74,
-      "cantidad": 78790,
+      "cantidad": 79849,
       "url": "https://store.steampowered.com/app/1151340/"
     },
     {
@@ -39,7 +39,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 29,
-      "cantidad": 7223,
+      "cantidad": 7249,
       "url": "https://metacritic.com/game/fallout-76/user-reviews/?platform=pc"
     },
     {
@@ -52,23 +52,6 @@
   "tipo": "juego",
   "ediciones": [
     {
-      "packageid": "1639700",
-      "nombre": "Fallout 76 - Deathclaw Pet Deluxe Edition",
-      "apps": [
-        {
-          "appid": "1151340",
-          "nombre": "Fallout 76"
-        },
-        {
-          "appid": "4712160",
-          "nombre": "Fallout 76 - Deathclaw Pet Bundle"
-        }
-      ],
-      "usd": 13.85,
-      "antes": 41.99,
-      "descuento": 67
-    },
-    {
       "packageid": "456623",
       "nombre": "Fallout 76",
       "apps": [
@@ -77,42 +60,66 @@
           "nombre": "Fallout 76"
         }
       ],
-      "usd": 23.99,
+      "usd": 4.79,
       "antes": 23.99,
+      "descuento": 80
+    },
+    {
+      "packageid": "1870968",
+      "nombre": "Fallout 76: Pet Trainer Deluxe Edition",
+      "apps": [
+        {
+          "appid": "1151340",
+          "nombre": "Fallout 76"
+        },
+        {
+          "appid": "5419990",
+          "nombre": "Fallout 76: Pet Trainer Bundle"
+        }
+      ],
+      "usd": 41.99,
+      "antes": 41.99,
       "descuento": 0
     }
   ],
   "sueltos": {
     "1151340": {
-      "usd": 13.85,
+      "usd": 4.79,
       "gratis": false
     },
-    "4712160": {
-      "usd": 12.59,
+    "5419990": {
+      "usd": 20.99,
       "gratis": false
     }
   },
-  "dlcTotal": 3,
+  "dlcTotal": 4,
   "dlcLista": [
     {
       "appid": "4712160",
       "nombre": "Fallout 76 - Deathclaw Pet Bundle",
       "gratis": false,
-      "usd": 12.59,
-      "descuento": 40
+      "usd": 10.49,
+      "descuento": 50
     },
     {
       "appid": "4250650",
       "nombre": "Fallout 76: Mojave Bundle",
       "gratis": false,
-      "usd": 10.49,
-      "descuento": 50
+      "usd": 8.39,
+      "descuento": 60
     },
     {
       "appid": "4141110",
       "nombre": "Fallout 76: Burning Springs Starter Bundle",
       "gratis": false,
       "usd": 5.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5419990",
+      "nombre": "Fallout 76: Pet Trainer Bundle",
+      "gratis": false,
+      "usd": 20.99,
       "descuento": 0
     }
   ],
@@ -175,11 +182,11 @@
     ],
     [
       "h",
-      "El Destripador"
+      "Mascotas por el mundo"
     ],
     [
       "p",
-      "¡Una serie de rituales y asesinatos están sembrando el miedo entre los habitantes de Appalachia! Destapa la verdad sobre el regreso del célebre Destripador buscando pistas, exterminando plagas de sectarios por todo el Yermo y enfrentándote a una nueva búsqueda de recompensas."
+      "Se acabó eso de viajar en solitario. Elige a tu mascota, ponle un nombre y personaliza su atuendo para que te acompañe en tu aventura por el Yermo. Puedes elegir entre la lealtad de un perro o gato, la agresividad de un mutacerdo o la fuerza de un sanguinario. Selecciona varias acciones para tu nuevo compañero, como atacar o defender, súbelo de nivel y desbloquea extras exclusivos que complementan tu estilo de juego mientras forjas tu leyenda como morador del refugio."
     ]
   ],
   "caracteristicas": [
@@ -329,36 +336,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/435f03784cc9a2781de9b47fb9b802bcb7023385/ss_435f03784cc9a2781de9b47fb9b802bcb7023385.600x338.jpg?t=1791379859",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/435f03784cc9a2781de9b47fb9b802bcb7023385/ss_435f03784cc9a2781de9b47fb9b802bcb7023385.1920x1080.jpg?t=1791379859"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/435f03784cc9a2781de9b47fb9b802bcb7023385/ss_435f03784cc9a2781de9b47fb9b802bcb7023385.600x338.jpg?t=1796144842",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/435f03784cc9a2781de9b47fb9b802bcb7023385/ss_435f03784cc9a2781de9b47fb9b802bcb7023385.1920x1080.jpg?t=1796144842"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/cc32c8ed15c943d8f13808caa3767713d0c59751/ss_cc32c8ed15c943d8f13808caa3767713d0c59751.600x338.jpg?t=1791379859",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/cc32c8ed15c943d8f13808caa3767713d0c59751/ss_cc32c8ed15c943d8f13808caa3767713d0c59751.1920x1080.jpg?t=1791379859"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/cc32c8ed15c943d8f13808caa3767713d0c59751/ss_cc32c8ed15c943d8f13808caa3767713d0c59751.600x338.jpg?t=1796144842",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/cc32c8ed15c943d8f13808caa3767713d0c59751/ss_cc32c8ed15c943d8f13808caa3767713d0c59751.1920x1080.jpg?t=1796144842"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/30f3e08ed0236370fd9a69239ee7be7a08c5488e/ss_30f3e08ed0236370fd9a69239ee7be7a08c5488e.600x338.jpg?t=1791379859",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/30f3e08ed0236370fd9a69239ee7be7a08c5488e/ss_30f3e08ed0236370fd9a69239ee7be7a08c5488e.1920x1080.jpg?t=1791379859"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/30f3e08ed0236370fd9a69239ee7be7a08c5488e/ss_30f3e08ed0236370fd9a69239ee7be7a08c5488e.600x338.jpg?t=1796144842",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/30f3e08ed0236370fd9a69239ee7be7a08c5488e/ss_30f3e08ed0236370fd9a69239ee7be7a08c5488e.1920x1080.jpg?t=1796144842"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/e7c0a0a2bb635420b7c0094d9a9c9da74de5d84e/ss_e7c0a0a2bb635420b7c0094d9a9c9da74de5d84e.600x338.jpg?t=1791379859",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/e7c0a0a2bb635420b7c0094d9a9c9da74de5d84e/ss_e7c0a0a2bb635420b7c0094d9a9c9da74de5d84e.1920x1080.jpg?t=1791379859"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/e7c0a0a2bb635420b7c0094d9a9c9da74de5d84e/ss_e7c0a0a2bb635420b7c0094d9a9c9da74de5d84e.600x338.jpg?t=1796144842",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/e7c0a0a2bb635420b7c0094d9a9c9da74de5d84e/ss_e7c0a0a2bb635420b7c0094d9a9c9da74de5d84e.1920x1080.jpg?t=1796144842"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/206572a9c2b2e2a7bb8b70c3cffebe6aa841ff57/ss_206572a9c2b2e2a7bb8b70c3cffebe6aa841ff57.600x338.jpg?t=1791379859",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/206572a9c2b2e2a7bb8b70c3cffebe6aa841ff57/ss_206572a9c2b2e2a7bb8b70c3cffebe6aa841ff57.1920x1080.jpg?t=1791379859"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/206572a9c2b2e2a7bb8b70c3cffebe6aa841ff57/ss_206572a9c2b2e2a7bb8b70c3cffebe6aa841ff57.600x338.jpg?t=1796144842",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/206572a9c2b2e2a7bb8b70c3cffebe6aa841ff57/ss_206572a9c2b2e2a7bb8b70c3cffebe6aa841ff57.1920x1080.jpg?t=1796144842"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/061a7fddc61c14eb716a06ec44680ba7dfa32de6/ss_061a7fddc61c14eb716a06ec44680ba7dfa32de6.600x338.jpg?t=1791379859",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/061a7fddc61c14eb716a06ec44680ba7dfa32de6/ss_061a7fddc61c14eb716a06ec44680ba7dfa32de6.1920x1080.jpg?t=1791379859"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/061a7fddc61c14eb716a06ec44680ba7dfa32de6/ss_061a7fddc61c14eb716a06ec44680ba7dfa32de6.600x338.jpg?t=1796144842",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/061a7fddc61c14eb716a06ec44680ba7dfa32de6/ss_061a7fddc61c14eb716a06ec44680ba7dfa32de6.1920x1080.jpg?t=1796144842"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/c8b0300c9917ad22dfb8041f2398a257bcb52d3a/ss_c8b0300c9917ad22dfb8041f2398a257bcb52d3a.600x338.jpg?t=1791379859",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/c8b0300c9917ad22dfb8041f2398a257bcb52d3a/ss_c8b0300c9917ad22dfb8041f2398a257bcb52d3a.1920x1080.jpg?t=1791379859"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/c8b0300c9917ad22dfb8041f2398a257bcb52d3a/ss_c8b0300c9917ad22dfb8041f2398a257bcb52d3a.600x338.jpg?t=1796144842",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/c8b0300c9917ad22dfb8041f2398a257bcb52d3a/ss_c8b0300c9917ad22dfb8041f2398a257bcb52d3a.1920x1080.jpg?t=1796144842"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/529ac97daf7f87262ec399390b0f2eec50c3364c/ss_529ac97daf7f87262ec399390b0f2eec50c3364c.600x338.jpg?t=1791379859",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/529ac97daf7f87262ec399390b0f2eec50c3364c/ss_529ac97daf7f87262ec399390b0f2eec50c3364c.1920x1080.jpg?t=1791379859"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/529ac97daf7f87262ec399390b0f2eec50c3364c/ss_529ac97daf7f87262ec399390b0f2eec50c3364c.600x338.jpg?t=1796144842",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/529ac97daf7f87262ec399390b0f2eec50c3364c/ss_529ac97daf7f87262ec399390b0f2eec50c3364c.1920x1080.jpg?t=1796144842"
     }
   ],
   "web": "https://fallout.bethesda.net/en/",
@@ -388,5 +395,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T18:19:40.582Z"
+  "consultado": "2026-12-23T19:44:12.751Z"
 }
