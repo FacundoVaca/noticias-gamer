@@ -31,7 +31,7 @@
     {
       "fuente": "Steam",
       "puntaje": 95,
-      "cantidad": 48706,
+      "cantidad": 49147,
       "url": "https://store.steampowered.com/app/1562430/"
     },
     {
@@ -42,8 +42,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 79,
-      "cantidad": 786,
+      "puntaje": 80,
+      "cantidad": 827,
       "url": "https://metacritic.com/game/dredge/user-reviews/?platform=pc"
     },
     {
@@ -55,6 +55,19 @@
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "824636",
+      "nombre": "DREDGE",
+      "apps": [
+        {
+          "appid": "1562430",
+          "nombre": "DREDGE"
+        }
+      ],
+      "usd": 4.99,
+      "antes": 12.49,
+      "descuento": 60
+    },
     {
       "packageid": "1114568",
       "nombre": "DREDGE - Digital Deluxe Edition",
@@ -71,19 +84,6 @@
       "usd": 5.59,
       "antes": 13.99,
       "descuento": 60
-    },
-    {
-      "packageid": "824636",
-      "nombre": "DREDGE",
-      "apps": [
-        {
-          "appid": "1562430",
-          "nombre": "DREDGE"
-        }
-      ],
-      "usd": 12.49,
-      "antes": 12.49,
-      "descuento": 0
     },
     {
       "packageid": "1093759",
@@ -106,26 +106,26 @@
           "nombre": "DREDGE - The Pale Reach"
         }
       ],
-      "usd": 23.99,
+      "usd": 9.59,
       "antes": 23.99,
-      "descuento": 0
+      "descuento": 60
     }
   ],
   "sueltos": {
     "1562430": {
-      "usd": 5.59,
+      "usd": 4.99,
       "gratis": false
     },
     "2104240": {
-      "usd": 2.99,
+      "usd": 1.49,
       "gratis": false
     },
     "2561440": {
-      "usd": 3.59,
+      "usd": 1.79,
       "gratis": false
     },
     "2561450": {
-      "usd": 9.77,
+      "usd": 4.88,
       "gratis": false
     }
   },
@@ -135,36 +135,36 @@
       "appid": "2561450",
       "nombre": "DREDGE - The Iron Rig",
       "gratis": false,
-      "usd": 9.77,
-      "descuento": 0
+      "usd": 4.88,
+      "descuento": 50
     },
     {
       "appid": "2104240",
       "nombre": "DREDGE - Blackstone Key",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 1.49,
+      "descuento": 50
     },
     {
       "appid": "2561440",
       "nombre": "DREDGE - The Pale Reach",
       "gratis": false,
-      "usd": 3.59,
-      "descuento": 0
+      "usd": 1.79,
+      "descuento": 50
     },
     {
       "appid": "2198580",
       "nombre": "DREDGE - Original Soundtrack",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 1.49,
+      "descuento": 50
     },
     {
       "appid": "2198610",
       "nombre": "DREDGE - Digital Artbook",
       "gratis": false,
-      "usd": 2.49,
-      "descuento": 0
+      "usd": 1.24,
+      "descuento": 50
     }
   ],
   "descripcion": "DREDGE es una aventura de pesca para un solo jugador con una siniestra corriente subyacente. Vende lo que pescas, mejora tu barca y ahonda en las profundidades para encontrar antiguos tesoros enterrados.",
@@ -429,5 +429,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T21:49:34.152Z"
+  "consultado": "2026-12-24T19:41:33.582Z"
 }

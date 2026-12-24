@@ -28,8 +28,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 87,
-      "cantidad": 8255,
+      "puntaje": 86,
+      "cantidad": 8621,
       "url": "https://store.steampowered.com/app/2101960/"
     },
     {
@@ -40,8 +40,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 81,
-      "cantidad": 1163,
+      "puntaje": 82,
+      "cantidad": 1204,
       "url": "https://metacritic.com/game/cronos-the-new-dawn/user-reviews/?platform=pc"
     },
     {
@@ -62,44 +62,61 @@
           "nombre": "Cronos: The New Dawn"
         }
       ],
-      "usd": 44.99,
-      "antes": 44.99,
-      "descuento": 0
+      "usd": 18.49,
+      "antes": 36.99,
+      "descuento": 50
     },
     {
-      "packageid": "1308078",
-      "nombre": "Cronos: The New Dawn Deluxe",
+      "packageid": "1933051",
+      "nombre": "Cronos: The New Dawn - Final Countdown Edition",
       "apps": [
+        {
+          "appid": "4768180",
+          "nombre": "Cronos: Lazarus"
+        },
         {
           "appid": "2101960",
           "nombre": "Cronos: The New Dawn"
+        },
+        {
+          "appid": "3748540",
+          "nombre": "Cronos: The New Dawn - Deluxe Edition Upgrade"
+        },
+        {
+          "appid": "3748510",
+          "nombre": "Cronos: The New Dawn – Soundtrack"
         }
       ],
-      "usd": 52.99,
-      "antes": 52.99,
+      "usd": 42.99,
+      "antes": 42.99,
       "descuento": 0
     }
   ],
   "sueltos": {
     "2101960": {
-      "usd": 43.33,
+      "usd": 18.49,
+      "gratis": false
+    },
+    "3748510": {
+      "usd": 2.99,
+      "gratis": false
+    },
+    "3748540": {
+      "usd": 42.99,
+      "gratis": false
+    },
+    "4768180": {
+      "usd": 5.99,
       "gratis": false
     }
   },
-  "dlcTotal": 2,
+  "dlcTotal": 1,
   "dlcLista": [
-    {
-      "appid": "3748540",
-      "nombre": "Cronos: The New Dawn - Deluxe Edition Upgrade",
-      "gratis": false,
-      "usd": 11.49,
-      "descuento": 0
-    },
     {
       "appid": "4768180",
       "nombre": "Cronos: Lazarus",
       "gratis": false,
-      "usd": null,
+      "usd": 5.99,
       "descuento": 0
     }
   ],
@@ -322,36 +339,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/6b36b91797835c5dd2fc7906d278241a4252aef5/ss_6b36b91797835c5dd2fc7906d278241a4252aef5.600x338.jpg?t=1794824819",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/6b36b91797835c5dd2fc7906d278241a4252aef5/ss_6b36b91797835c5dd2fc7906d278241a4252aef5.1920x1080.jpg?t=1794824819"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/6b36b91797835c5dd2fc7906d278241a4252aef5/ss_6b36b91797835c5dd2fc7906d278241a4252aef5.600x338.jpg?t=1796315186",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/6b36b91797835c5dd2fc7906d278241a4252aef5/ss_6b36b91797835c5dd2fc7906d278241a4252aef5.1920x1080.jpg?t=1796315186"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/79a2c08c12866c5ec0330cbd3fad47d2cc0335a4/ss_79a2c08c12866c5ec0330cbd3fad47d2cc0335a4.600x338.jpg?t=1794824819",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/79a2c08c12866c5ec0330cbd3fad47d2cc0335a4/ss_79a2c08c12866c5ec0330cbd3fad47d2cc0335a4.1920x1080.jpg?t=1794824819"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/79a2c08c12866c5ec0330cbd3fad47d2cc0335a4/ss_79a2c08c12866c5ec0330cbd3fad47d2cc0335a4.600x338.jpg?t=1796315186",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/79a2c08c12866c5ec0330cbd3fad47d2cc0335a4/ss_79a2c08c12866c5ec0330cbd3fad47d2cc0335a4.1920x1080.jpg?t=1796315186"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/f24b81f9d05d16b97eee19fe36e12a17576508b8/ss_f24b81f9d05d16b97eee19fe36e12a17576508b8.600x338.jpg?t=1794824819",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/f24b81f9d05d16b97eee19fe36e12a17576508b8/ss_f24b81f9d05d16b97eee19fe36e12a17576508b8.1920x1080.jpg?t=1794824819"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/f24b81f9d05d16b97eee19fe36e12a17576508b8/ss_f24b81f9d05d16b97eee19fe36e12a17576508b8.600x338.jpg?t=1796315186",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/f24b81f9d05d16b97eee19fe36e12a17576508b8/ss_f24b81f9d05d16b97eee19fe36e12a17576508b8.1920x1080.jpg?t=1796315186"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/ab324cb34d97f9f10317c464248149fa4b92e9b4/ss_ab324cb34d97f9f10317c464248149fa4b92e9b4.600x338.jpg?t=1794824819",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/ab324cb34d97f9f10317c464248149fa4b92e9b4/ss_ab324cb34d97f9f10317c464248149fa4b92e9b4.1920x1080.jpg?t=1794824819"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/ab324cb34d97f9f10317c464248149fa4b92e9b4/ss_ab324cb34d97f9f10317c464248149fa4b92e9b4.600x338.jpg?t=1796315186",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/ab324cb34d97f9f10317c464248149fa4b92e9b4/ss_ab324cb34d97f9f10317c464248149fa4b92e9b4.1920x1080.jpg?t=1796315186"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/ccf4c9f6cb0ac2c4becb32baa868cd589a0d0092/ss_ccf4c9f6cb0ac2c4becb32baa868cd589a0d0092.600x338.jpg?t=1794824819",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/ccf4c9f6cb0ac2c4becb32baa868cd589a0d0092/ss_ccf4c9f6cb0ac2c4becb32baa868cd589a0d0092.1920x1080.jpg?t=1794824819"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/ccf4c9f6cb0ac2c4becb32baa868cd589a0d0092/ss_ccf4c9f6cb0ac2c4becb32baa868cd589a0d0092.600x338.jpg?t=1796315186",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/ccf4c9f6cb0ac2c4becb32baa868cd589a0d0092/ss_ccf4c9f6cb0ac2c4becb32baa868cd589a0d0092.1920x1080.jpg?t=1796315186"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/1193f01a660a04de2ef83aa945a0a2cfd0424272/ss_1193f01a660a04de2ef83aa945a0a2cfd0424272.600x338.jpg?t=1794824819",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/1193f01a660a04de2ef83aa945a0a2cfd0424272/ss_1193f01a660a04de2ef83aa945a0a2cfd0424272.1920x1080.jpg?t=1794824819"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/1193f01a660a04de2ef83aa945a0a2cfd0424272/ss_1193f01a660a04de2ef83aa945a0a2cfd0424272.600x338.jpg?t=1796315186",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/1193f01a660a04de2ef83aa945a0a2cfd0424272/ss_1193f01a660a04de2ef83aa945a0a2cfd0424272.1920x1080.jpg?t=1796315186"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/15d86c91402494da0cfda13dd85173485312c6c9/ss_15d86c91402494da0cfda13dd85173485312c6c9.600x338.jpg?t=1794824819",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/15d86c91402494da0cfda13dd85173485312c6c9/ss_15d86c91402494da0cfda13dd85173485312c6c9.1920x1080.jpg?t=1794824819"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/15d86c91402494da0cfda13dd85173485312c6c9/ss_15d86c91402494da0cfda13dd85173485312c6c9.600x338.jpg?t=1796315186",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/15d86c91402494da0cfda13dd85173485312c6c9/ss_15d86c91402494da0cfda13dd85173485312c6c9.1920x1080.jpg?t=1796315186"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/324eb3baea4013121874d807984a628c52f7eebd/ss_324eb3baea4013121874d807984a628c52f7eebd.600x338.jpg?t=1794824819",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/324eb3baea4013121874d807984a628c52f7eebd/ss_324eb3baea4013121874d807984a628c52f7eebd.1920x1080.jpg?t=1794824819"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/324eb3baea4013121874d807984a628c52f7eebd/ss_324eb3baea4013121874d807984a628c52f7eebd.600x338.jpg?t=1796315186",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/324eb3baea4013121874d807984a628c52f7eebd/ss_324eb3baea4013121874d807984a628c52f7eebd.1920x1080.jpg?t=1796315186"
     }
   ],
   "web": "http://cronosnewdawn.com",
@@ -360,6 +377,7 @@
     "macOS",
     "Linux"
   ],
+  "avisoContenido": "Cronos: The New Dawn contains intense violence, blood and gore, graphic dismemberment, and disturbing imagery. Players fight grotesque creatures in a dark, post-apocalyptic environment. The game also includes strong language, psychological horror, and mature themes, including death and a depiction of suicide.",
   "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
   "igdb": 320137,
@@ -382,5 +400,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T04:13:11.951Z"
+  "consultado": "2026-12-24T19:41:25.693Z"
 }
