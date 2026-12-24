@@ -24,8 +24,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 74,
-      "cantidad": 13636,
+      "puntaje": 75,
+      "cantidad": 13814,
       "url": "https://store.steampowered.com/app/2688950/"
     },
     {
@@ -36,8 +36,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 60,
-      "cantidad": 93,
+      "puntaje": 62,
+      "cantidad": 104,
       "url": "https://metacritic.com/game/planet-coaster-2/user-reviews/?platform=pc"
     },
     {
@@ -50,19 +50,6 @@
   "tipo": "juego",
   "ediciones": [
     {
-      "packageid": "1098796",
-      "nombre": "Planet Coaster 2: Deluxe Edition",
-      "apps": [
-        {
-          "appid": "2688950",
-          "nombre": "Planet Coaster 2"
-        }
-      ],
-      "usd": 10.49,
-      "antes": 29.99,
-      "descuento": 65
-    },
-    {
       "packageid": "963082",
       "nombre": "Planet Coaster 2",
       "apps": [
@@ -71,81 +58,101 @@
           "nombre": "Planet Coaster 2"
         }
       ],
-      "usd": 22.99,
+      "usd": 6.89,
       "antes": 22.99,
-      "descuento": 0
+      "descuento": 70
+    },
+    {
+      "packageid": "1098796",
+      "nombre": "Planet Coaster 2: Deluxe Edition",
+      "apps": [
+        {
+          "appid": "2688950",
+          "nombre": "Planet Coaster 2"
+        }
+      ],
+      "usd": 8.99,
+      "antes": 29.99,
+      "descuento": 70
     }
   ],
   "sueltos": {
     "2688950": {
-      "usd": 10.49,
+      "usd": 6.89,
       "gratis": false
     }
   },
-  "dlcTotal": 9,
+  "dlcTotal": 10,
   "dlcLista": [
+    {
+      "appid": "5591160",
+      "nombre": "Planet Coaster 2: Mechanical Marvels",
+      "gratis": false,
+      "usd": 7.49,
+      "descuento": 0
+    },
     {
       "appid": "5362340",
       "nombre": "Planet Coaster 2: Spooktacular Pack",
       "gratis": false,
-      "usd": 10.49,
-      "descuento": 0
+      "usd": 8.39,
+      "descuento": 20
     },
     {
       "appid": "4961870",
       "nombre": "Planet Coaster 2: Silver Screen Pack",
       "gratis": false,
-      "usd": 8.55,
-      "descuento": 0
+      "usd": 6.41,
+      "descuento": 25
     },
     {
       "appid": "4492160",
       "nombre": "Planet Coaster 2: Parades Pack",
       "gratis": false,
-      "usd": 10.49,
-      "descuento": 0
+      "usd": 7.34,
+      "descuento": 30
     },
     {
       "appid": "4129920",
       "nombre": "Planet Coaster 2: Toybox Pack",
       "gratis": false,
-      "usd": 7.49,
-      "descuento": 0
+      "usd": 2.99,
+      "descuento": 60
     },
     {
       "appid": "3902620",
       "nombre": "Planet Coaster 2: Sorcery Pack",
       "gratis": false,
-      "usd": 7.49,
-      "descuento": 0
+      "usd": 2.99,
+      "descuento": 60
     },
     {
       "appid": "3337040",
       "nombre": "Planet Coaster 2: Thrill-Seekers Ride Pack",
       "gratis": false,
-      "usd": 6.29,
-      "descuento": 0
+      "usd": 2.51,
+      "descuento": 60
     },
     {
       "appid": "3091190",
       "nombre": "Planet Coaster 2: Vintage Funfair Ride Pack",
       "gratis": false,
-      "usd": 9.89,
-      "descuento": 0
+      "usd": 3.95,
+      "descuento": 60
     },
     {
       "appid": "3091180",
       "nombre": "Planet Coaster 2: Bonus Ride Collection",
       "gratis": false,
-      "usd": 3.29,
-      "descuento": 0
+      "usd": 1.31,
+      "descuento": 60
     },
     {
       "appid": "3299720",
       "nombre": "The music of Planet Coaster 2: You, me & Fluidity",
       "gratis": false,
-      "usd": 5.79,
-      "descuento": 0
+      "usd": 2.31,
+      "descuento": 60
     }
   ],
   "descripcion": "Construye y personaliza emocionantes montañas rusas e increíbles toboganes acuáticos, gestiona el parque temático definitivo y comparte tus creaciones épicas. ¿Todo listo para subirte a la cresta de la ola?",
@@ -425,36 +432,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/2db68c93e41c8cd7312b9236010872219e5fefbe/ss_2db68c93e41c8cd7312b9236010872219e5fefbe.600x338.jpg?t=1793271625",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/2db68c93e41c8cd7312b9236010872219e5fefbe/ss_2db68c93e41c8cd7312b9236010872219e5fefbe.1920x1080.jpg?t=1793271625"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/2db68c93e41c8cd7312b9236010872219e5fefbe/ss_2db68c93e41c8cd7312b9236010872219e5fefbe.600x338.jpg?t=1796814336",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/2db68c93e41c8cd7312b9236010872219e5fefbe/ss_2db68c93e41c8cd7312b9236010872219e5fefbe.1920x1080.jpg?t=1796814336"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/ccbef6cc0e61fe7430e9bc7e96d2aad73114c189/ss_ccbef6cc0e61fe7430e9bc7e96d2aad73114c189.600x338.jpg?t=1793271625",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/ccbef6cc0e61fe7430e9bc7e96d2aad73114c189/ss_ccbef6cc0e61fe7430e9bc7e96d2aad73114c189.1920x1080.jpg?t=1793271625"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/ccbef6cc0e61fe7430e9bc7e96d2aad73114c189/ss_ccbef6cc0e61fe7430e9bc7e96d2aad73114c189.600x338.jpg?t=1796814336",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/ccbef6cc0e61fe7430e9bc7e96d2aad73114c189/ss_ccbef6cc0e61fe7430e9bc7e96d2aad73114c189.1920x1080.jpg?t=1796814336"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/cfa227deee1269e277c1e10db955ae53ce5b6b72/ss_cfa227deee1269e277c1e10db955ae53ce5b6b72.600x338.jpg?t=1793271625",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/cfa227deee1269e277c1e10db955ae53ce5b6b72/ss_cfa227deee1269e277c1e10db955ae53ce5b6b72.1920x1080.jpg?t=1793271625"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/cfa227deee1269e277c1e10db955ae53ce5b6b72/ss_cfa227deee1269e277c1e10db955ae53ce5b6b72.600x338.jpg?t=1796814336",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/cfa227deee1269e277c1e10db955ae53ce5b6b72/ss_cfa227deee1269e277c1e10db955ae53ce5b6b72.1920x1080.jpg?t=1796814336"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/587c98479eb40f66f0d2cdd43778293159a639f6/ss_587c98479eb40f66f0d2cdd43778293159a639f6.600x338.jpg?t=1793271625",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/587c98479eb40f66f0d2cdd43778293159a639f6/ss_587c98479eb40f66f0d2cdd43778293159a639f6.1920x1080.jpg?t=1793271625"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/587c98479eb40f66f0d2cdd43778293159a639f6/ss_587c98479eb40f66f0d2cdd43778293159a639f6.600x338.jpg?t=1796814336",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/587c98479eb40f66f0d2cdd43778293159a639f6/ss_587c98479eb40f66f0d2cdd43778293159a639f6.1920x1080.jpg?t=1796814336"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/5316a510d8f950e5494c5d2ebbf8175a53987477/ss_5316a510d8f950e5494c5d2ebbf8175a53987477.600x338.jpg?t=1793271625",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/5316a510d8f950e5494c5d2ebbf8175a53987477/ss_5316a510d8f950e5494c5d2ebbf8175a53987477.1920x1080.jpg?t=1793271625"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/5316a510d8f950e5494c5d2ebbf8175a53987477/ss_5316a510d8f950e5494c5d2ebbf8175a53987477.600x338.jpg?t=1796814336",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/5316a510d8f950e5494c5d2ebbf8175a53987477/ss_5316a510d8f950e5494c5d2ebbf8175a53987477.1920x1080.jpg?t=1796814336"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/a8328a36f34eb8011659df5dd2b9cf8b4da494b2/ss_a8328a36f34eb8011659df5dd2b9cf8b4da494b2.600x338.jpg?t=1793271625",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/a8328a36f34eb8011659df5dd2b9cf8b4da494b2/ss_a8328a36f34eb8011659df5dd2b9cf8b4da494b2.1920x1080.jpg?t=1793271625"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/a8328a36f34eb8011659df5dd2b9cf8b4da494b2/ss_a8328a36f34eb8011659df5dd2b9cf8b4da494b2.600x338.jpg?t=1796814336",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/a8328a36f34eb8011659df5dd2b9cf8b4da494b2/ss_a8328a36f34eb8011659df5dd2b9cf8b4da494b2.1920x1080.jpg?t=1796814336"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/397bcd3c8874c1a968b7728c8aff8517f159c8c4/ss_397bcd3c8874c1a968b7728c8aff8517f159c8c4.600x338.jpg?t=1793271625",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/397bcd3c8874c1a968b7728c8aff8517f159c8c4/ss_397bcd3c8874c1a968b7728c8aff8517f159c8c4.1920x1080.jpg?t=1793271625"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/397bcd3c8874c1a968b7728c8aff8517f159c8c4/ss_397bcd3c8874c1a968b7728c8aff8517f159c8c4.600x338.jpg?t=1796814336",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/397bcd3c8874c1a968b7728c8aff8517f159c8c4/ss_397bcd3c8874c1a968b7728c8aff8517f159c8c4.1920x1080.jpg?t=1796814336"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/1945305f7c1eb70b917e9ba4084ea6caa81a6e88/ss_1945305f7c1eb70b917e9ba4084ea6caa81a6e88.600x338.jpg?t=1793271625",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/1945305f7c1eb70b917e9ba4084ea6caa81a6e88/ss_1945305f7c1eb70b917e9ba4084ea6caa81a6e88.1920x1080.jpg?t=1793271625"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/1945305f7c1eb70b917e9ba4084ea6caa81a6e88/ss_1945305f7c1eb70b917e9ba4084ea6caa81a6e88.600x338.jpg?t=1796814336",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/1945305f7c1eb70b917e9ba4084ea6caa81a6e88/ss_1945305f7c1eb70b917e9ba4084ea6caa81a6e88.1920x1080.jpg?t=1796814336"
     }
   ],
   "web": "https://www.planetcoaster.com/",
@@ -483,5 +490,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-24T20:25:27.801Z"
+  "consultado": "2026-12-24T21:47:43.857Z"
 }

@@ -26,7 +26,7 @@
     {
       "fuente": "Steam",
       "puntaje": 93,
-      "cantidad": 12118,
+      "cantidad": 12545,
       "url": "https://store.steampowered.com/app/2958130/"
     },
     {
@@ -37,8 +37,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 84,
-      "cantidad": 105,
+      "puntaje": 85,
+      "cantidad": 122,
       "url": "https://metacritic.com/game/jurassic-world-evolution-3/user-reviews/?platform=pc"
     },
     {
@@ -51,19 +51,6 @@
   "tipo": "juego",
   "ediciones": [
     {
-      "packageid": "1291163",
-      "nombre": "Jurassic World Evolution 3: Deluxe Edition",
-      "apps": [
-        {
-          "appid": "2958130",
-          "nombre": "Jurassic World Evolution 3"
-        }
-      ],
-      "usd": 23.99,
-      "antes": 39.99,
-      "descuento": 40
-    },
-    {
       "packageid": "1053151",
       "nombre": "Jurassic World Evolution 3",
       "apps": [
@@ -72,60 +59,80 @@
           "nombre": "Jurassic World Evolution 3"
         }
       ],
-      "usd": 31.99,
+      "usd": 15.99,
       "antes": 31.99,
-      "descuento": 0
+      "descuento": 50
+    },
+    {
+      "packageid": "1291163",
+      "nombre": "Jurassic World Evolution 3: Deluxe Edition",
+      "apps": [
+        {
+          "appid": "2958130",
+          "nombre": "Jurassic World Evolution 3"
+        }
+      ],
+      "usd": 19.99,
+      "antes": 39.99,
+      "descuento": 50
     }
   ],
   "sueltos": {
     "2958130": {
-      "usd": 23.99,
+      "usd": 15.99,
       "gratis": false
     }
   },
-  "dlcTotal": 6,
+  "dlcTotal": 7,
   "dlcLista": [
+    {
+      "appid": "5354250",
+      "nombre": "Jurassic World Evolution 3: Sanctuary Expansion",
+      "gratis": false,
+      "usd": 12.49,
+      "descuento": 0
+    },
     {
       "appid": "5125950",
       "nombre": "Jurassic World Evolution 3: Prehistoric East",
       "gratis": false,
-      "usd": 9.49,
-      "descuento": 0
+      "usd": 7.11,
+      "descuento": 25
     },
     {
       "appid": "4553980",
       "nombre": "Jurassic World Evolution 3: Crocodilia Coast",
       "gratis": false,
-      "usd": 9.49,
-      "descuento": 0
+      "usd": 6.64,
+      "descuento": 30
     },
     {
       "appid": "4131670",
       "nombre": "Jurassic World Evolution 3: Rebirth Expansion",
       "gratis": false,
-      "usd": 13.99,
-      "descuento": 0
+      "usd": 9.09,
+      "descuento": 35
     },
     {
       "appid": "4131660",
       "nombre": "Jurassic World Evolution 3: Wetlands ",
       "gratis": false,
-      "usd": 6.99,
-      "descuento": 0
+      "usd": 3.84,
+      "descuento": 45
     },
     {
       "appid": "3651200",
       "nombre": "Jurassic World Evolution 3: Deluxe Upgrade Pack",
       "gratis": false,
-      "usd": 11.99,
-      "descuento": 0
+      "usd": 5.99,
+      "descuento": 50
     },
     {
       "appid": "3651190",
       "nombre": "Jurassic World Evolution 3: Badlands Set",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 2.19,
+      "descuento": 45
     }
   ],
   "descripcion": "Crea tu propio Jurassic World como nunca se ha hecho antes. Cuida de generaciones de impresionantes dinosaurios con la inclusión de las crías en esta nueva entrega.",
@@ -360,36 +367,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/0b20ad87376b89e206f5f32da3ee940b99ff2432/ss_0b20ad87376b89e206f5f32da3ee940b99ff2432.600x338.jpg?t=1790687062",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/0b20ad87376b89e206f5f32da3ee940b99ff2432/ss_0b20ad87376b89e206f5f32da3ee940b99ff2432.1920x1080.jpg?t=1790687062"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/0b20ad87376b89e206f5f32da3ee940b99ff2432/ss_0b20ad87376b89e206f5f32da3ee940b99ff2432.600x338.jpg?t=1796728966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/0b20ad87376b89e206f5f32da3ee940b99ff2432/ss_0b20ad87376b89e206f5f32da3ee940b99ff2432.1920x1080.jpg?t=1796728966"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/6b01d4bbd5bcefdc9f771c7c2ec51cb637dd671d/ss_6b01d4bbd5bcefdc9f771c7c2ec51cb637dd671d.600x338.jpg?t=1790687062",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/6b01d4bbd5bcefdc9f771c7c2ec51cb637dd671d/ss_6b01d4bbd5bcefdc9f771c7c2ec51cb637dd671d.1920x1080.jpg?t=1790687062"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/6b01d4bbd5bcefdc9f771c7c2ec51cb637dd671d/ss_6b01d4bbd5bcefdc9f771c7c2ec51cb637dd671d.600x338.jpg?t=1796728966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/6b01d4bbd5bcefdc9f771c7c2ec51cb637dd671d/ss_6b01d4bbd5bcefdc9f771c7c2ec51cb637dd671d.1920x1080.jpg?t=1796728966"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/69a4896780f5a0d08a57e1e731d2d5360e533f0e/ss_69a4896780f5a0d08a57e1e731d2d5360e533f0e.600x338.jpg?t=1790687062",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/69a4896780f5a0d08a57e1e731d2d5360e533f0e/ss_69a4896780f5a0d08a57e1e731d2d5360e533f0e.1920x1080.jpg?t=1790687062"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/69a4896780f5a0d08a57e1e731d2d5360e533f0e/ss_69a4896780f5a0d08a57e1e731d2d5360e533f0e.600x338.jpg?t=1796728966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/69a4896780f5a0d08a57e1e731d2d5360e533f0e/ss_69a4896780f5a0d08a57e1e731d2d5360e533f0e.1920x1080.jpg?t=1796728966"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/252846e06848e8d5c21164cac7def9f1bbe7f3f3/ss_252846e06848e8d5c21164cac7def9f1bbe7f3f3.600x338.jpg?t=1790687062",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/252846e06848e8d5c21164cac7def9f1bbe7f3f3/ss_252846e06848e8d5c21164cac7def9f1bbe7f3f3.1920x1080.jpg?t=1790687062"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/252846e06848e8d5c21164cac7def9f1bbe7f3f3/ss_252846e06848e8d5c21164cac7def9f1bbe7f3f3.600x338.jpg?t=1796728966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/252846e06848e8d5c21164cac7def9f1bbe7f3f3/ss_252846e06848e8d5c21164cac7def9f1bbe7f3f3.1920x1080.jpg?t=1796728966"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/1e92657302af00353a8a195bd435d214ac5390c1/ss_1e92657302af00353a8a195bd435d214ac5390c1.600x338.jpg?t=1790687062",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/1e92657302af00353a8a195bd435d214ac5390c1/ss_1e92657302af00353a8a195bd435d214ac5390c1.1920x1080.jpg?t=1790687062"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/1e92657302af00353a8a195bd435d214ac5390c1/ss_1e92657302af00353a8a195bd435d214ac5390c1.600x338.jpg?t=1796728966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/1e92657302af00353a8a195bd435d214ac5390c1/ss_1e92657302af00353a8a195bd435d214ac5390c1.1920x1080.jpg?t=1796728966"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/553274db48033db5b10b1ef6b20260225dafcce9/ss_553274db48033db5b10b1ef6b20260225dafcce9.600x338.jpg?t=1790687062",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/553274db48033db5b10b1ef6b20260225dafcce9/ss_553274db48033db5b10b1ef6b20260225dafcce9.1920x1080.jpg?t=1790687062"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/553274db48033db5b10b1ef6b20260225dafcce9/ss_553274db48033db5b10b1ef6b20260225dafcce9.600x338.jpg?t=1796728966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/553274db48033db5b10b1ef6b20260225dafcce9/ss_553274db48033db5b10b1ef6b20260225dafcce9.1920x1080.jpg?t=1796728966"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/0c6a8edc2c5d7c90afe30cb30538d58709fc7908/ss_0c6a8edc2c5d7c90afe30cb30538d58709fc7908.600x338.jpg?t=1790687062",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/0c6a8edc2c5d7c90afe30cb30538d58709fc7908/ss_0c6a8edc2c5d7c90afe30cb30538d58709fc7908.1920x1080.jpg?t=1790687062"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/0c6a8edc2c5d7c90afe30cb30538d58709fc7908/ss_0c6a8edc2c5d7c90afe30cb30538d58709fc7908.600x338.jpg?t=1796728966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/0c6a8edc2c5d7c90afe30cb30538d58709fc7908/ss_0c6a8edc2c5d7c90afe30cb30538d58709fc7908.1920x1080.jpg?t=1796728966"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/4130c6319fcce477b556b0e156c10db98d546df4/ss_4130c6319fcce477b556b0e156c10db98d546df4.600x338.jpg?t=1790687062",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/4130c6319fcce477b556b0e156c10db98d546df4/ss_4130c6319fcce477b556b0e156c10db98d546df4.1920x1080.jpg?t=1790687062"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/4130c6319fcce477b556b0e156c10db98d546df4/ss_4130c6319fcce477b556b0e156c10db98d546df4.600x338.jpg?t=1796728966",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/4130c6319fcce477b556b0e156c10db98d546df4/ss_4130c6319fcce477b556b0e156c10db98d546df4.1920x1080.jpg?t=1796728966"
     }
   ],
   "web": "https://www.jurassicworldevolution.com",
@@ -407,8 +414,12 @@
     {
       "id": "VGQBThiq7tM",
       "nombre": "Trailer"
+    },
+    {
+      "id": "fC-FgGC5dmU",
+      "nombre": "Trailer"
     }
   ],
   "v": 7,
-  "consultado": "2026-11-24T20:24:54.447Z"
+  "consultado": "2026-12-24T21:47:26.096Z"
 }
