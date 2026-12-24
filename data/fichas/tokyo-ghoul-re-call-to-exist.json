@@ -30,13 +30,13 @@
     {
       "fuente": "Steam",
       "puntaje": 71,
-      "cantidad": 2228,
+      "cantidad": 2229,
       "url": "https://store.steampowered.com/app/756530/"
     },
     {
       "fuente": "Metacritic User Score",
       "puntaje": 61,
-      "cantidad": 47,
+      "cantidad": 49,
       "url": "https://metacritic.com/game/tokyo-ghoul-re-call-to-exist/user-reviews/?platform=pc"
     },
     {
@@ -47,12 +47,34 @@
     }
   ],
   "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "223095",
+      "nombre": "TOKYO GHOUL:re [CALL to EXIST]",
+      "apps": [
+        {
+          "appid": "756530",
+          "nombre": "TOKYO GHOUL:re [CALL to EXIST]"
+        }
+      ],
+      "usd": 8.15,
+      "antes": 47.99,
+      "descuento": 83
+    }
+  ],
+  "sueltos": {
+    "756530": {
+      "usd": 8.15,
+      "gratis": false
+    }
+  },
   "descripcion": "Puede que no sea muy elegante, pero... vive.Come o sé comido. TOKYO GHOUL:re [CALL to EXIST] es un juego de acción de supervivencia cooperativa que te permite experimentar el emocionante mundo de Tokyo Ghoul y Tokyo Ghoul:re por tu cuenta.",
   "generos": [
     "Acción"
   ],
   "lanzamientoTexto": "14 NOV 2019",
   "metacritic": null,
+  "steamDeck": "Jugable",
   "nombreSteam": "TOKYO GHOUL:re [CALL to EXIST]",
   "acerca": [
     [
@@ -94,50 +116,60 @@
     "Logros de Steam",
     "Compat. total con mando",
     "Cromos de Steam",
-    "Subtítulos disponibles",
+    "Subtítulos descriptivos disponibles",
     "Steam Cloud",
     "Préstamo familiar"
   ],
   "idiomas": [
     {
       "nombre": "Inglés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Francés",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Italiano",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Alemán",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Español de España",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Coreano",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Portugués de Brasil",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Ruso",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Español de Hispanoamérica",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     },
     {
       "nombre": "Chino tradicional",
-      "voces": false
+      "voces": false,
+      "subtitulos": true
     }
   ],
   "requisitos": {
@@ -236,6 +268,12 @@
       "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756530/ss_31d5149705c85dddf4cb714b692942317b38ad37.1920x1080.jpg?t=1580310681"
     }
   ],
+  "sistemas": [
+    "Windows"
+  ],
+  "edad": 17,
+  "avisoContenido": "This is an action game in which players assume the role of Ken Kaneki, a human investigator with the abilities of a ghoul. From a third-person perspective, players battle ghouls and boss characters in frenetic combat. Characters use tentacles and various weapons (e.g., clubs, swords, guns, grenades) to kill enemies in melee and ranged attacks. Battles are highlighted by frequent blood-splatter effects, cries of pain, realistic gunfire, and explosions. One ghoul is depicted wearing lingerie with deep cleavage, and is described as the “Nutcracker, due to her strange appetite for men's testicles.” The word “a*shole” appears in the dialogue.",
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
   "igdb": 103495,
   "youtube": [
@@ -252,6 +290,6 @@
       "nombre": "Trailer"
     }
   ],
-  "v": 6,
-  "consultado": "2026-11-22T22:53:41.945Z"
+  "v": 7,
+  "consultado": "2026-12-24T09:48:42.826Z"
 }
