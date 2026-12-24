@@ -26,7 +26,7 @@
     {
       "fuente": "Steam",
       "puntaje": 74,
-      "cantidad": 13838,
+      "cantidad": 14151,
       "url": "https://store.steampowered.com/app/2104890/"
     },
     {
@@ -38,7 +38,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 76,
-      "cantidad": 49,
+      "cantidad": 52,
       "url": "https://metacritic.com/game/roadcraft/user-reviews/?platform=pc"
     },
     {
@@ -59,9 +59,9 @@
           "nombre": "RoadCraft"
         }
       ],
-      "usd": 23.99,
+      "usd": 11.99,
       "antes": 23.99,
-      "descuento": 0
+      "descuento": 50
     },
     {
       "packageid": "1573828",
@@ -92,30 +92,30 @@
           "nombre": "RoadCraft – Timberworks Pack"
         }
       ],
-      "usd": 35.99,
+      "usd": 23.39,
       "antes": 35.99,
-      "descuento": 0
+      "descuento": 35
     }
   ],
   "sueltos": {
     "2104890": {
-      "usd": 23.99,
+      "usd": 11.99,
       "gratis": false
     },
     "3470710": {
-      "usd": 35.99,
+      "usd": 23.39,
       "gratis": false
     },
     "3470730": {
-      "usd": 8.99,
+      "usd": 6.29,
       "gratis": false
     },
     "4124160": {
-      "usd": 3.59,
+      "usd": 2.87,
       "gratis": false
     },
     "4159460": {
-      "usd": 8.99,
+      "usd": 6.29,
       "gratis": false
     },
     "4511610": {
@@ -143,29 +143,29 @@
       "appid": "4159460",
       "nombre": "RoadCraft - Reclaim Expansion",
       "gratis": false,
-      "usd": 8.99,
-      "descuento": 0
+      "usd": 6.29,
+      "descuento": 30
     },
     {
       "appid": "4124160",
       "nombre": "RoadCraft – Timberworks Pack",
       "gratis": false,
-      "usd": 3.59,
-      "descuento": 0
+      "usd": 2.87,
+      "descuento": 20
     },
     {
       "appid": "3470730",
       "nombre": "RoadCraft - Rebuild Expansion",
       "gratis": false,
-      "usd": 8.99,
-      "descuento": 0
+      "usd": 6.29,
+      "descuento": 30
     },
     {
       "appid": "2806770",
       "nombre": "RoadCraft – Aramatsu Bowhead 20T",
       "gratis": false,
-      "usd": 2.39,
-      "descuento": 0
+      "usd": 1.91,
+      "descuento": 20
     },
     {
       "appid": "3510890",
@@ -178,8 +178,8 @@
       "appid": "3470710",
       "nombre": "RoadCraft – Invictus Type A Scout",
       "gratis": false,
-      "usd": 35.99,
-      "descuento": 0
+      "usd": 23.39,
+      "descuento": 35
     }
   ],
   "descripcion": "Diriges una empresa que restaura lugares devastados por desastres naturales. Utiliza tu maquinaria para reactivar la industria local; limpia escombros y equipos defectuosos, reconstruye carreteras y puentes dañados por el mal tiempo, ¡y mucho más!",
@@ -436,5 +436,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T13:10:14.886Z"
+  "consultado": "2026-12-24T13:46:10.729Z"
 }
