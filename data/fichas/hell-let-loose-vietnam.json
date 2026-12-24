@@ -27,8 +27,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 61,
-      "cantidad": 11597,
+      "puntaje": 62,
+      "cantidad": 12059,
       "url": "https://store.steampowered.com/app/3079210/"
     },
     {
@@ -39,8 +39,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 58,
-      "cantidad": 37,
+      "puntaje": 56,
+      "cantidad": 46,
       "url": "https://metacritic.com/game/hell-let-loose-vietnam/user-reviews/?platform=pc"
     },
     {
@@ -61,14 +61,22 @@
           "nombre": "Hell Let Loose: Vietnam"
         }
       ],
-      "usd": 20.99,
+      "usd": 16.79,
       "antes": 20.99,
-      "descuento": 0
+      "descuento": 20
     },
     {
       "packageid": "1642250",
       "nombre": "Hell Let Loose: Vietnam - Deluxe Edition",
       "apps": [
+        {
+          "appid": "4447990",
+          "nombre": "Field Supply: ANZAC & NVA"
+        },
+        {
+          "appid": "4448000",
+          "nombre": "Field Supply: Green Berets & Navy SEALs"
+        },
         {
           "appid": "4447980",
           "nombre": "Field Supply: NVA Boat Crew Uniform"
@@ -82,18 +90,26 @@
           "nombre": "Hell Let Loose: Vietnam - 2026 Field Supplies"
         }
       ],
-      "usd": 25.19,
+      "usd": 22.39,
       "antes": 27.99,
-      "descuento": 10
+      "descuento": 20
     }
   ],
   "sueltos": {
     "3079210": {
-      "usd": 20.99,
+      "usd": 16.79,
       "gratis": false
     },
     "4447980": {
       "usd": 1.89,
+      "gratis": false
+    },
+    "4447990": {
+      "usd": 8.99,
+      "gratis": false
+    },
+    "4448000": {
+      "usd": 8.99,
       "gratis": false
     },
     "4448010": {
@@ -101,13 +117,34 @@
       "gratis": false
     }
   },
-  "dlcTotal": 4,
+  "dlcTotal": 6,
   "dlcLista": [
     {
       "appid": "4448010",
       "nombre": "Hell Let Loose: Vietnam - 2026 Field Supplies",
       "gratis": false,
       "usd": 13.49,
+      "descuento": 0
+    },
+    {
+      "appid": "4448000",
+      "nombre": "Field Supply: Green Berets & Navy SEALs",
+      "gratis": false,
+      "usd": 8.99,
+      "descuento": 0
+    },
+    {
+      "appid": "4447990",
+      "nombre": "Field Supply: ANZAC & NVA",
+      "gratis": false,
+      "usd": 8.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5214260",
+      "nombre": "Field Supply: Helicopter Survival Vest & SPH-4 Patriot",
+      "gratis": true,
+      "usd": null,
       "descuento": 0
     },
     {
@@ -122,13 +159,6 @@
       "nombre": "Field Supply: US Army Boat Crew Uniform",
       "gratis": false,
       "usd": 1.89,
-      "descuento": 0
-    },
-    {
-      "appid": "5214260",
-      "nombre": "Field Supply: Helicopter Survival Vest & SPH-4 Patriot",
-      "gratis": true,
-      "usd": null,
       "descuento": 0
     }
   ],
@@ -406,32 +436,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/e1d146573b2c021d304470e86546dae48d39e7fb/ss_e1d146573b2c021d304470e86546dae48d39e7fb.600x338.jpg?t=1794399493",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/e1d146573b2c021d304470e86546dae48d39e7fb/ss_e1d146573b2c021d304470e86546dae48d39e7fb.1920x1080.jpg?t=1794399493"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/090dd86eb5a4b1666806a62a34eea2d958ef949d/ss_090dd86eb5a4b1666806a62a34eea2d958ef949d.600x338.jpg?t=1797604621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/090dd86eb5a4b1666806a62a34eea2d958ef949d/ss_090dd86eb5a4b1666806a62a34eea2d958ef949d.1920x1080.jpg?t=1797604621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/fb21816a2c0ca32baad5ed87638ba524062ca128/ss_fb21816a2c0ca32baad5ed87638ba524062ca128.600x338.jpg?t=1794399493",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/fb21816a2c0ca32baad5ed87638ba524062ca128/ss_fb21816a2c0ca32baad5ed87638ba524062ca128.1920x1080.jpg?t=1794399493"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/f9f9b8ba13630c7e64391024744a6f3ee44f5062/ss_f9f9b8ba13630c7e64391024744a6f3ee44f5062.600x338.jpg?t=1797604621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/f9f9b8ba13630c7e64391024744a6f3ee44f5062/ss_f9f9b8ba13630c7e64391024744a6f3ee44f5062.1920x1080.jpg?t=1797604621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/4bcb4e8760ec1e0eeb201ba070578c426395ae9c/ss_4bcb4e8760ec1e0eeb201ba070578c426395ae9c.600x338.jpg?t=1794399493",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/4bcb4e8760ec1e0eeb201ba070578c426395ae9c/ss_4bcb4e8760ec1e0eeb201ba070578c426395ae9c.1920x1080.jpg?t=1794399493"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/85083f54b86c63785cc58865e66478f9f0c78fab/ss_85083f54b86c63785cc58865e66478f9f0c78fab.600x338.jpg?t=1797604621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/85083f54b86c63785cc58865e66478f9f0c78fab/ss_85083f54b86c63785cc58865e66478f9f0c78fab.1920x1080.jpg?t=1797604621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/7062aaf95e4f4d1226bdb0b870400875623654d9/ss_7062aaf95e4f4d1226bdb0b870400875623654d9.600x338.jpg?t=1794399493",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/7062aaf95e4f4d1226bdb0b870400875623654d9/ss_7062aaf95e4f4d1226bdb0b870400875623654d9.1920x1080.jpg?t=1794399493"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/51ae9f115e9e785d268dfd7c82836fd308655194/ss_51ae9f115e9e785d268dfd7c82836fd308655194.600x338.jpg?t=1797604621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/51ae9f115e9e785d268dfd7c82836fd308655194/ss_51ae9f115e9e785d268dfd7c82836fd308655194.1920x1080.jpg?t=1797604621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/b703734d9ab6347e4e4251bdc935ffc04e46a9bb/ss_b703734d9ab6347e4e4251bdc935ffc04e46a9bb.600x338.jpg?t=1794399493",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/b703734d9ab6347e4e4251bdc935ffc04e46a9bb/ss_b703734d9ab6347e4e4251bdc935ffc04e46a9bb.1920x1080.jpg?t=1794399493"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/e1d146573b2c021d304470e86546dae48d39e7fb/ss_e1d146573b2c021d304470e86546dae48d39e7fb.600x338.jpg?t=1797604621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/e1d146573b2c021d304470e86546dae48d39e7fb/ss_e1d146573b2c021d304470e86546dae48d39e7fb.1920x1080.jpg?t=1797604621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/b7f18a7fbb021fd5c6a82dc9f30a3799c36a39b8/ss_b7f18a7fbb021fd5c6a82dc9f30a3799c36a39b8.600x338.jpg?t=1794399493",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/b7f18a7fbb021fd5c6a82dc9f30a3799c36a39b8/ss_b7f18a7fbb021fd5c6a82dc9f30a3799c36a39b8.1920x1080.jpg?t=1794399493"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/fb21816a2c0ca32baad5ed87638ba524062ca128/ss_fb21816a2c0ca32baad5ed87638ba524062ca128.600x338.jpg?t=1797604621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/fb21816a2c0ca32baad5ed87638ba524062ca128/ss_fb21816a2c0ca32baad5ed87638ba524062ca128.1920x1080.jpg?t=1797604621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/3ee9943a47378ede4fa486a6a33f98caed9d80af/ss_3ee9943a47378ede4fa486a6a33f98caed9d80af.600x338.jpg?t=1794399493",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/3ee9943a47378ede4fa486a6a33f98caed9d80af/ss_3ee9943a47378ede4fa486a6a33f98caed9d80af.1920x1080.jpg?t=1794399493"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/4bcb4e8760ec1e0eeb201ba070578c426395ae9c/ss_4bcb4e8760ec1e0eeb201ba070578c426395ae9c.600x338.jpg?t=1797604621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/4bcb4e8760ec1e0eeb201ba070578c426395ae9c/ss_4bcb4e8760ec1e0eeb201ba070578c426395ae9c.1920x1080.jpg?t=1797604621"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/7062aaf95e4f4d1226bdb0b870400875623654d9/ss_7062aaf95e4f4d1226bdb0b870400875623654d9.600x338.jpg?t=1797604621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/7062aaf95e4f4d1226bdb0b870400875623654d9/ss_7062aaf95e4f4d1226bdb0b870400875623654d9.1920x1080.jpg?t=1797604621"
     }
   ],
   "web": "https://www.hellletloose.com/",
@@ -460,5 +494,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T13:09:44.136Z"
+  "consultado": "2026-12-24T01:58:59.014Z"
 }
