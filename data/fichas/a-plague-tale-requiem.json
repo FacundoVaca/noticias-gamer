@@ -27,7 +27,7 @@
     {
       "fuente": "Steam",
       "puntaje": 90,
-      "cantidad": 21698,
+      "cantidad": 21982,
       "url": "https://store.steampowered.com/app/1182900/"
     },
     {
@@ -39,7 +39,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 83,
-      "cantidad": 2047,
+      "cantidad": 2136,
       "url": "https://metacritic.com/game/a-plague-tale-requiem/user-reviews/?platform=pc"
     },
     {
@@ -51,6 +51,19 @@
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "780486",
+      "nombre": "A Plague Tale: Requiem",
+      "apps": [
+        {
+          "appid": "1182900",
+          "nombre": "A Plague Tale: Requiem"
+        }
+      ],
+      "usd": 8.99,
+      "antes": 29.99,
+      "descuento": 70
+    },
     {
       "packageid": "802975",
       "nombre": "A Plague Tale Bundle",
@@ -67,28 +80,15 @@
       "usd": 10.74,
       "antes": 42.99,
       "descuento": 75
-    },
-    {
-      "packageid": "780486",
-      "nombre": "A Plague Tale: Requiem",
-      "apps": [
-        {
-          "appid": "1182900",
-          "nombre": "A Plague Tale: Requiem"
-        }
-      ],
-      "usd": 29.99,
-      "antes": 29.99,
-      "descuento": 0
     }
   ],
   "sueltos": {
     "752590": {
-      "usd": 10.74,
+      "usd": 2.49,
       "gratis": false
     },
     "1182900": {
-      "usd": 10.74,
+      "usd": 8.99,
       "gratis": false
     }
   },
@@ -98,8 +98,8 @@
       "appid": "1906530",
       "nombre": "A Plague Tale: Requiem - Protector Pack DLC",
       "gratis": false,
-      "usd": 1.99,
-      "descuento": 0
+      "usd": 1.33,
+      "descuento": 33
     }
   ],
   "descripcion": "Vive una aventura desgarradora por un mundo asombroso y despiadado, y descubre el precio de salvar a tus seres queridos en una lucha por la supervivencia. Ataca desde las sombras o desata un infierno con armas, herramientas y poderes sobrenaturales.",
@@ -381,5 +381,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-25T01:45:26.552Z"
+  "consultado": "2026-12-25T01:46:28.653Z"
 }
