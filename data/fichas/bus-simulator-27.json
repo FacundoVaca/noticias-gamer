@@ -26,8 +26,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 65,
-      "cantidad": 773,
+      "puntaje": 67,
+      "cantidad": 868,
       "url": "https://store.steampowered.com/app/2397320/"
     },
     {
@@ -35,6 +35,12 @@
       "puntaje": 65,
       "cantidad": 5,
       "url": "https://metacritic.com/game/bus-simulator-27/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 78,
+      "cantidad": 4,
+      "url": "https://metacritic.com/game/bus-simulator-27/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
@@ -54,9 +60,9 @@
           "nombre": "Bus Simulator 27"
         }
       ],
-      "usd": 9.56,
+      "usd": 7.24,
       "antes": 14.49,
-      "descuento": 34
+      "descuento": 50
     },
     {
       "packageid": "1602319",
@@ -78,7 +84,7 @@
   ],
   "sueltos": {
     "2397320": {
-      "usd": 9.56,
+      "usd": 7.24,
       "gratis": false
     },
     "4488260": {
@@ -86,7 +92,7 @@
       "gratis": false
     }
   },
-  "dlcTotal": 4,
+  "dlcTotal": 6,
   "dlcLista": [
     {
       "appid": "4488260",
@@ -110,8 +116,22 @@
       "descuento": 20
     },
     {
+      "appid": "4934160",
+      "nombre": "Bus Simulator 27: Karsan Bus Pack",
+      "gratis": false,
+      "usd": 5.29,
+      "descuento": 0
+    },
+    {
       "appid": "5360160",
       "nombre": "Bus Simulator 27: BYD Bus Pack",
+      "gratis": true,
+      "usd": null,
+      "descuento": 0
+    },
+    {
+      "appid": "5360960",
+      "nombre": "Bus Simulator 27: Christmas Skin Pack",
       "gratis": true,
       "usd": null,
       "descuento": 0
@@ -271,6 +291,16 @@
       "nombre": "Portugués de Brasil",
       "voces": false,
       "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
     }
   ],
   "requisitos": {
@@ -337,36 +367,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/506f1eda0fddd5b76b4cbf41101268795c96db64/ss_506f1eda0fddd5b76b4cbf41101268795c96db64.600x338.jpg?t=1795086194",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/506f1eda0fddd5b76b4cbf41101268795c96db64/ss_506f1eda0fddd5b76b4cbf41101268795c96db64.1920x1080.jpg?t=1795086194"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/506f1eda0fddd5b76b4cbf41101268795c96db64/ss_506f1eda0fddd5b76b4cbf41101268795c96db64.600x338.jpg?t=1796292849",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/506f1eda0fddd5b76b4cbf41101268795c96db64/ss_506f1eda0fddd5b76b4cbf41101268795c96db64.1920x1080.jpg?t=1796292849"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/3bc9acf955cc887a7c16dff62ca781811096f71b/ss_3bc9acf955cc887a7c16dff62ca781811096f71b.600x338.jpg?t=1795086194",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/3bc9acf955cc887a7c16dff62ca781811096f71b/ss_3bc9acf955cc887a7c16dff62ca781811096f71b.1920x1080.jpg?t=1795086194"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/3bc9acf955cc887a7c16dff62ca781811096f71b/ss_3bc9acf955cc887a7c16dff62ca781811096f71b.600x338.jpg?t=1796292849",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/3bc9acf955cc887a7c16dff62ca781811096f71b/ss_3bc9acf955cc887a7c16dff62ca781811096f71b.1920x1080.jpg?t=1796292849"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/d2bd22c05099f390cb849a5ffdb4a920c96d65ef/ss_d2bd22c05099f390cb849a5ffdb4a920c96d65ef.600x338.jpg?t=1795086194",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/d2bd22c05099f390cb849a5ffdb4a920c96d65ef/ss_d2bd22c05099f390cb849a5ffdb4a920c96d65ef.1920x1080.jpg?t=1795086194"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/d2bd22c05099f390cb849a5ffdb4a920c96d65ef/ss_d2bd22c05099f390cb849a5ffdb4a920c96d65ef.600x338.jpg?t=1796292849",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/d2bd22c05099f390cb849a5ffdb4a920c96d65ef/ss_d2bd22c05099f390cb849a5ffdb4a920c96d65ef.1920x1080.jpg?t=1796292849"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/44da8ccb7c96fe1e12dda6c6d35aa027cb3c53bd/ss_44da8ccb7c96fe1e12dda6c6d35aa027cb3c53bd.600x338.jpg?t=1795086194",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/44da8ccb7c96fe1e12dda6c6d35aa027cb3c53bd/ss_44da8ccb7c96fe1e12dda6c6d35aa027cb3c53bd.1920x1080.jpg?t=1795086194"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/44da8ccb7c96fe1e12dda6c6d35aa027cb3c53bd/ss_44da8ccb7c96fe1e12dda6c6d35aa027cb3c53bd.600x338.jpg?t=1796292849",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/44da8ccb7c96fe1e12dda6c6d35aa027cb3c53bd/ss_44da8ccb7c96fe1e12dda6c6d35aa027cb3c53bd.1920x1080.jpg?t=1796292849"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/dd35339f5d8f1c553542e3c4ba7d623ae32d2ba6/ss_dd35339f5d8f1c553542e3c4ba7d623ae32d2ba6.600x338.jpg?t=1795086194",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/dd35339f5d8f1c553542e3c4ba7d623ae32d2ba6/ss_dd35339f5d8f1c553542e3c4ba7d623ae32d2ba6.1920x1080.jpg?t=1795086194"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/dd35339f5d8f1c553542e3c4ba7d623ae32d2ba6/ss_dd35339f5d8f1c553542e3c4ba7d623ae32d2ba6.600x338.jpg?t=1796292849",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/dd35339f5d8f1c553542e3c4ba7d623ae32d2ba6/ss_dd35339f5d8f1c553542e3c4ba7d623ae32d2ba6.1920x1080.jpg?t=1796292849"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/7f9b6cd18bf58b5c799649c28bca6cd2024304ca/ss_7f9b6cd18bf58b5c799649c28bca6cd2024304ca.600x338.jpg?t=1795086194",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/7f9b6cd18bf58b5c799649c28bca6cd2024304ca/ss_7f9b6cd18bf58b5c799649c28bca6cd2024304ca.1920x1080.jpg?t=1795086194"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/7f9b6cd18bf58b5c799649c28bca6cd2024304ca/ss_7f9b6cd18bf58b5c799649c28bca6cd2024304ca.600x338.jpg?t=1796292849",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/7f9b6cd18bf58b5c799649c28bca6cd2024304ca/ss_7f9b6cd18bf58b5c799649c28bca6cd2024304ca.1920x1080.jpg?t=1796292849"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/0c6ba058e13df7713220353ef0c0f5cbb1e1ad7e/ss_0c6ba058e13df7713220353ef0c0f5cbb1e1ad7e.600x338.jpg?t=1795086194",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/0c6ba058e13df7713220353ef0c0f5cbb1e1ad7e/ss_0c6ba058e13df7713220353ef0c0f5cbb1e1ad7e.1920x1080.jpg?t=1795086194"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/0c6ba058e13df7713220353ef0c0f5cbb1e1ad7e/ss_0c6ba058e13df7713220353ef0c0f5cbb1e1ad7e.600x338.jpg?t=1796292849",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/0c6ba058e13df7713220353ef0c0f5cbb1e1ad7e/ss_0c6ba058e13df7713220353ef0c0f5cbb1e1ad7e.1920x1080.jpg?t=1796292849"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/6d8fc59460cda98cad50fc0cf95037c84f7e1199/ss_6d8fc59460cda98cad50fc0cf95037c84f7e1199.600x338.jpg?t=1795086194",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/6d8fc59460cda98cad50fc0cf95037c84f7e1199/ss_6d8fc59460cda98cad50fc0cf95037c84f7e1199.1920x1080.jpg?t=1795086194"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/6d8fc59460cda98cad50fc0cf95037c84f7e1199/ss_6d8fc59460cda98cad50fc0cf95037c84f7e1199.600x338.jpg?t=1796292849",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397320/6d8fc59460cda98cad50fc0cf95037c84f7e1199/ss_6d8fc59460cda98cad50fc0cf95037c84f7e1199.1920x1080.jpg?t=1796292849"
     }
   ],
   "web": "https://www.bussimulator.com/",
@@ -395,5 +425,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-24T13:45:28.543Z"
+  "consultado": "2026-12-25T09:47:47.767Z"
 }
