@@ -1,7 +1,311 @@
 {
   "clave": "war thunder f a 18 early us pack",
-  "fuentes": [],
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam"
+  ],
+  "itad": "0195a8b4-e1f9-714a-a4b8-ea5367399d6a",
+  "appid": "3543750",
+  "lanzamiento": null,
+  "desarrolladores": [
+    "Gaijin Entertainment"
+  ],
+  "editores": [
+    "Gaijin Network Ltd",
+    "Gaijin Distribution KFT"
+  ],
+  "etiquetas": [
+    "Action",
+    "Massively Multiplayer",
+    "Simulation",
+    "Free to Play"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 51,
+      "cantidad": 70,
+      "url": "https://store.steampowered.com/app/3543750/"
+    }
+  ],
+  "tipo": "dlc",
+  "juegoBase": {
+    "appid": "236390",
+    "nombre": "War Thunder"
+  },
+  "ediciones": [
+    {
+      "packageid": "1250776",
+      "nombre": "War Thunder - F/A-18A Hornet (US) Pack",
+      "apps": [
+        {
+          "appid": "3543750",
+          "nombre": "War Thunder - F/A-18С Early (US) Pack"
+        }
+      ],
+      "usd": 39.99,
+      "antes": 79.99,
+      "descuento": 50
+    }
+  ],
+  "sueltos": {
+    "3543750": {
+      "usd": 39.99,
+      "gratis": false
+    }
+  },
+  "descripcion": "Este paquete incluye: F/A-18С Early (Grado 8 USA); 30 dias de cuenta premium; 3000 aguilas de oro.",
+  "generos": [
+    "Acción",
+    "Multijugador masivo",
+    "Simuladores",
+    "Free to Play"
+  ],
+  "lanzamientoTexto": "18 MAR 2025",
+  "metacritic": null,
+  "nombreSteam": "War Thunder - F/A-18С Early (US) Pack",
+  "acerca": [
+    [
+      "p",
+      "Este paquete incluye:"
+    ],
+    [
+      "p",
+      "F/A-18С Early (Grado 8 USA);"
+    ],
+    [
+      "p",
+      "30 dias de cuenta premium;"
+    ],
+    [
+      "p",
+      "3000 aguilas de oro."
+    ],
+    [
+      "p",
+      "El F/A-18C Early es una de las primeras modificaciones del legendario cazabombardero polivalente desarrollado por McDonnell Douglas a finales de la década de los 70."
+    ],
+    [
+      "p",
+      "Incluye un radar AN/APG-65 con tecnología de seguimiento y enfrentamiento avanzadas, una gran cantidad de misiles aire-aire AIM-9L y AIM-7M, y un cañón Vulcan de 20 mm. Para el combate terrestre, puedes equiparle una gran variedad de armamento guiado, como las bombas guiadas por láser GBU-12, GBU-16, GBU-10 y GBU-24; o los misiles guiados AGM-65E y AGM-65F Maverick junto con una vaina de objetivos térmica. A su impresionante arsenal se suma un rendimiento de vuelo igual de impresionante, una altísima velocidad, un gran ritmo de ascenso y una agilidad asombrosa."
+    ],
+    [
+      "p",
+      "El F/A-18C Early es uno de los grandes: un avión muy capaz que destaca tanto en combate aéreo como en funciones de apoyo aéreo a corta distancia."
+    ],
+    [
+      "p",
+      "Nota:"
+    ],
+    [
+      "p",
+      "¡No se efectuarán reembolsos si compras 2 packs distintos que incluyan el mismo vehículo, o si ya tienes el vehículo de este pack!"
+    ],
+    [
+      "p",
+      "Disponible solo para Linux, Windows y Mac. No puedes activar este objecto para cuentas de PSN o Xbox Live."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Multijugador masivo",
+    "JcJ",
+    "JcJ en línea",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Multijugador multiplataforma",
+    "Contenido descargable",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compras dentro de la aplicación",
+    "Compatible con DualShock",
+    "Compatible con DualSense"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Checo",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Portugal",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Húngaro",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ucraniano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Rumano",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "OS *",
+        "Windows XP SP2, Windows Vista SP1, Windows 7"
+      ],
+      [
+        "Processor",
+        "2,2 GHz"
+      ],
+      [
+        "Memory",
+        "1 GB RAM"
+      ],
+      [
+        "Graphics",
+        "Nvidia GeForce 6XXX series or higher; AMD Radeon 1XXX series or higher"
+      ],
+      [
+        "DirectX®",
+        "9.0c"
+      ],
+      [
+        "Hard Drive",
+        "8 GB HD space"
+      ],
+      [
+        "Other Requirements",
+        "Broadband Internet connection"
+      ]
+    ],
+    "recomendado": [
+      [
+        "OS *",
+        "Windows 7"
+      ],
+      [
+        "Processor",
+        "Dual-Core 2,4 GHz"
+      ],
+      [
+        "Memory",
+        "4 GB RAM"
+      ],
+      [
+        "Graphics",
+        "Nvidia GeForce 460 or higher"
+      ],
+      [
+        "DirectX®",
+        "9.0c"
+      ],
+      [
+        "Hard Drive",
+        "8 MB HD space"
+      ],
+      [
+        "Other Requirements",
+        "Broadband Internet connection"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543750/f6d11d6f3e59f76d483fdc948fe7cad64a2d1d0c/ss_f6d11d6f3e59f76d483fdc948fe7cad64a2d1d0c.600x338.jpg?t=1798113071",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543750/f6d11d6f3e59f76d483fdc948fe7cad64a2d1d0c/ss_f6d11d6f3e59f76d483fdc948fe7cad64a2d1d0c.1920x1080.jpg?t=1798113071"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543750/925597d09f271cdb90019ca7c5bedd2f45088f92/ss_925597d09f271cdb90019ca7c5bedd2f45088f92.600x338.jpg?t=1798113071",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543750/925597d09f271cdb90019ca7c5bedd2f45088f92/ss_925597d09f271cdb90019ca7c5bedd2f45088f92.1920x1080.jpg?t=1798113071"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543750/616f06e6847ea083981a7329c644e594c8520ec5/ss_616f06e6847ea083981a7329c644e594c8520ec5.600x338.jpg?t=1798113071",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543750/616f06e6847ea083981a7329c644e594c8520ec5/ss_616f06e6847ea083981a7329c644e594c8520ec5.1920x1080.jpg?t=1798113071"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543750/bca3fb1ec6d2edb206e48b5753a439e255861ca8/ss_bca3fb1ec6d2edb206e48b5753a439e255861ca8.600x338.jpg?t=1798113071",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543750/bca3fb1ec6d2edb206e48b5753a439e255861ca8/ss_bca3fb1ec6d2edb206e48b5753a439e255861ca8.1920x1080.jpg?t=1798113071"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543750/0d22ba6ef940bf0a7310297e9e6dcf8c1ee6181d/ss_0d22ba6ef940bf0a7310297e9e6dcf8c1ee6181d.600x338.jpg?t=1798113071",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543750/0d22ba6ef940bf0a7310297e9e6dcf8c1ee6181d/ss_0d22ba6ef940bf0a7310297e9e6dcf8c1ee6181d.1920x1080.jpg?t=1798113071"
+    }
+  ],
+  "web": "http://warthunder.com/",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
   "v": 7,
-  "consultado": "2026-12-22T09:47:16.478Z"
+  "consultado": "2026-12-25T13:45:34.895Z"
 }

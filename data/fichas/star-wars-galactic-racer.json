@@ -19,14 +19,14 @@
     "Racing",
     "Multiplayer",
     "Roguelike",
-    "Adventure",
-    "Singleplayer"
+    "Singleplayer",
+    "Adventure"
   ],
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 86,
-      "cantidad": 8096,
+      "puntaje": 87,
+      "cantidad": 9620,
       "url": "https://store.steampowered.com/app/4078430/"
     },
     {
@@ -38,13 +38,13 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 82,
-      "cantidad": 309,
+      "cantidad": 419,
       "url": "https://metacritic.com/game/star-wars-galactic-racer/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
       "puntaje": 87,
-      "cantidad": 121,
+      "cantidad": 123,
       "url": "https://opencritic.com/game/20501/star-wars-galactic-racer"
     }
   ],
@@ -59,9 +59,9 @@
           "nombre": "STAR WARS: Galactic Racer™"
         }
       ],
-      "usd": 39.99,
+      "usd": 27.99,
       "antes": 39.99,
-      "descuento": 0
+      "descuento": 30
     },
     {
       "packageid": "1516838",
@@ -72,24 +72,66 @@
           "nombre": "STAR WARS: Galactic Racer™"
         }
       ],
-      "usd": 53.49,
+      "usd": 37.44,
       "antes": 53.49,
-      "descuento": 0
+      "descuento": 30
     }
   ],
   "sueltos": {
     "4078430": {
-      "usd": 39.99,
+      "usd": 27.99,
       "gratis": false
     }
   },
-  "dlcTotal": 1,
+  "dlcTotal": 7,
   "dlcLista": [
+    {
+      "appid": "5314040",
+      "nombre": "STAR WARS: Galactic Racer™ Speed Legends Vehicle Pack",
+      "gratis": false,
+      "usd": 9.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5314030",
+      "nombre": "STAR WARS: Galactic Racer™ - The Mandalorian Pack ",
+      "gratis": false,
+      "usd": 6.59,
+      "descuento": 0
+    },
     {
       "appid": "4235250",
       "nombre": "STAR WARS: Galactic Racer™ Deluxe Upgrade ",
       "gratis": false,
-      "usd": 13.49,
+      "usd": 9.44,
+      "descuento": 30
+    },
+    {
+      "appid": "5270600",
+      "nombre": "STAR WARS: Galactic Racer™ M-68 Landspeeder 'Icon Vehicle'",
+      "gratis": false,
+      "usd": 5.49,
+      "descuento": 0
+    },
+    {
+      "appid": "5270590",
+      "nombre": "STAR WARS: Galactic Racer™ M-336 Carmine Landspeeder",
+      "gratis": false,
+      "usd": 4.79,
+      "descuento": 0
+    },
+    {
+      "appid": "5270570",
+      "nombre": "STAR WARS: Galactic Racer™ M-337 Warrior Speeder Bike",
+      "gratis": false,
+      "usd": 4.79,
+      "descuento": 0
+    },
+    {
+      "appid": "5270580",
+      "nombre": "STAR WARS: Galactic Racer™ M-338 Tempest Skim Speeder",
+      "gratis": false,
+      "usd": 4.79,
       "descuento": 0
     }
   ],
@@ -155,9 +197,9 @@
     "Comodidad de la cámara",
     "Controles de volumen personalizados",
     "Se recomienda usar un mando",
+    "Opción solo teclado",
     "Compatible con DualShock",
-    "Compatible con DualShock",
-    "Compatible con DualSense"
+    "Compatible con DualShock"
   ],
   "idiomas": [
     {
@@ -283,36 +325,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.600x338.jpg?t=1795526138",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1795526138"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.600x338.jpg?t=1797866947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1797866947"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/a4730f74ffd9a95e2db6789ba0ebec7b32bac531/ss_a4730f74ffd9a95e2db6789ba0ebec7b32bac531.600x338.jpg?t=1795526138",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/a4730f74ffd9a95e2db6789ba0ebec7b32bac531/ss_a4730f74ffd9a95e2db6789ba0ebec7b32bac531.1920x1080.jpg?t=1795526138"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/a4730f74ffd9a95e2db6789ba0ebec7b32bac531/ss_a4730f74ffd9a95e2db6789ba0ebec7b32bac531.600x338.jpg?t=1797866947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/a4730f74ffd9a95e2db6789ba0ebec7b32bac531/ss_a4730f74ffd9a95e2db6789ba0ebec7b32bac531.1920x1080.jpg?t=1797866947"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/b17162ee3e49e49450b532612e8326cc43d1cceb/ss_b17162ee3e49e49450b532612e8326cc43d1cceb.600x338.jpg?t=1795526138",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/b17162ee3e49e49450b532612e8326cc43d1cceb/ss_b17162ee3e49e49450b532612e8326cc43d1cceb.1920x1080.jpg?t=1795526138"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/b17162ee3e49e49450b532612e8326cc43d1cceb/ss_b17162ee3e49e49450b532612e8326cc43d1cceb.600x338.jpg?t=1797866947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/b17162ee3e49e49450b532612e8326cc43d1cceb/ss_b17162ee3e49e49450b532612e8326cc43d1cceb.1920x1080.jpg?t=1797866947"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/adcaebfacfac26dff5790acb41fee8ca1ad9d1bb/ss_adcaebfacfac26dff5790acb41fee8ca1ad9d1bb.600x338.jpg?t=1795526138",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/adcaebfacfac26dff5790acb41fee8ca1ad9d1bb/ss_adcaebfacfac26dff5790acb41fee8ca1ad9d1bb.1920x1080.jpg?t=1795526138"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/adcaebfacfac26dff5790acb41fee8ca1ad9d1bb/ss_adcaebfacfac26dff5790acb41fee8ca1ad9d1bb.600x338.jpg?t=1797866947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/adcaebfacfac26dff5790acb41fee8ca1ad9d1bb/ss_adcaebfacfac26dff5790acb41fee8ca1ad9d1bb.1920x1080.jpg?t=1797866947"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/39f75ae27f9b1a9c8d2d6ed93c672e88dac75943/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.600x338.jpg?t=1795526138",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/39f75ae27f9b1a9c8d2d6ed93c672e88dac75943/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?t=1795526138"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/39f75ae27f9b1a9c8d2d6ed93c672e88dac75943/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.600x338.jpg?t=1797866947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/39f75ae27f9b1a9c8d2d6ed93c672e88dac75943/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?t=1797866947"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/3d1f5528d060715a7cb3f1360ac5b033db7b8927/ss_3d1f5528d060715a7cb3f1360ac5b033db7b8927.600x338.jpg?t=1795526138",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/3d1f5528d060715a7cb3f1360ac5b033db7b8927/ss_3d1f5528d060715a7cb3f1360ac5b033db7b8927.1920x1080.jpg?t=1795526138"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/3d1f5528d060715a7cb3f1360ac5b033db7b8927/ss_3d1f5528d060715a7cb3f1360ac5b033db7b8927.600x338.jpg?t=1797866947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/3d1f5528d060715a7cb3f1360ac5b033db7b8927/ss_3d1f5528d060715a7cb3f1360ac5b033db7b8927.1920x1080.jpg?t=1797866947"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/f13fec5771d7f69251b25622f19adde9c0c02602/ss_f13fec5771d7f69251b25622f19adde9c0c02602.600x338.jpg?t=1795526138",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/f13fec5771d7f69251b25622f19adde9c0c02602/ss_f13fec5771d7f69251b25622f19adde9c0c02602.1920x1080.jpg?t=1795526138"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/f13fec5771d7f69251b25622f19adde9c0c02602/ss_f13fec5771d7f69251b25622f19adde9c0c02602.600x338.jpg?t=1797866947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/f13fec5771d7f69251b25622f19adde9c0c02602/ss_f13fec5771d7f69251b25622f19adde9c0c02602.1920x1080.jpg?t=1797866947"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/4685fad7ddbce4432ccbdedd7a2cf51f7e68148b/ss_4685fad7ddbce4432ccbdedd7a2cf51f7e68148b.600x338.jpg?t=1795526138",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/4685fad7ddbce4432ccbdedd7a2cf51f7e68148b/ss_4685fad7ddbce4432ccbdedd7a2cf51f7e68148b.1920x1080.jpg?t=1795526138"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/4685fad7ddbce4432ccbdedd7a2cf51f7e68148b/ss_4685fad7ddbce4432ccbdedd7a2cf51f7e68148b.600x338.jpg?t=1797866947",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/4685fad7ddbce4432ccbdedd7a2cf51f7e68148b/ss_4685fad7ddbce4432ccbdedd7a2cf51f7e68148b.1920x1080.jpg?t=1797866947"
     }
   ],
   "web": "https://starwarsgalacticracer.com",
@@ -341,5 +383,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-25T09:47:01.513Z"
+  "consultado": "2026-12-25T13:45:30.141Z"
 }
