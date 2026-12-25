@@ -30,18 +30,31 @@
     {
       "fuente": "Steam",
       "puntaje": 82,
-      "cantidad": 182787,
+      "cantidad": 183490,
       "url": "https://store.steampowered.com/app/393380/"
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 75,
-      "cantidad": 117,
+      "puntaje": 74,
+      "cantidad": 122,
       "url": "https://metacritic.com/game/squad/user-reviews/?platform=pc"
     }
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "78726",
+      "nombre": "Squad",
+      "apps": [
+        {
+          "appid": "393380",
+          "nombre": "Squad"
+        }
+      ],
+      "usd": 12.49,
+      "antes": 24.99,
+      "descuento": 50
+    },
     {
       "packageid": "1603731",
       "nombre": "Squad Fireteam Edition",
@@ -59,9 +72,9 @@
           "nombre": "Squad - Fireteam "
         }
       ],
-      "usd": 13.99,
+      "usd": 15.74,
       "antes": 34.99,
-      "descuento": 60
+      "descuento": 55
     },
     {
       "packageid": "1147923",
@@ -226,19 +239,6 @@
       "descuento": 60
     },
     {
-      "packageid": "78726",
-      "nombre": "Squad",
-      "apps": [
-        {
-          "appid": "393380",
-          "nombre": "Squad"
-        }
-      ],
-      "usd": 24.99,
-      "antes": 24.99,
-      "descuento": 0
-    },
-    {
       "packageid": "1153713",
       "nombre": "Squad Commander Edition Upgrade",
       "apps": [
@@ -247,14 +247,14 @@
           "nombre": "Canadian Armed Forces"
         }
       ],
-      "usd": 5.59,
+      "usd": 6.99,
       "antes": 13.99,
-      "descuento": 60
+      "descuento": 50
     }
   ],
   "sueltos": {
     "393380": {
-      "usd": 13.99,
+      "usd": 12.49,
       "gratis": false
     },
     "453400": {
@@ -342,21 +342,28 @@
       "gratis": false
     }
   },
-  "dlcTotal": 25,
+  "dlcTotal": 26,
   "dlcLista": [
+    {
+      "appid": "5182250",
+      "nombre": "Squad Weapon Skins - Bastion Pack",
+      "gratis": false,
+      "usd": 6.39,
+      "descuento": 0
+    },
     {
       "appid": "4841320",
       "nombre": "Squad Weapon Skins - Recon Team Pack ",
       "gratis": false,
-      "usd": 6.99,
-      "descuento": 0
+      "usd": 3.49,
+      "descuento": 50
     },
     {
       "appid": "5043520",
       "nombre": "Squad Weapon Skins - Scout Team Pack",
       "gratis": false,
-      "usd": 6.99,
-      "descuento": 0
+      "usd": 3.49,
+      "descuento": 50
     },
     {
       "appid": "4012030",
@@ -724,36 +731,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_646857af730262e7f6f92e67bf2d8b47bf0c662c.600x338.jpg?t=1792423549",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_646857af730262e7f6f92e67bf2d8b47bf0c662c.1920x1080.jpg?t=1792423549"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_646857af730262e7f6f92e67bf2d8b47bf0c662c.600x338.jpg?t=1797528834",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_646857af730262e7f6f92e67bf2d8b47bf0c662c.1920x1080.jpg?t=1797528834"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_0ca9f1167852de187a7f929da20421ddb08fc752.600x338.jpg?t=1792423549",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_0ca9f1167852de187a7f929da20421ddb08fc752.1920x1080.jpg?t=1792423549"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_0ca9f1167852de187a7f929da20421ddb08fc752.600x338.jpg?t=1797528834",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_0ca9f1167852de187a7f929da20421ddb08fc752.1920x1080.jpg?t=1797528834"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_a50882d54e8fdf8478bbbe5cd8df4bd086fc1a0f.600x338.jpg?t=1792423549",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_a50882d54e8fdf8478bbbe5cd8df4bd086fc1a0f.1920x1080.jpg?t=1792423549"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_a50882d54e8fdf8478bbbe5cd8df4bd086fc1a0f.600x338.jpg?t=1797528834",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_a50882d54e8fdf8478bbbe5cd8df4bd086fc1a0f.1920x1080.jpg?t=1797528834"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_b256c427c3dc178a04fb54c92d563aae12c0ea36.600x338.jpg?t=1792423549",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_b256c427c3dc178a04fb54c92d563aae12c0ea36.1920x1080.jpg?t=1792423549"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_b256c427c3dc178a04fb54c92d563aae12c0ea36.600x338.jpg?t=1797528834",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_b256c427c3dc178a04fb54c92d563aae12c0ea36.1920x1080.jpg?t=1797528834"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_6b6aa0741b6e65f34b153f0e6468412e104dbc64.600x338.jpg?t=1792423549",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_6b6aa0741b6e65f34b153f0e6468412e104dbc64.1920x1080.jpg?t=1792423549"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_6b6aa0741b6e65f34b153f0e6468412e104dbc64.600x338.jpg?t=1797528834",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_6b6aa0741b6e65f34b153f0e6468412e104dbc64.1920x1080.jpg?t=1797528834"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_6fabf783d6897ad15486b2051c997d9f9a8f2ab0.600x338.jpg?t=1792423549",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_6fabf783d6897ad15486b2051c997d9f9a8f2ab0.1920x1080.jpg?t=1792423549"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_6fabf783d6897ad15486b2051c997d9f9a8f2ab0.600x338.jpg?t=1797528834",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_6fabf783d6897ad15486b2051c997d9f9a8f2ab0.1920x1080.jpg?t=1797528834"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_62314ae7cc786d5f4ce67f191d37e9a1520d4cb4.600x338.jpg?t=1792423549",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_62314ae7cc786d5f4ce67f191d37e9a1520d4cb4.1920x1080.jpg?t=1792423549"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_62314ae7cc786d5f4ce67f191d37e9a1520d4cb4.600x338.jpg?t=1797528834",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_62314ae7cc786d5f4ce67f191d37e9a1520d4cb4.1920x1080.jpg?t=1797528834"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_602d31a8254112c1f0fb9deba558b7eff3739831.600x338.jpg?t=1792423549",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_602d31a8254112c1f0fb9deba558b7eff3739831.1920x1080.jpg?t=1792423549"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_602d31a8254112c1f0fb9deba558b7eff3739831.600x338.jpg?t=1797528834",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/ss_602d31a8254112c1f0fb9deba558b7eff3739831.1920x1080.jpg?t=1797528834"
     }
   ],
   "web": "http://joinsquad.com",
@@ -781,5 +788,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-25T19:39:46.614Z"
+  "consultado": "2026-12-25T21:47:44.079Z"
 }
