@@ -27,7 +27,7 @@
     {
       "fuente": "Steam",
       "puntaje": 97,
-      "cantidad": 27615,
+      "cantidad": 27729,
       "url": "https://store.steampowered.com/app/1817230/"
     },
     {
@@ -39,7 +39,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 88,
-      "cantidad": 3599,
+      "cantidad": 3622,
       "url": "https://metacritic.com/game/hi-fi-rush/user-reviews/?platform=pc"
     },
     {
@@ -60,9 +60,9 @@
           "nombre": "Hi-Fi RUSH"
         }
       ],
-      "usd": 8.09,
+      "usd": 7.19,
       "antes": 17.99,
-      "descuento": 55
+      "descuento": 60
     },
     {
       "packageid": "809227",
@@ -77,18 +77,18 @@
           "nombre": "Paquete de mejoras, edición Deluxe de Hi-Fi RUSH"
         }
       ],
-      "usd": 23.99,
+      "usd": 9.59,
       "antes": 23.99,
-      "descuento": 0
+      "descuento": 60
     }
   ],
   "sueltos": {
     "1817230": {
-      "usd": 8.09,
+      "usd": 7.19,
       "gratis": false
     },
     "2076280": {
-      "usd": 5.99,
+      "usd": 2.39,
       "gratis": false
     }
   },
@@ -98,36 +98,36 @@
       "appid": "2076280",
       "nombre": "Paquete de mejoras, edición Deluxe de Hi-Fi RUSH",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 2.39,
+      "descuento": 60
     },
     {
       "appid": "2341310",
       "nombre": "Banda sonora original de Hi-Fi RUSH",
       "gratis": false,
-      "usd": 5.99,
-      "descuento": 0
+      "usd": 2.39,
+      "descuento": 60
     },
     {
       "appid": "2314670",
       "nombre": "Hi-Fi RUSH: paquete de trajes Jefazosplay",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 1.19,
+      "descuento": 60
     },
     {
       "appid": "2314700",
       "nombre": "Hi-Fi RUSH: Paquete de trajes de equipo",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 1.19,
+      "descuento": 60
     },
     {
       "appid": "2365950",
       "nombre": "Hi-Fi RUSH: Paquete de trajes tradicionales",
       "gratis": false,
-      "usd": 2.99,
-      "descuento": 0
+      "usd": 1.19,
+      "descuento": 60
     },
     {
       "appid": "2627290",
@@ -179,7 +179,7 @@
     "Logros de Steam",
     "Compat. total con mando",
     "Cromos de Steam",
-    "Subtítulos disponibles",
+    "Subtítulos descriptivos disponibles",
     "Comodidad de la cámara",
     "Alternativas de color",
     "Controles de volumen personalizados",
@@ -361,8 +361,20 @@
     {
       "id": "Y-2TR7_k8mE",
       "nombre": "Trailer"
+    },
+    {
+      "id": "OtNm-GLNBPM",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "1SrnchtymEA",
+      "nombre": "Launch Trailer"
+    },
+    {
+      "id": "fBgMZEKJgms",
+      "nombre": "Announcement Trailer"
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T09:53:16.607Z"
+  "consultado": "2026-12-25T17:45:32.158Z"
 }

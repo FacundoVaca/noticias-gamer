@@ -1,0 +1,291 @@
+{
+  "clave": "bonelab",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-5fa9-7204-a2af-cd88837004be",
+  "appid": "1592190",
+  "lanzamiento": "2022-09-29",
+  "desarrolladores": [
+    "Stress Level Zero"
+  ],
+  "editores": [
+    "Stress Level Zero"
+  ],
+  "etiquetas": [
+    "VR",
+    "Physics",
+    "Sandbox",
+    "Shooter",
+    "Action"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 82,
+      "cantidad": 19239,
+      "url": "https://store.steampowered.com/app/1592190/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 65,
+      "cantidad": 5,
+      "url": "https://metacritic.com/game/bonelab/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 79,
+      "cantidad": 98,
+      "url": "https://metacritic.com/game/bonelab/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "563709",
+      "nombre": "BONELAB",
+      "apps": [
+        {
+          "appid": "1592190",
+          "nombre": "BONELAB"
+        }
+      ],
+      "usd": 31.99,
+      "antes": 39.99,
+      "descuento": 20
+    },
+    {
+      "packageid": "790274",
+      "nombre": "BONELAB",
+      "apps": [
+        {
+          "appid": "1592190",
+          "nombre": "BONELAB"
+        }
+      ],
+      "usd": 39.99,
+      "antes": 39.99,
+      "descuento": 0
+    }
+  ],
+  "sueltos": {
+    "1592190": {
+      "usd": 31.99,
+      "gratis": false
+    }
+  },
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "2165980",
+      "nombre": "LABJAMS - Official BoneLab OST",
+      "gratis": false,
+      "usd": 7.99,
+      "descuento": 20
+    }
+  ],
+  "descripcion": "BONELAB is an experimental physics action game. Explore a mysterious lab filled with weapons, enemies, challenges and secrets. Escape your reality, or wreak havoc. No wrong answers.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Simuladores"
+  ],
+  "lanzamientoTexto": "29 SEP 2022",
+  "metacritic": null,
+  "steamDeck": "No compatible",
+  "nombreSteam": "BONELAB",
+  "acerca": [
+    [
+      "h",
+      "BONELAB"
+    ],
+    [
+      "p",
+      "Sentenced to death, you embody an outcast escaping fate. Discover a pathway to a hidden underground research facility. A series of challenging experiments and discoveries await. A road to the truth calls from the void."
+    ],
+    [
+      "h",
+      "Physics to the core"
+    ],
+    [
+      "p",
+      "Boneworks' realistic physics systems fully improved and polished. Interact with the game world with consistent confidence."
+    ],
+    [
+      "h",
+      "Visceral VR combat"
+    ],
+    [
+      "p",
+      "Using a variety of ranged, melee, and exotic physics weapons, engage enemy encounters with an entire armory at your disposal."
+    ],
+    [
+      "h",
+      "Be anyone you want"
+    ],
+    [
+      "p",
+      "Custom avatar importing enables you to play through the game looking however you want, with physical stats to match."
+    ],
+    [
+      "h",
+      "Layered Narrative"
+    ],
+    [
+      "p",
+      "After discovering an underground lab in MythOS city, you will have access to a variety of game locations including arenas, obstacle courses, tactical trials, sandboxes, experimental modes, and user generated levels. Collecting items, avatars, and clues from these locations enable you to progress through the mysterious story."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Logros de Steam",
+    "Detección de mov. en mando",
+    "Solo para RV",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel i5 7600 3.5ghz+"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "GTX 1070 / 1660TI (6GB VRAM)"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "20 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "-"
+      ],
+      [
+        "Compatibilidad con RV",
+        "SteamVR or OpenXR"
+      ],
+      [
+        "Notas adicionales",
+        "CPU performance required for physics calculations! SSD Required, 32GB Windows Virtual Memory Cache"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10"
+      ],
+      [
+        "Procesador",
+        "Intel i7 9700k or greater, 3.6 ghz+"
+      ],
+      [
+        "Memoria",
+        "16 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "We recommend a 2070/2060super/1080ti or greater so you can have headroom to play with. Any GPU that ran Boneworks well should be great."
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "20 GB de espacio disponible"
+      ],
+      [
+        "Tarjeta de sonido",
+        "-"
+      ],
+      [
+        "Notas adicionales",
+        "CPU performance required for physics calculations! SSD Required, 32GB Windows Virtual Memory Cache"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_b269d1801b5f8d7e6c1dac62b3066c87692df2c1.600x338.jpg?t=1672959398",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_b269d1801b5f8d7e6c1dac62b3066c87692df2c1.1920x1080.jpg?t=1672959398"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_444851cf308ece25a5a81c575d62aa971dc6985f.600x338.jpg?t=1672959398",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_444851cf308ece25a5a81c575d62aa971dc6985f.1920x1080.jpg?t=1672959398"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_294edcd9127d27756a66971eee601419112cf788.600x338.jpg?t=1672959398",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_294edcd9127d27756a66971eee601419112cf788.1920x1080.jpg?t=1672959398"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_0eae5108f110988324875c3f76020077d52b624d.600x338.jpg?t=1672959398",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_0eae5108f110988324875c3f76020077d52b624d.1920x1080.jpg?t=1672959398"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_554cef3a2a013f0f9be7d8cc4e8464b19c3da209.600x338.jpg?t=1672959398",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_554cef3a2a013f0f9be7d8cc4e8464b19c3da209.1920x1080.jpg?t=1672959398"
+    }
+  ],
+  "web": "https://www.stresslevelzero.com/",
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Player uses physical combat, including firearms, melee weapons, and bare hands, to fight enemies ranging from robots to humans. Enemies will exhibit blood splats on their bodies and the environment around them. Player is able to harm and kill themselves as well as be damaged and killed by their environment.",
+  "igdbIntentado": true,
+  "igdb": 198230,
+  "youtube": [
+    {
+      "id": "MJIkIHfEzJ4",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "L5Ik2E324k0",
+      "nombre": "Launch Trailer"
+    },
+    {
+      "id": "G0EOqHATQfg",
+      "nombre": "Release Date Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-25T17:45:15.089Z"
+}
