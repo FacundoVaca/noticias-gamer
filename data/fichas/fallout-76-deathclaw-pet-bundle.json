@@ -24,8 +24,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 70,
-      "cantidad": 50,
+      "puntaje": 69,
+      "cantidad": 56,
       "url": "https://store.steampowered.com/app/4712160/"
     }
   ],
@@ -44,35 +44,14 @@
           "nombre": "Fallout 76 - Deathclaw Pet Bundle"
         }
       ],
-      "usd": 12.59,
+      "usd": 10.49,
       "antes": 20.99,
-      "descuento": 40
-    },
-    {
-      "packageid": "1639700",
-      "nombre": "Fallout 76 - Deathclaw Pet Deluxe Edition",
-      "apps": [
-        {
-          "appid": "1151340",
-          "nombre": "Fallout 76"
-        },
-        {
-          "appid": "4712160",
-          "nombre": "Fallout 76 - Deathclaw Pet Bundle"
-        }
-      ],
-      "usd": 13.85,
-      "antes": 41.99,
-      "descuento": 67
+      "descuento": 50
     }
   ],
   "sueltos": {
-    "1151340": {
-      "usd": 13.85,
-      "gratis": false
-    },
     "4712160": {
-      "usd": 12.59,
+      "usd": 10.49,
       "gratis": false
     }
   },
@@ -232,5 +211,5 @@
   "avisoContenido": "Blood and Gore Drug Reference Intense Violence Strong Language Suggestive Themes Use of Alcohol",
   "igdbIntentado": true,
   "v": 7,
-  "consultado": "2026-11-26T03:50:24.009Z"
+  "consultado": "2026-12-26T05:45:30.151Z"
 }
