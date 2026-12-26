@@ -10,24 +10,25 @@
   "lanzamiento": "2022-11-15",
   "desarrolladores": [
     "CABO Studio",
-    "CABO Studios + Underdog"
+    "CABO Studios + Underdog",
+    "Underdog"
   ],
   "editores": [
     "Modern Wolf Limited",
     "Modern Wolf"
   ],
   "etiquetas": [
+    "Online Co-Op",
     "Extraction Shooter",
-    "Survival",
-    "Post-apocalyptic",
-    "Looter Shooter",
-    "Pixel Graphics"
+    "Adventure",
+    "Action",
+    "Looter Shooter"
   ],
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 84,
-      "cantidad": 14652,
+      "puntaje": 85,
+      "cantidad": 15009,
       "url": "https://store.steampowered.com/app/1782120/"
     },
     {
@@ -38,8 +39,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 69,
-      "cantidad": 19,
+      "puntaje": 71,
+      "cantidad": 20,
       "url": "https://metacritic.com/game/zero-sievert/user-reviews/?platform=pc"
     },
     {
@@ -71,7 +72,17 @@
       "gratis": false
     }
   },
-  "descripcion": "ZERO Sievert es un exitoso shooter de extracción cenital con más de 600 000 copias vendidas. Explora un yermo generado de forma procedimental, saquea equipo y sobrevive en lo que queda de un mundo devastado. Cuando todo esté en tu contra, sobrevivir no será suficiente...",
+  "dlcTotal": 1,
+  "dlcLista": [
+    {
+      "appid": "5744750",
+      "nombre": "ZERO Sievert - The Underdogs (and cats) DLC",
+      "gratis": false,
+      "usd": 2.99,
+      "descuento": 0
+    }
+  ],
+  "descripcion": "¡Ahora con cooperativo en línea para 4 jugadores! ZERO Sievert es un shooter de extracción PvE cenital en pixel art con más de 600 000 copias vendidas. Asalta un yermo generado de forma procedimental, en solitario o con amigos. Entrar es fácil; salir es otra historia.",
   "generos": [
     "Acción",
     "Aventura",
@@ -172,6 +183,9 @@
   ],
   "caracteristicas": [
     "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
     "Logros de Steam",
     "Compat. total con mando",
     "Steam Workshop",
@@ -247,6 +261,11 @@
       "nombre": "Turco",
       "voces": true,
       "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": true,
+      "subtitulos": true
     }
   ],
   "requisitos": {
@@ -305,32 +324,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_1a8d33591a260af5e18b900319e978c9f9d46380.600x338.jpg?t=1788990111",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_1a8d33591a260af5e18b900319e978c9f9d46380.1920x1080.jpg?t=1788990111"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/341f1ce1b0fc88db949e06ded75508a478d89ed0/ss_341f1ce1b0fc88db949e06ded75508a478d89ed0.600x338.jpg?t=1797961500",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/341f1ce1b0fc88db949e06ded75508a478d89ed0/ss_341f1ce1b0fc88db949e06ded75508a478d89ed0.1920x1080.jpg?t=1797961500"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_fea3dcd2f73aacb60d8b2b2d9a7f6a092b62cac1.600x338.jpg?t=1788990111",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_fea3dcd2f73aacb60d8b2b2d9a7f6a092b62cac1.1920x1080.jpg?t=1788990111"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/d2e9ee109bf8525158fdc4a01332ba5d7584893b/ss_d2e9ee109bf8525158fdc4a01332ba5d7584893b.600x338.jpg?t=1797961500",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/d2e9ee109bf8525158fdc4a01332ba5d7584893b/ss_d2e9ee109bf8525158fdc4a01332ba5d7584893b.1920x1080.jpg?t=1797961500"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_916b21fa8928b8e89cd1e2bc0ce8fb524aadc6ae.600x338.jpg?t=1788990111",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_916b21fa8928b8e89cd1e2bc0ce8fb524aadc6ae.1920x1080.jpg?t=1788990111"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/20636e17b486e7c381c326089f8e92de4ef7600b/ss_20636e17b486e7c381c326089f8e92de4ef7600b.600x338.jpg?t=1797961500",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/20636e17b486e7c381c326089f8e92de4ef7600b/ss_20636e17b486e7c381c326089f8e92de4ef7600b.1920x1080.jpg?t=1797961500"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_74742b57383823fa85512d01232809857664a545.600x338.jpg?t=1788990111",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_74742b57383823fa85512d01232809857664a545.1920x1080.jpg?t=1788990111"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/c609eaa385f78dce1999492ba69c2a1459e93df8/ss_c609eaa385f78dce1999492ba69c2a1459e93df8.600x338.jpg?t=1797961500",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/c609eaa385f78dce1999492ba69c2a1459e93df8/ss_c609eaa385f78dce1999492ba69c2a1459e93df8.1920x1080.jpg?t=1797961500"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_b1c27fc4abf1d3edce2a69f910b62b2ae7b7e4e1.600x338.jpg?t=1788990111",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_b1c27fc4abf1d3edce2a69f910b62b2ae7b7e4e1.1920x1080.jpg?t=1788990111"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/472c3e4bdc6206e2ad143416c82772d0487e2339/ss_472c3e4bdc6206e2ad143416c82772d0487e2339.600x338.jpg?t=1797961500",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/472c3e4bdc6206e2ad143416c82772d0487e2339/ss_472c3e4bdc6206e2ad143416c82772d0487e2339.1920x1080.jpg?t=1797961500"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_cf25c24c4b58bd889d8a14b34833c127089fa19a.600x338.jpg?t=1788990111",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ss_cf25c24c4b58bd889d8a14b34833c127089fa19a.1920x1080.jpg?t=1788990111"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ce49901df1bf34bf40f4a49216674252a965539b/ss_ce49901df1bf34bf40f4a49216674252a965539b.600x338.jpg?t=1797961500",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/ce49901df1bf34bf40f4a49216674252a965539b/ss_ce49901df1bf34bf40f4a49216674252a965539b.1920x1080.jpg?t=1797961500"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/757458a09b184d78cee3ef98b6e5f331af7438db/ss_757458a09b184d78cee3ef98b6e5f331af7438db.600x338.jpg?t=1788990111",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/757458a09b184d78cee3ef98b6e5f331af7438db/ss_757458a09b184d78cee3ef98b6e5f331af7438db.1920x1080.jpg?t=1788990111"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/4dfb6086ce93115d76f748dc0327effc929d0903/ss_4dfb6086ce93115d76f748dc0327effc929d0903.600x338.jpg?t=1797961500",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/4dfb6086ce93115d76f748dc0327effc929d0903/ss_4dfb6086ce93115d76f748dc0327effc929d0903.1920x1080.jpg?t=1797961500"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/2e6f7c2197c505f55df11cc5d27fe1bc098fae78/ss_2e6f7c2197c505f55df11cc5d27fe1bc098fae78.600x338.jpg?t=1797961500",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/2e6f7c2197c505f55df11cc5d27fe1bc098fae78/ss_2e6f7c2197c505f55df11cc5d27fe1bc098fae78.1920x1080.jpg?t=1797961500"
     }
   ],
   "web": "https://modernwolf.net/game-for-cabo-studio/zero-sievert",
@@ -356,5 +379,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-26T17:45:31.148Z"
+  "consultado": "2026-12-26T18:23:23.575Z"
 }
