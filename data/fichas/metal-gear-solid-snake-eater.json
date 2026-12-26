@@ -28,7 +28,7 @@
     {
       "fuente": "Steam",
       "puntaje": 82,
-      "cantidad": 14010,
+      "cantidad": 14197,
       "url": "https://store.steampowered.com/app/2417610/"
     }
   ],
@@ -54,6 +54,10 @@
         {
           "appid": "2417610",
           "nombre": "METAL GEAR SOLID Δ: SNAKE EATER"
+        },
+        {
+          "appid": "3364840",
+          "nombre": "METAL GEAR SOLID Δ: SNAKE EATER - Sneaking DLC Pack"
         }
       ],
       "usd": 22.19,
@@ -64,6 +68,10 @@
   "sueltos": {
     "2417610": {
       "usd": 19.79,
+      "gratis": false
+    },
+    "3364840": {
+      "usd": 7.99,
       "gratis": false
     }
   },
@@ -393,5 +401,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-25T21:47:24.017Z"
+  "consultado": "2026-12-26T01:45:15.005Z"
 }

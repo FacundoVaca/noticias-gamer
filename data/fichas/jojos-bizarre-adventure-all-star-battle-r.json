@@ -31,7 +31,7 @@
     {
       "fuente": "Steam",
       "puntaje": 91,
-      "cantidad": 14959,
+      "cantidad": 15304,
       "url": "https://store.steampowered.com/app/1372110/"
     },
     {
@@ -42,8 +42,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 75,
-      "cantidad": 132,
+      "puntaje": 76,
+      "cantidad": 152,
       "url": "https://metacritic.com/game/jojos-bizarre-adventure-all-star-battle-r/user-reviews/?platform=pc"
     },
     {
@@ -55,6 +55,19 @@
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "481301",
+      "nombre": "JoJo's Bizarre Adventure: All-Star Battle R",
+      "apps": [
+        {
+          "appid": "1372110",
+          "nombre": "JoJo's Bizarre Adventure: All-Star Battle R"
+        }
+      ],
+      "usd": 7.99,
+      "antes": 39.99,
+      "descuento": 80
+    },
     {
       "packageid": "716900",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R Edición Deluxe",
@@ -69,19 +82,6 @@
       "descuento": 72
     },
     {
-      "packageid": "481301",
-      "nombre": "JoJo's Bizarre Adventure: All-Star Battle R",
-      "apps": [
-        {
-          "appid": "1372110",
-          "nombre": "JoJo's Bizarre Adventure: All-Star Battle R"
-        }
-      ],
-      "usd": 39.99,
-      "antes": 39.99,
-      "descuento": 0
-    },
-    {
       "packageid": "881204",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R Ultimate Edition",
       "apps": [
@@ -90,14 +90,14 @@
           "nombre": "JoJo's Bizarre Adventure: All-Star Battle R"
         }
       ],
-      "usd": 67.99,
+      "usd": 23.79,
       "antes": 67.99,
-      "descuento": 0
+      "descuento": 65
     }
   ],
   "sueltos": {
     "1372110": {
-      "usd": 15.67,
+      "usd": 7.99,
       "gratis": false
     }
   },
@@ -114,64 +114,64 @@
       "appid": "2382762",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R - Wonder of U",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 2.79,
+      "descuento": 30
     },
     {
       "appid": "2382761",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R - Yuya Fungami",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 2.79,
+      "descuento": 30
     },
     {
       "appid": "2382760",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R - Leone Abbacchio",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 2.79,
+      "descuento": 30
     },
     {
       "appid": "2001014",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R Pase de Temporada",
       "gratis": false,
-      "usd": 15.99,
-      "descuento": 0
+      "usd": 7.99,
+      "descuento": 50
     },
     {
       "appid": "2001013",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R - Alternate World Diego DLC",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 1.99,
+      "descuento": 50
     },
     {
       "appid": "2001012",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R - Keicho Nijimura DLC",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 1.99,
+      "descuento": 50
     },
     {
       "appid": "2001011",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R - Rudol von Stroheim DLC",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 1.99,
+      "descuento": 50
     },
     {
       "appid": "2001010",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R - DLC de Risotto Nero",
       "gratis": false,
-      "usd": 3.99,
-      "descuento": 0
+      "usd": 1.99,
+      "descuento": 50
     },
     {
       "appid": "1941061",
       "nombre": "JoJo's Bizarre Adventure: All-Star Battle R Traje uniforme de prisionera de Jolyne Cujoh",
       "gratis": false,
-      "usd": 1.59,
-      "descuento": 0
+      "usd": 0.79,
+      "descuento": 50
     }
   ],
   "descripcion": "¡La obra maestra de Hirohiko Araki cobra vida en este juego de lucha! ¡Combate contra 50 pintorescos luchadores usando Stands, Hamon y mucho más! ¡Descubre cómo interactúan personajes que no coinciden en la historia cuando se encuentran cara a cara!",
@@ -180,7 +180,7 @@
   ],
   "lanzamientoTexto": "1 SEP 2022",
   "metacritic": null,
-  "steamDeck": "Jugable",
+  "steamDeck": "No compatible",
   "nombreSteam": "JoJo's Bizarre Adventure: All-Star Battle R",
   "acerca": [
     [
@@ -405,5 +405,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T09:54:14.909Z"
+  "consultado": "2026-12-26T01:45:22.658Z"
 }
