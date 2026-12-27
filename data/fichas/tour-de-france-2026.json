@@ -27,8 +27,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 80,
-      "cantidad": 81,
+      "puntaje": 82,
+      "cantidad": 92,
       "url": "https://store.steampowered.com/app/3936520/"
     }
   ],
@@ -43,9 +43,9 @@
           "nombre": "Tour de France 2026"
         }
       ],
-      "usd": 7.99,
+      "usd": 5.99,
       "antes": 19.99,
-      "descuento": 60
+      "descuento": 70
     },
     {
       "packageid": "1629772",
@@ -60,18 +60,18 @@
           "nombre": "Tour de France 2026 - Upgrade to Deluxe"
         }
       ],
-      "usd": 29.99,
+      "usd": 8.99,
       "antes": 29.99,
-      "descuento": 0
+      "descuento": 70
     }
   ],
   "sueltos": {
     "3936520": {
-      "usd": 7.99,
+      "usd": 5.99,
       "gratis": false
     },
     "4502390": {
-      "usd": 6.74,
+      "usd": 5.99,
       "gratis": false
     }
   },
@@ -81,15 +81,15 @@
       "appid": "4502390",
       "nombre": "Tour de France 2026 - Upgrade to Deluxe",
       "gratis": false,
-      "usd": 6.74,
-      "descuento": 10
+      "usd": 5.99,
+      "descuento": 20
     },
     {
       "appid": "4502380",
       "nombre": "Tour de France 2026 - Spanish Grand Départ Pack",
       "gratis": false,
-      "usd": 2.42,
-      "descuento": 10
+      "usd": 2.28,
+      "descuento": 15
     }
   ],
   "descripcion": "Enfréntate a los mejores ciclistas del mundo con un único objetivo: ganar el Tour de Francia 2026. Conquista legendarios puertos de montaña, esprinta en el momento perfecto y recorre triunfante los Campos Elíseos luciendo el Maillot Amarillo.",
@@ -363,5 +363,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-27T19:21:37.693Z"
+  "consultado": "2026-12-27T21:48:36.474Z"
 }

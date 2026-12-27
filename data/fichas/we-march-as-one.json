@@ -21,7 +21,14 @@
     "Auto Battler",
     "War"
   ],
-  "resenas": [],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 94,
+      "cantidad": 518,
+      "url": "https://store.steampowered.com/app/5189160/"
+    }
+  ],
   "tipo": "juego",
   "ediciones": [
     {
@@ -52,6 +59,7 @@
   ],
   "lanzamientoTexto": "13 NOV 2026",
   "metacritic": null,
+  "steamDeck": "Jugable",
   "nombreSteam": "We March as One",
   "acerca": [
     [
@@ -234,5 +242,5 @@
   "igdbIntentado": true,
   "igdb": 425754,
   "v": 7,
-  "consultado": "2026-11-23T09:51:34.654Z"
+  "consultado": "2026-12-27T21:48:19.841Z"
 }
