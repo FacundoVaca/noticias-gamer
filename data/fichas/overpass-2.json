@@ -25,8 +25,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 55,
-      "cantidad": 63,
+      "puntaje": 54,
+      "cantidad": 73,
       "url": "https://store.steampowered.com/app/1830630/"
     },
     {
@@ -51,6 +51,19 @@
   "tipo": "juego",
   "ediciones": [
     {
+      "packageid": "658496",
+      "nombre": "Overpass 2",
+      "apps": [
+        {
+          "appid": "1830630",
+          "nombre": "Overpass 2"
+        }
+      ],
+      "usd": 1.59,
+      "antes": 15.99,
+      "descuento": 90
+    },
+    {
       "packageid": "926464",
       "nombre": "Overpass 2 - Deluxe Edition",
       "apps": [
@@ -62,24 +75,11 @@
       "usd": 1.89,
       "antes": 18.99,
       "descuento": 90
-    },
-    {
-      "packageid": "658496",
-      "nombre": "Overpass 2",
-      "apps": [
-        {
-          "appid": "1830630",
-          "nombre": "Overpass 2"
-        }
-      ],
-      "usd": 15.99,
-      "antes": 15.99,
-      "descuento": 0
     }
   ],
   "sueltos": {
     "1830630": {
-      "usd": 1.89,
+      "usd": 1.59,
       "gratis": false
     }
   },
@@ -89,22 +89,22 @@
       "appid": "2432400",
       "nombre": "Overpass 2 - Polaris vehicles pack",
       "gratis": false,
-      "usd": 4.99,
-      "descuento": 0
+      "usd": 2.49,
+      "descuento": 50
     },
     {
       "appid": "2432401",
       "nombre": "Overpass 2 - Career Starter Pack",
       "gratis": false,
-      "usd": 1.99,
-      "descuento": 0
+      "usd": 0.99,
+      "descuento": 50
     },
     {
       "appid": "2461590",
       "nombre": "Overpass 2 - Ford Play Rockbouncer",
       "gratis": false,
-      "usd": 1.99,
-      "descuento": 0
+      "usd": 0.99,
+      "descuento": 50
     }
   ],
   "descripcion": "Identify the best routes and balance of power, speed and precision to overcome obstacles at the controls of a UTV, ATV or Rock Bouncer. In both solo and multiplayer mode, your talent and choices of technique will make the difference.",
@@ -114,7 +114,7 @@
   ],
   "lanzamientoTexto": "28 SEP 2023",
   "metacritic": null,
-  "steamDeck": "Jugable",
+  "steamDeck": "No compatible",
   "nombreSteam": "Overpass 2",
   "acerca": [
     [
@@ -367,5 +367,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-27T17:48:11.661Z"
+  "consultado": "2026-12-27T18:38:20.772Z"
 }
