@@ -1,0 +1,476 @@
+{
+  "clave": "cryo",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "0192f855-cd8d-73d7-8971-474d94d4a812",
+  "appid": "2564910",
+  "lanzamiento": "2025-10-24",
+  "desarrolladores": [
+    "Valko Game Studios"
+  ],
+  "editores": [
+    "Valko Game Studios"
+  ],
+  "etiquetas": [
+    "PvE",
+    "First-Person",
+    "Action Roguelike",
+    "Horror",
+    "3D"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 88,
+      "cantidad": 604,
+      "url": "https://store.steampowered.com/app/2564910/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "921129",
+      "nombre": "CRYO",
+      "apps": [
+        {
+          "appid": "2564910",
+          "nombre": "CRYO"
+        }
+      ],
+      "usd": 4.39,
+      "antes": 7.99,
+      "descuento": 45
+    }
+  ],
+  "sueltos": {
+    "2564910": {
+      "usd": 4.39,
+      "gratis": false
+    }
+  },
+  "descripcion": "CRYO es un juego multijugador cooperativo de terror y supervivencia para 1–4 jugadores. Tu empresa te ha enviado a distintas ubicaciones de la Antártida debido a problemas de comunicación. Pero lo que te espera en estas regiones oscuras y remotas es mucho más siniestro que un simple fallo técnico...",
+  "generos": [
+    "Acción",
+    "Indie",
+    "Acceso anticipado"
+  ],
+  "lanzamientoTexto": "24 OCT 2025",
+  "metacritic": null,
+  "steamDeck": "Jugable",
+  "nombreSteam": "CRYO",
+  "acerca": [
+    [
+      "h",
+      "¿Qué es CRYO?"
+    ],
+    [
+      "p",
+      "CRYO es un juego de terror y supervivencia cooperativo para 1–4 jugadores, ambientado en instalaciones aisladas en los páramos helados de la Antártida."
+    ],
+    [
+      "p",
+      "Tú y tu equipo sois técnicos que trabajan en nombre de ANGENEX , una poderosa corporación genética con instalaciones de investigación repartidas por todo el Círculo Antártico."
+    ],
+    [
+      "p",
+      "A primera vista, vuestras misiones parecen bastante simples."
+    ],
+    [
+      "p",
+      "Restablecer las comunicaciones. Reparar sistemas críticos. Recuperar investigaciones valiosas. Descubrir por qué se perdió el contacto."
+    ],
+    [
+      "p",
+      "Pero al llegar, encontráis las instalaciones abandonadas, los sistemas fallando y algo que ha quedado atrás."
+    ],
+    [
+      "p",
+      "Aterradoras criaturas mutadas acechan los pasillos, y cada una caza de una forma distinta. Algunas os perseguirán sin descanso, mientras que otras dependerán del sonido, la oscuridad, la paciencia o del propio entorno para sorprenderos."
+    ],
+    [
+      "p",
+      "Para sobrevivir, tendréis que buscar suministros, restaurar equipos vitales, completar objetivos y averiguar qué os está cazando antes de que descubra cómo encontraros."
+    ],
+    [
+      "p",
+      "Y completar la misión es solo la mitad del problema."
+    ],
+    [
+      "p",
+      "Todavía tendréis que encontrar una forma de escapar."
+    ],
+    [
+      "p",
+      "Y puede que no haya sitio para todos en la huida."
+    ],
+    [
+      "h",
+      "Sobrevive a la Antártida"
+    ],
+    [
+      "p",
+      "La criatura no es lo único que intenta matarte."
+    ],
+    [
+      "p",
+      "La Antártida es hostil, aislada e implacable. Las temperaturas extremas, los entornos peligrosos y los equipos averiados pueden convertir incluso una tarea sencilla en una lucha desesperada por sobrevivir."
+    ],
+    [
+      "p",
+      "Planifica antes de abandonar una zona segura, mantén operativos los sistemas vitales y haz que cada salida al exterior cuente."
+    ],
+    [
+      "p",
+      "A veces, la ruta más segura no es la más rápida."
+    ],
+    [
+      "h",
+      "Algo Te Está Cazando"
+    ],
+    [
+      "p",
+      "Las criaturas de CRYO están controladas por un avanzado sistema de IA diseñado para utilizar el entorno mientras cazan."
+    ],
+    [
+      "p",
+      "Los monstruos pueden reaccionar al movimiento, al sonido y a distintas señales del entorno, obligándote a pensar cuidadosamente cómo te desplazas por cada lugar."
+    ],
+    [
+      "p",
+      "Pero no todas las criaturas cazan de la misma manera."
+    ],
+    [
+      "p",
+      "Algunas dependen de la fuerza bruta y la agresividad. Otras acechan desde las sombras, investigan ruidos sospechosos o utilizan el entorno para acercarse sin ser detectadas."
+    ],
+    [
+      "p",
+      "La estrategia que te salvó la vida la última vez podría acabar matándote en la siguiente misión."
+    ],
+    [
+      "p",
+      "Descubre a qué te enfrentas."
+    ],
+    [
+      "p",
+      "Adáptate."
+    ],
+    [
+      "p",
+      "Sobrevive."
+    ],
+    [
+      "h",
+      "Ninguna Misión Es Igual a Otra"
+    ],
+    [
+      "p",
+      "Cada misión introduce nuevos elementos de incertidumbre."
+    ],
+    [
+      "p",
+      "La criatura que os caza puede cambiar entre misiones, los objetivos se seleccionan y modifican en cada partida, el equipo aparece en lugares diferentes y las opciones de escape disponibles no siempre serán las mismas."
+    ],
+    [
+      "p",
+      "Los objetos se distribuyen por el entorno en lugares lógicos, escondidos en armarios, cajones, zonas de almacenamiento, oficinas e incluso tras puertas cerradas."
+    ],
+    [
+      "p",
+      "Conocer el mapa ayuda."
+    ],
+    [
+      "p",
+      "Saber exactamente qué va a ocurrir, no."
+    ],
+    [
+      "h",
+      "Completa la Misión"
+    ],
+    [
+      "p",
+      "Cada ubicación contiene una serie de objetivos principales que deben completarse antes de que vuestro equipo pueda escapar."
+    ],
+    [
+      "p",
+      "Restaura sistemas dañados, encuentra equipo perdido, repara maquinaria, resuelve puzles y explora zonas peligrosas para volver a poner en funcionamiento las instalaciones abandonadas de ANGENEX."
+    ],
+    [
+      "p",
+      "Los objetivos pueden cambiar entre misiones, obligando a vuestro equipo a explorar zonas diferentes y a afrontar lugares conocidos de formas nuevas."
+    ],
+    [
+      "p",
+      "Cuanto más os adentréis en la instalación, mayor será el riesgo."
+    ],
+    [
+      "h",
+      "Encuentra una Salida"
+    ],
+    [
+      "p",
+      "Completar la misión no significa que estés a salvo."
+    ],
+    [
+      "p",
+      "Cada mapa cuenta con múltiples rutas de escape posibles, pero ponerlas en funcionamiento puede requerir equipo adicional, reparaciones o una mayor exploración."
+    ],
+    [
+      "p",
+      "Algunas salidas son más seguras."
+    ],
+    [
+      "p",
+      "Otras son más rápidas."
+    ],
+    [
+      "p",
+      "Y algunas tienen capacidad limitada."
+    ],
+    [
+      "p",
+      "Cuando cuatro supervivientes corren hacia una vía de escape con espacio para solo dos personas, el trabajo en equipo puede volverse mucho más complicado."
+    ],
+    [
+      "h",
+      "Diseñado Para el Cooperativo"
+    ],
+    [
+      "p",
+      "CRYO está diseñado en torno al juego cooperativo para 1–4 jugadores , aunque también puede jugarse completamente en solitario."
+    ],
+    [
+      "p",
+      "Trabajad juntos para registrar zonas más amplias, coordinar reparaciones, vigilar cámaras, compartir equipo y avisaros cuando algo se esté acercando."
+    ],
+    [
+      "p",
+      "Separaros puede ayudaros a completar los objetivos más rápido."
+    ],
+    [
+      "p",
+      "Pero también significa que quizá no haya nadie cerca cuando empieces a gritar."
+    ],
+    [
+      "p",
+      "La comunicación, el trabajo en equipo y la rapidez mental pueden marcar la diferencia entre una evacuación exitosa y un desastre total."
+    ],
+    [
+      "h",
+      "Herramientas, No Armas"
+    ],
+    [
+      "p",
+      "No siempre podrás enfrentarte a aquello que te está cazando."
+    ],
+    [
+      "p",
+      "En su lugar, CRYO pone a tu disposición distintas herramientas que pueden ayudarte a comprender, evitar y manipular las amenazas que te rodean."
+    ],
+    [
+      "p",
+      "Utiliza cámaras para vigilar zonas peligrosas, detectores de movimiento para seguir la actividad, reproductores de música para crear distracciones y otros equipos especializados para dar ventaja a tu equipo."
+    ],
+    [
+      "p",
+      "Algunas herramientas pueden salvarte la vida."
+    ],
+    [
+      "p",
+      "Otras son tan útiles como la persona que las utiliza."
+    ],
+    [
+      "p",
+      "Cómo usarlas depende de ti."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. parcial con mando",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false
+    },
+    {
+      "nombre": "Turco",
+      "voces": false
+    },
+    {
+      "nombre": "Árabe",
+      "voces": false
+    },
+    {
+      "nombre": "Checo",
+      "voces": false
+    },
+    {
+      "nombre": "Indonesio",
+      "voces": false
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false
+    },
+    {
+      "nombre": "Coreano",
+      "voces": false
+    },
+    {
+      "nombre": "Malayo",
+      "voces": false
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 / Windows 11"
+      ],
+      [
+        "Procesador",
+        "Current Gen i5 / i3 | Ryzen 5 2600"
+      ],
+      [
+        "Gráficos",
+        "GTX 1650 or AMD equivalent"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "20 GB de espacio disponible"
+      ],
+      [
+        "Notas adicionales",
+        "Please note, this is the lowest spec we have tested that is able to run the game. You may be able to run the game with lower hardware. We do not support integrated graphics."
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 / Windows 11"
+      ],
+      [
+        "Procesador",
+        "Current Gen i5 / i7 or AMD equivalent"
+      ],
+      [
+        "Gráficos",
+        "RTX 3060 or AMD equivalent"
+      ],
+      [
+        "Red",
+        "Conexión de banda ancha a Internet"
+      ],
+      [
+        "Almacenamiento",
+        "20 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/2f6b68c20c6c367064e21b6b1d2dbd1c0e669cdd/ss_2f6b68c20c6c367064e21b6b1d2dbd1c0e669cdd.600x338.jpg?t=1787944927",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/2f6b68c20c6c367064e21b6b1d2dbd1c0e669cdd/ss_2f6b68c20c6c367064e21b6b1d2dbd1c0e669cdd.1920x1080.jpg?t=1787944927"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/d938019edb135fe993b9ef34508f59c62337bd85/ss_d938019edb135fe993b9ef34508f59c62337bd85.600x338.jpg?t=1787944927",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/d938019edb135fe993b9ef34508f59c62337bd85/ss_d938019edb135fe993b9ef34508f59c62337bd85.1920x1080.jpg?t=1787944927"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/af391706c3c04c69a1233f12a99bc59344e27d1d/ss_af391706c3c04c69a1233f12a99bc59344e27d1d.600x338.jpg?t=1787944927",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/af391706c3c04c69a1233f12a99bc59344e27d1d/ss_af391706c3c04c69a1233f12a99bc59344e27d1d.1920x1080.jpg?t=1787944927"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/f2d67e88a86a79756e6fe01dcf072dc24a81698e/ss_f2d67e88a86a79756e6fe01dcf072dc24a81698e.600x338.jpg?t=1787944927",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/f2d67e88a86a79756e6fe01dcf072dc24a81698e/ss_f2d67e88a86a79756e6fe01dcf072dc24a81698e.1920x1080.jpg?t=1787944927"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/71a835c03fdf169458671b979a781736b7b5047b/ss_71a835c03fdf169458671b979a781736b7b5047b.600x338.jpg?t=1787944927",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/71a835c03fdf169458671b979a781736b7b5047b/ss_71a835c03fdf169458671b979a781736b7b5047b.1920x1080.jpg?t=1787944927"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/7096d61d92a4e3f983b9a0e193784f187acf920b/ss_7096d61d92a4e3f983b9a0e193784f187acf920b.600x338.jpg?t=1787944927",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/7096d61d92a4e3f983b9a0e193784f187acf920b/ss_7096d61d92a4e3f983b9a0e193784f187acf920b.1920x1080.jpg?t=1787944927"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/02280d72ce96956035dca8cbd0b49ac3db91589e/ss_02280d72ce96956035dca8cbd0b49ac3db91589e.600x338.jpg?t=1787944927",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/02280d72ce96956035dca8cbd0b49ac3db91589e/ss_02280d72ce96956035dca8cbd0b49ac3db91589e.1920x1080.jpg?t=1787944927"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/7b385543698eb66ca3c5287f037c3057933d1288/ss_7b385543698eb66ca3c5287f037c3057933d1288.600x338.jpg?t=1787944927",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564910/7b385543698eb66ca3c5287f037c3057933d1288/ss_7b385543698eb66ca3c5287f037c3057933d1288.1920x1080.jpg?t=1787944927"
+    }
+  ],
+  "sistemas": [
+    "Windows"
+  ],
+  "avisoContenido": "Contains gore and frightening scenes. Some assets may affect those with trypophobia.",
+  "igdbIntentado": true,
+  "igdb": 374688,
+  "youtube": [
+    {
+      "id": "z8NGpJJNY78",
+      "nombre": "Announcement Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-27T13:45:24.323Z"
+}
