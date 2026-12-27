@@ -1,0 +1,308 @@
+{
+  "clave": "sephiria",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "018d937f-7998-7297-b614-7053f8776ca6",
+  "appid": "2436940",
+  "lanzamiento": "2026-07-31",
+  "desarrolladores": [
+    "TEAM HORAY"
+  ],
+  "editores": [
+    "TEAM HORAY"
+  ],
+  "etiquetas": [
+    "Action Roguelike",
+    "Roguelite",
+    "Roguelike",
+    "Co-op",
+    "Inventory Management"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 94,
+      "cantidad": 14006,
+      "url": "https://store.steampowered.com/app/2436940/"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 88,
+      "cantidad": 9,
+      "url": "https://metacritic.com/game/sephiria/user-reviews/?platform=pc"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "876926",
+      "nombre": "Sephiria",
+      "apps": [
+        {
+          "appid": "2436940",
+          "nombre": "Sephiria"
+        }
+      ],
+      "usd": 7.46,
+      "antes": 9.95,
+      "descuento": 25
+    }
+  ],
+  "sueltos": {
+    "2436940": {
+      "usd": 7.46,
+      "gratis": false
+    }
+  },
+  "descripcion": "Un roguelite de acción y rol con vista cenital, de los creadores de Dungreed. Explora las profundidades de la Torre, recoge y mejora Artefactos, y derrota a hordas de demonios para salvar Conejilandia de su fatídico destino.",
+  "generos": [
+    "Acción",
+    "Aventura",
+    "Indie",
+    "Rol"
+  ],
+  "lanzamientoTexto": "31 JUL 2026",
+  "metacritic": null,
+  "steamDeck": "Verificado",
+  "nombreSteam": "Sephiria",
+  "acerca": [
+    [
+      "p",
+      "En el Día del Destino, un terrible presagio se abate sobre Conejilandia. Sus habitantes serán masacrados por una horda de demonios… a menos que puedas detenerlos."
+    ],
+    [
+      "p",
+      "Sephiria es un roguelite de acción que desafía al destino y sigue a un valiente conejo en su misión por salvar su hogar de la perdición. Domina y mejora distintas armas, desbloquea nuevos Talentos en cada partida, organiza tu inventario con estrategia y ábrete paso entre hordas de enemigos para descubrir la amenaza que aguarda al final del viaje."
+    ],
+    [
+      "h",
+      "Características"
+    ],
+    [
+      "p",
+      "Sistema de inventario estratégico: Recoge y coloca Artefactos y refuérzalos con las distintas tablillas. ¡Gestiona tu inventario según tus habilidades!"
+    ],
+    [
+      "p",
+      "Combate personalizable: ¡Domina 6 armas únicas, cada una con más de 50 mejoras exclusivas por desbloquear!"
+    ],
+    [
+      "p",
+      "Amenazas siempre cambiantes: Enfréntate a más de 60 enemigos distintos y peligrosos y a más de 10 jefes únicos. A lo largo de un viaje de 6 capítulos, los desafíos son cada vez mayores."
+    ],
+    [
+      "p",
+      "Uníos en equipo: Une fuerzas con tus amigos en el modo cooperativo en línea para hasta 4 jugadores y explora la Torre en equipo. Intercambia objetos, revive a los compañeros caídos y conquista la victoria como equipo."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "Cooperativo",
+    "Cooperativo en línea",
+    "Logros de Steam",
+    "Compat. total con mando",
+    "Compatible con DualShock",
+    "Compatible con DualShock",
+    "Compatible con DualSense",
+    "Compatible con DualSense",
+    "Steam Cloud",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Coreano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Inglés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino simplificado",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Ruso",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Sueco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Tailandés",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Polaco",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": false,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Turco",
+      "voces": false,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Ryzen 5 1400 or better"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Geforce GTX 750 or better"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "",
+        "Requiere un procesador y un sistema operativo de 64 bits"
+      ],
+      [
+        "SO",
+        "Windows 10 64-bit"
+      ],
+      [
+        "Procesador",
+        "Ryzen 5 1700X or better"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "Geforce GTX 760 or better"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/ss_6dc776bb4cd7565deba0801e6c51389d008c0e74.600x338.jpg?t=1795155791",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/ss_6dc776bb4cd7565deba0801e6c51389d008c0e74.1920x1080.jpg?t=1795155791"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/e32a0ae752605eda419afc5597ae4c0517ba8cb5/ss_e32a0ae752605eda419afc5597ae4c0517ba8cb5.600x338.jpg?t=1795155791",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/e32a0ae752605eda419afc5597ae4c0517ba8cb5/ss_e32a0ae752605eda419afc5597ae4c0517ba8cb5.1920x1080.jpg?t=1795155791"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/b7b9021771f16b098660a444717bd5d60569fa9a/ss_b7b9021771f16b098660a444717bd5d60569fa9a.600x338.jpg?t=1795155791",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/b7b9021771f16b098660a444717bd5d60569fa9a/ss_b7b9021771f16b098660a444717bd5d60569fa9a.1920x1080.jpg?t=1795155791"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/a2039a9cc1a64e4dac460e2793eafc2c2de74fe4/ss_a2039a9cc1a64e4dac460e2793eafc2c2de74fe4.600x338.jpg?t=1795155791",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/a2039a9cc1a64e4dac460e2793eafc2c2de74fe4/ss_a2039a9cc1a64e4dac460e2793eafc2c2de74fe4.1920x1080.jpg?t=1795155791"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/ss_ff782818e49493b5fd0a99a83987d9d415d3af71.600x338.jpg?t=1795155791",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/ss_ff782818e49493b5fd0a99a83987d9d415d3af71.1920x1080.jpg?t=1795155791"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/6d03c4c0e7767a1c3e306b9bba8c0ae78600dd79/ss_6d03c4c0e7767a1c3e306b9bba8c0ae78600dd79.600x338.jpg?t=1795155791",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/6d03c4c0e7767a1c3e306b9bba8c0ae78600dd79/ss_6d03c4c0e7767a1c3e306b9bba8c0ae78600dd79.1920x1080.jpg?t=1795155791"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/ss_e8747cb6d8289e8a2c970acbd9ecfcea23c87d6e.600x338.jpg?t=1795155791",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/ss_e8747cb6d8289e8a2c970acbd9ecfcea23c87d6e.1920x1080.jpg?t=1795155791"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/446d432075e010084749a823d37b1ea6c6deeede/ss_446d432075e010084749a823d37b1ea6c6deeede.600x338.jpg?t=1795155791",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/446d432075e010084749a823d37b1ea6c6deeede/ss_446d432075e010084749a823d37b1ea6c6deeede.1920x1080.jpg?t=1795155791"
+    }
+  ],
+  "web": "https://teamhoray.com",
+  "sistemas": [
+    "Windows",
+    "macOS"
+  ],
+  "controles": "Compatibilidad total con mando",
+  "igdbIntentado": true,
+  "igdb": 278379,
+  "youtube": [
+    {
+      "id": "uK0Yjz3Q3Sc",
+      "nombre": "Trailer"
+    },
+    {
+      "id": "PXwDUrWFvGs",
+      "nombre": "Release Date Trailer"
+    }
+  ],
+  "v": 7,
+  "consultado": "2026-12-27T09:47:26.576Z"
+}
