@@ -3,6 +3,7 @@
   "fuentes": [
     "IsThereAnyDeal",
     "Steam",
+    "Microsoft Store",
     "IGDB"
   ],
   "itad": "019979e9-bfbd-72a4-aeaa-7dc66e1672fb",
@@ -27,7 +28,7 @@
     {
       "fuente": "Steam",
       "puntaje": 63,
-      "cantidad": 2338,
+      "cantidad": 2518,
       "url": "https://store.steampowered.com/app/3937550/"
     },
     {
@@ -38,8 +39,8 @@
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 62,
-      "cantidad": 182,
+      "puntaje": 55,
+      "cantidad": 22,
       "url": "https://metacritic.com/game/yakuza-kiwami-3-and-dark-ties/user-reviews/?platform=pc"
     },
     {
@@ -60,9 +61,9 @@
           "nombre": "Yakuza Kiwami 3 & Dark Ties"
         }
       ],
-      "usd": 21.99,
+      "usd": 16.49,
       "antes": 54.99,
-      "descuento": 60
+      "descuento": 70
     },
     {
       "packageid": "1401523",
@@ -73,9 +74,9 @@
           "nombre": "Yakuza Kiwami 3 & Dark Ties"
         }
       ],
-      "usd": 27.99,
+      "usd": 20.99,
       "antes": 69.99,
-      "descuento": 60
+      "descuento": 70
     },
     {
       "packageid": "1496880",
@@ -109,7 +110,7 @@
   ],
   "sueltos": {
     "3937550": {
-      "usd": 21.99,
+      "usd": 16.49,
       "gratis": false
     },
     "3948230": {
@@ -376,36 +377,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/a0751c8f4adedccafc6ce8de3d09f3147e1c1ff7/ss_a0751c8f4adedccafc6ce8de3d09f3147e1c1ff7.600x338.jpg?t=1781257873",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/a0751c8f4adedccafc6ce8de3d09f3147e1c1ff7/ss_a0751c8f4adedccafc6ce8de3d09f3147e1c1ff7.1920x1080.jpg?t=1781257873"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/a0751c8f4adedccafc6ce8de3d09f3147e1c1ff7/ss_a0751c8f4adedccafc6ce8de3d09f3147e1c1ff7.600x338.jpg?t=1797348646",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/a0751c8f4adedccafc6ce8de3d09f3147e1c1ff7/ss_a0751c8f4adedccafc6ce8de3d09f3147e1c1ff7.1920x1080.jpg?t=1797348646"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/68abbdfdf1699bea6dbd2c2dab03a47e76bf4e0e/ss_68abbdfdf1699bea6dbd2c2dab03a47e76bf4e0e.600x338.jpg?t=1781257873",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/68abbdfdf1699bea6dbd2c2dab03a47e76bf4e0e/ss_68abbdfdf1699bea6dbd2c2dab03a47e76bf4e0e.1920x1080.jpg?t=1781257873"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/68abbdfdf1699bea6dbd2c2dab03a47e76bf4e0e/ss_68abbdfdf1699bea6dbd2c2dab03a47e76bf4e0e.600x338.jpg?t=1797348646",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/68abbdfdf1699bea6dbd2c2dab03a47e76bf4e0e/ss_68abbdfdf1699bea6dbd2c2dab03a47e76bf4e0e.1920x1080.jpg?t=1797348646"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/f6d5496302d2de4c46d55e782221f7e6f0f03ffb/ss_f6d5496302d2de4c46d55e782221f7e6f0f03ffb.600x338.jpg?t=1781257873",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/f6d5496302d2de4c46d55e782221f7e6f0f03ffb/ss_f6d5496302d2de4c46d55e782221f7e6f0f03ffb.1920x1080.jpg?t=1781257873"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/f6d5496302d2de4c46d55e782221f7e6f0f03ffb/ss_f6d5496302d2de4c46d55e782221f7e6f0f03ffb.600x338.jpg?t=1797348646",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/f6d5496302d2de4c46d55e782221f7e6f0f03ffb/ss_f6d5496302d2de4c46d55e782221f7e6f0f03ffb.1920x1080.jpg?t=1797348646"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/9cba6bf65a0beef3fe9d84599989fa573efcdfb4/ss_9cba6bf65a0beef3fe9d84599989fa573efcdfb4.600x338.jpg?t=1781257873",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/9cba6bf65a0beef3fe9d84599989fa573efcdfb4/ss_9cba6bf65a0beef3fe9d84599989fa573efcdfb4.1920x1080.jpg?t=1781257873"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/9cba6bf65a0beef3fe9d84599989fa573efcdfb4/ss_9cba6bf65a0beef3fe9d84599989fa573efcdfb4.600x338.jpg?t=1797348646",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/9cba6bf65a0beef3fe9d84599989fa573efcdfb4/ss_9cba6bf65a0beef3fe9d84599989fa573efcdfb4.1920x1080.jpg?t=1797348646"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/a687e23cc20681c024f5e1821b331cd3aa80c964/ss_a687e23cc20681c024f5e1821b331cd3aa80c964.600x338.jpg?t=1781257873",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/a687e23cc20681c024f5e1821b331cd3aa80c964/ss_a687e23cc20681c024f5e1821b331cd3aa80c964.1920x1080.jpg?t=1781257873"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/a687e23cc20681c024f5e1821b331cd3aa80c964/ss_a687e23cc20681c024f5e1821b331cd3aa80c964.600x338.jpg?t=1797348646",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/a687e23cc20681c024f5e1821b331cd3aa80c964/ss_a687e23cc20681c024f5e1821b331cd3aa80c964.1920x1080.jpg?t=1797348646"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/4a751cbc7f35504b5a60683e89ef57abc1a5e4a1/ss_4a751cbc7f35504b5a60683e89ef57abc1a5e4a1.600x338.jpg?t=1781257873",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/4a751cbc7f35504b5a60683e89ef57abc1a5e4a1/ss_4a751cbc7f35504b5a60683e89ef57abc1a5e4a1.1920x1080.jpg?t=1781257873"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/4a751cbc7f35504b5a60683e89ef57abc1a5e4a1/ss_4a751cbc7f35504b5a60683e89ef57abc1a5e4a1.600x338.jpg?t=1797348646",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/4a751cbc7f35504b5a60683e89ef57abc1a5e4a1/ss_4a751cbc7f35504b5a60683e89ef57abc1a5e4a1.1920x1080.jpg?t=1797348646"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/ba732b95bcacaf8be1e93757deb185452b404294/ss_ba732b95bcacaf8be1e93757deb185452b404294.600x338.jpg?t=1781257873",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/ba732b95bcacaf8be1e93757deb185452b404294/ss_ba732b95bcacaf8be1e93757deb185452b404294.1920x1080.jpg?t=1781257873"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/ba732b95bcacaf8be1e93757deb185452b404294/ss_ba732b95bcacaf8be1e93757deb185452b404294.600x338.jpg?t=1797348646",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/ba732b95bcacaf8be1e93757deb185452b404294/ss_ba732b95bcacaf8be1e93757deb185452b404294.1920x1080.jpg?t=1797348646"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/d62e25ee9f0e555c215d6b2ee6d71bb53b44f491/ss_d62e25ee9f0e555c215d6b2ee6d71bb53b44f491.600x338.jpg?t=1781257873",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/d62e25ee9f0e555c215d6b2ee6d71bb53b44f491/ss_d62e25ee9f0e555c215d6b2ee6d71bb53b44f491.1920x1080.jpg?t=1781257873"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/d62e25ee9f0e555c215d6b2ee6d71bb53b44f491/ss_d62e25ee9f0e555c215d6b2ee6d71bb53b44f491.600x338.jpg?t=1797348646",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/d62e25ee9f0e555c215d6b2ee6d71bb53b44f491/ss_d62e25ee9f0e555c215d6b2ee6d71bb53b44f491.1920x1080.jpg?t=1797348646"
     }
   ],
   "web": "https://sega.com/like-a-dragon-yakuza/yakuza-kiwami-3-dark-ties",
@@ -414,6 +415,14 @@
   ],
   "edad": 17,
   "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 4.3,
+    "cantidad": 270,
+    "escala": 5
+  },
+  "xbox": "9PL8B0T091SZ",
   "igdbIntentado": true,
   "igdb": 369852,
   "youtube": [
@@ -435,5 +444,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T09:57:27.158Z"
+  "consultado": "2026-12-28T13:45:19.753Z"
 }
