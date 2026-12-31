@@ -24,8 +24,8 @@
   "resenas": [
     {
       "fuente": "Steam",
-      "puntaje": 94,
-      "cantidad": 56,
+      "puntaje": 93,
+      "cantidad": 58,
       "url": "https://store.steampowered.com/app/3202950/"
     },
     {
@@ -33,12 +33,6 @@
       "puntaje": 83,
       "cantidad": 5,
       "url": "https://metacritic.com/game/fresh-tracks/critic-reviews/?platform=pc"
-    },
-    {
-      "fuente": "Metacritic User Score",
-      "puntaje": 62,
-      "cantidad": 5,
-      "url": "https://metacritic.com/game/fresh-tracks/user-reviews/?platform=pc"
     },
     {
       "fuente": "OpenCritic",
@@ -58,14 +52,14 @@
           "nombre": "Fresh Tracks"
         }
       ],
-      "usd": 7.49,
+      "usd": 5.99,
       "antes": 14.99,
-      "descuento": 50
+      "descuento": 60
     }
   ],
   "sueltos": {
     "3202950": {
-      "usd": 7.49,
+      "usd": 5.99,
       "gratis": false
     }
   },
@@ -226,5 +220,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-11-23T12:50:38.186Z"
+  "consultado": "2026-12-31T20:42:25.715Z"
 }
