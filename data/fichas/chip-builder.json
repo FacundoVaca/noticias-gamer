@@ -1,0 +1,411 @@
+{
+  "clave": "chip builder",
+  "fuentes": [
+    "IsThereAnyDeal",
+    "Steam",
+    "IGDB"
+  ],
+  "itad": "01a04f1b-e486-727b-99b8-30533928e9eb",
+  "appid": "5095670",
+  "lanzamiento": "2026-09-21",
+  "desarrolladores": [
+    "Laurentiu Raducu, David Raducu",
+    "Laurentiu Raducu",
+    "David Raducu",
+    "Olivia Raducu"
+  ],
+  "editores": [
+    "bitheap.ch"
+  ],
+  "etiquetas": [
+    "Puzzle",
+    "Logic",
+    "Education",
+    "Hardware",
+    "Programming"
+  ],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 100,
+      "cantidad": 5,
+      "url": "https://store.steampowered.com/app/5095670/"
+    }
+  ],
+  "tipo": "juego",
+  "ediciones": [
+    {
+      "packageid": "1765436",
+      "nombre": "Chip Builder",
+      "apps": [
+        {
+          "appid": "5095670",
+          "nombre": "Chip Builder"
+        }
+      ],
+      "usd": 1.52,
+      "antes": 6.09,
+      "descuento": 75
+    }
+  ],
+  "sueltos": {
+    "5095670": {
+      "usd": 1.52,
+      "gratis": false
+    }
+  },
+  "descripcion": "Chip Builder es un juego de puzles con historia sobre lógica digital. Empieza con un transistor y avanza por puertas, registros, memoria y una ALU hasta cablear con tus manos una CPU que funciona. Luego dirige ChipCorp como CEO o construye un ordenador con puertas NAND.",
+  "generos": [
+    "Casual",
+    "Indie",
+    "Simuladores",
+    "Estrategia"
+  ],
+  "lanzamientoTexto": "21 SEP 2026",
+  "metacritic": null,
+  "nombreSteam": "Chip Builder",
+  "acerca": [
+    [
+      "p",
+      "Chip Builder es un juego de puzles con historia sobre construir chips y programar. Entras en ChipCorp como ingeniero júnior y aprendes a construir un ordenador que funciona desde cero, puerta a puerta."
+    ],
+    [
+      "p",
+      "Nos encantan los puzles de ingeniería, así que reunimos un montón y los incorporamos a una historia divertida."
+    ],
+    [
+      "p",
+      "Con Chip Builder aprendes mucho sobre:"
+    ],
+    [
+      "p",
+      "Arquitectura de CPU, GPU y TPU"
+    ],
+    [
+      "p",
+      "Puertas lógicas"
+    ],
+    [
+      "p",
+      "Transistores"
+    ],
+    [
+      "p",
+      "Ensamblador"
+    ],
+    [
+      "p",
+      "Programación de bajo y de alto nivel"
+    ],
+    [
+      "p",
+      "El juego se centra en la ingeniería, el diseño de chips, el código máquina y los lenguajes de programación abstractos, pero en el último capítulo de la campaña también vives una simulación completa de cómo dirigir una fábrica de chips: ahí el juego se transforma en un juego de gran estrategia 4X."
+    ],
+    [
+      "p",
+      "CARACTERÍSTICAS PRINCIPALES"
+    ],
+    [
+      "p",
+      "Lienzo de circuitos interactivo"
+    ],
+    [
+      "p",
+      "Arrastra componentes desde la paleta, conecta las salidas con las entradas y observa cómo se propagan las señales en directo mientras construyes."
+    ],
+    [
+      "p",
+      "Verificación con tablas de verdad reales"
+    ],
+    [
+      "p",
+      "Cada circuito se evalúa con la tabla de verdad que debe cumplir. Sin atajos ni adivinanzas."
+    ],
+    [
+      "p",
+      "Ejecuta tus propios programas"
+    ],
+    [
+      "p",
+      "Diseña una CPU, escribe software para ella y ejecútalo en la máquina que has construido, desde Snake hasta un programa de ajedrez o un laberinto 3D al estilo de DOOM."
+    ],
+    [
+      "p",
+      "Lecciones guiadas por la historia"
+    ],
+    [
+      "h",
+      "TU VIAJE"
+    ],
+    [
+      "p",
+      "Capítulo 0, Silicio e interruptores: Empieza por debajo de las puertas, con transistores sueltos, y construye con ellos tu primera lógica."
+    ],
+    [
+      "p",
+      "Capítulo 1, La chispa de la lógica: Aprende los bloques básicos: las puertas lógicas, que procesan ceros y unos."
+    ],
+    [
+      "p",
+      "Capítulo 2, El arte de la combinación: Combina puertas en circuitos útiles: sumadores, multiplexores y decodificadores."
+    ],
+    [
+      "p",
+      "Capítulo 3, La memoria echa raíces: Descubre los circuitos que recuerdan: cerrojos, biestables y registros."
+    ],
+    [
+      "p",
+      "Capítulo 4, La cámara acorazada: Construye sistemas de memoria: RAM, ROM y decodificación de direcciones."
+    ],
+    [
+      "p",
+      "Capítulo 5, La calculadora del cerebro: Construye la ALU, la potencia aritmética y lógica de la CPU."
+    ],
+    [
+      "p",
+      "Capítulo 6, Construir el cerebro: Monta la CPU completa, con contador de programa, unidad de control y ruta de datos."
+    ],
+    [
+      "p",
+      "Capítulo 7, El lenguaje de las máquinas: Cruza la frontera entre hardware y software: código máquina, lenguaje ensamblador y algoritmos."
+    ],
+    [
+      "p",
+      "Capítulo 8, El arquitecto de chips: Domina conceptos avanzados como el pipelining, la caché y el diseño de conjuntos de instrucciones, y construye con libertad."
+    ],
+    [
+      "p",
+      "Capítulo 9, De la arena al silicio: Descubre cómo se fabrican y se ensamblan de verdad los chips en la fab."
+    ],
+    [
+      "p",
+      "Capítulo 10, El acelerador de IA: Descubre cómo se desarrollan los chips dedicados a ejecutar y entrenar inteligencia artificial."
+    ],
+    [
+      "p",
+      "Capítulo 11, FAB CEO: Dirige ChipCorp como CEO durante 35 años en un juego de gran estrategia por turnos."
+    ],
+    [
+      "h",
+      "CONSTRUIR UN ORDENADOR"
+    ],
+    [
+      "p",
+      "Empieza con una sola puerta NAND y construye un ordenador completo a lo largo de 17 hitos puntuados. Diseña el conjunto de instrucciones de tu propia CPU, escribe programas en lenguaje ensamblador, depúralos y conecta un teclado, una consola, una pantalla de píxeles, un temporizador, sonido y un puerto de red. En el hito 14, Snake funciona en el ordenador que has construido. Después llegan las unidades aritméticas, los pipelines, las cachés, las interrupciones y una CPU de 32 bits."
+    ],
+    [
+      "h",
+      "EJECUTA TUS PROPIOS PROGRAMAS"
+    ],
+    [
+      "p",
+      "El modo libre no tiene tarea ni pruebas. Construye la CPU que quieras, dale hasta 1 MB de memoria, una pantalla a color y un teclado, y escribe tus propios programas para ella. Un programa de ajedrez que juega contra ti y un laberinto 3D al estilo de DOOM que recorres en primera persona ya funcionan en una CPU de 32 bits construida en el juego. Guarda tus diseños como archivos o compártelos en Steam Workshop."
+    ],
+    [
+      "h",
+      "CONSTRUIR COSAS"
+    ],
+    [
+      "p",
+      "Placa de desarrollo: conecta LED, sensores, un servo y motores a una CPU y escribe el firmware, hasta llegar a un coche que sigue una línea."
+    ],
+    [
+      "p",
+      "Programación: aprende a programar en un pequeño lenguaje tipo C y mira, justo al lado, el ensamblador en que se convierte."
+    ],
+    [
+      "p",
+      "Construir una GPU: pasa de una primera imagen a píxeles sombreados, triángulos y texturas, en hardware gráfico que construyes tú."
+    ],
+    [
+      "p",
+      "Construir una TPU: construye un pequeño chip que ejecuta una red neuronal y lee los dígitos que dibujas."
+    ],
+    [
+      "h",
+      "MULTIJUGADOR"
+    ],
+    [
+      "p",
+      "Juega a Chip Builder en línea, en partidas de 2 o 3 jugadores."
+    ],
+    [
+      "p",
+      "Carreras: Construir cosas. Todos los jugadores reciben el mismo nivel en el mismo momento, y cada uno construye su propia solución. Ves el progreso de los demás. El primer jugador que supera el nivel inicia una cuenta atrás de dos minutos, y los jugadores que lo superan se clasifican por puntuación."
+    ],
+    [
+      "p",
+      "Desafíos de programación. Completa una función en Java, Python, Go, Rust, C++ o JavaScript. Puedes ejecutar las pruebas visibles, pero las pruebas ocultas deciden."
+    ],
+    [
+      "p",
+      "Partidas de FAB CEO. Cada jugador dirige su propia empresa de chips en el mismo mundo y en los mismos años. Las demás empresas son tus rivales. Las semanas se juegan por turnos con un temporizador, y al final gana la empresa más rica."
+    ]
+  ],
+  "caracteristicas": [
+    "Un jugador",
+    "Multijugador",
+    "JcJ",
+    "JcJ en línea",
+    "Multijugador multiplataforma",
+    "Logros de Steam",
+    "Steam Workshop",
+    "Steam Cloud",
+    "Tablas de clasificación de Steam",
+    "Préstamo familiar"
+  ],
+  "idiomas": [
+    {
+      "nombre": "Inglés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Chino tradicional",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Japonés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Coreano",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Francés",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Alemán",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Español de España",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Portugués de Brasil",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Árabe",
+      "voces": true,
+      "subtitulos": true
+    },
+    {
+      "nombre": "Hebreo",
+      "voces": true
+    },
+    {
+      "nombre": "Italiano",
+      "voces": true,
+      "subtitulos": true
+    }
+  ],
+  "requisitos": {
+    "minimo": [
+      [
+        "SO",
+        "XP"
+      ],
+      [
+        "Procesador",
+        "Intel or AMD 2.5GhZ"
+      ],
+      [
+        "Memoria",
+        "4 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "DirectX 11 compatible graphics card with 4 GB of VRAM"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ]
+    ],
+    "recomendado": [
+      [
+        "SO",
+        "11"
+      ],
+      [
+        "Procesador",
+        "Intel or AMD 3GhZ"
+      ],
+      [
+        "Memoria",
+        "8 GB de RAM"
+      ],
+      [
+        "Gráficos",
+        "DirectX 11 compatible graphics card with 8 GB of VRAM"
+      ],
+      [
+        "DirectX",
+        "Versión 11"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB de espacio disponible"
+      ]
+    ]
+  },
+  "capturas": [
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/7bdf390b87cb5785be1e6cdc10281cd369c1e0aa/ss_7bdf390b87cb5785be1e6cdc10281cd369c1e0aa.600x338.jpg?t=1797109781",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/7bdf390b87cb5785be1e6cdc10281cd369c1e0aa/ss_7bdf390b87cb5785be1e6cdc10281cd369c1e0aa.1920x1080.jpg?t=1797109781"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/4cc13485a999c0e096291ee1f4fc82e24ab01b56/ss_4cc13485a999c0e096291ee1f4fc82e24ab01b56.600x338.jpg?t=1797109781",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/4cc13485a999c0e096291ee1f4fc82e24ab01b56/ss_4cc13485a999c0e096291ee1f4fc82e24ab01b56.1920x1080.jpg?t=1797109781"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/e34672c8a7dfd886ad2e47745e2b1e49fee141f0/ss_e34672c8a7dfd886ad2e47745e2b1e49fee141f0.600x338.jpg?t=1797109781",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/e34672c8a7dfd886ad2e47745e2b1e49fee141f0/ss_e34672c8a7dfd886ad2e47745e2b1e49fee141f0.1920x1080.jpg?t=1797109781"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/cbd32c86d7410197d7b109ab3e5ce9ac833c7b10/ss_cbd32c86d7410197d7b109ab3e5ce9ac833c7b10.600x338.jpg?t=1797109781",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/cbd32c86d7410197d7b109ab3e5ce9ac833c7b10/ss_cbd32c86d7410197d7b109ab3e5ce9ac833c7b10.1920x1080.jpg?t=1797109781"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/beff81d2a7efa94fd6db13db1a55b7cb640ad901/ss_beff81d2a7efa94fd6db13db1a55b7cb640ad901.600x338.jpg?t=1797109781",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/beff81d2a7efa94fd6db13db1a55b7cb640ad901/ss_beff81d2a7efa94fd6db13db1a55b7cb640ad901.1920x1080.jpg?t=1797109781"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/71ba7ddfaf61c4981146c31209688520b53061dc/ss_71ba7ddfaf61c4981146c31209688520b53061dc.600x338.jpg?t=1797109781",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/71ba7ddfaf61c4981146c31209688520b53061dc/ss_71ba7ddfaf61c4981146c31209688520b53061dc.1920x1080.jpg?t=1797109781"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/023499b42b4b70b1558e019f437835574e64f03a/ss_023499b42b4b70b1558e019f437835574e64f03a.600x338.jpg?t=1797109781",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/023499b42b4b70b1558e019f437835574e64f03a/ss_023499b42b4b70b1558e019f437835574e64f03a.1920x1080.jpg?t=1797109781"
+    },
+    {
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/b2a76e9e9b7e5ef028fa67564a66695c3f208a9d/ss_b2a76e9e9b7e5ef028fa67564a66695c3f208a9d.600x338.jpg?t=1797109781",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095670/b2a76e9e9b7e5ef028fa67564a66695c3f208a9d/ss_b2a76e9e9b7e5ef028fa67564a66695c3f208a9d.1920x1080.jpg?t=1797109781"
+    }
+  ],
+  "web": "https://chipbuilder.org",
+  "sistemas": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "igdbIntentado": true,
+  "igdb": 428154,
+  "v": 7,
+  "consultado": "2026-12-31T13:45:16.278Z"
+}
