@@ -33,7 +33,7 @@
     {
       "fuente": "Steam",
       "puntaje": 89,
-      "cantidad": 41646,
+      "cantidad": 41752,
       "url": "https://store.steampowered.com/app/881020/"
     },
     {
@@ -51,12 +51,25 @@
     {
       "fuente": "OpenCritic",
       "puntaje": 81,
-      "cantidad": 110,
+      "cantidad": 111,
       "url": "https://opencritic.com/game/16192/granblue-fantasy-relink"
     }
   ],
   "tipo": "juego",
   "ediciones": [
+    {
+      "packageid": "279792",
+      "nombre": "GRANBLUE FANTASY: Relink",
+      "apps": [
+        {
+          "appid": "881020",
+          "nombre": "Granblue Fantasy: Relink"
+        }
+      ],
+      "usd": 14.99,
+      "antes": 29.99,
+      "descuento": 50
+    },
     {
       "packageid": "1587333",
       "nombre": "Granblue Fantasy: Relink - Endless Ragnarok (Standard Edition)",
@@ -70,21 +83,8 @@
           "nombre": "Granblue Fantasy: Relink - Endless Ragnarok Upgrade Kit (Standard Edition)"
         }
       ],
-      "usd": 25.99,
+      "usd": 39.99,
       "antes": 39.99,
-      "descuento": 35
-    },
-    {
-      "packageid": "279792",
-      "nombre": "GRANBLUE FANTASY: Relink",
-      "apps": [
-        {
-          "appid": "881020",
-          "nombre": "Granblue Fantasy: Relink"
-        }
-      ],
-      "usd": 29.99,
-      "antes": 29.99,
       "descuento": 0
     },
     {
@@ -144,14 +144,14 @@
           "nombre": "Granblue Fantasy: Relink - Paquete inicial de objetos"
         }
       ],
-      "usd": 35.74,
+      "usd": 54.99,
       "antes": 54.99,
-      "descuento": 35
+      "descuento": 0
     }
   ],
   "sueltos": {
     "881020": {
-      "usd": 25.99,
+      "usd": 14.99,
       "gratis": false
     },
     "2183570": {
@@ -167,11 +167,11 @@
       "gratis": false
     },
     "2694660": {
-      "usd": 35.74,
+      "usd": 54.99,
       "gratis": false
     },
     "2694670": {
-      "usd": 35.74,
+      "usd": 54.99,
       "gratis": false
     },
     "2782160": {
@@ -203,7 +203,7 @@
       "gratis": false
     }
   },
-  "dlcTotal": 31,
+  "dlcTotal": 33,
   "dlcLista": [
     {
       "appid": "3839790",
@@ -217,6 +217,20 @@
       "nombre": "Granblue Fantasy: Relink - Endless Ragnarok Upgrade Kit (Standard Edition)",
       "gratis": false,
       "usd": 34.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5241440",
+      "nombre": "Granblue Fantasy: Relink - Endless Ragnarok - Aspecto de personaje: Narmaya",
+      "gratis": false,
+      "usd": 3.99,
+      "descuento": 0
+    },
+    {
+      "appid": "5268800",
+      "nombre": "Granblue Fantasy: Relink - Endless Ragnarok - Aspecto de personaje: Siete",
+      "gratis": false,
+      "usd": 3.99,
       "descuento": 0
     },
     {
@@ -602,36 +616,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_cdda0cdcd1f5aec78bb9edea1fa7d80feaf46d77.600x338.jpg?t=1792403376",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_cdda0cdcd1f5aec78bb9edea1fa7d80feaf46d77.1920x1080.jpg?t=1792403376"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_cdda0cdcd1f5aec78bb9edea1fa7d80feaf46d77.600x338.jpg?t=1797531405",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_cdda0cdcd1f5aec78bb9edea1fa7d80feaf46d77.1920x1080.jpg?t=1797531405"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_26d3bbdddbf5f1b2c21c59bd0a1fe1fdd109cce4.600x338.jpg?t=1792403376",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_26d3bbdddbf5f1b2c21c59bd0a1fe1fdd109cce4.1920x1080.jpg?t=1792403376"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_26d3bbdddbf5f1b2c21c59bd0a1fe1fdd109cce4.600x338.jpg?t=1797531405",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_26d3bbdddbf5f1b2c21c59bd0a1fe1fdd109cce4.1920x1080.jpg?t=1797531405"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_0f2acb9ebaaee9380739587ccf5457047d9adfa6.600x338.jpg?t=1792403376",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_0f2acb9ebaaee9380739587ccf5457047d9adfa6.1920x1080.jpg?t=1792403376"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_0f2acb9ebaaee9380739587ccf5457047d9adfa6.600x338.jpg?t=1797531405",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_0f2acb9ebaaee9380739587ccf5457047d9adfa6.1920x1080.jpg?t=1797531405"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_6317bd5cd7153005ee1f089cb2c1dbeec80a06ca.600x338.jpg?t=1792403376",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_6317bd5cd7153005ee1f089cb2c1dbeec80a06ca.1920x1080.jpg?t=1792403376"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_6317bd5cd7153005ee1f089cb2c1dbeec80a06ca.600x338.jpg?t=1797531405",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_6317bd5cd7153005ee1f089cb2c1dbeec80a06ca.1920x1080.jpg?t=1797531405"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_7a9a55c2ed9fbe79afc824f57c345a7324bfd4dd.600x338.jpg?t=1792403376",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_7a9a55c2ed9fbe79afc824f57c345a7324bfd4dd.1920x1080.jpg?t=1792403376"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_7a9a55c2ed9fbe79afc824f57c345a7324bfd4dd.600x338.jpg?t=1797531405",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_7a9a55c2ed9fbe79afc824f57c345a7324bfd4dd.1920x1080.jpg?t=1797531405"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_5232722b91d02a541091656b9664c6e007381fe9.600x338.jpg?t=1792403376",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_5232722b91d02a541091656b9664c6e007381fe9.1920x1080.jpg?t=1792403376"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_5232722b91d02a541091656b9664c6e007381fe9.600x338.jpg?t=1797531405",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_5232722b91d02a541091656b9664c6e007381fe9.1920x1080.jpg?t=1797531405"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_85a946a1e70a5700d1fd8f9db3383dbda1a89a7f.600x338.jpg?t=1792403376",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_85a946a1e70a5700d1fd8f9db3383dbda1a89a7f.1920x1080.jpg?t=1792403376"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_85a946a1e70a5700d1fd8f9db3383dbda1a89a7f.600x338.jpg?t=1797531405",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_85a946a1e70a5700d1fd8f9db3383dbda1a89a7f.1920x1080.jpg?t=1797531405"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_35f3e00c56c6cb604f792a137a5ce00f32d769c1.600x338.jpg?t=1792403376",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_35f3e00c56c6cb604f792a137a5ce00f32d769c1.1920x1080.jpg?t=1792403376"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_35f3e00c56c6cb604f792a137a5ce00f32d769c1.600x338.jpg?t=1797531405",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_35f3e00c56c6cb604f792a137a5ce00f32d769c1.1920x1080.jpg?t=1797531405"
     }
   ],
   "web": "https://relink.granbluefantasy.jp/",
@@ -659,5 +673,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-12-01T21:53:21.840Z"
+  "consultado": "2027-01-01T01:45:19.713Z"
 }
