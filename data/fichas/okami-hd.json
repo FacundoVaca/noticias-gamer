@@ -3,6 +3,7 @@
   "fuentes": [
     "IsThereAnyDeal",
     "Steam",
+    "Microsoft Store",
     "IGDB"
   ],
   "itad": "018d937f-0092-708b-a363-41c4428d7adb",
@@ -31,7 +32,7 @@
     {
       "fuente": "Steam",
       "puntaje": 92,
-      "cantidad": 8287,
+      "cantidad": 8342,
       "url": "https://store.steampowered.com/app/587620/"
     },
     {
@@ -43,7 +44,7 @@
     {
       "fuente": "Metacritic User Score",
       "puntaje": 88,
-      "cantidad": 520,
+      "cantidad": 538,
       "url": "https://metacritic.com/game/okami-hd/user-reviews/?platform=pc"
     },
     {
@@ -64,9 +65,9 @@
           "nombre": "Okami HD"
         }
       ],
-      "usd": 14.99,
+      "usd": 7.49,
       "antes": 14.99,
-      "descuento": 0
+      "descuento": 50
     },
     {
       "packageid": "1186207",
@@ -81,18 +82,18 @@
           "nombre": "Okami HD"
         }
       ],
-      "usd": 39.99,
+      "usd": 27.99,
       "antes": 39.99,
-      "descuento": 0
+      "descuento": 30
     }
   ],
   "sueltos": {
     "587620": {
-      "usd": 14.99,
+      "usd": 7.49,
       "gratis": false
     },
     "2510710": {
-      "usd": 29.99,
+      "usd": 22.49,
       "gratis": false
     }
   },
@@ -281,6 +282,14 @@
     "Windows"
   ],
   "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 4.7,
+    "cantidad": 1065,
+    "escala": 5
+  },
+  "xbox": "C0W6P6N2Q4QF",
   "igdbIntentado": true,
   "igdb": 20744,
   "youtube": [
@@ -290,5 +299,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-12-03T09:51:18.410Z"
+  "consultado": "2027-01-02T13:45:09.894Z"
 }

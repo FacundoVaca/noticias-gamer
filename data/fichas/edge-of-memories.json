@@ -3,6 +3,7 @@
   "fuentes": [
     "IsThereAnyDeal",
     "Steam",
+    "Microsoft Store",
     "IGDB"
   ],
   "itad": "01953e1d-9bed-73cc-8309-4fe543ccd71c",
@@ -22,7 +23,32 @@
     "Singleplayer",
     "Anime"
   ],
-  "resenas": [],
+  "resenas": [
+    {
+      "fuente": "Steam",
+      "puntaje": 23,
+      "cantidad": 43,
+      "url": "https://store.steampowered.com/app/2738170/"
+    },
+    {
+      "fuente": "Metascore",
+      "puntaje": 45,
+      "cantidad": 7,
+      "url": "https://metacritic.com/game/edge-of-memories/critic-reviews/?platform=pc"
+    },
+    {
+      "fuente": "Metacritic User Score",
+      "puntaje": 49,
+      "cantidad": 19,
+      "url": "https://metacritic.com/game/edge-of-memories/user-reviews/?platform=pc"
+    },
+    {
+      "fuente": "OpenCritic",
+      "puntaje": 58,
+      "cantidad": 25,
+      "url": "https://opencritic.com/game/21823/edge-of-memories"
+    }
+  ],
   "tipo": "juego",
   "ediciones": [
     {
@@ -34,9 +60,9 @@
           "nombre": "Edge of Memories"
         }
       ],
-      "usd": 20.69,
+      "usd": 22.99,
       "antes": 22.99,
-      "descuento": 10
+      "descuento": 0
     },
     {
       "packageid": "1815937",
@@ -45,16 +71,48 @@
         {
           "appid": "2738170",
           "nombre": "Edge of Memories"
+        },
+        {
+          "appid": "5667350",
+          "nombre": "Edge of Memories - Digital Artbook"
+        },
+        {
+          "appid": "5667340",
+          "nombre": "Edge of Memories - Digital Soundtrack"
+        },
+        {
+          "appid": "3896590",
+          "nombre": "Edge of Memories - French History Costume Pack"
+        },
+        {
+          "appid": "3896610",
+          "nombre": "Edge of Memories - Nekaroo Costume Pack"
         }
       ],
-      "usd": 27.89,
+      "usd": 30.99,
       "antes": 30.99,
-      "descuento": 10
+      "descuento": 0
     }
   ],
   "sueltos": {
     "2738170": {
-      "usd": 20.69,
+      "usd": 22.99,
+      "gratis": false
+    },
+    "3896590": {
+      "usd": 3.29,
+      "gratis": false
+    },
+    "3896610": {
+      "usd": 3.29,
+      "gratis": false
+    },
+    "5667340": {
+      "usd": 3.29,
+      "gratis": false
+    },
+    "5667350": {
+      "usd": 3.29,
       "gratis": false
     }
   },
@@ -63,9 +121,9 @@
     {
       "appid": "3896600",
       "nombre": "Edge of Memories - Legacy Costume Pack",
-      "gratis": true,
-      "usd": 0,
-      "descuento": 100
+      "gratis": false,
+      "usd": 2.19,
+      "descuento": 0
     },
     {
       "appid": "3896590",
@@ -320,36 +378,36 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/77b41b8a20fdaef2f65bf7f9b9026ebc46ad4857/ss_77b41b8a20fdaef2f65bf7f9b9026ebc46ad4857.600x338.jpg?t=1796288864",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/77b41b8a20fdaef2f65bf7f9b9026ebc46ad4857/ss_77b41b8a20fdaef2f65bf7f9b9026ebc46ad4857.1920x1080.jpg?t=1796288864"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/77b41b8a20fdaef2f65bf7f9b9026ebc46ad4857/ss_77b41b8a20fdaef2f65bf7f9b9026ebc46ad4857.600x338.jpg?t=1796391621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/77b41b8a20fdaef2f65bf7f9b9026ebc46ad4857/ss_77b41b8a20fdaef2f65bf7f9b9026ebc46ad4857.1920x1080.jpg?t=1796391621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/45cd2bc826e9a3a56160a90ee4cee3c5485a2340/ss_45cd2bc826e9a3a56160a90ee4cee3c5485a2340.600x338.jpg?t=1796288864",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/45cd2bc826e9a3a56160a90ee4cee3c5485a2340/ss_45cd2bc826e9a3a56160a90ee4cee3c5485a2340.1920x1080.jpg?t=1796288864"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/45cd2bc826e9a3a56160a90ee4cee3c5485a2340/ss_45cd2bc826e9a3a56160a90ee4cee3c5485a2340.600x338.jpg?t=1796391621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/45cd2bc826e9a3a56160a90ee4cee3c5485a2340/ss_45cd2bc826e9a3a56160a90ee4cee3c5485a2340.1920x1080.jpg?t=1796391621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/d0505bb2b5962bf5f1d9e0aba9da7c3fb122b3d9/ss_d0505bb2b5962bf5f1d9e0aba9da7c3fb122b3d9.600x338.jpg?t=1796288864",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/d0505bb2b5962bf5f1d9e0aba9da7c3fb122b3d9/ss_d0505bb2b5962bf5f1d9e0aba9da7c3fb122b3d9.1920x1080.jpg?t=1796288864"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/d0505bb2b5962bf5f1d9e0aba9da7c3fb122b3d9/ss_d0505bb2b5962bf5f1d9e0aba9da7c3fb122b3d9.600x338.jpg?t=1796391621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/d0505bb2b5962bf5f1d9e0aba9da7c3fb122b3d9/ss_d0505bb2b5962bf5f1d9e0aba9da7c3fb122b3d9.1920x1080.jpg?t=1796391621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/f965e4dbdf677d560759a6cc6ccb05a6d9b5eeb4/ss_f965e4dbdf677d560759a6cc6ccb05a6d9b5eeb4.600x338.jpg?t=1796288864",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/f965e4dbdf677d560759a6cc6ccb05a6d9b5eeb4/ss_f965e4dbdf677d560759a6cc6ccb05a6d9b5eeb4.1920x1080.jpg?t=1796288864"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/f965e4dbdf677d560759a6cc6ccb05a6d9b5eeb4/ss_f965e4dbdf677d560759a6cc6ccb05a6d9b5eeb4.600x338.jpg?t=1796391621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/f965e4dbdf677d560759a6cc6ccb05a6d9b5eeb4/ss_f965e4dbdf677d560759a6cc6ccb05a6d9b5eeb4.1920x1080.jpg?t=1796391621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/29b1d5c4968ecf8ef878c77b4c63eb88a4a90f74/ss_29b1d5c4968ecf8ef878c77b4c63eb88a4a90f74.600x338.jpg?t=1796288864",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/29b1d5c4968ecf8ef878c77b4c63eb88a4a90f74/ss_29b1d5c4968ecf8ef878c77b4c63eb88a4a90f74.1920x1080.jpg?t=1796288864"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/29b1d5c4968ecf8ef878c77b4c63eb88a4a90f74/ss_29b1d5c4968ecf8ef878c77b4c63eb88a4a90f74.600x338.jpg?t=1796391621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/29b1d5c4968ecf8ef878c77b4c63eb88a4a90f74/ss_29b1d5c4968ecf8ef878c77b4c63eb88a4a90f74.1920x1080.jpg?t=1796391621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/186e7acf2d071d7119294942e4a40a4dbd8dc542/ss_186e7acf2d071d7119294942e4a40a4dbd8dc542.600x338.jpg?t=1796288864",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/186e7acf2d071d7119294942e4a40a4dbd8dc542/ss_186e7acf2d071d7119294942e4a40a4dbd8dc542.1920x1080.jpg?t=1796288864"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/186e7acf2d071d7119294942e4a40a4dbd8dc542/ss_186e7acf2d071d7119294942e4a40a4dbd8dc542.600x338.jpg?t=1796391621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/186e7acf2d071d7119294942e4a40a4dbd8dc542/ss_186e7acf2d071d7119294942e4a40a4dbd8dc542.1920x1080.jpg?t=1796391621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/3de7b8868183d81c84b6b07f39174839f013594c/ss_3de7b8868183d81c84b6b07f39174839f013594c.600x338.jpg?t=1796288864",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/3de7b8868183d81c84b6b07f39174839f013594c/ss_3de7b8868183d81c84b6b07f39174839f013594c.1920x1080.jpg?t=1796288864"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/3de7b8868183d81c84b6b07f39174839f013594c/ss_3de7b8868183d81c84b6b07f39174839f013594c.600x338.jpg?t=1796391621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/3de7b8868183d81c84b6b07f39174839f013594c/ss_3de7b8868183d81c84b6b07f39174839f013594c.1920x1080.jpg?t=1796391621"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/b315cd1a2667f2de55f34a3baf7a2f92d034e611/ss_b315cd1a2667f2de55f34a3baf7a2f92d034e611.600x338.jpg?t=1796288864",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/b315cd1a2667f2de55f34a3baf7a2f92d034e611/ss_b315cd1a2667f2de55f34a3baf7a2f92d034e611.1920x1080.jpg?t=1796288864"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/b315cd1a2667f2de55f34a3baf7a2f92d034e611/ss_b315cd1a2667f2de55f34a3baf7a2f92d034e611.600x338.jpg?t=1796391621",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/b315cd1a2667f2de55f34a3baf7a2f92d034e611/ss_b315cd1a2667f2de55f34a3baf7a2f92d034e611.1920x1080.jpg?t=1796391621"
     }
   ],
   "sistemas": [
@@ -357,6 +415,14 @@
   ],
   "edad": 13,
   "controles": "Compatibilidad total con mando",
+  "xboxIntentado": true,
+  "resenaXbox": {
+    "fuente": "Usuarios de Microsoft Store",
+    "puntaje": 3.4,
+    "cantidad": 44,
+    "escala": 5
+  },
+  "xbox": "9P43B4SRJK0S",
   "igdbIntentado": true,
   "igdb": 333201,
   "youtube": [
@@ -378,5 +444,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-12-03T09:48:49.521Z"
+  "consultado": "2027-01-02T13:45:17.313Z"
 }

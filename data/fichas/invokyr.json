@@ -26,7 +26,7 @@
     {
       "fuente": "Steam",
       "puntaje": 94,
-      "cantidad": 2054,
+      "cantidad": 2327,
       "url": "https://store.steampowered.com/app/3883570/"
     }
   ],
@@ -58,7 +58,6 @@
     "Aventura",
     "Indie",
     "Simuladores",
-    "Free to Play",
     "Acceso anticipado"
   ],
   "lanzamientoTexto": "8 OCT 2026",
@@ -152,6 +151,7 @@
     "Multijugador",
     "Cooperativo",
     "Cooperativo en línea",
+    "Compat. total con mando",
     "Tamaño del texto ajustable",
     "Controles de volumen personalizados",
     "Jugable sin restricciones de tiempo",
@@ -168,7 +168,7 @@
     {
       "nombre": "Francés",
       "voces": false,
-      "subtitulos": false
+      "subtitulos": true
     },
     {
       "nombre": "Español de España",
@@ -178,27 +178,27 @@
     {
       "nombre": "Coreano",
       "voces": false,
-      "subtitulos": false
+      "subtitulos": true
     },
     {
       "nombre": "Polaco",
       "voces": false,
-      "subtitulos": false
+      "subtitulos": true
     },
     {
       "nombre": "Portugués de Brasil",
       "voces": false,
-      "subtitulos": false
+      "subtitulos": true
     },
     {
       "nombre": "Ruso",
       "voces": false,
-      "subtitulos": false
+      "subtitulos": true
     },
     {
       "nombre": "Chino simplificado",
       "voces": false,
-      "subtitulos": false
+      "subtitulos": true
     },
     {
       "nombre": "Italiano",
@@ -208,22 +208,22 @@
     {
       "nombre": "Alemán",
       "voces": false,
-      "subtitulos": false
+      "subtitulos": true
     },
     {
       "nombre": "Japonés",
       "voces": false,
-      "subtitulos": false
+      "subtitulos": true
     },
     {
       "nombre": "Ucraniano",
       "voces": false,
-      "subtitulos": false
+      "subtitulos": true
     },
     {
       "nombre": "Chino tradicional",
       "voces": false,
-      "subtitulos": false
+      "subtitulos": true
     }
   ],
   "requisitos": {
@@ -290,42 +290,43 @@
   },
   "capturas": [
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/431a16b39f728e0db989db171e23607db8bbecf1/ss_431a16b39f728e0db989db171e23607db8bbecf1.600x338.jpg?t=1796290722",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/431a16b39f728e0db989db171e23607db8bbecf1/ss_431a16b39f728e0db989db171e23607db8bbecf1.1920x1080.jpg?t=1796290722"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/431a16b39f728e0db989db171e23607db8bbecf1/ss_431a16b39f728e0db989db171e23607db8bbecf1.600x338.jpg?t=1797429609",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/431a16b39f728e0db989db171e23607db8bbecf1/ss_431a16b39f728e0db989db171e23607db8bbecf1.1920x1080.jpg?t=1797429609"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/343c53ef3c2d2fc26dbb22ec8ddd893d26f3ffe0/ss_343c53ef3c2d2fc26dbb22ec8ddd893d26f3ffe0.600x338.jpg?t=1796290722",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/343c53ef3c2d2fc26dbb22ec8ddd893d26f3ffe0/ss_343c53ef3c2d2fc26dbb22ec8ddd893d26f3ffe0.1920x1080.jpg?t=1796290722"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/343c53ef3c2d2fc26dbb22ec8ddd893d26f3ffe0/ss_343c53ef3c2d2fc26dbb22ec8ddd893d26f3ffe0.600x338.jpg?t=1797429609",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/343c53ef3c2d2fc26dbb22ec8ddd893d26f3ffe0/ss_343c53ef3c2d2fc26dbb22ec8ddd893d26f3ffe0.1920x1080.jpg?t=1797429609"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/ad9c2a4218ed3793b7e52c1e2a2fe4d10a0a39b0/ss_ad9c2a4218ed3793b7e52c1e2a2fe4d10a0a39b0.600x338.jpg?t=1796290722",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/ad9c2a4218ed3793b7e52c1e2a2fe4d10a0a39b0/ss_ad9c2a4218ed3793b7e52c1e2a2fe4d10a0a39b0.1920x1080.jpg?t=1796290722"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/ad9c2a4218ed3793b7e52c1e2a2fe4d10a0a39b0/ss_ad9c2a4218ed3793b7e52c1e2a2fe4d10a0a39b0.600x338.jpg?t=1797429609",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/ad9c2a4218ed3793b7e52c1e2a2fe4d10a0a39b0/ss_ad9c2a4218ed3793b7e52c1e2a2fe4d10a0a39b0.1920x1080.jpg?t=1797429609"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/0015a567807cec0f6ed83461f92f5c5277b5476d/ss_0015a567807cec0f6ed83461f92f5c5277b5476d.600x338.jpg?t=1796290722",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/0015a567807cec0f6ed83461f92f5c5277b5476d/ss_0015a567807cec0f6ed83461f92f5c5277b5476d.1920x1080.jpg?t=1796290722"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/0015a567807cec0f6ed83461f92f5c5277b5476d/ss_0015a567807cec0f6ed83461f92f5c5277b5476d.600x338.jpg?t=1797429609",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/0015a567807cec0f6ed83461f92f5c5277b5476d/ss_0015a567807cec0f6ed83461f92f5c5277b5476d.1920x1080.jpg?t=1797429609"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/3c4b51d5f97f46fc7560ed000a176321c9723635/ss_3c4b51d5f97f46fc7560ed000a176321c9723635.600x338.jpg?t=1796290722",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/3c4b51d5f97f46fc7560ed000a176321c9723635/ss_3c4b51d5f97f46fc7560ed000a176321c9723635.1920x1080.jpg?t=1796290722"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/3c4b51d5f97f46fc7560ed000a176321c9723635/ss_3c4b51d5f97f46fc7560ed000a176321c9723635.600x338.jpg?t=1797429609",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/3c4b51d5f97f46fc7560ed000a176321c9723635/ss_3c4b51d5f97f46fc7560ed000a176321c9723635.1920x1080.jpg?t=1797429609"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/e2688f084a311268222ce435f9d6e8ce2aadb95f/ss_e2688f084a311268222ce435f9d6e8ce2aadb95f.600x338.jpg?t=1796290722",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/e2688f084a311268222ce435f9d6e8ce2aadb95f/ss_e2688f084a311268222ce435f9d6e8ce2aadb95f.1920x1080.jpg?t=1796290722"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/01c4a8f20fd6d68d54b9c154aae2f7090dd1a6b0/ss_01c4a8f20fd6d68d54b9c154aae2f7090dd1a6b0.600x338.jpg?t=1797429609",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/01c4a8f20fd6d68d54b9c154aae2f7090dd1a6b0/ss_01c4a8f20fd6d68d54b9c154aae2f7090dd1a6b0.1920x1080.jpg?t=1797429609"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/01c4a8f20fd6d68d54b9c154aae2f7090dd1a6b0/ss_01c4a8f20fd6d68d54b9c154aae2f7090dd1a6b0.600x338.jpg?t=1796290722",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/01c4a8f20fd6d68d54b9c154aae2f7090dd1a6b0/ss_01c4a8f20fd6d68d54b9c154aae2f7090dd1a6b0.1920x1080.jpg?t=1796290722"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/b28d710fbb4c40688570539f1f087f2c8dd02af3/ss_b28d710fbb4c40688570539f1f087f2c8dd02af3.600x338.jpg?t=1797429609",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/b28d710fbb4c40688570539f1f087f2c8dd02af3/ss_b28d710fbb4c40688570539f1f087f2c8dd02af3.1920x1080.jpg?t=1797429609"
     },
     {
-      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/b28d710fbb4c40688570539f1f087f2c8dd02af3/ss_b28d710fbb4c40688570539f1f087f2c8dd02af3.600x338.jpg?t=1796290722",
-      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/b28d710fbb4c40688570539f1f087f2c8dd02af3/ss_b28d710fbb4c40688570539f1f087f2c8dd02af3.1920x1080.jpg?t=1796290722"
+      "chica": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/3086ecbba0553761fe796cb7863daaca7f1b66dc/ss_3086ecbba0553761fe796cb7863daaca7f1b66dc.600x338.jpg?t=1797429609",
+      "grande": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/3086ecbba0553761fe796cb7863daaca7f1b66dc/ss_3086ecbba0553761fe796cb7863daaca7f1b66dc.1920x1080.jpg?t=1797429609"
     }
   ],
   "web": "https://ludogram.io/",
   "sistemas": [
     "Windows"
   ],
+  "controles": "Compatibilidad total con mando",
   "igdbIntentado": true,
   "igdb": 359277,
   "youtube": [
@@ -343,5 +344,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-12-03T09:49:01.026Z"
+  "consultado": "2027-01-02T13:45:48.826Z"
 }
