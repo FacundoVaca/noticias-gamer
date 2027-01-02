@@ -27,13 +27,13 @@
     {
       "fuente": "Steam",
       "puntaje": 78,
-      "cantidad": 391941,
+      "cantidad": 392574,
       "url": "https://store.steampowered.com/app/221100/"
     },
     {
       "fuente": "Metacritic User Score",
-      "puntaje": 45,
-      "cantidad": 419,
+      "puntaje": 46,
+      "cantidad": 435,
       "url": "https://metacritic.com/game/dayz/user-reviews/?platform=pc"
     },
     {
@@ -80,9 +80,9 @@
           "nombre": "DayZ"
         }
       ],
-      "usd": 41.99,
+      "usd": 34.99,
       "antes": 69.99,
-      "descuento": 40
+      "descuento": 50
     }
   ],
   "sueltos": {
@@ -91,27 +91,20 @@
       "gratis": false
     }
   },
-  "dlcTotal": 3,
+  "dlcTotal": 2,
   "dlcLista": [
     {
       "appid": "3816030",
       "nombre": "DayZ Badlands",
       "gratis": false,
-      "usd": 19.99,
-      "descuento": 20
+      "usd": 18.74,
+      "descuento": 25
     },
     {
       "appid": "2968040",
       "nombre": "DayZ Frostline",
       "gratis": false,
       "usd": 13.49,
-      "descuento": 50
-    },
-    {
-      "appid": "2622430",
-      "nombre": "DayZ Soundtrack",
-      "gratis": false,
-      "usd": 4.49,
       "descuento": 50
     }
   ],
@@ -413,5 +406,5 @@
     }
   ],
   "v": 7,
-  "consultado": "2026-12-03T17:45:13.750Z"
+  "consultado": "2027-01-02T19:08:27.873Z"
 }
